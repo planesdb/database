@@ -23,6 +23,30 @@
     "On 2 September 2006 Nimrod XV230 exploded near Kandahar, Afghanistan, killing all 14 on board, the largest UK military loss in a single event since the Falklands War.",
     "The MRA.4 upgrade was contracted at £2,813 million for 21 aircraft, then cut to nine and cancelled in 2010 with five built and none in service."
   ],
+  "campaign": {
+    "label": "Preservation appeal",
+    "serial": "XV232",
+    "title": "Help secure the future of Nimrod XV232",
+    "summary": "One of the last surviving Nimrods needs to move to the RAF Manston History Museum, and the group looking after her is raising money to make it happen.",
+    "text": "XV232 is one of the last surviving Nimrods and the aircraft that flew the 19 hour 5 minute Falklands patrol in May 1982. With Coventry Airport closing, the Nimrod Preservation Group XV232 is raising money to move her to the RAF Manston History Museum - if you are able to help, please feel free to donate or simply share the campaign.",
+    "links": [
+      {
+        "label": "Donate",
+        "url": "https://www.zeffy.com/en-GB/donation-form/save-nimrod-xv232-help-us-secure-her-future-2",
+        "kind": "donate"
+      },
+      {
+        "label": "Campaign website",
+        "url": "https://xv232.com/"
+      },
+      {
+        "label": "Watch the video",
+        "url": "https://www.youtube.com/watch?v=XnXpttRARQE",
+        "kind": "video"
+      }
+    ],
+    "note": "PlanesDB is not affiliated with the campaign and receives nothing from donations."
+  },
   "specifications": {
     "specificationsNote": "Specifications follow the general figures listed for the type. The source gives crew as 13, a range of 4,501 to 5,001 nautical miles and a maximum speed of 500 kn, which is 575 mph by calculation. Production is 49 aircraft plus two prototypes converted from unfinished Comet 4C airframes; the source's variant table overlaps and does not reconcile exactly. The MRA.4 is not described here. Service entry is the arrival of XV230 at RAF St Mawgan.",
     "maxSpeed": {
@@ -110,6 +134,11 @@
     {
       "date": "2026-11-14",
       "change": "Added the new Preservation / Operational Condition field, giving more context to the aircraft's status.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-06",
+      "change": "Added a temporary preservation appeal banner for Nimrod XV232, which is raising money to move her to the RAF Manston History Museum.",
       "author": "planesdb"
     }
   ],
