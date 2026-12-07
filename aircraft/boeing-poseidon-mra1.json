@@ -3,8 +3,8 @@
   "fullName": "Boeing Poseidon MRA1",
   "manufacturer": "Boeing",
   "originCountry": {
-    "name": "United Kingdom",
-    "code": "gb"
+    "name": "United States",
+    "code": "us"
   },
   "category": "military",
   "categories": [
@@ -89,7 +89,7 @@
     "icaoTypeCode": "P8",
     "howToFind": "Search public flight trackers for the ICAO type designator 'P8'. Sightings are most consistent tracking around northern Scotland, the North Sea, and during oceanic transits departing from RAF Lossiemouth. They frequently operate under callsigns associated with No. 120 or No. 201 Squadrons."
   },
-  "lastUpdated": "2026-09-09",
+  "lastUpdated": "2026-12-07",
   "newsSourceFeeds": [
     {
       "name": "RAF News",
@@ -254,6 +254,11 @@
     {
       "date": "2026-11-14",
       "change": "Added the new Preservation / Operational Condition field, giving more context to the aircraft's status.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-07",
+      "change": "Fixed the flag - the Poseidon is built by Boeing in the US, so it now shows the US flag rather than the UK one.",
       "author": "planesdb"
     }
   ],

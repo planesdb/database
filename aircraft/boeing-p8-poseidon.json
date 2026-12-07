@@ -1,0 +1,661 @@
+{
+  "name": "P-8 Poseidon",
+  "fullName": "Boeing P-8 Poseidon",
+  "manufacturer": "Boeing",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "spy-planes"
+  ],
+  "role": "Maritime Patrol & Anti-Submarine Warfare Aircraft",
+  "tagline": "The Boeing P-8 Poseidon is a maritime patrol and anti-submarine warfare aircraft built on the 737-800 airliner, developed for the U.S. Navy to replace the P-3 Orion. Eight countries fly it, including the UK as the Poseidon MRA1 and India as the P-8I Neptune, and 187 had been built by early 2026.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": true,
+  "specifications": {
+    "specificationsNote": "Figures are for the U.S. Navy P-8A. The service entry date is the type's first operational deployment, to Kadena Air Base on Okinawa in November 2013. Patrol radius is 1,380 mi (2,220 km, 1,200 nmi) with 4 hours on station. Unit cost is the flyaway figure in the U.S. Navy's fiscal 2027 budget request.",
+    "maxSpeed": {
+      "mph": 564,
+      "text": "490 kn (564 mph / 908 km/h)"
+    },
+    "cruiseSpeed": "509 mph (819 km/h, 440 kn)",
+    "range": {
+      "miles": 5180,
+      "text": "5,180 mi (8,330 km, 4,500 nmi) ferry"
+    },
+    "serviceCeiling": {
+      "ft": 41000,
+      "text": "41,000 ft (12,500 m)"
+    },
+    "wingspan": {
+      "ft": 123.5,
+      "text": "123 ft 6 in (37.64 m)"
+    },
+    "length": {
+      "ft": 129.4,
+      "text": "129 ft 5 in (39.47 m)"
+    },
+    "height": {
+      "ft": 42.1,
+      "text": "42 ft 1 in (12.83 m)"
+    },
+    "weight": "empty: 138,300 lb (62,730 kg); MTOW: 189,200 lb (85,820 kg)",
+    "engines": "2 x CFM International CFM56-7B27A turbofans, 27,300 lbf (121 kN) each",
+    "armament": "11 stations (5 internal, 6 external): Mk 54 torpedoes (including the HAAWC glide kit), AGM-84 Harpoon, SLAM-ER and LRASM missiles, mines and depth charges",
+    "crew": "9 (2 flight crew, 7 mission crew)",
+    "capacity": "Payload 19,800 lb (9,000 kg) of weapons, sonobuoys and stores",
+    "combatLosses": "No combat losses. The only P-8A written off is the U.S. Navy aircraft that ran off the runway into Kaneohe Bay, Hawaii, on 20th November 2023, which was scrapped in 2025.",
+    "firstFlight": {
+      "date": "2009-04-25",
+      "year": 2009
+    },
+    "serviceEntryDate": "2013-11-29",
+    "retiredDate": null,
+    "numberBuilt": 187,
+    "unitCost": {
+      "usd": 328500000,
+      "text": "$328.5M (U.S. Navy FY2027 flyaway cost)",
+      "inflationText": "Boeing quoted ~$150M in 2014"
+    }
+  },
+  "variants": [
+    {
+      "code": "P-8A Poseidon",
+      "desc": "The baseline U.S. Navy aircraft: a 737-800 fuselage with 737-900 wings, a Raytheon APY-10 radar, acoustic processing for sonobuoys and 11 weapons stations, with no magnetic anomaly detector. The Navy had received 136 by October 2025, and the same model was sold to Australia, Norway, New Zealand, South Korea, Germany, Canada and Singapore. Increment 3 Block 2 upgrades began reaching the fleet in 2025."
+    },
+    {
+      "code": "P-8I Neptune",
+      "desc": "India's version and the first P-8 sold abroad, ordered in January 2009. It adds a CAE magnetic anomaly detector, a Telephonics APS-143 aft-facing radar alongside an export APY-10, and Indian-built communications and IFF equipment. Twelve arrived between May 2013 and February 2022 for squadrons at INS Rajali and INS Hansa, and six more were approved in February 2026."
+    },
+    {
+      "code": "Poseidon MRA1",
+      "desc": "The Royal Air Force designation for the P-8A, built to the same standard as the U.S. Navy aircraft. Nine were bought for about £3 billion under a contract signed in July 2016 and delivered between October 2019 and January 2022. They fly from RAF Lossiemouth with 120 and 201 Squadrons, and seven had been given names by 2022, starting with ZP801 Pride of Moray."
+    },
+    {
+      "code": "CP8A Poseidon",
+      "desc": "Canada's designation for its P-8As, ordered on 30th November 2023 as 14 aircraft with options on two more under the Canadian Multi-Mission Aircraft project. They will replace the CP-140 Aurora, a P-3 derivative due to retire in 2030, and will be based at 14 Wing Greenwood and 19 Wing Comox. Fuselage assembly for the first aircraft began in February 2026."
+    },
+    {
+      "code": "P-8 AGS",
+      "desc": "A 2010 Boeing proposal for an Air Ground Surveillance version to replace the U.S. Air Force's E-8 JSTARS, carrying a pod-mounted AESA radar to track vehicles on land. It was never adopted and the P-8 stayed a maritime aircraft, although Indian P-8Is have since flown overland surveillance along the Himalayan border with China."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Launch Customer & Largest Operator",
+      "status": "In Service",
+      "since": "2013",
+      "fleetSize": "136 delivered by Oct 2025 (1 written off)",
+      "homeBase": "NAS Jacksonville, NAS Whidbey Island and forward bases"
+    },
+    {
+      "name": "Indian Navy",
+      "role": "First Export Customer (P-8I Neptune)",
+      "status": "In Service",
+      "since": "2013",
+      "fleetSize": "12 (6 more approved 2026)",
+      "homeBase": "INS Rajali, Arakkonam & INS Hansa, Goa"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "Maritime Patrol & ASW",
+      "status": "In Service",
+      "since": "2016",
+      "fleetSize": "14",
+      "homeBase": "RAAF Base Edinburgh"
+    },
+    {
+      "name": "Royal Air Force",
+      "role": "Poseidon MRA1",
+      "status": "In Service",
+      "since": "2019",
+      "fleetSize": "9",
+      "homeBase": "RAF Lossiemouth"
+    },
+    {
+      "name": "Royal Norwegian Air Force",
+      "role": "Maritime Patrol & ASW",
+      "status": "In Service",
+      "since": "2021",
+      "fleetSize": "5",
+      "homeBase": "Evenes Air Station"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "Maritime Patrol & ASW",
+      "status": "In Service",
+      "since": "2022",
+      "fleetSize": "4",
+      "homeBase": "RNZAF Base Ohakea"
+    },
+    {
+      "name": "Republic of Korea Navy",
+      "role": "Maritime Patrol & ASW",
+      "status": "In Service",
+      "since": "2024",
+      "fleetSize": "6",
+      "homeBase": "Naval Air Command, Pohang"
+    },
+    {
+      "name": "German Navy",
+      "role": "Maritime Patrol & ASW",
+      "status": "In Service",
+      "since": "2025",
+      "fleetSize": "8 ordered (deliveries to 2029)",
+      "homeBase": "Nordholz"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "CP8A Poseidon",
+      "status": "On Order",
+      "since": "2027 (planned)",
+      "fleetSize": "14 + 2 options",
+      "homeBase": "14 Wing Greenwood & 19 Wing Comox"
+    },
+    {
+      "name": "Republic of Singapore Air Force",
+      "role": "Maritime Patrol",
+      "status": "On Order",
+      "since": "Ordered 2025",
+      "fleetSize": "4",
+      "homeBase": "Not yet announced"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "P8",
+    "howToFind": "Search public flight trackers for the ICAO type designator 'P8'. U.S. Navy aircraft are most often seen around NAS Jacksonville in Florida and NAS Whidbey Island in Washington, RAF Poseidons around Lossiemouth, the North Sea and Iceland, Norwegian aircraft around Evenes and Australian aircraft around Edinburgh in South Australia."
+  },
+  "lastUpdated": "2026-12-07",
+  "tags": [
+    "p-8",
+    "p8",
+    "p-8a",
+    "poseidon",
+    "poseidon mra1",
+    "mra1",
+    "p-8i",
+    "neptune",
+    "cp8a",
+    "boeing 737",
+    "maritime patrol",
+    "anti-submarine",
+    "submarine hunter",
+    "multimission maritime aircraft",
+    "raf",
+    "lossiemouth",
+    "us navy",
+    "reconnaissance"
+  ],
+  "quickFacts": [
+    "When the first test P-8A flew on 25th April 2009, the U.S. Navy pointed out it was the first new maritime patrol aircraft the service had introduced in 50 years.",
+    "On 20th May 2015 a P-8 carrying a CNN crew over the Spratly Islands received eight radio warnings from the Chinese navy, one of them ending in a shouted \"You go!\".",
+    "India's P-8Is flew surveillance over the Himalayas during the 2017 Doklam and 2020 Ladakh standoffs with China, a long way from the sea they were bought to patrol.",
+    "Britain had no maritime patrol aircraft at all from 2010 until the first RAF Poseidon MRA1, ZP801 Pride of Moray, landed in Scotland on 4th February 2020.",
+    "Unlike the P-3 it replaced, the P-8A has no magnetic anomaly detector and refuels from a flying boom rather than a probe - India had the detector put back on its P-8Is.",
+    "The U.S. Navy's flyaway cost for one P-8A rose to $328.5 million in its fiscal 2027 budget, almost double the $172.1 million of earlier years."
+  ],
+  "article": {
+    "overview": [
+      "The Boeing P-8 Poseidon is an American twin-engine maritime patrol and anti-submarine warfare aircraft, developed by Boeing Defense, Space & Security from the 737-800 airliner for the U.S. Navy. It replaced the Lockheed P-3 Orion, first flew on 25th April 2009, entered service in November 2013, and 187 had been built by the end of January 2026.{{ref:wiki-p8}}",
+      "Besides the U.S. Navy, the P-8 is flown by India as the P-8I Neptune, by the United Kingdom as the Poseidon MRA1, and by Australia, Norway, New Zealand, South Korea and Germany, with Canada and Singapore waiting for their first aircraft. It finds submarines with sonobuoys and ships with radar, carries Mk 54 torpedoes and Harpoon missiles, and has also flown airliner searches, rescue drops and overland surveillance.{{ref:wiki-p8}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the MMA Competition",
+        "paragraphs": [
+          "The Navy's first attempt to replace the P-3 failed when Lockheed's P-7, awarded in 1989, was cancelled in 1990. A second competition, the Multimission Maritime Aircraft programme, opened in 2000. Lockheed Martin offered the Orion 21, an updated turboprop, and Boeing offered a design based on the 737-800. BAE Systems entered the Nimrod MRA4 but withdrew in October 2002 because it had no American production partner.{{ref:wiki-p8}}",
+          "Boeing won on 14th May 2004. A development contract covering at least 108 aircraft followed in June, and the designation P-8A was assigned on 30th March 2005.{{ref:wiki-p8}} The first test aircraft, T1, took off from Renton Field at 10:43 a.m. on 25th April 2009, climbed to 25,000 ft and landed at Boeing Field 3 hours 31 minutes later.{{ref:boeing-first-flight}} Bill Moran, commander of the Navy's patrol and reconnaissance group, noted that it had been 50 years since the service introduced a new maritime patrol aircraft.{{ref:navair-first-flight}}",
+          "The first sonobuoy drop came on 15th October 2010 and the first production aircraft went to the training squadron VP-30 at NAS Jacksonville on 4th March 2012. On 24th June 2013 a P-8A fired a live Harpoon for the first time and scored a direct hit. A 2013 Pentagon Inspector General report recommended holding back full-rate production over testing concerns, and it went ahead in January 2014. That year Boeing said the unit price had fallen to about $150 million, against a forecast of $216 million.{{ref:wiki-p8}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "The P-8 is built on the commercial 737 assembly line, with the military changes made after final assembly, so it shares spares and training with the airliner fleet.{{ref:navy-factfile}} It pairs a 737-800 fuselage with the stronger wings of the 737-900. Spirit AeroSystems reinforces the structure and adds a short weapons bay behind the wing, the wingtips are raked instead of carrying the airliner's blended winglets, and the wings and tail have electro-mechanical expulsion de-icing.{{ref:wiki-p8}}",
+          "Two CFM56-7B27A turbofans give 27,300 lbf each, and each drives a 180 kVA generator, twice the 90 kVA of a civil 737, to power the mission systems. The flight deck allows steeper bank angles and has a more responsive autothrottle, and the audible low-altitude warnings are removed. Six auxiliary tanks add fuel, and air refuelling is through a flying-boom receptacle on top of the forward fuselage rather than a probe; the P-8 was certified for it in April 2017.{{ref:wiki-p8}}",
+          "Five operator stations run down the left side of the cabin, and only the forward cabin has observation windows. The main sensor is the Raytheon APY-10 radar, and software fuses its data with the acoustic and other sensors. Most P-8s have no magnetic anomaly detector, which the P-3 carried. There are 11 weapons stations, five internal and six external, for Mk 54 torpedoes, Harpoon, SLAM-ER and LRASM missiles, mines and depth charges. The HAAWC kit gives the Mk 54 wings so it can be released from as high as 30,000 ft.{{ref:wiki-p8}}"
+        ]
+      },
+      {
+        "heading": "U.S. Navy Service: MH370 to the South China Sea",
+        "paragraphs": [
+          "VP-5 finished converting to the P-8A in August 2013, and on 29th November 2013 six aircraft from VP-16 left Jacksonville for Kadena Air Base on Okinawa, the type's first operational deployment.{{ref:wiki-p8}} Four months later VP-16 flew the P-8's first widely reported mission. One aircraft arrived in Kuala Lumpur on 14th March 2014 to search for Malaysia Airlines Flight 370, then moved to Perth as the search shifted to the southern Indian Ocean.{{ref:cpf-mh370-harris}} The search flights ran at about 5,000 ft, dropping to 1,000 ft for a closer look at objects in the water.{{ref:navy-mh370-altitude}} By the time the two P-8s were withdrawn, Seventh Fleet patrol aircraft had flown 45 missions and 396 hours over 513,000 square nautical miles.{{ref:cpf-mh370-detached}}",
+          "The South China Sea became the P-8's most watched patrol area. On 19th August 2014 a Chinese J-11 fighter intercepted a P-8 about 135 miles east of Hainan, passing beneath it three times, bringing a wingtip within 20 ft and rolling over the top of it. Pentagon spokesman Rear Adm. John Kirby called it \"pretty aggressive, very unprofessional\".{{ref:cnn-2014}} On 20th May 2015 a P-8 with a CNN crew aboard flew past Subi, Mischief and Fiery Cross reefs, where China was building artificial islands, and the Chinese navy told it to leave, at one point yelling \"You go!\".{{ref:uscc-2015}} The crew logged eight warnings, which the U.S. commander traced to an early-warning radar on Fiery Cross Reef.{{ref:diplomat-2015}}",
+          "The P-8 also flies search and rescue. It searched the Caribbean for the cargo ship El Faro in October 2015, and on 20th February 2018 a VP-8 crew rescued three fishermen adrift in the South Pacific, the first time its air-dropped rescue kit was used for real.{{ref:wiki-p8}} In 2026 P-8s and MQ-4C Tritons were tracked over the Persian Gulf, the Strait of Hormuz and the Gulf of Oman during the U.S. naval blockade of Iran.{{ref:afa-blockade}}",
+          "The fleet suffered its only write-off on 20th November 2023, when a VP-4 P-8A overshot the runway while landing at Marine Corps Air Station Kaneohe Bay, Hawaii, and ended up in the bay.{{ref:c3f-kaneohe}} All nine crew were unhurt. Divers floated the aircraft ashore on inflatable rollers on 2nd December, after about two weeks in salt water with its engines largely submerged.{{ref:usni-kaneohe}} In July 2025 the Navy said repairs would be cost prohibitive and scrapped the aircraft, the first total loss of a P-8A, after removing its usable parts and mission systems for the rest of the fleet.{{ref:twz-kaneohe}}"
+        ]
+      },
+      {
+        "heading": "India & the P-8I Neptune",
+        "paragraphs": [
+          "India signed for eight P-8Is on 1st January 2009, a deal worth about $2.1 billion that made it the first export customer and was Boeing's first military sale to India. The P-8I adds a magnetic anomaly detector, an aft-facing Telephonics APS-143 radar alongside an export APY-10, and Indian-built communications and identification systems.{{ref:wiki-p8}} The first aircraft landed at INS Rajali, near Arakkonam in Tamil Nadu, on 15th May 2013,{{ref:theprint-40000}} and Defence Minister Manohar Parrikar formally inducted Indian Naval Air Squadron 312 with the type there on 13th November 2015.{{ref:armyrecognition-2015}}",
+          "Four more were ordered in 2016 for about $1.1 billion. The first of them was handed over on 18th November 2020 and based at INS Hansa in Goa, on the west coast,{{ref:keyaero-p8i}} and the 12th was delivered on 19th February 2022.{{ref:janes-p8i-12}}",
+          "The P-8I has also worked far from the sea. It flew battlefield surveillance during the 73-day Doklam standoff with China in 2017, and General Bipin Rawat, later India's Chief of Defence Staff, said that was when he learned what the aircraft could do.{{ref:eurasiantimes-ladakh}} In 2020, after the clash in the Galwan Valley, P-8Is were sent to eastern Ladakh to watch Chinese troop movements along the Line of Actual Control.{{ref:bs-ladakh}} The fleet passed 40,000 flight hours in 2023,{{ref:theprint-40000}} and on 12th February 2026 India's Defence Acquisition Council approved six more aircraft.{{ref:wiki-p8}}"
+        ]
+      },
+      {
+        "heading": "Poseidon MRA1: Britain's Return to Maritime Patrol",
+        "paragraphs": [
+          "Poseidon MRA1 is the Royal Air Force's designation for the P-8A.{{ref:wiki-p8}} Britain bought it after the 2010 defence review retired the Nimrod MR2 and cancelled the Nimrod MRA4, leaving the UK with no long-range maritime patrol aircraft. Under Project Seedcorn about 30 former Nimrod crew were posted to allied air arms to keep their skills,{{ref:janes-uk-first}} and RAF crews served with the U.S. Navy's P-8 training squadron VP-30 from 2010.{{ref:ain-raf}} Seedcorn crews flying American P-8s won awards in international anti-submarine competitions, including Fleet Challenge 2014.{{ref:rusi}}",
+          "The 2015 defence review approved nine aircraft,{{ref:raf-p8}} and the contract, worth about £3 billion, was signed on 11th July 2016. The first, ZP801, first flew on 13th July 2019{{ref:wiki-p8}} and was handed over as Pride of Moray at Seattle's Museum of Flight on 29th October 2019.{{ref:ain-raf}} After crew training at Jacksonville it landed at Kinloss in Scotland on 4th February 2020,{{ref:janes-uk-arrive}} and initial operating capability followed on 1st April 2020.{{ref:wiki-p8}} The ninth, ZP809, flew in from Seattle in January 2022.{{ref:ukdj-ninth}} By then seven were named: Pride of Moray, City of Elgin, Terence Bulloch, Spirit of Reykjavik, Fulmar, Guernsey's Reply and William Barker,{{ref:des}} the last after a Canadian First World War pilot of 201 Squadron.{{ref:janes-uk-seventh}}",
+          "From RAF Lossiemouth the fleet patrols for hostile submarines and supports the UK's nuclear deterrent.{{ref:raf-p8}} In November 2025 the Defence Secretary said the crew of the Russian research ship Yantar had pointed lasers at RAF P-8 pilots tracking it north of Scotland. That month three Poseidons from 120 Squadron went to Keflavik in Iceland, the largest overseas deployment of the fleet so far, and in October an RAF P-8 and an RC-135 Rivet Joint, with a U.S. tanker, had flown a 12-hour, 10,000-mile patrol from the High North past Belarus and Ukraine to the Black Sea.{{ref:govuk-keflavik}}",
+          "On 9th April 2026 the Ministry of Defence revealed an operation in the High North in which British ships and RAF P-8s, working with allies including Norway, tracked a Russian Akula-class attack submarine around the clock with sonobuoys while Russian deep-sea research submarines worked elsewhere. The MoD said the Akula was a distraction and that the Russian boats withdrew once they knew they were being watched.{{ref:govuk-akula}} RAF crews flew more than 50 sorties in the month-long operation.{{ref:stv-akula}}"
+        ]
+      },
+      {
+        "heading": "Allied Fleets & Outlook",
+        "paragraphs": [
+          "Australia's first P-8A was accepted on 27th September 2016,{{ref:wiki-p8}} and the 14th and last reached RAAF Base Edinburgh on 26th May 2026, replacing 18 AP-3C Orions; Nos. 11, 12 and 292 Squadrons fly them.{{ref:armyrecog-raaf}} Australian crews have met the same pressure as the Americans over the South China Sea. On 26th May 2022 a Chinese J-16 released flares beside a RAAF P-8, cut across its nose and released a bundle of chaff, some of which went into an engine. Defence Minister Richard Marles called it \"very dangerous\".{{ref:marles-2022}} On 11th February 2025 another J-16 released flares near a RAAF P-8, without damage or injury.{{ref:flightglobal-2025}}",
+          "Norway ordered five on 29th March 2017{{ref:wiki-p8}} to replace six P-3 Orions and two Falcon 20s with 333 Squadron at Evenes. Four of the aircraft carry names first given to Norway's wartime Catalinas: Viking, Ulabrand, Hugin and Munin.{{ref:janes-norway}} Viking was the first to land in Norway, at Evenes on 24th February 2022.{{ref:forsvaret}} New Zealand's No. 5 Squadron received the first of four on 12th December 2022, retired its last P-3K2 Orions in January 2023 after 55 years, and declared the P-8 operational on 1st July 2023, seven months after the first arrival.{{ref:nzdf-complete}}{{ref:nzdf-third}}",
+          "South Korea ordered six in 2018, mainly to track North Korean submarines.{{ref:flightglobal-korea}} The first three landed at Pohang on 19th June 2024,{{ref:navalnews-korea}} all six were handed over on 4th July{{ref:koreatimes-handover}} and the navy began operations with them on 3rd July 2025.{{ref:aviationweek-korea}} Germany ordered five in 2021 and three more in November 2023, eight in all for about €3.1 billion, to replace the P-3C with Naval Air Wing 3 at Nordholz.{{ref:janes-germany}} The first, 63+01, landed at Berlin Brandenburg on 7th November 2025 after a flight from Seattle via Iceland, and Defence Minister Boris Pistorius said the naval aviators were \"switching from propeller to jet propulsion\".{{ref:flightglobal-germany}}",
+          "Canada signed for up to 16 on 30th November 2023 to replace its CP-140 Auroras before they retire in 2030,{{ref:canada-2023}} choosing the P-8 without a competition over a proposal based on the Bombardier Global 6500.{{ref:shephard-canada}} It calls the type the CP8A, and fuselage assembly for the first began on 18th February 2026.{{ref:canada-project}} Singapore confirmed four in September 2025.{{ref:wiki-p8}} The U.S. Navy, which had 136 by October 2025, paused buying P-8s in fiscal 2025 and 2026, then asked for 12 more for $4.2 billion in fiscal 2027, at a flyaway cost of $328.5 million each against $172.1 million in earlier years.{{ref:awst-fy27}} The Navy has said fiscal 2027 is the last planned production year, with the final delivery expected early in fiscal 2032.{{ref:aiaa-fy27}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-p8",
+      "name": "Boeing P-8 Poseidon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon"
+    },
+    {
+      "id": "boeing-first-flight",
+      "name": "Boeing P-8A Poseidon Successfully Completes 1st Flight",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/2009-04-27-Boeing-P-8A-Poseidon-Successfully-Completes-1st-Flight"
+    },
+    {
+      "id": "navair-first-flight",
+      "name": "Navy's next maritime patrol plane makes first flight",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/node/11261"
+    },
+    {
+      "id": "navy-factfile",
+      "name": "P-8A Poseidon Multi-Mission Maritime Aircraft (MMA)",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166300/p-8a-poseidon-multi-mission-maritime-aircraft-mma/"
+    },
+    {
+      "id": "cpf-mh370-harris",
+      "name": "Pacific Fleet Commander Recognizes P-8 Squadron MH370 Search Efforts",
+      "publisher": "U.S. Pacific Fleet",
+      "url": "https://www.cpf.navy.mil/Newsroom/News/Article/2750387/pacific-fleet-commander-recognizes-p-8-squadron-mh370-search-efforts/"
+    },
+    {
+      "id": "navy-mh370-altitude",
+      "name": "P-8A Poseidon arrives in Perth for MH370 search (Navy News Service)",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/library/news/2014/03/mil-140319-nns04.htm"
+    },
+    {
+      "id": "cpf-mh370-detached",
+      "name": "P-8s, Cesar Chavez detached from MH370 search",
+      "publisher": "U.S. Pacific Fleet",
+      "url": "https://www.cpf.navy.mil/Newsroom/News/Article/2750285/p-8s-cesar-chavez-detached-from-mh370-search"
+    },
+    {
+      "id": "cnn-2014",
+      "name": "Pentagon: Chinese fighter jet came within 20 feet of U.S. plane",
+      "publisher": "CNN",
+      "url": "https://www.cnn.com/2014/08/22/world/asia/us-china-air-encounter/index.html"
+    },
+    {
+      "id": "uscc-2015",
+      "name": "Naming and Shaming: The May 20 P-8 flight (issue brief)",
+      "publisher": "U.S.-China Economic and Security Review Commission",
+      "url": "https://www.uscc.gov/sites/default/files/Research/Naming%20and%20Shaming_Issue%20Brief_6.10.15_0.pdf"
+    },
+    {
+      "id": "diplomat-2015",
+      "name": "China Issues 8 Warnings to US Surveillance Plane in South China Sea",
+      "publisher": "The Diplomat",
+      "url": "https://thediplomat.com/2015/05/china-issues-8-warnings-to-us-surveillance-plane-in-south-china-sea"
+    },
+    {
+      "id": "afa-blockade",
+      "name": "100-Plus Aircraft Join US Military Blockade of Iran",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/100-plus-aircraft-us-military-blockade-of-iran/"
+    },
+    {
+      "id": "c3f-kaneohe",
+      "name": "Update: P-8A Mishap in Kaneohe Bay",
+      "publisher": "U.S. 3rd Fleet",
+      "url": "https://www.c3f.navy.mil/News/Article/3596615/update-p-8a-mishap-in-kaneohe-bay"
+    },
+    {
+      "id": "usni-kaneohe",
+      "name": "Navy, Marine Team Recover P-8A from Hawaiian Bay",
+      "publisher": "USNI News",
+      "url": "https://news.usni.org/2023/12/04/navy-marine-team-recover-p-8a-from-hawaiian-bay"
+    },
+    {
+      "id": "twz-kaneohe",
+      "name": "Navy Scraps P-8 Poseidon That Ran Off The Runway In Hawaii Two Years Ago",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/navy-scraps-p-8a-poseidon-that-ran-off-the-runway-in-hawaii-two-years-ago"
+    },
+    {
+      "id": "theprint-40000",
+      "name": "Decade after launch, Indian Navy's P-8I aircraft clocks 40,000 hours under 'Albatross' squadron",
+      "publisher": "ThePrint",
+      "url": "https://theprint.in/defence/decade-after-launch-indian-navys-p-81-aircraft-clocks-40000-hours-under-albatross-squadron/1580365/"
+    },
+    {
+      "id": "armyrecognition-2015",
+      "name": "Indian Navy's First P-8I Maritime Patrol Aircraft Squadron Dedicated to the Nation",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2015/indian-navys-first-p-8i-maritme-patrol-aircraft-squadron-dedicated-to-the-nation"
+    },
+    {
+      "id": "keyaero-p8i",
+      "name": "Indian Navy receives tenth P-8I Neptune",
+      "publisher": "Key.Aero",
+      "url": "https://key.aero/article/indian-navy-receives-tenth-p-8i-neptune"
+    },
+    {
+      "id": "janes-p8i-12",
+      "name": "India receives 12th P-8I Neptune MMA",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-news/india-receives-12th-p-8i-neptune-mma"
+    },
+    {
+      "id": "eurasiantimes-ladakh",
+      "name": "What is US' most lethal submarine killer, the P-8 Poseidon, doing on the India-China border?",
+      "publisher": "The EurAsian Times",
+      "url": "https://eurasiantimes.com/what-is-us-most-lethal-submarine-killer-the-p-8-poseidon-doing-on-india-china-border-at-15000-feet/"
+    },
+    {
+      "id": "bs-ladakh",
+      "name": "India China row: P-8I aircraft deployed in Ladakh; MiG-29Ks to be moved",
+      "publisher": "Business Standard",
+      "url": "https://business-standard.com/amp/article/defence/navy-s-p-8is-deployed-in-ladakh-mig-29k-jets-to-be-stationed-in-north-120072101779_1.html"
+    },
+    {
+      "id": "janes-uk-first",
+      "name": "UK receives first Poseidon MRA1",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/uk-receives-first-poseidon-mra1"
+    },
+    {
+      "id": "ain-raf",
+      "name": "First RAF P-8A Handed Over",
+      "publisher": "AIN",
+      "url": "https://backend.ainonline.com/aviation-news/defense/2019-11-02/first-raf-p-8a-handed-over"
+    },
+    {
+      "id": "rusi",
+      "name": "The P-8 Poseidon for the UK",
+      "publisher": "RUSI",
+      "url": "https://www.rusi.org/explore-our-research/publications/commentary/p-8-poseidon-uk"
+    },
+    {
+      "id": "raf-p8",
+      "name": "The UK's Poseidon Maritime Patrol Aircraft (MPA)",
+      "publisher": "Royal Air Force",
+      "url": "https://raf.mod.uk/aircraft/current-aircraft/poseidon-mra11/"
+    },
+    {
+      "id": "janes-uk-arrive",
+      "name": "First RAF Poseidon arrives in UK",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/first-raf-poseidon-arrives-in-uk"
+    },
+    {
+      "id": "ukdj-ninth",
+      "name": "Final P-8 Poseidon arrives in Scotland",
+      "publisher": "UK Defence Journal",
+      "url": "https://ukdefencejournal.org.uk/?p=38431"
+    },
+    {
+      "id": "des",
+      "name": "Poseidon P8A",
+      "publisher": "Defence Equipment & Support",
+      "url": "https://www.des.mod.uk/what-we-do/raf-procurement-support/poseidon-p8a"
+    },
+    {
+      "id": "janes-uk-seventh",
+      "name": "RAF receives seventh Poseidon MMA",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/raf-receives-seventh-poseidon-mma"
+    },
+    {
+      "id": "govuk-keflavik",
+      "name": "'We see you': Armed Forces on patrol around the UK in response to Russian activity",
+      "publisher": "UK Ministry of Defence",
+      "url": "https://www.gov.uk/government/news/we-see-you-armed-forces-on-patrol-around-the-uk-in-response-to-russian-activity"
+    },
+    {
+      "id": "govuk-akula",
+      "name": "UK exposes covert Russian submarine operation in and around UK waters",
+      "publisher": "UK Ministry of Defence",
+      "url": "https://gov.uk/government/news/uk-exposes-covert-russian-submarine-operation-in-and-around-uk-waters"
+    },
+    {
+      "id": "stv-akula",
+      "name": "RAF aircraft track Russian submarines over undersea cables",
+      "publisher": "STV News",
+      "url": "https://news.stv.tv/scotland/raf-aircraft-track-russian-submarines-over-undersea-cables"
+    },
+    {
+      "id": "armyrecog-raaf",
+      "name": "RAAF receives 14th and final P-8A Poseidon",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/aerospace-news/2026/raaf-14th-final-p8a-poseidon-delivery-maritime-patrol-fleet"
+    },
+    {
+      "id": "marles-2022",
+      "name": "Doorstop interview, Geelong (6th June 2022)",
+      "publisher": "Australian Minister for Defence",
+      "url": "https://minister.defence.gov.au/transcripts/2022-06-06/doorstop-interview-geelong"
+    },
+    {
+      "id": "flightglobal-2025",
+      "name": "Chinese J-16 makes unprofessional intercept of Australian P-8A",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/chinese-j-16-makes-unprofessional-intercept-of-australian-p-8a/161784.article"
+    },
+    {
+      "id": "janes-norway",
+      "name": "Norway receives final Poseidon MMA",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/norway-receives-final-poseidon-mma"
+    },
+    {
+      "id": "forsvaret",
+      "name": "Norway's first P-8 Poseidon landed at Evenes Air Base",
+      "publisher": "Norwegian Armed Forces",
+      "url": "https://www.forsvaret.no/en/news/articles/first-p-8"
+    },
+    {
+      "id": "nzdf-complete",
+      "name": "Poseidon fleet complete",
+      "publisher": "New Zealand Defence Force",
+      "url": "https://www.nzdf.mil.nz/media-centre/news/poseidon-fleet-complete/"
+    },
+    {
+      "id": "nzdf-third",
+      "name": "Third P-8A arrives",
+      "publisher": "New Zealand Defence Force",
+      "url": "https://nzdf.mil.nz/media-centre/news/third-p-8a-arrives"
+    },
+    {
+      "id": "flightglobal-korea",
+      "name": "South Korea commences P-8A operations",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/south-korea-commences-p-8a-operations/163663.article"
+    },
+    {
+      "id": "navalnews-korea",
+      "name": "ROK Navy's New P-8A Poseidon Maritime Patrol Aircraft Arrive in South Korea",
+      "publisher": "Naval News",
+      "url": "https://www.navalnews.com/naval-news/2024/06/rok-navys-new-p-8a-poseidon-maritime-patrol-aircraft-arrive-in-south-korea/"
+    },
+    {
+      "id": "koreatimes-handover",
+      "name": "South Korean Navy holds ceremony to mark delivery of 6 P-8A maritime patrol aircraft",
+      "publisher": "The Korea Times",
+      "url": "https://www.koreatimes.co.kr/southkorea/defense/20240704/south-korean-navy-holds-ceremony-to-mark-delivery-of-6-p-8a-maritime-patrol-aircraft"
+    },
+    {
+      "id": "aviationweek-korea",
+      "name": "South Korea's P-8 Poseidon Enters Naval Operations",
+      "publisher": "Aviation Week",
+      "url": "https://aviationweek.com/defense/aircraft-propulsion/south-koreas-p-8-poseidon-enters-naval-operations"
+    },
+    {
+      "id": "janes-germany",
+      "name": "First Marineflieger Poseidon arrives in Germany",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/first-marineflieger-poseidon-arrives-in-germany"
+    },
+    {
+      "id": "flightglobal-germany",
+      "name": "First P-8A anti-submarine warfare aircraft arrives in Germany",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/first-p-8a-anti-submarine-warfare-aircraft-arrives-in-germany/165236.article"
+    },
+    {
+      "id": "canada-2023",
+      "name": "Canada purchasing up to 16 P-8A Poseidon Multi Mission Aircraft for the Royal Canadian Air Force",
+      "publisher": "Department of National Defence (Canada)",
+      "url": "https://www.canada.ca/en/department-national-defence/news/2023/11/canada-purchasing-up-to-16-p-8a-poseidon-multi-mission-aircraft-for-the-royal-canadian-air-force.html"
+    },
+    {
+      "id": "shephard-canada",
+      "name": "Canada orders 14 Poseidon P-8A maritime patrol aircraft",
+      "publisher": "Shephard",
+      "url": "https://www.shephardmedia.com/news/air-warfare/canada-signs-for-poseidon-p-8a-maritime-patrol-aircraft/"
+    },
+    {
+      "id": "canada-project",
+      "name": "Canadian Multi-Mission Aircraft project",
+      "publisher": "Government of Canada",
+      "url": "https://www.canada.ca/en/services/defence/defence-equipment-purchases-upgrades/air-equipment-procurement/canadian-multi-mission-aircraft-project.html"
+    },
+    {
+      "id": "awst-fy27",
+      "name": "U.S. Navy Commits To F/A-XX Selection Amid Aviation Budget Increase",
+      "publisher": "Aviation Week",
+      "url": "https://www.aviationweek.com/defense/budget-policy-operations/us-navy-commits-fa-xx-selection-amid-aviation-budget-increase"
+    },
+    {
+      "id": "aiaa-fy27",
+      "name": "Navy Eyes Renewed P-8A Poseidon Orders After Procurement Pause",
+      "publisher": "AIAA",
+      "url": "https://aiaa.org/2026/05/04/navy-eyes-renewed-p-8a-poseidon-orders-after-procurement-pause/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "U.S. Navy - P-8A Poseidon fact file",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166300/p-8a-poseidon-multi-mission-maritime-aircraft-mma/"
+    },
+    {
+      "name": "Royal Air Force - Poseidon MRA1",
+      "url": "https://www.raf.mod.uk/aircraft/current-aircraft/poseidon-mra11/"
+    },
+    {
+      "name": "Government of Canada - Canadian Multi-Mission Aircraft project",
+      "url": "https://www.canada.ca/en/services/defence/defence-equipment-purchases-upgrades/air-equipment-procurement/canadian-multi-mission-aircraft-project.html"
+    },
+    {
+      "name": "The War Zone - Navy Scraps P-8 Poseidon That Ran Off The Runway In Hawaii",
+      "url": "https://www.twz.com/air/navy-scraps-p-8a-poseidon-that-ran-off-the-runway-in-hawaii-two-years-ago"
+    },
+    {
+      "name": "Wikipedia - Boeing P-8 Poseidon",
+      "url": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-07",
+      "change": "Added the Boeing P-8 Poseidon - history, specs, all five variants, every operator from the US Navy to Singapore, and the accident record including the MH370 search and the Kaneohe Bay loss. Sources: US Navy, RAF, Wikipedia, The War Zone and others.",
+      "author": "planesdb"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2013-11-29",
+      "title": "First operational deployment, to Okinawa",
+      "summary": "Six P-8As from VP-16 left NAS Jacksonville for Kadena Air Base on Okinawa, the type's first operational deployment.",
+      "tag": "Milestone",
+      "source": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon"
+    },
+    {
+      "date": "2014-03-14",
+      "title": "Search for Malaysia Airlines Flight 370",
+      "summary": "A VP-16 P-8A arrived in Kuala Lumpur to join the search for MH370 and later moved to Perth as the search shifted to the southern Indian Ocean, joined by a second P-8 at the end of March. Seventh Fleet patrol aircraft flew 45 missions and 396 hours over 513,000 square nautical miles before the P-8s were withdrawn.",
+      "tag": "Search & rescue",
+      "source": "https://www.cpf.navy.mil/Newsroom/News/Article/2750285/p-8s-cesar-chavez-detached-from-mh370-search"
+    },
+    {
+      "date": "2014-08-19",
+      "title": "Chinese J-11 barrel roll over a P-8 near Hainan",
+      "summary": "A Chinese J-11 fighter intercepted a U.S. Navy P-8 about 135 miles east of Hainan, passing beneath it three times, bringing a wingtip within 20 ft and rolling over the top of it. Pentagon spokesman Rear Adm. John Kirby called it \"pretty aggressive, very unprofessional\".",
+      "fatalities": 0,
+      "tag": "Unsafe intercept",
+      "source": "https://www.cnn.com/2014/08/22/world/asia/us-china-air-encounter/index.html"
+    },
+    {
+      "date": "2015-05-20",
+      "title": "Eight Chinese warnings over the Spratly Islands",
+      "summary": "A P-8 carrying a CNN crew flew past Subi, Mischief and Fiery Cross reefs, where China was building artificial islands, and received eight radio warnings from the Chinese navy to leave. The U.S. commander traced them to an early-warning radar on Fiery Cross Reef.",
+      "tag": "Encounter",
+      "source": "https://thediplomat.com/2015/05/china-issues-8-warnings-to-us-surveillance-plane-in-south-china-sea"
+    },
+    {
+      "date": "2018-02-20",
+      "title": "Three fishermen rescued in the South Pacific",
+      "summary": "A VP-8 crew located three fishermen adrift in the South Pacific and dropped them a rescue kit, the first real-world use of the P-8's air-dropped search-and-rescue kit.",
+      "tag": "Search & rescue",
+      "source": "https://en.wikipedia.org/wiki/Boeing_P-8_Poseidon"
+    },
+    {
+      "date": "2022-05-26",
+      "title": "Chinese J-16 chaff ingested by a RAAF P-8",
+      "summary": "A Chinese J-16 released flares beside a Royal Australian Air Force P-8 over the South China Sea, cut across its nose and released a bundle of chaff, some of which went into one of its engines. The P-8 returned to base and Defence Minister Richard Marles called the manoeuvre very dangerous.",
+      "fatalities": 0,
+      "tag": "Unsafe intercept",
+      "source": "https://minister.defence.gov.au/transcripts/2022-06-06/doorstop-interview-geelong"
+    },
+    {
+      "date": "2023-11-20",
+      "title": "Runway overrun into Kaneohe Bay",
+      "summary": "A VP-4 P-8A overshot the runway while landing at Marine Corps Air Station Kaneohe Bay, Hawaii, and ended up in the bay. All nine crew were unhurt. The aircraft spent about two weeks in salt water before it was floated ashore, and in July 2025 the Navy judged repairs cost prohibitive and scrapped it, the first total loss of a P-8A.",
+      "fatalities": 0,
+      "tag": "Runway excursion",
+      "source": "https://www.twz.com/air/navy-scraps-p-8a-poseidon-that-ran-off-the-runway-in-hawaii-two-years-ago"
+    },
+    {
+      "date": "2025-02-11",
+      "title": "Flares released near a RAAF P-8A",
+      "summary": "A Chinese J-16 released flares close to a Royal Australian Air Force P-8A over the South China Sea in what the Australian Department of Defence called an unsafe and unprofessional manoeuvre. There was no damage and no one was hurt.",
+      "fatalities": 0,
+      "tag": "Unsafe intercept",
+      "source": "https://www.flightglobal.com/defence/chinese-j-16-makes-unprofessional-intercept-of-australian-p-8a/161784.article"
+    },
+    {
+      "date": "2025-11-19",
+      "title": "Russian ship Yantar aims lasers at RAF Poseidon pilots",
+      "summary": "The UK Defence Secretary said the crew of the Russian research ship Yantar had directed lasers at RAF P-8 pilots tracking it on the edge of UK waters north of Scotland. Three RAF Poseidons were sent to Keflavik in Iceland the same month, the fleet's largest overseas deployment so far.",
+      "tag": "Encounter",
+      "source": "https://www.gov.uk/government/news/we-see-you-armed-forces-on-patrol-around-the-uk-in-response-to-russian-activity"
+    },
+    {
+      "date": "2026-04-09",
+      "title": "RAF Poseidons track an Akula-class submarine",
+      "summary": "The UK Ministry of Defence revealed that British ships and RAF P-8s, with allies including Norway, had tracked a Russian Akula-class attack submarine around the clock in the High North while Russian deep-sea research submarines worked elsewhere. The MoD said the Russian boats withdrew once their secrecy was lost.",
+      "tag": "Operation",
+      "source": "https://gov.uk/government/news/uk-exposes-covert-russian-submarine-operation-in-and-around-uk-waters"
+    }
+  ]
+}
