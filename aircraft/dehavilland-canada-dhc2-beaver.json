@@ -1,0 +1,355 @@
+{
+  "name": "DHC-2 Beaver",
+  "fullName": "de Havilland Canada DHC-2 Beaver",
+  "manufacturer": "de Havilland Canada",
+  "originCountry": {
+    "name": "Canada",
+    "code": "ca"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "STOL Bush & Utility Transport",
+  "tagline": "The de Havilland Canada DHC-2 Beaver is a single-engine, high-wing STOL utility aircraft designed in Ontario for bush flying on wheels, skis or floats. De Havilland Canada built 1,657 between 1947 and 1967, more than half of them for the US Army, and many still carry passengers on floats today.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "When engineers warned that floats, skis and short take-offs would slow the Beaver down, one bush pilot replied that it only had to be faster than a dog sled.",
+    "The US Army ordered about 970 Beavers during the Korean War, more than half of all those built.",
+    "New Zealand bought its only military Beaver in 1956, largely with public donations, to support Sir Edmund Hillary's part of the Commonwealth Trans-Antarctic Expedition.",
+    "On 10th December 2019 a Harbour Air Beaver fitted with a 750 hp magniX electric motor made what the airline called the first flight of an all-electric commercial aircraft.",
+    "The engine sits so far back that the oil tank ends up in the cockpit's centre console, and pilots can top up the oil in flight.",
+    "A long working life has brought a long accident record, with 351 incidents and 739 deaths involving the type counted by August 2023."
+  ],
+  "faq": [],
+  "specifications": {
+    "specificationsNote": "Figures are for the original piston Beaver Mk I with the 450 hp Wasp Junior. The service entry date is when the prototype, CF-FHB, began work with Central B.C. Airways; the first production aircraft went to the Ontario Department of Lands and Forests in April 1948. Production totals vary between sources, from 1,657 (Wikipedia) to 1,692 (Northern Ontario Travel). Unit cost is the average asking price of four airworthy Beavers advertised on Controller.com and GlobalAir.com in December 2026 ($890,000, $687,500, $795,000 and $1,125,000). That is a small sample of asking prices, not sold prices, and some advertised aircraft carry upgrades such as gross-weight increases or new avionics. No original new price was found.",
+    "maxSpeed": {
+      "mph": 158,
+      "text": "137 kn (158 mph / 254 km/h)"
+    },
+    "cruiseSpeed": "143 mph (230 km/h, 124 kn) at 5,000 ft",
+    "range": {
+      "miles": 455,
+      "text": "455 mi (732 km, 395 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 18000,
+      "text": "18,000 ft (5,500 m)"
+    },
+    "wingspan": {
+      "ft": 48,
+      "text": "48 ft 0 in (14.63 m)"
+    },
+    "length": {
+      "ft": 30.25,
+      "text": "30 ft 3 in (9.22 m)"
+    },
+    "height": {
+      "ft": 9,
+      "text": "9 ft 0 in (2.74 m)"
+    },
+    "weight": "empty: 3,000 lb (1,361 kg); MTOW: 5,100 lb (2,313 kg)",
+    "engines": "One Pratt & Whitney R-985 Wasp Junior nine-cylinder radial, 450 hp (340 kW), driving a two-blade Hamilton Standard controllable-pitch propeller",
+    "crew": "1-2",
+    "capacity": "6 passengers; useful load 2,100 lb (953 kg)",
+    "firstFlight": {
+      "date": "1947-08-16",
+      "year": 1947
+    },
+    "serviceEntryDate": "1948-01-06",
+    "retiredDate": null,
+    "numberBuilt": 1657,
+    "unitCost": {
+      "usd": 874000,
+      "text": "~$874,000 (avg. of 4 airworthy listings, Dec 2026)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Beaver Mk I",
+      "desc": "The production piston version, powered by a 450 hp Pratt & Whitney R-985 Wasp Junior radial and carrying six or seven passengers, with full-size doors on both sides so it can load from either side of a dock. It flew on wheels, skis or floats, and it made up nearly all of the 1,657 Beavers de Havilland Canada built between 1947 and 1967."
+    },
+    {
+      "code": "L-20A / U-6A Beaver",
+      "desc": "The US military version, ordered by the US Army during the Korean War after it chose the Beaver over the Cessna 195. Sources give 968 to 970 L-20As, more than half of all Beavers built, plus six L-20Bs with minor equipment changes. They became the U-6A and U-6B in 1962, and the US Naval Test Pilot School still flies two Beavers."
+    },
+    {
+      "code": "Beaver AL Mk 1",
+      "desc": "The British Army version, 46 of which served with the Army Air Corps. They flew photo-reconnaissance over Northern Ireland during the Troubles until at least 1979, and on 13th November 1979 one was hit by machine-gun fire near the border in South Armagh. Two, XP821 and XP822, are preserved at the Museum of Army Flying."
+    },
+    {
+      "code": "Mk III Turbo Beaver / DHC-2T",
+      "desc": "De Havilland Canada's own turboprop Beaver used a Pratt & Whitney Canada PT6 and carried up to 11 passengers; 60 were built in the late 1960s. Viking Air later remanufactured piston airframes as the DHC-2T with a 680 shp PT6A-34, raising gross weight to 6,000 lb and payload by about 25 percent, and had completed 30 conversions by August 1995."
+    },
+    {
+      "code": "Conversions & eBeaver",
+      "desc": "Wipaire's Super Beaver and Boss Turbo-Beaver, the Airtech PZL-3S radial conversion, Kenmore Air rebuilds and Advanced Wing Technologies' 6,000 lb wing keep old airframes working. Harbour Air's eBeaver, with a 750 hp magniX magni500 electric motor, first flew on 10th December 2019, and the airline expects its motor and batteries to be certified by the end of 2026."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Army",
+      "role": "Largest Operator (L-20A / U-6A)",
+      "status": "Retired",
+      "since": "1950s",
+      "fleetSize": "968-970 L-20A + 6 L-20B",
+      "homeBase": "Korea and US Army bases worldwide"
+    },
+    {
+      "name": "Ontario Provincial Air Service",
+      "role": "First Production Customer",
+      "status": "Retired",
+      "since": "1948",
+      "fleetSize": "44 bought over the years",
+      "homeBase": "Sault Ste. Marie, Ontario"
+    },
+    {
+      "name": "Harbour Air",
+      "role": "Scheduled Floatplane Airline",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Largest scheduled Beaver operation",
+      "homeBase": "Vancouver, British Columbia"
+    },
+    {
+      "name": "Kenmore Air",
+      "role": "Floatplane Airline & Beaver Rebuilder",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Not published",
+      "homeBase": "Washington State, USA"
+    },
+    {
+      "name": "Civil Air Patrol",
+      "role": "Search & Rescue (US Air Force Auxiliary)",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Not published",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Royal Canadian Mounted Police",
+      "role": "Police Air Service",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Not published",
+      "homeBase": "Canada"
+    },
+    {
+      "name": "Army Air Corps",
+      "role": "Reconnaissance & Liaison (Beaver AL.1)",
+      "status": "Retired",
+      "since": "Not stated",
+      "fleetSize": "46",
+      "homeBase": "United Kingdom and Northern Ireland"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "Antarctic Flight",
+      "status": "Retired",
+      "since": "1956",
+      "fleetSize": "1",
+      "homeBase": "Scott Base, Antarctica"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "Utility Transport",
+      "status": "Retired",
+      "since": "1955",
+      "fleetSize": "5 (1955-1964)",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "Ghana Air Force",
+      "role": "Utility Transport",
+      "status": "Retired",
+      "since": "1960",
+      "fleetSize": "14 (1960-1984)",
+      "homeBase": "Ghana"
+    },
+    {
+      "name": "Other military air arms",
+      "role": "Utility & Liaison",
+      "status": "Retired",
+      "since": "1950s",
+      "fleetSize": "More than 30 nations in all, including Kenya, Cambodia, Cuba, Paraguay, the Philippines, Zambia and the Finnish Border Guard",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "DHC2",
+    "howToFind": "Filter by type code DHC2. Beavers are easiest to find on the floatplane routes around Vancouver and the British Columbia coast, and in summer around Alaska's coastal towns, where they fly short, low-level hops between harbours."
+  },
+  "lastUpdated": "2026-12-07",
+  "changelog": [
+    {
+      "date": "2026-12-07",
+      "change": "Added the de Havilland Canada Beaver - its bush-flying origins, the US Army and Antarctic years, the Sydney Seaplanes inquiry and Harbour Air's electric Beaver.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "beaver",
+    "dhc-2",
+    "dhc2",
+    "de havilland canada",
+    "bush plane",
+    "floatplane",
+    "seaplane",
+    "l-20",
+    "u-6a",
+    "turbo beaver",
+    "ebeaver",
+    "harbour air"
+  ],
+  "article": {
+    "overview": [
+      "The de Havilland Canada DHC-2 Beaver is a single-engine, high-wing STOL utility aircraft built by de Havilland Canada. It first flew at Downsview, Ontario, on 16th August 1947, and 1,657 were built before production ended in 1967.{{ref:wiki-beaver}}",
+      "Bush pilots set its requirements, and it was built to fly on wheels, skis or floats from short strips and lakes. Military services in more than 30 countries used it, the US Army bought more than half of all production, and in 1987 Canada's Engineering Centennial Board named it one of the ten most important Canadian engineering achievements of the 20th century.{{ref:wiki-beaver}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Bush Pilots' Wish List",
+        "paragraphs": [
+          "After the Second World War de Havilland Canada turned to civil customers. Sales director Punch Dickins collected requests from working pilots, and their answers, rather than market or aerodynamic studies, set the requirements: strong short take-off performance and a layout that could take wheels, skis or floats. When engineers warned that this would cost cruise speed, one pilot answered that the aircraft only had to be faster than a dog sled.{{ref:wiki-beaver}}",
+          "A design team formed on 17th September 1946 under Phil Garratt, with Fred Buller, Dick Hiscocks, Jim Houston and Wsiewołod Jakimiuk. The company planned to use a de Havilland Gipsy engine until Pratt & Whitney Canada offered surplus 450 hp Wasp Junior radials at a low price. Second World War ace Russell Bannock took the prototype, CF-FHB, up for the first time at Downsview on 16th August 1947.{{ref:wiki-beaver}}{{ref:ingenium-birthday}}",
+          "CF-FHB went into service with Central B.C. Airways on 6th January 1948.{{ref:cbc-fhb}} The first production aircraft, CF-OBS, went to the Ontario Department of Lands and Forests in April 1948, and the Ontario Provincial Air Service, which had helped shape the design, went on to buy 44 Beavers.{{ref:bushplane-obs}} Early sales ran at only two or three aircraft a month and picked up as demonstrators toured.{{ref:wiki-beaver}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "The Beaver is all metal, with steel around the engine and firewall, an aluminium truss frame in the forward fuselage and monocoque construction further back. A large wing makes up for the modest power, and both the flaps and the ailerons droop for take-off. Full-size doors on both sides let it load from either side of a dock, and the rear doors are wide enough for 45-gallon fuel drums.{{ref:wiki-beaver}}",
+          "The engine is mounted far back, which pushed the oil tank into the cockpit's centre console and the main fuel tank into the belly. Pilots have to manage fuel use to keep the centre of gravity in limits, and the oil filler is in the cockpit so oil can be added in flight. The Mk I carries six passengers or 2,100 lb of useful load, cruises at 143 mph at 5,000 ft and has a range of about 455 miles.{{ref:wiki-beaver}}"
+        ]
+      },
+      {
+        "heading": "Military Service: Korea, Antarctica & Northern Ireland",
+        "paragraphs": [
+          "The US Army chose the Beaver over the Cessna 195 and ordered about 970 during the Korean War, more than half of all Beavers built, and used them heavily in Korea. The L-20A was renamed U-6A in 1962. Military services in more than 30 countries flew the type, among them the British Army, with 46 Beaver AL.1s, and the air forces of Australia, Ghana and Kenya.{{ref:wiki-beaver}}",
+          "New Zealand bought a single Beaver in 1956, largely with public donations, for the RNZAF Antarctic Flight supporting the Commonwealth Trans-Antarctic Expedition.{{ref:afm-nz}} Named City of Auckland and shipped south on HMNZS Endeavour in December 1956,{{ref:adf-serials}} it made its first Antarctic flight from the bay ice in January 1957, ready to fly reconnaissance into the mountains at the edge of the Polar Plateau for Sir Edmund Hillary's New Zealand party.{{ref:press-1957}}{{ref:wiki-beaver}} A Beaver painted as that aircraft, NZ6001, is on display at the Air Force Museum of New Zealand in Christchurch.{{ref:nzhistory}}",
+          "The Army Air Corps used its Beavers for photo-reconnaissance over Northern Ireland during the Troubles until at least 1979. On 13th November 1979 one was fired on near the border in South Armagh. Wikipedia's Beaver article says it was hit seven times by machine-gun fire, its list of attacks on British aircraft says five times by small arms, and the crossing became known as Beaver Junction.{{ref:wiki-beaver}}{{ref:wiki-troubles}}{{ref:hansard-1979}}"
+        ]
+      },
+      {
+        "heading": "Bush Flying & the Floatplane Airlines",
+        "paragraphs": [
+          "In northern Canada the Beaver became the bush pilot's preferred aircraft and a national symbol. The Royal Canadian Mint put it on a 1999 quarter and on a 2008 50-cent gold coin.{{ref:wiki-beaver}}",
+          "Floatplane airlines kept it working long after production ended. Harbour Air in British Columbia is the largest of several airlines flying scheduled Beaver routes from Vancouver. Kenmore Air in Washington State provides zero-time fatigue-life ratings for Beaver and Otter airframes and holds dozens of supplemental type certificates, and rebuilt aircraft are often called Kenmore Beavers. Charter firms, skydiving and film operators and private owners, Harrison Ford among them, also fly the type.{{ref:wiki-beaver}}",
+          "The first production Beaver, CF-OBS, is at the Canadian Bushplane Heritage Centre in Sault Ste. Marie, which describes it as the oldest production Beaver still in flying condition.{{ref:bushplane-obs}} The prototype, CF-FHB, flew with air-taxi operators until 1980 and is on display at the Canada Aviation and Space Museum in Ottawa. Russ Bannock, its test pilot in 1947, flew part of its last flight.{{ref:wiki-beaver}}{{ref:ingenium-artifact}}"
+        ]
+      },
+      {
+        "heading": "Accidents & What They Changed",
+        "paragraphs": [
+          "On 31st December 2017 a Sydney Seaplanes Beaver crashed into Jerusalem Bay, north of Sydney, less than two minutes after taking off from Cottage Point for Rose Bay. All six aboard died: the pilot, Gareth Morgan, and five British passengers, among them Compass Group chief executive Richard Cousins.{{ref:wiki-sydney}}",
+          "In January 2021 the Australian Transport Safety Bureau reported that cracks in the exhaust collector ring had very likely let exhaust gas into the engine bay and, through holes left by three missing bolts on the firewall's magneto access panels, into the cabin. It found it probable that carbon monoxide had affected the pilot, and noted that the disposable detector on board was a type widely considered unreliable. The operator fitted electronic carbon monoxide detectors and added firewall and carbon monoxide checks to its maintenance schedule.{{ref:wiki-sydney}}",
+          "Two mid-air collisions in Alaska are among the deadliest recent accidents. On 13th May 2019 a Mountain Air Service Beaver and a Taquan Air DHC-3 Otter collided over George Inlet, killing six people, and on 31st July 2020 a Beaver and a Piper PA-12 collided over the Kenai Peninsula, killing all seven people aboard the two aircraft.{{ref:wiki-beaver}}"
+        ]
+      },
+      {
+        "heading": "Current Status & Outlook",
+        "paragraphs": [
+          "Viking Air bought the Beaver's tooling and remaining parts, and on 24th February 2006 bought the type certificates for the original de Havilland Canada designs, including the Beaver, from Bombardier. It makes parts, refurbishes aircraft and has said it may restart production. Other firms sell STOL kits, a new wing approved for 6,000 lb and re-engining programmes from Orenda and Wipaire.{{ref:wiki-beaver}}",
+          "On 10th December 2019 Harbour Air founder and chief executive Greg McDougall, an 8,000-hour Beaver pilot, flew one of the airline's Beavers fitted with a 750 hp magniX magni500 electric motor off the Fraser River at Richmond, near Vancouver. The hop lasted about four minutes, and Harbour Air called it the first flight of an all-electric commercial aircraft.{{ref:flightglobal-ebeaver}}{{ref:aw-ebeaver}} The airline expects the motor and battery set to be certified by the end of 2026 and the eBeaver by the end of 2027.{{ref:wiki-beaver}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-beaver", "name": "de Havilland Canada DHC-2 Beaver", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver" },
+    { "id": "ingenium-birthday", "name": "Happy birthday, dear Beaver", "publisher": "Ingenium", "url": "https://www.ingeniumcanada.org/channel/articles/happy-birthday-to-you-happy-birthday-to-you-happy-birthday-dear-beaver-happy" },
+    { "id": "ingenium-artifact", "name": "de Havilland Canada DHC-2 Beaver (CF-FHB)", "publisher": "Ingenium", "url": "https://ingeniumcanada.org/artifact/de-havilland-canada-dhc-2-beaver" },
+    { "id": "cbc-fhb", "name": "The de Havilland Beaver and the birth of the bush plane", "publisher": "CBC News", "url": "https://www.cbc.ca/news/canada/the-de-havilland-beaver-and-the-birth-of-the-bush-plane-1.857421" },
+    { "id": "bushplane-obs", "name": "deHavilland Beaver CF-OBS", "publisher": "Canadian Bushplane Heritage Centre", "url": "https://bushplane.com/exhibits/bushplane-collection/dehavilland-beaver/" },
+    { "id": "afm-nz", "name": "De Havilland Canada Beaver", "publisher": "Air Force Museum of New Zealand", "url": "https://airforcemuseum.co.nz/aircraft/de-havilland-canada-beaver/" },
+    { "id": "adf-serials", "name": "RNZAF Beaver", "publisher": "ADF Serials", "url": "https://adf-serials.com.au/nzdf-serials/rnzaf-beaver" },
+    { "id": "press-1957", "name": "Antarctic Flight (The Press, 18th January 1957)", "publisher": "Papers Past", "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19570118.2.44" },
+    { "id": "nzhistory", "name": "RNZAF Antarctic Flight", "publisher": "NZHistory", "url": "https://nzhistory.govt.nz/media/photo/rnzaf-antarctic-flight" },
+    { "id": "wiki-troubles", "name": "List of attacks on British aircraft during The Troubles", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_attacks_on_British_aircraft_during_The_Troubles" },
+    { "id": "hansard-1979", "name": "Terrorism (written answers, 26th November 1979)", "publisher": "Hansard", "url": "https://api.parliament.uk/historic-hansard/written-answers/1979/nov/26/terrorism" },
+    { "id": "wiki-sydney", "name": "2017 Sydney Seaplanes DHC-2 crash", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/2017_Sydney_Seaplanes_DHC-2_crash" },
+    { "id": "flightglobal-ebeaver", "name": "Harbour Air flies first all-electric commercial aircraft, a DHC-2 Beaver", "publisher": "FlightGlobal", "url": "https://flightglobal.com/news/harbour-air-flies-first-all-electric-commercial-aircraft-a-dhc-2-beaver/135711.article" },
+    { "id": "aw-ebeaver", "name": "Harbour Air and MagniX Claim First for Electric Aircraft", "publisher": "Aviation Week", "url": "https://aviationweek.com/aerospace/harbour-air-magnix-claim-first-electric-aircraft" }
+  ],
+  "furtherReading": [
+    { "name": "Canadian Bushplane Heritage Centre - Beaver CF-OBS", "url": "https://bushplane.com/exhibits/bushplane-collection/dehavilland-beaver/" },
+    { "name": "Air Force Museum of New Zealand - Beaver", "url": "https://airforcemuseum.co.nz/aircraft/de-havilland-canada-beaver/" },
+    { "name": "Wikipedia - de Havilland Canada DHC-2 Beaver", "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver" }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1947-08-16",
+      "title": "First flight at Downsview",
+      "summary": "Second World War ace Russell Bannock flew the prototype Beaver, CF-FHB, for the first time at Downsview, Ontario.",
+      "tag": "Milestone",
+      "source": "https://www.ingeniumcanada.org/channel/articles/happy-birthday-to-you-happy-birthday-to-you-happy-birthday-dear-beaver-happy"
+    },
+    {
+      "date": "1962-11-22",
+      "title": "USAF U-6A crash near Nebraska City",
+      "summary": "A US Air Force U-6A Beaver crashed near Nebraska City, Nebraska, killing the pilot and five missile crew members.",
+      "fatalities": 6,
+      "tag": "Military accident",
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver"
+    },
+    {
+      "date": "1979-11-13",
+      "title": "Army Air Corps Beaver hit by gunfire in South Armagh",
+      "summary": "A British Army Air Corps Beaver flying reconnaissance near the border in South Armagh was hit by gunfire. Sources differ on whether it was hit five or seven times, and the crossing became known as Beaver Junction.",
+      "tag": "Shot at",
+      "source": "https://api.parliament.uk/historic-hansard/written-answers/1979/nov/26/terrorism"
+    },
+    {
+      "date": "2017-12-31",
+      "title": "Sydney Seaplanes crash in Jerusalem Bay",
+      "summary": "A Sydney Seaplanes Beaver crashed into Jerusalem Bay less than two minutes after take-off from Cottage Point, killing the pilot and five British passengers including Compass Group chief executive Richard Cousins. The ATSB found exhaust gas had probably leaked into the cabin through holes in the firewall, and that the pilot had probably been affected by carbon monoxide.",
+      "fatalities": 6,
+      "tag": "Fatal crash",
+      "source": "https://en.wikipedia.org/wiki/2017_Sydney_Seaplanes_DHC-2_crash"
+    },
+    {
+      "date": "2018-08-04",
+      "title": "K2 Aviation Beaver flies into a mountain",
+      "summary": "A K2 Aviation Beaver crashed into a mountain, killing all five people aboard.",
+      "fatalities": 5,
+      "tag": "Fatal crash",
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver"
+    },
+    {
+      "date": "2019-05-13",
+      "title": "Mid-air collision over George Inlet, Alaska",
+      "summary": "A Mountain Air Service Beaver and a Taquan Air DHC-3 Otter collided over George Inlet, Alaska. Six people died in total.",
+      "fatalities": 6,
+      "tag": "Mid-air collision",
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver"
+    },
+    {
+      "date": "2019-12-10",
+      "title": "First flight of the electric eBeaver",
+      "summary": "Harbour Air chief executive Greg McDougall flew a Beaver fitted with a 750 hp magniX magni500 electric motor from the Fraser River near Vancouver, a hop of about four minutes that the airline called the first flight of an all-electric commercial aircraft.",
+      "tag": "Milestone",
+      "source": "https://flightglobal.com/news/harbour-air-flies-first-all-electric-commercial-aircraft-a-dhc-2-beaver/135711.article"
+    },
+    {
+      "date": "2020-07-31",
+      "title": "Mid-air collision over the Kenai Peninsula",
+      "summary": "A Beaver and a Piper PA-12 collided over the Kenai Peninsula in Alaska, killing all seven people aboard the two aircraft.",
+      "fatalities": 7,
+      "tag": "Mid-air collision",
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-2_Beaver"
+    }
+  ],
+  "survivors": {
+    "intro": "Hundreds of Beavers still fly, and many more are preserved in museums around the world. These are some of the best known.",
+    "airframes": [
+      { "serial": "CF-FHB", "location": "Canada Aviation and Space Museum, Ottawa, Canada", "note": "The first Beaver built. It flew with air-taxi operators until 1980 before being preserved." },
+      { "serial": "CF-OBS", "location": "Canadian Bushplane Heritage Centre, Sault Ste. Marie, Canada", "note": "The first production Beaver, delivered to the Ontario Provincial Air Service in 1948 and described by the museum as the oldest production Beaver still in flying condition." },
+      { "serial": "ZK-CMW (painted as NZ6001)", "location": "Air Force Museum of New Zealand, Christchurch, New Zealand", "note": "Displayed in the markings of the RNZAF Antarctic Flight Beaver used on the Commonwealth Trans-Antarctic Expedition." },
+      { "serial": "51-16501", "location": "National Museum of the United States Air Force, Dayton, Ohio, USA", "note": "A US military L-20 / U-6A Beaver." },
+      { "serial": "XP821 and XP822", "location": "Museum of Army Flying, Middle Wallop, UK", "note": "Two Army Air Corps Beaver AL.1s." }
+    ]
+  }
+}

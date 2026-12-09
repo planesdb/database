@@ -1,0 +1,276 @@
+{
+  "name": "182 Skylane",
+  "fullName": "Cessna 182 Skylane",
+  "manufacturer": "Cessna (Textron Aviation)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Four-Seat Light Aircraft & Personal Tourer",
+  "tagline": "The Cessna 182 Skylane is an American four-seat, high-wing, single-engine light aircraft, introduced in 1956 as a tricycle-gear version of the Cessna 180. More than 23,000 have been built, and the 182T and Turbo 182T are still in production.",
+  "status": "In Service",
+  "condition": "Operational - Private",
+  "inProduction": true,
+  "quickFacts": [
+    "The Skylane name first appeared in 1958 on a deluxe 182A with full exterior paint, wheel fairings and an improved cowling.",
+    "Cessna built 4,371 of a single model, the 182P, between 1972 and 1976.",
+    "Bob Gannon flew his 1968 Cessna 182, Lucky Lady Too, around the world twice over ten years, once in each direction, logging about 300 hours over oceans with only an ancient GPS for navigation.",
+    "On 12th November 2008 Colton Harris-Moore, who had never flown before, stole a Cessna 182 from Orcas Island and flew it about 300 miles before crash-landing, the first of several aircraft thefts by the 'Barefoot Bandit'.",
+    "Civil Air Patrol, the US Air Force auxiliary, flies the world's largest fleet of Cessnas, about 550 aircraft, including more than 100 glass-cockpit Skylanes.",
+    "A diesel Skylane, the JT-A, was dropped after only 16 were built, when FAA certification stalled and most orders were cancelled."
+  ],
+  "faq": [],
+  "specifications": {
+    "specificationsNote": "Figures are for the current naturally aspirated 182T. Maximum speed is the published level-flight maximum of 150 knots; the never-exceed speed is 175 knots. The 182 was introduced in 1956, but no exact first-delivery date was found. Wikipedia gives 23,237 or more built. Unit cost is Textron Aviation's base price for the normally aspirated Skylane, quoted when the Turbo Skylane T182T returned to production (T182T base price $653,000); factory demonstrators with options were advertised at about $879,000 in 2026.",
+    "maxSpeed": {
+      "mph": 173,
+      "text": "150 kn (173 mph / 278 km/h)"
+    },
+    "cruiseSpeed": "167 mph (269 km/h, 145 kn)",
+    "range": {
+      "miles": 1070,
+      "text": "1,070 mi (1,720 km, 930 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 18100,
+      "text": "18,100 ft (5,517 m)"
+    },
+    "wingspan": {
+      "ft": 36,
+      "text": "36 ft 0 in (10.97 m)"
+    },
+    "length": {
+      "ft": 29,
+      "text": "29 ft 0 in (8.84 m)"
+    },
+    "height": {
+      "ft": 9.3,
+      "text": "9 ft 4 in (2.84 m)"
+    },
+    "weight": "empty: 1,970 lb (894 kg); MTOW: 3,100 lb (1,406 kg)",
+    "engines": "One Lycoming IO-540-AB1A5 fuel-injected six-cylinder horizontally opposed piston engine, 230 hp, driving a three-blade McCauley propeller",
+    "crew": "1 pilot",
+    "capacity": "3 passengers (4 occupants in total)",
+    "firstFlight": {
+      "date": "1955-09-10",
+      "year": 1955
+    },
+    "serviceEntryDate": "1956",
+    "retiredDate": null,
+    "numberBuilt": 23237,
+    "unitCost": {
+      "usd": 600000,
+      "text": "$600,000 (182T base price, Textron Aviation)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "182 & 182A (1956-1958)",
+      "desc": "The original tricycle-gear version of the Cessna 180. Cessna built 844 in the 1956 model year and 1,713 182As across 1957 and 1958. The 1958 deluxe version of the 182A, with full exterior paint, wheel fairings and an improved cowling, was the first aircraft sold under the Skylane name, which the line still carries today."
+    },
+    {
+      "code": "182B to 182N (1959-1971)",
+      "desc": "Annual models from the 182B to the 182N sold between 591 and 941 a year. Argentina's DINFIA assembled 136 A182J, K, L and N models locally, and the Canadian Army bought a handful as the L-182, retiring them in 1970. One A182L was still used for training by the Argentine Federal Police in 2020."
+    },
+    {
+      "code": "182P & 182Q (1972-1980)",
+      "desc": "The highest-production Skylanes. Cessna built 4,371 182Ps from the 1972 model year, more than any other single 182 model, and 2,537 182Q Skylanes from 1977. France's Reims Aviation added 25 F182Ps in 1976 and 39 F182Qs. Between them the two models account for nearly 7,000 of the 23,237 Skylanes built."
+    },
+    {
+      "code": "182R, T182 & Skylane RG",
+      "desc": "The 182R of 1981 and its turbocharged twin, the T182, totalled 895 before piston production stopped after the 1986 model year. The retractable-gear R182 Skylane RG and the turbocharged TR182 Turbo Skylane RG, both introduced in 1978, added at least 2,024 more, and Reims built 69 FR182s."
+    },
+    {
+      "code": "182S, 182T & T182T",
+      "desc": "Production restarted with the fuel-injected 182S, certified on 3rd October 1996 with a Lycoming IO-540; 941 were built. The 182T followed in 2001, with the Garmin G1000 standard from 2007. The turbocharged T182T ran from 2001 to 2013 and returned in 2023 with G1000 NXi avionics, oxygen and a heated propeller, giving 235 hp up to 20,000 ft."
+    },
+    {
+      "code": "J182T Turbo Skylane JT-A",
+      "desc": "A diesel version with a 227 hp SMA SR305-230 engine burning Jet-A fuel. It first flew in May 2013 as the Turbo Skylane NXT and was renamed to avoid confusion with the Remos NXT. FAA certification was on hold indefinitely by July 2015, only 16 were built, most orders were cancelled by 2017 and the model was dropped."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Civil operators worldwide",
+      "role": "Private Owners, Flying Clubs & Skydiving Operators",
+      "status": "In Service",
+      "since": "1956",
+      "fleetSize": "23,237+ built",
+      "homeBase": "Worldwide"
+    },
+    {
+      "name": "Civil Air Patrol",
+      "role": "Search & Rescue (US Air Force Auxiliary)",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Part of a fleet of about 550 Cessnas; 11 Skylanes and 2 T182Ts ordered in October 2026",
+      "homeBase": "All 50 US states, Puerto Rico and the US Virgin Islands"
+    },
+    {
+      "name": "Federal Bureau of Investigation",
+      "role": "Surveillance",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "At least 27",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Mexican Air Force",
+      "role": "Utility & Liaison",
+      "status": "In Service",
+      "since": "1999",
+      "fleetSize": "73 received 1999-2000",
+      "homeBase": "Mexico"
+    },
+    {
+      "name": "Indonesian Air Force",
+      "role": "Utility",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "2 x 182T",
+      "homeBase": "Indonesia"
+    },
+    {
+      "name": "Argentine Federal Police",
+      "role": "Training",
+      "status": "In Service",
+      "since": "2001",
+      "fleetSize": "1 A182L",
+      "homeBase": "Argentina"
+    },
+    {
+      "name": "Canadian Army",
+      "role": "Liaison (L-182)",
+      "status": "Retired",
+      "since": "1960",
+      "fleetSize": "4-5 (sources differ), retired 1970",
+      "homeBase": "Canada"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "C182",
+    "howToFind": "Filter by type code C182 (and T182 for turbocharged and retractable-gear models). Skylanes are common around general aviation airfields in North America and Europe, and around skydiving centres at weekends."
+  },
+  "lastUpdated": "2026-12-07",
+  "changelog": [
+    {
+      "date": "2026-12-07",
+      "change": "Added the Cessna 182 Skylane - every model from the 1956 original to today's 182T, the diesel JT-A that never made it, Civil Air Patrol, Bob Gannon's round-the-world flights and the Barefoot Bandit.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "skylane",
+    "cessna 182",
+    "c182",
+    "182t",
+    "t182t",
+    "turbo skylane",
+    "skylane rg",
+    "r182",
+    "jt-a",
+    "cessna",
+    "textron",
+    "civil air patrol",
+    "barefoot bandit"
+  ],
+  "article": {
+    "overview": [
+      "The Cessna 182 Skylane is an American four-seat, high-wing, single-engine light aircraft built by Cessna. It first flew on 10th September 1955 and was introduced in 1956 as a tricycle-gear version of the Cessna 180, and more than 23,237 have been built.{{ref:wiki-182}}",
+      "The 182 is used for touring, flight training, skydiving and government work, and the Civil Air Patrol flies it on search-and-rescue missions across the United States. Production stopped after the 1986 model year, restarted in 1996 and continues with the 182T.{{ref:wiki-182}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: A Tricycle-Gear 180",
+        "paragraphs": [
+          "The 182 was Cessna's tricycle-gear version of the tailwheel Cessna 180. It first flew on 10th September 1955 and went on sale for 1956, when Cessna built 844 of them.{{ref:wiki-182}}",
+          "The 182A of 1957 and 1958 sold 1,713. For 1958 Cessna added a deluxe version with full exterior paint, wheel fairings and an improved cowling, and called it the Skylane. That name has stayed with the line ever since.{{ref:wiki-182}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "The current 182T has a 36 ft high wing, a Lycoming IO-540 fuel-injected six-cylinder engine of 230 hp and a three-blade McCauley propeller. It weighs 1,970 lb empty and 3,100 lb at maximum take-off weight, cruises at 145 knots, stalls at 49 knots and has a range of about 930 nautical miles.{{ref:wiki-182}} A factory demonstrator advertised in 2026 listed a useful load of 1,110 lb and 87 US gallons of fuel.{{ref:controller-demo}}",
+          "Skydiving operators use the 182 because of its high wing and its stability at low speed. Jump aircraft have the seats removed, a door that opens upward and a step outside for jumpers. For short strips, the Robertson STOL conversion was certified for the 182 in 1967.{{ref:wiki-182}}"
+        ]
+      },
+      {
+        "heading": "Thirty Years of Models & the 1986 Shutdown",
+        "paragraphs": [
+          "Through the 1960s Cessna updated the 182 every model year, from the 182B of 1959 to the 182N of 1970, building between 591 and 941 a year. The 182P that followed in 1972 sold 4,371, the most of any single model, and the 182Q of 1977 added 2,537. Argentina's DINFIA assembled 136 A182s, and France's Reims Aviation built F182s and FR182s.{{ref:wiki-182}}",
+          "The retractable-gear R182 Skylane RG and its turbocharged partner, the TR182, arrived in 1978, and at least 2,024 were built. The 182R and turbocharged T182 of 1981 added 895 more. Cessna then stopped building the original 182 after the 1986 model year.{{ref:wiki-182}}"
+        ]
+      },
+      {
+        "heading": "Restart, the G1000 & the Diesel That Failed",
+        "paragraphs": [
+          "Production resumed with the fuel-injected 182S, certified on 3rd October 1996, and 941 were built before the 182T replaced it in 2001. Garmin's Nav III avionics became an option from 2004 and the G1000 glass cockpit became standard in 2007.{{ref:wiki-182}}",
+          "Cessna then tried a diesel. The J182T Turbo Skylane JT-A used a 227 hp SMA SR305-230 engine burning Jet-A and first flew in May 2013, but FAA certification was on hold indefinitely by July 2015. Only 16 were built and most orders were cancelled by 2017.{{ref:wiki-182}} The normally aspirated 182 itself was out of production from 2012 to 2015, and the turbocharged T182T, dropped in 2013 to make way for the diesel, did not come back until 2023, with G1000 NXi avionics, oxygen and 235 hp available up to 20,000 ft.{{ref:wiki-182}}{{ref:flying-t182t}}"
+        ]
+      },
+      {
+        "heading": "Government & Military Service",
+        "paragraphs": [
+          "The Civil Air Patrol, the congressionally chartered civilian auxiliary of the US Air Force, is the world's largest operator of Cessna aircraft, with about 550 in its fleet.{{ref:gan-cap}}{{ref:textron-cap}} In fiscal year 2019 its Cessnas flew nearly 96,000 hours and the organisation was credited with saving 117 lives.{{ref:doav-cap}} In October 2026 it ordered another 11 Skylanes and two Turbo Skylanes, along with seven 172s and a Turbo Stationair, for delivery in 2027.{{ref:gan-cap}}",
+          "The FBI has used at least 27 Skylanes as surveillance aircraft, the Mexican Air Force received 73 in 1999 and 2000, and the Indonesian Air Force flies two 182Ts. The Canadian Army flew a small number as the L-182 until 1970, and the Argentine Federal Police were still training on an A182L in 2020.{{ref:wiki-182}}"
+        ]
+      },
+      {
+        "heading": "Notable Flights: Round the World & the Barefoot Bandit",
+        "paragraphs": [
+          "In 1990 James Dunlap flew a Cessna 182 solo around the world at the age of 74.{{ref:earthrounders}} Bob Gannon bought a 1968 Cessna 182 from a San Diego flying club and named it Lucky Lady Too.{{ref:gan-gannon}} Over ten years he flew it around the world twice, once in each direction, leaving it in 40 places for weeks or months at a time between legs.{{ref:aopa-gannon-pilot}} The trips took about 300 hours of hand-flying over oceans with a GPS so old that its batteries were no longer made.{{ref:aopa-gannon}}",
+          "The 182 also had a starring role in a crime spree. On 12th November 2008 Colton Harris-Moore, who had taught himself to fly from online manuals and, according to police, had never been aboard a plane, broke into a hangar at Orcas Island Airport in Washington and stole radio host Bob Rivers' 1999 Cessna 182. He flew about 300 miles east and crash-landed on Yakama reservation land, then fled.{{ref:aopa-bandit-2010}}{{ref:aopa-bandit-2011}}{{ref:ctv-bandit}} In a later letter to the judge he wrote that his first thought after take-off was \"Oh my God, I'm flying\".{{ref:avweb-bandit}}",
+          "Harris-Moore, nicknamed the Barefoot Bandit, went on to steal and wreck other aircraft, including a 2005 Turbo 182 belonging to an Idaho rancher, before flying a stolen Cessna Corvalis 400 to the Bahamas, where it ended up in a mangrove swamp on Great Abaco Island. He was sentenced to more than seven years in prison.{{ref:aopa-bandit-2011}}{{ref:avweb-bandit}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-182", "name": "Cessna 182 Skylane", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Cessna_182_Skylane" },
+    { "id": "controller-demo", "name": "2026 Cessna 182T Skylane demonstrator", "publisher": "Controller.com", "url": "https://www.controller.com/listing/for-sale/258995501" },
+    { "id": "flying-t182t", "name": "Turbo Skylane Returns to Cessna's Lineup", "publisher": "Flying", "url": "https://www.flyingmag.com/turbo-skylane-returns-to-cessnas-lineup/" },
+    { "id": "gan-cap", "name": "Civil Air Patrol Expands Its Cessna Fleet", "publisher": "General Aviation News", "url": "https://generalaviationnews.com/2026/10/24/civil-air-patrol-expands-its-cessna-fleet/" },
+    { "id": "textron-cap", "name": "Civil Air Patrol expands fleet with 15 new Cessna aircraft", "publisher": "Textron Aviation", "url": "https://media.txtav.com/258718-civil-air-patrol-expands-fleet-with-15-new-cessna-aircraft-to-support-lifesaving-and-community-missions/" },
+    { "id": "doav-cap", "name": "Civil Air Patrol Purchases Additional Aircraft", "publisher": "Virginia Department of Aviation", "url": "https://doav.virginia.gov/calendar-and-news/news/2020-june/civil-air-patrol-purchases-additional-aircraft/" },
+    { "id": "earthrounders", "name": "Solo round-the-world flights", "publisher": "Earthrounders", "url": "https://earthrounders.com/solo.php" },
+    { "id": "gan-gannon", "name": "Around the world, twice", "publisher": "General Aviation News", "url": "https://generalaviationnews.com/2011/05/05/around-the-world-%E2%80%94-twice/" },
+    { "id": "aopa-gannon-pilot", "name": "Oh, the places you'll go", "publisher": "AOPA Pilot", "url": "https://www.aopa.org/news-and-media/all-news/2011/march/pilot/oh-the-places-youll-go" },
+    { "id": "aopa-gannon", "name": "Bob Gannon's excellent adventure", "publisher": "AOPA", "url": "https://aopa.org/news-and-media/all-news/2011/january/21/bob-gannons-excellent-adventure" },
+    { "id": "aopa-bandit-2010", "name": "Airplane thief could spur copycats", "publisher": "AOPA", "url": "https://www.aopa.org/news-and-media/all-news/2010/may/20/airplane-thief-could-spur-copycats" },
+    { "id": "aopa-bandit-2011", "name": "Seven years for 'Barefoot Bandit' not enough for some", "publisher": "AOPA", "url": "https://www.aopa.org/news-and-media/all-news/2011/december/20/seven-years-for-barefoot-bandit-not-enough-for-some" },
+    { "id": "ctv-bandit", "name": "Barefoot burglar escapes capture again in U.S.", "publisher": "CTV News", "url": "https://www.ctvnews.ca/barefoot-burglar-escapes-capture-again-in-u-s-1.494879" },
+    { "id": "avweb-bandit", "name": "Seven-Year Sentence For Repeat Airplane Thief", "publisher": "AVweb", "url": "https://avweb.com/news/seven-year-sentence-for-repeat-airplane-thief/" }
+  ],
+  "furtherReading": [
+    { "name": "Flying - Turbo Skylane Returns to Cessna's Lineup", "url": "https://www.flyingmag.com/turbo-skylane-returns-to-cessnas-lineup/" },
+    { "name": "AOPA Pilot - Bob Gannon's round-the-world Skylane", "url": "https://www.aopa.org/news-and-media/all-news/2011/march/pilot/oh-the-places-youll-go" },
+    { "name": "Wikipedia - Cessna 182 Skylane", "url": "https://en.wikipedia.org/wiki/Cessna_182_Skylane" }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1955-09-10",
+      "title": "First flight",
+      "summary": "The Cessna 182, a tricycle-gear development of the Cessna 180, made its first flight ahead of its introduction for the 1956 model year.",
+      "tag": "Milestone",
+      "source": "https://en.wikipedia.org/wiki/Cessna_182_Skylane"
+    },
+    {
+      "date": "1996-10-03",
+      "title": "182S certified as production restarts",
+      "summary": "The fuel-injected 182S was certified, restarting Skylane production a decade after Cessna stopped building the original 182 after the 1986 model year.",
+      "tag": "Milestone",
+      "source": "https://en.wikipedia.org/wiki/Cessna_182_Skylane"
+    },
+    {
+      "date": "2008-11-12",
+      "title": "Barefoot Bandit steals and crashes a Skylane",
+      "summary": "Colton Harris-Moore, who had never flown before, broke into a hangar at Orcas Island Airport, Washington, stole a 1999 Cessna 182 and flew it about 300 miles east before crash-landing on Yakama reservation land and fleeing. It was the first of several aircraft he stole.",
+      "fatalities": 0,
+      "tag": "Theft",
+      "source": "https://www.aopa.org/news-and-media/all-news/2010/may/20/airplane-thief-could-spur-copycats"
+    }
+  ]
+}

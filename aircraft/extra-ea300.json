@@ -1,0 +1,302 @@
+{
+  "name": "Extra 300",
+  "fullName": "Extra EA-300",
+  "manufacturer": "Extra Flugzeugbau",
+  "originCountry": {
+    "name": "Germany",
+    "code": "de"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Aerobatic Monoplane",
+  "tagline": "The Extra EA-300 is a German two-seat aerobatic monoplane designed by Walter Extra and built by Extra Flugzeugbau at Hünxe, first flown in 1988. Stressed to ±10 g with one pilot aboard and rolling at about 400 degrees a second in its 300L form, it and its 330-series successors are flown by military display teams and world-champion competition pilots.",
+  "status": "In Service",
+  "condition": "Operational - Private",
+  "inProduction": true,
+  "quickFacts": [
+    "Walter Extra began designing his own aerobatic aircraft after competing in the 1982 World Aerobatic Championships.",
+    "AOPA Pilot gave the 300L's official roll rate as 420 degrees a second in 1995, about the same as a Northrop T-38 jet trainer.",
+    "The wing uses a symmetrical aerofoil set at zero incidence, so the aircraft flies the same upright and inverted.",
+    "On 23rd March 2017 Walter Extra flew the electric Extra 330LE to a world speed record of 337.5 km/h, and the next day it became the first electric aircraft to tow a glider.",
+    "France's Florent Oddon won the 2026 World Aerobatic Championships at Mason City, Iowa, in an Extra 330SC.",
+    "In 2020 the NTSB found that a US adventure-flight company had routinely flown its Extra 300s beyond their g and airspeed limits with paying passengers aboard, before one crashed and killed two people."
+  ],
+  "faq": [],
+  "specifications": {
+    "specificationsNote": "Figures are for the two-seat Extra 300L with the 300 hp Lycoming AEIO-540-L1B5. Maximum speed is the never-exceed speed of 220 knots; cruise and range are handbook figures at 65 percent power and 8,000 ft, as reported by AeroCorner. Sources disagree on the 300L's wingspan: Wikipedia and AOPA give about 24 ft (7.3 m), AeroCorner 26 ft 3 in (8.00 m); this entry follows the shorter figure. Maximum take-off weight is for the normal category. The service entry date is the German type certification. Extra has not published a production total. Unit cost is the average asking price of four airworthy Extra two-seaters advertised on Controller.com in December 2026 ($295,000, $329,000, $243,920 and $438,316): two listed as EA 300/L (one described by its seller as a 330LC), a 330LC and a 330LT. That is a small sample of asking prices, not sold prices. No original new price for the 300L was found.",
+    "maxSpeed": {
+      "mph": 253,
+      "text": "220 kn (253 mph / 407 km/h)"
+    },
+    "cruiseSpeed": "194 mph (313 km/h, 169 kn) at 65% power, 8,000 ft",
+    "range": {
+      "miles": 480,
+      "text": "480 mi (770 km, 415 nmi) with 45-minute reserve"
+    },
+    "serviceCeiling": {
+      "ft": 16000,
+      "text": "16,000 ft (4,875 m)"
+    },
+    "wingspan": {
+      "ft": 24,
+      "text": "24 ft (7.3 m)"
+    },
+    "length": {
+      "ft": 22.8,
+      "text": "22 ft 10 in (6.96 m)"
+    },
+    "height": {
+      "ft": 8.6,
+      "text": "8 ft 7 in (2.62 m)"
+    },
+    "weight": "empty: 1,470 lb (668 kg); MTOW: 2,094 lb (950 kg)",
+    "engines": "One Lycoming AEIO-540-L1B5 fuel-injected six-cylinder aerobatic piston engine, 300 hp (224 kW), driving a three- or four-blade MT composite propeller",
+    "crew": "1-2 (flown solo from the rear seat)",
+    "capacity": "2 in tandem; ±10 g with one aboard, ±8 g with two",
+    "firstFlight": {
+      "date": "1988-05-06",
+      "year": 1988
+    },
+    "serviceEntryDate": "1990-05-16",
+    "retiredDate": null,
+    "unitCost": {
+      "usd": 327000,
+      "text": "~$327,000 (avg. of 4 airworthy listings, Dec 2026)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Extra 300",
+      "desc": "The original two-seater, first flown on 6th May 1988 and certified in Germany on 16th May 1990. It has a welded steel-tube fuselage covered in aluminium and fabric, a mid-set wing with a carbon-fibre spar and composite skins, and a 300 hp Lycoming AEIO-540. It is stressed to ±10 g with one aboard and ±8 g with two."
+    },
+    {
+      "code": "300S, 300SP, 300SHP & 300SR",
+      "desc": "Single-seat competition versions. The 300S first flew on 4th March 1992 with a wing 50 cm shorter and larger ailerons. The lighter 300SP was later replaced by the 330SC, the uncertified 300SHP used the bigger AEIO-580, and the 300SR had a high-lift wing for the Red Bull Air Race series."
+    },
+    {
+      "code": "300L & 300LP",
+      "desc": "The low-wing two-seater, with a shorter fuselage, a 24 ft span and improved ailerons that give a roll rate of about 400 degrees a second. More were built than any other variant, and it is certified under both FAA and JAA rules. The lighter 300LP is used for competition and displays, including by the Blades team in the UK."
+    },
+    {
+      "code": "330LX, 330LT, 330SC & 330SX",
+      "desc": "The current family, powered by the 315 hp Lycoming AEIO-580. The two-seat 330LX is Extra's development of the 300L, the 330LT is a touring version with an EFIS cockpit and a gentler roll rate, and the single-seat 330SC is built for Unlimited competition. Its successor, the 330SX, first flew in July 2023 with deliveries planned for 2024."
+    },
+    {
+      "code": "330LE",
+      "desc": "A single-seat electric version with a Siemens motor of 260 kW (about 350 hp) weighing roughly 50 kg. It first flew on 24th June 2016, set a time-to-climb record on 25th November 2016 and a speed record of 337.5 km/h on 23rd March 2017, and the next day became the first electric aircraft to tow a glider."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Chilean Air Force",
+      "role": "Halcones Aerobatic Display Team (300L)",
+      "status": "In Service",
+      "since": "2003",
+      "fleetSize": "Not published",
+      "homeBase": "Chile"
+    },
+    {
+      "name": "Royal Jordanian Air Force",
+      "role": "Royal Jordanian Falcons Display Team",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Four-ship formation",
+      "homeBase": "Jordan"
+    },
+    {
+      "name": "French Air and Space Force",
+      "role": "Aerobatic Team (330SC)",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Not published",
+      "homeBase": "France"
+    },
+    {
+      "name": "The Blades",
+      "role": "Civil Aerobatic Display Team (300LP)",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "4",
+      "homeBase": "United Kingdom"
+    },
+    {
+      "name": "Aeroclubul României",
+      "role": "Hawks of Romania Display Team",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "8 (3 330SC, 5 300L)",
+      "homeBase": "Romania"
+    },
+    {
+      "name": "Aviation Performance Solutions",
+      "role": "Upset Recovery Training (300L)",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "8",
+      "homeBase": "Mesa, Arizona and Arlington, Texas"
+    },
+    {
+      "name": "Sky Combat Ace",
+      "role": "Aerobatic & Air Combat Experiences",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Extra 300L and 330LC fleet",
+      "homeBase": "Nevada and California, USA"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "E300",
+    "howToFind": "Filter by type code E300 (and E330 for the 330 series). Extras often fly short local sorties near their home airfields, and display team aircraft move between airshows in tight formation during the summer season."
+  },
+  "lastUpdated": "2026-12-07",
+  "changelog": [
+    {
+      "date": "2026-12-07",
+      "change": "Added the Extra 300 family - Walter Extra's design, the display teams, the electric 330LE records and the Sky Combat Ace accident.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "extra 300",
+    "ea-300",
+    "ea300",
+    "300l",
+    "300s",
+    "extra 330",
+    "330lx",
+    "330sc",
+    "330le",
+    "walter extra",
+    "aerobatic",
+    "aerobatics",
+    "halcones",
+    "the blades"
+  ],
+  "article": {
+    "overview": [
+      "The Extra EA-300 is a German two-seat aerobatic monoplane designed by Walter Extra and built by Extra Flugzeugbau at Dinslaken airfield in Hünxe, North Rhine-Westphalia. It first flew on 6th May 1988 and gained German type certification on 16th May 1990.{{ref:wiki-extra}}{{ref:wiki-extra-aircraft}}",
+      "Built to take ±10 g with one pilot aboard, it led to single-seat and low-wing versions and to the current 330 series. Military display teams in Chile and Jordan fly it, and an Extra 330SC won the 2026 World Aerobatic Championships.{{ref:wiki-extra}}{{ref:wiki-wac}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: Walter Extra's Own Aeroplane",
+        "paragraphs": [
+          "Walter Extra, born in 1954, is a German aerobatic pilot who began designing aircraft after competing in the 1982 World Aerobatic Championships.{{ref:wiki-walter}} He founded Extra Flugzeugbau in 1980 at Dinslaken airfield in Hünxe, on the edge of the Ruhr.{{ref:wiki-extra-aircraft}}{{ref:migflug}}",
+          "His first design, the single-seat Extra 230 of the early 1980s, had a wooden wing. The Extra 300, designed in 1987, was based on the 230 but replaced the wooden wing with one built around a carbon-fibre spar. The two-seat prototype flew on 6th May 1988, and German certification followed on 16th May 1990.{{ref:wiki-extra}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "The fuselage is a welded steel-tube frame covered in aluminium and fabric, and the mid-set wing has a carbon-fibre spar and carbon composite skins. The aerofoil is symmetrical and set at zero incidence, so the aircraft performs the same upright and inverted. The structure is stressed to ±10 g with one person aboard and ±8 g with two, and power comes from a fuel-injected 300 hp Lycoming AEIO-540.{{ref:wiki-extra}}",
+          "In the 300L the pilot flies solo from the rear seat, which has a full instrument panel and controls.{{ref:aircombat}} For aerobatics the wing tanks must be empty, which leaves only 51 litres in the centre tank. Extra's handbook gives a never-exceed speed of 220 knots and a manoeuvring speed of 158 knots in the aerobatic category.{{ref:aerocorner}} Extra's specification sheet lists a climb rate of 3,200 ft a minute.{{ref:aps-spec}} AOPA Pilot quoted an official roll rate of 420 degrees a second in 1995, about the same as a Northrop T-38 jet trainer.{{ref:aopa-1995}}"
+        ]
+      },
+      {
+        "heading": "From the 300S to the 330 Family",
+        "paragraphs": [
+          "The single-seat 300S first flew on 4th March 1992, with a wing 50 cm shorter and bigger ailerons, and led to the lighter 300SP and the AEIO-580-powered 300SHP. The 300L moved the wing to the bottom of the fuselage, shortened the span from about 26 ft to 24 ft and improved the ailerons, giving a roll rate of 400 degrees a second. More 300Ls were built than any other variant.{{ref:wiki-extra}}{{ref:aopa-2021}}",
+          "Extra also tried to sell a six-seat tourer, the EA-400, which first flew on 23rd April 1996, but only 27 were built before the company ran into financial trouble.{{ref:migflug}} The cost of developing the EA-500 turboprop later forced it into bankruptcy, and it returned to aerobatic aircraft under new ownership.{{ref:wiki-ea200}} Production now runs at about three aircraft a month.{{ref:wiki-extra-aircraft}}",
+          "The current 330 series uses the 315 hp AEIO-580. Extra describes the two-seat 330LX as its development of the 300L, the 330LT is a touring version with an EFIS cockpit, and the single-seat 330SC is built for Unlimited competition.{{ref:controller-330lx}}{{ref:wiki-extra}} Its successor, the 330SX, first flew in July 2023.{{ref:wiki-extra}}"
+        ]
+      },
+      {
+        "heading": "Competition & Display Teams",
+        "paragraphs": [
+          "Former Lufthansa pilot Klaus Schrodt won the Freestyle World Aerobatic Championship in 2001 and 2005 and five German titles, and raced an Extra 300S in the Red Bull Air Race series, finishing second in his first race in 2003.{{ref:wiki-schrodt}} American Patty Wagstaff has flown the Extra 230, 260 and several 300 models in competitions and airshows since the mid-1980s.{{ref:wiki-extra}} At the 2026 World Aerobatic Championships at Mason City, Iowa, France's Florent Oddon won the title in an Extra 330SC.{{ref:wiki-wac}}",
+          "The Chilean Air Force's Halcones team has flown the 300L since 2003, and the Royal Jordanian Falcons fly a four-ship formation of Extra 300s. In the UK the Blades fly four 300LPs, and the Hawks of Romania fly eight aircraft, three 330SCs and five 300Ls.{{ref:wiki-extra}}"
+        ]
+      },
+      {
+        "heading": "The Electric 330LE",
+        "paragraphs": [
+          "The Extra 330LE carries a Siemens electric motor that produces 260 kW and weighs about 50 kg.{{ref:wiki-extra}} It first flew on 24th June 2016.{{ref:fai-2016}} On 25th November 2016 Walter Extra climbed it to 3,000 metres in 4 minutes 22 seconds, a world time-to-climb record for electric aircraft.{{ref:siemens-2016}}",
+          "On 23rd March 2017 at Dinslaken Schwarze Heide, Walter Extra averaged 337.5 km/h over four runs of a 3 km course, each taking about 30 seconds. That beat William Yates' 2013 record by 13.48 km/h. The same afternoon Walter Kampsmann flew the aircraft in a heavier configuration, over 1,000 kg, at 342.86 km/h for a second record.{{ref:fai-2017}}{{ref:siemens-2017}} The next day the 330LE towed an LS8-neo glider to 600 metres in 76 seconds, the first glider tow by an electric aircraft.{{ref:newatlas}}"
+        ]
+      },
+      {
+        "heading": "Adventure Flying, Accidents & Outlook",
+        "paragraphs": [
+          "The 300L's handling has made it popular for training and joyrides. Aviation Performance Solutions, its largest user, flies eight for upset recovery training at Mesa, Arizona, and Arlington, Texas, and Sky Combat Ace sold aerobatic and mock air combat flights to the public.{{ref:wiki-extra}}",
+          "On 21st October 2017 a Sky Combat Ace Extra 300L crashed near El Capitan Reservoir, California, during a 25-minute Top Gun experience flight, killing the pilot and the paying passenger. In 2020 the NTSB found that the company's pilots had routinely exceeded the aircraft's g and airspeed limits with passengers aboard, that over-stressed aircraft had not had the required checks, and that the company had registered as a flight school, which let it avoid the oversight applied to commercial operators.{{ref:aerossurance}} On 8th November 2025 an Extra 330SC crashed near Keystone Heights, Florida, killing its pilot; the NTSB's investigation was continuing.{{ref:ntsb-keystone}}",
+          "Extra still builds the 330 series at Hünxe, and its US arm advertises new 330LXs in Florida. Used two-seaters were advertised at roughly $245,000 to $440,000 in December 2026.{{ref:controller-330lx}}{{ref:controller-extra}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-extra", "name": "Extra EA-300", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Extra_EA-300" },
+    { "id": "wiki-extra-aircraft", "name": "Extra Aircraft", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Extra_Aircraft" },
+    { "id": "wiki-walter", "name": "Walter Extra", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Walter_Extra" },
+    { "id": "migflug", "name": "Extra Flugzeugbau", "publisher": "MiGFlug", "url": "https://migflug.com/aircraft-manufacturers/extra/" },
+    { "id": "wiki-ea200", "name": "Extra EA-200", "publisher": "Wikipedia", "url": "https://www.wikipedia.org/wiki/Extra_200" },
+    { "id": "aircombat", "name": "Extra 300L", "publisher": "Air Combat Museum", "url": "https://aircombatmuseum.com/?p=279" },
+    { "id": "aerocorner", "name": "Extra EA 300L", "publisher": "AeroCorner", "url": "https://aerocorner.com/aircraft/extra-ea-300l/" },
+    { "id": "aps-spec", "name": "Extra EA-300L Standard Specification", "publisher": "Aviation Performance Solutions", "url": "https://apstraining.com/wp-content/uploads/extra300L_specification_sheet.pdf" },
+    { "id": "aopa-1995", "name": "Aerial sports car", "publisher": "AOPA Pilot", "url": "https://www.aopa.org/news-and-media/all-news/1995/july/pilot/aerial-sports-car" },
+    { "id": "aopa-2021", "name": "Ramp Appeal: Extra 300L", "publisher": "AOPA Flight Training", "url": "https://www.aopa.org/news-and-media/all-news/2021/january/flight-training-magazine/ramp-appeal-extra-300l" },
+    { "id": "controller-330lx", "name": "2027 Extra EA 330LX", "publisher": "Controller.com", "url": "https://www.controller.com/listings/aircraft/for-sale/221333637/" },
+    { "id": "wiki-schrodt", "name": "Klaus Schrodt", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Klaus_Schrodt" },
+    { "id": "wiki-wac", "name": "FAI World Aerobatic Championships", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/FAI_World_Aerobatic_Championships" },
+    { "id": "fai-2016", "name": "Electric-flight record heralds new era of aviation", "publisher": "FAI", "url": "https://fai.org/node/463" },
+    { "id": "siemens-2016", "name": "Electric motor from Siemens sets new world climb record", "publisher": "Siemens", "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:3fd024b9-2319-4e07-9f07-76a5f22ce4f0/pr20161207-new-world-climb-record.pdf" },
+    { "id": "fai-2017", "name": "Two new electric speed records", "publisher": "FAI", "url": "https://fai.org/node/52883" },
+    { "id": "siemens-2017", "name": "Electric motor sets two speed records", "publisher": "Siemens", "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:7ff949a8-679e-4922-b421-cc9d34909ede/PR2017040256COEN.pdf" },
+    { "id": "newatlas", "name": "Electric plane sets world records and tows a glider", "publisher": "New Atlas", "url": "https://newatlas.com/siemens-airbus-electric-plane-world-record-glider/48806" },
+    { "id": "aerossurance", "name": "Too Extreme: Fatal Sky Combat Ace EA300 Aerobatic Accident", "publisher": "Aerossurance", "url": "https://aerossurance.com/?p=18116" },
+    { "id": "ntsb-keystone", "name": "Preliminary report ERA26FA034, Keystone Heights, Florida", "publisher": "NTSB", "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/201973/pdf" },
+    { "id": "controller-extra", "name": "Extra Aircraft EA 300/L for sale", "publisher": "Controller.com", "url": "https://www.controller.com/listings/for-sale/extra-aircraft/ea-300-slash-l/aircraft" }
+  ],
+  "furtherReading": [
+    { "name": "AOPA Pilot - Aerial sports car (1995 Extra 300L flight test)", "url": "https://www.aopa.org/news-and-media/all-news/1995/july/pilot/aerial-sports-car" },
+    { "name": "FAI - Extra 330LE electric speed records", "url": "https://fai.org/node/52883" },
+    { "name": "Wikipedia - Extra EA-300", "url": "https://en.wikipedia.org/wiki/Extra_EA-300" }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1988-05-06",
+      "title": "First flight of the two-seat Extra 300",
+      "summary": "The first two-seat Extra 300 flew, two years before German type certification on 16th May 1990.",
+      "tag": "Milestone",
+      "source": "https://en.wikipedia.org/wiki/Extra_EA-300"
+    },
+    {
+      "date": "2016-11-25",
+      "title": "Electric time-to-climb record",
+      "summary": "Walter Extra climbed the electric Extra 330LE to 3,000 metres in 4 minutes 22 seconds, a world time-to-climb record ratified by the FAI.",
+      "tag": "Record",
+      "source": "https://assets.new.siemens.com/siemens/assets/api/uuid:3fd024b9-2319-4e07-9f07-76a5f22ce4f0/pr20161207-new-world-climb-record.pdf"
+    },
+    {
+      "date": "2017-03-23",
+      "title": "Two electric speed records at Dinslaken",
+      "summary": "Walter Extra averaged 337.5 km/h over a 3 km course in the 330LE, beating the 2013 record by 13.48 km/h, and Walter Kampsmann set a second record of 342.86 km/h in the heavier weight class.",
+      "tag": "Record",
+      "source": "https://fai.org/node/52883"
+    },
+    {
+      "date": "2017-03-24",
+      "title": "First glider tow by an electric aircraft",
+      "summary": "The Extra 330LE towed an LS8-neo glider to 600 metres in 76 seconds, the first glider tow by an electric aircraft.",
+      "tag": "Milestone",
+      "source": "https://newatlas.com/siemens-airbus-electric-plane-world-record-glider/48806"
+    },
+    {
+      "date": "2017-10-21",
+      "title": "Sky Combat Ace crash near El Capitan Reservoir",
+      "summary": "An Extra 300L flying a paid aerobatic and air combat experience from Gillespie Field, California, crashed after the pilot could not regain control during a manoeuvre, killing the pilot and passenger. The NTSB found the operator's pilots routinely exceeded the aircraft's g and airspeed limits and that oversight of such adventure flights was lacking.",
+      "fatalities": 2,
+      "tag": "Fatal crash",
+      "source": "https://aerossurance.com/?p=18116"
+    },
+    {
+      "date": "2025-11-08",
+      "title": "Extra 330SC crash near Keystone Heights",
+      "summary": "An Extra 330SC was destroyed when it struck the ground inverted near Keystone Heights, Florida, and burned, killing the pilot. The NTSB investigation was continuing.",
+      "fatalities": 1,
+      "tag": "Fatal crash",
+      "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/201973/pdf"
+    }
+  ]
+}

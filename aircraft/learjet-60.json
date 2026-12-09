@@ -1,0 +1,263 @@
+{
+  "name": "Learjet 60",
+  "fullName": "Bombardier Learjet 60",
+  "manufacturer": "Learjet (Bombardier Aerospace)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Midsize Business Jet",
+  "tagline": "The Learjet 60 is an American midsize business jet built by Bombardier's Learjet division in Wichita, Kansas, developed from the Learjet 55 with a longer fuselage and Pratt & Whitney Canada PW305A engines. It first flew in 1990, entered service in 1993, and about 429 were built, including the updated 60XR, before production stopped in 2012.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "The Learjet 60 was the first new Learjet launched by Bombardier, which bought the struggling company in mid-1990 and gave the go-ahead with a development budget of under $100 million.",
+    "At maximum weight a Learjet 60 can climb to 41,000 ft in about 18.5 minutes, and it is certified to 51,000 ft.",
+    "Twin 'Delta Fins' under the tail replaced the single ventral fin of earlier Learjets.",
+    "After the 2008 Columbia crash, the FAA ordered Learjet 60 and 60XR operators to check tyre pressures every four days.",
+    "Wikipedia describes the Learjet 60 as having the highest incident and accident rate in its class, with most accidents during landing.",
+    "By 2018 a used Learjet 60 could be bought for $1 million or less, against a list price of about $13.3 million for a new 60XR in 2007."
+  ],
+  "faq": [],
+  "specifications": {
+    "specificationsNote": "Figures are for the original Learjet 60. Maximum speed is the published maximum cruise speed of 466 knots. Sources disagree on the production split: Wikipedia gives 429 built in total, with 318 Learjet 60s to 2007 and the 60XR from serial 319, while others give 316 Learjet 60s. The FAA certified the type on 15th January 1993 and deliveries began that month. Fewer than three priced Learjet 60 listings could be found in December 2026 (one at $2.388M), so unit cost is the 2007 list price of a typically equipped 60XR, $13.3M, adjusted to October 2026 dollars with US CPI-U (207.342 for 2007, 337.511 for October 2026). For comparison, VREF valued used Learjet 60s at $1.15M to $2.4M and 60XRs at $3.4M to $5M in Aviation Week's market review.",
+    "maxSpeed": {
+      "mph": 536,
+      "text": "466 kn (536 mph / 863 km/h)"
+    },
+    "cruiseSpeed": "522 mph (840 km/h, 454 kn) fast cruise; 484 mph (779 km/h, 421 kn) economy cruise",
+    "range": {
+      "miles": 2773,
+      "text": "2,773 mi (4,463 km, 2,410 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 51000,
+      "text": "51,000 ft (15,545 m)"
+    },
+    "wingspan": {
+      "ft": 43.75,
+      "text": "43 ft 9 in (13.34 m)"
+    },
+    "length": {
+      "ft": 58.7,
+      "text": "58 ft 8 in (17.88 m)"
+    },
+    "height": {
+      "ft": 14.7,
+      "text": "14 ft 8 in (4.47 m)"
+    },
+    "weight": "empty: 14,640 lb (6,641 kg); MTOW: 23,500 lb (10,659 kg)",
+    "engines": "2 x Pratt & Whitney Canada PW305A turbofans with FADEC, 4,600 lbf (20 kN) each",
+    "crew": "2",
+    "capacity": "Up to 8 passengers; typically 6 or 7 with an aft lavatory",
+    "firstFlight": {
+      "date": "1990-10-10",
+      "year": 1990
+    },
+    "serviceEntryDate": "1993-01",
+    "retiredDate": null,
+    "numberBuilt": 429,
+    "unitCost": {
+      "usd": 21600000,
+      "text": "$21.6M in 2026 dollars (CPI-adjusted, 2007 60XR list)",
+      "inflationText": "Originally ~$13.3M (2007, 60XR)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Learjet 60",
+      "desc": "The original model, a Learjet 55 stretched by 43 in, with Pratt & Whitney Canada PW305A engines of 4,600 lbf, a new inboard wing cuff and fairings, ogive-edged winglets and twin Delta Fins under the tail in place of a single ventral fin. It first flew on 10th October 1990 and was certified in January 1993, with Rockwell Collins Pro Line 4 avionics."
+    },
+    {
+      "code": "Learjet 60SE",
+      "desc": "A special-edition version that made many earlier options standard. Flight International counted 300 standard Learjet 60s delivered before the change, and the SE was built from 2004 until the 60XR replaced it in 2007. In Aviation Week's market review, VREF valued 60SEs at $2.5 million to $2.7 million, above most standard 60s."
+    },
+    {
+      "code": "Learjet 60XR",
+      "desc": "Launched in 2005, first flown in April 2006 and introduced at a Wichita ceremony in July 2007, from serial 319. It has Rockwell Collins Pro Line 21 avionics with electronic charts, five cabin layouts, LED lighting, better insulation and three-rotor brakes, and is about 940 lb heavier. A typically equipped 60XR listed at about $13.3 million. Production paused in late 2012 and never resumed."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Civil operators worldwide",
+      "role": "Private, Corporate, Charter & Fractional Operators",
+      "status": "In Service",
+      "since": "1993",
+      "fleetSize": "About 429 built",
+      "homeBase": "Worldwide, mostly North America"
+    },
+    {
+      "name": "Federal Aviation Administration",
+      "role": "Navigation Aid Flight Inspection",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "6",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Swedish Defence Materiel Administration",
+      "role": "Target Towing",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "3",
+      "homeBase": "Sweden"
+    },
+    {
+      "name": "Civil Aviation Authority of Malaysia",
+      "role": "Flight Calibration",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "2",
+      "homeBase": "Malaysia"
+    },
+    {
+      "name": "Mexican Navy",
+      "role": "Transport",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "1",
+      "homeBase": "Mexico"
+    },
+    {
+      "name": "Colombian Air Force",
+      "role": "VIP Transport",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "1",
+      "homeBase": "Colombia"
+    },
+    {
+      "name": "Government of North Macedonia",
+      "role": "Government VIP Transport",
+      "status": "In Service",
+      "since": "2005",
+      "fleetSize": "1",
+      "homeBase": "North Macedonia"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "LJ60",
+    "howToFind": "Filter by type code LJ60. Learjet 60s fly mostly in North America on charter and private flights, and the FAA's flight-inspection aircraft can be seen flying patterns around airports while checking navigation aids."
+  },
+  "lastUpdated": "2026-12-07",
+  "changelog": [
+    {
+      "date": "2026-12-07",
+      "change": "Added the Learjet 60, including the 60SE and 60XR, the 2008 Columbia overrun and the Greenacres crash on 1st November 2026.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "learjet 60",
+    "lear 60",
+    "lj60",
+    "learjet 60xr",
+    "learjet 60se",
+    "learjet",
+    "bombardier",
+    "business jet",
+    "wichita",
+    "travis barker"
+  ],
+  "article": {
+    "overview": [
+      "The Learjet 60 is an American midsize business jet built by Bombardier's Learjet division in Wichita, Kansas. Developed from the Learjet 55 with a longer fuselage and Pratt & Whitney Canada PW305A turbofans, it first flew on 10th October 1990 and was certified in January 1993.{{ref:wiki-lj60}}",
+      "It was the first Learjet launched after Bombardier bought the company, and about 429 were built, including the updated 60XR, before production paused in 2012.{{ref:aw-lj60}}{{ref:wiki-lj60}} Its two deadliest accidents came at Columbia, South Carolina, in 2008 and at Greenacres, Florida, in 2026.{{ref:wiki-columbia}}{{ref:aerocorner-2026}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: Bombardier's First Learjet",
+        "paragraphs": [
+          "Bombardier bought Learjet from Integrated Resources in mid-1990, when the Wichita company was barely able to keep its doors open. Bombardier's head office in Montréal immediately approved a major development of the 1981 Learjet 55, with a budget of less than $100 million and a target of certification in under three years.{{ref:aw-lj60}} The Model 60 was announced in October 1990, a few months after the takeover.{{ref:aircharter}}",
+          "The prototype first flew on 10th October 1990.{{ref:wiki-lj60}} The FAA certified the Learjet 60 on 15th January 1993 as a derivative of an existing Learjet design rather than as a new type,{{ref:vinnews-history}} and deliveries began the same month. More than 130 had been delivered by late 1998.{{ref:gccports}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "Compared with the Learjet 55, the fuselage is 43 inches longer and the engines are new Pratt & Whitney Canada PW305As.{{ref:gccports}} Each gives 4,600 lbf and is controlled by FADEC. Learjet added a new inboard wing cuff, wing-to-body fairing and engine pylons, a blend between fuselage and tail to take the Model 35 tail, winglets with an ogive trailing edge to cut drag, and two Delta Fins under the tail in place of a single ventral fin.{{ref:wiki-lj60}}",
+          "At maximum weight the Learjet 60 climbs to 41,000 ft in about 18.5 minutes and is certified to 51,000 ft. It cruises at up to 466 knots, and its range is about 2,410 nautical miles.{{ref:wiki-lj60}} The cabin usually seats six or seven, with an aft lavatory, and Aviation Week's review of the type called it reliable but short in the cabin.{{ref:aw-lj60}} Original aircraft have Rockwell Collins Pro Line 4 avionics.{{ref:aopa-2016}}"
+        ]
+      },
+      {
+        "heading": "60SE, 60XR & the End of the Line",
+        "paragraphs": [
+          "Bombardier delivered 300 standard Learjet 60s before switching to the 60SE, which made earlier options standard. It launched the 60XR in 2005, flew it in April 2006 and marked its entry into service with a ceremony at the Wichita factory in July 2007. A typically equipped 60XR listed at about $13.3 million.{{ref:flightglobal-xr}} The XR brought Rockwell Collins Pro Line 21 avionics, five cabin layouts, LED lighting, improved insulation and three-rotor brakes rated for 450 to 600 landings, and it weighed about 940 lb more than the original 60.{{ref:wiki-lj60}} Aviation Week noted that the extra weight limited the 60XR's payload with full tanks to 660 lb.{{ref:aw-lj60}}",
+          "In July 2012 Bombardier announced a production pause for the 60XR from late 2012, and production never restarted.{{ref:wiki-lj60}} Its intended successor, the composite Learjet 85, was cancelled in 2015 after delays and production problems. In February 2021 Bombardier announced the end of all Learjet production, and the last new Learjet, a Learjet 75, was delivered to Northern Jet Management on 28th March 2022, closing about 60 years of production.{{ref:flightglobal-end}} Bombardier continues to support Learjets in service.{{ref:wiki-learjet}}"
+        ]
+      },
+      {
+        "heading": "Government & Special-Mission Work",
+        "paragraphs": [
+          "Most Learjet 60s fly for private owners, companies and fractional operators, but several governments use them for specialised work. The US Federal Aviation Administration flies six to check navigation aids, the Swedish Defence Materiel Administration uses three as target tugs, and the Civil Aviation Authority of Malaysia flies two for flight calibration.{{ref:wiki-lj60}}",
+          "Others carry officials. The Colombian Air Force uses one for VIP transport, the Mexican Navy has one, Malta's government uses the type for transport, and North Macedonia took delivery of a government Learjet 60 in April 2005. In Argentina one 60XR flies for the Tucumán provincial government and a Learjet 60 for the national state.{{ref:wiki-lj60}}"
+        ]
+      },
+      {
+        "heading": "The 2008 Columbia Crash",
+        "paragraphs": [
+          "On 19th September 2008 a Learjet 60, N999LJ, operated by Global Exec Aviation, was taking off from Columbia Metropolitan Airport in South Carolina for Van Nuys, California, when several badly under-inflated tyres burst. Debris damaged the hydraulic system and the brakes failed. The captain rejected the take-off at 144 knots, above the 136-knot decision speed. The jet overran the runway, crossed South Carolina Highway 302 and burned on an embankment.{{ref:wiki-columbia}}",
+          "Both pilots, Sarah Lemmon and James Bland, and two passengers were killed. Musician Travis Barker and DJ Adam Goldstein, known as DJ AM, survived with severe burns. The NTSB blamed the tyre failures and the high-speed rejected take-off. It also found that a damaged air/ground sensor had left the engines at full forward thrust when the pilots selected reverse, and that a design flaw in the thrust reverser system may have made the crash worse.{{ref:wiki-columbia}} The FAA then required Learjet 60 and 60XR operators to check tyre pressures every four days.{{ref:wiki-lj60}}",
+          "Barker settled his lawsuit out of court in December 2009, and the operator, Global Exec Aviation, and ITAS sued Learjet and Bombardier. Barker did not fly again until 2021. Goldstein developed a fear of flying and died of an overdose about eleven months after the crash.{{ref:wiki-columbia}}"
+        ]
+      },
+      {
+        "heading": "Greenacres & Current Status",
+        "paragraphs": [
+          "On 1st November 2026 a Learjet 60, N722BD, flying from Austin, Texas, to North Eleuthera in the Bahamas, crashed along Military Trail in Greenacres, Florida, at about 12:50 p.m., killing all nine aboard. CNN reported that the pilot had radioed about ice before a mayday call.{{ref:aerocorner-2026}} Flight-tracking data recorded a descent of roughly 20,000 to 32,000 ft a minute.{{ref:airnav}} The jet struck a road beside a mobile home park, and about 600 residents were evacuated, but no one on the ground was hurt.{{ref:cbs12}} The NTSB investigation was continuing.{{ref:aerocorner-2026}}",
+          "Views of the type's safety differ. Wikipedia describes it as having the highest incident and accident rate in its class, with most accidents during landing,{{ref:wiki-lj60}} while a PlanePhD study counted a single fatal accident, the 2008 Columbia overrun, in about 1.7 million flight hours up to its cut-off date.{{ref:planephd}} By 2018 a Learjet 60 could be bought for $1 million or less, and in 2026 advertised examples included one at $2.388 million.{{ref:wiki-lj60}}{{ref:controller-lj60}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-lj60", "name": "Learjet 60", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Learjet_60" },
+    { "id": "aw-lj60", "name": "The Learjet 60: Solid Reliability, But Short Cabin", "publisher": "Aviation Week", "url": "https://aviationweek.com/business-aviation/aircraft-propulsion/learjet-60-solid-reliability-short-cabin" },
+    { "id": "aircharter", "name": "Bombardier Learjet 60", "publisher": "Air Charter Service", "url": "https://www.aircharterservice.com/aircraft-guide/private/bombardier-canada/bombardierlearjet60" },
+    { "id": "vinnews-history", "name": "Learjet 60: Three Decades of Private Aviation History", "publisher": "VINnews", "url": "https://vinnews.com/2026/11/01/learjet-60-three-decades-of-private-aviation-history-marked-by-deadly-crashes-and-safety-concerns/" },
+    { "id": "gccports", "name": "Bombardier Learjet 55 & 60", "publisher": "GCC Ports", "url": "https://gccports.com/aircraft-technical-data-details/bombardier-learjet-55-60" },
+    { "id": "aopa-2016", "name": "Turbine Pilot: Long-range Learjet 60", "publisher": "AOPA Pilot", "url": "https://www.aopa.org/news-and-media/all-news/2016/december/pilot/turbine-pilot-long-range-learjet-60" },
+    { "id": "flightglobal-xr", "name": "Bombardier Learjet 60 XR", "publisher": "FlightGlobal", "url": "https://flightglobal.com/bombardier-learjet-60-xr/77688.article" },
+    { "id": "flightglobal-end", "name": "Learjet production goes silent after six decades", "publisher": "FlightGlobal", "url": "https://flightglobal.com/business-aviation/learjet-production-goes-silent-after-six-decades/148088.article" },
+    { "id": "wiki-learjet", "name": "Learjet", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Learjet" },
+    { "id": "wiki-columbia", "name": "2008 South Carolina Learjet 60 crash", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/2008_South_Carolina_Learjet_60_crash" },
+    { "id": "aerocorner-2026", "name": "All Nine Aboard Killed as Learjet 60 Crashes Near Greenacres, Florida", "publisher": "AeroCorner", "url": "https://aerocorner.com/news/n722bd-learjet-60-greenacres-florida-crash/" },
+    { "id": "airnav", "name": "Learjet 60 Crashes in Greenacres, Florida, After Extreme Descent", "publisher": "AirNav Radar", "url": "https://www.airnavradar.com/blog/learjet-60-crashes-in-greenacres-florida-after-extreme-descent" },
+    { "id": "cbs12", "name": "Jet carrying nine plummets into Greenacres roadway, erupts in flames", "publisher": "CBS12", "url": "https://cbs12.com/news/local/story/explosion-fire-shut-down-military-trail-in-both-directions-military-trail-s-military-trail-diamond-road-explosion-fire-loud-boom-boom-heard-for-miles-road-closure-traffic-alert-road-damage-broken-pavement-debris" },
+    { "id": "planephd", "name": "Bombardier Learjet 60 research", "publisher": "PlanePhD", "url": "https://planephd.com/research/716" },
+    { "id": "controller-lj60", "name": "Learjet 60 N888LJ for sale", "publisher": "Controller.com", "url": "https://www.controller.com/listing/for-sale/241311395" }
+  ],
+  "furtherReading": [
+    { "name": "Aviation Week - The Learjet 60: Solid Reliability, But Short Cabin", "url": "https://aviationweek.com/business-aviation/aircraft-propulsion/learjet-60-solid-reliability-short-cabin" },
+    { "name": "FlightGlobal - Learjet production goes silent after six decades", "url": "https://flightglobal.com/business-aviation/learjet-production-goes-silent-after-six-decades/148088.article" },
+    { "name": "Wikipedia - Learjet 60", "url": "https://en.wikipedia.org/wiki/Learjet_60" }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1990-10-10",
+      "title": "Prototype first flight",
+      "summary": "The Learjet 60 prototype flew for the first time, months after Bombardier bought Learjet and approved the programme.",
+      "tag": "Milestone",
+      "source": "https://en.wikipedia.org/wiki/Learjet_60"
+    },
+    {
+      "date": "2008-09-19",
+      "title": "Rejected take-off and overrun at Columbia, South Carolina",
+      "summary": "Several under-inflated tyres burst during take-off from Columbia Metropolitan Airport, the captain rejected the take-off above decision speed, and the jet overran the runway, crossed a highway and burned. Both pilots and two passengers died; Travis Barker and DJ AM survived with severe burns. A damaged sensor left the engines in forward thrust when reverse was selected.",
+      "fatalities": 4,
+      "tag": "Fatal crash",
+      "source": "https://en.wikipedia.org/wiki/2008_South_Carolina_Learjet_60_crash"
+    },
+    {
+      "date": "2026-11-01",
+      "title": "Crash in Greenacres, Florida",
+      "summary": "N722BD, flying from Austin to North Eleuthera in the Bahamas, came down in a steep, fast descent and crashed along Military Trail in Greenacres, beside a mobile home park. All nine aboard were killed; about 600 residents were evacuated and no one on the ground was hurt. CNN reported that the pilot had radioed about ice before a mayday call. The NTSB investigation was continuing.",
+      "fatalities": 9,
+      "tag": "Fatal crash",
+      "source": "https://aerocorner.com/news/n722bd-learjet-60-greenacres-florida-crash/"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "name": "Citation X",
+  "fullName": "Cessna Citation X",
+  "manufacturer": "Cessna (Textron Aviation)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Long-Range Midsize Business Jet",
+  "tagline": "The Cessna Citation X is an American long-range midsize business jet with 37-degree swept wings and Rolls-Royce AE 3007C engines, built in Wichita from 1996 to 2018. Its maximum operating speed of Mach 0.92, raised to Mach 0.935 on the Citation X+, made it the fastest civil aircraft flying once Concorde was withdrawn.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "Golfer Arnold Palmer, a Cessna customer for 40 years who gave input on the design, took delivery of the first production Citation X in July 1996.",
+    "In September 1997 Palmer flew a Citation X at an average of 473 knots around a 5,000 km closed course to set a speed record.",
+    "Its wing is swept 37 degrees at the quarter chord, more than any other business jet; among civil aircraft only the Boeing 747 is swept further.",
+    "The design team received the Collier Trophy in February 1997 for the first commercial aircraft in US history to cruise at Mach 0.92.",
+    "Cessna said a Citation X could fly from New York to Los Angeles in about four hours.",
+    "Only 29 of the updated Citation X+ were delivered before production ended in 2018, compared with about 310 of the original model."
+  ],
+  "faq": [],
+  "specifications": {
+    "specificationsNote": "Figures are for the original Citation X. The Citation X+ is longer (73 ft 7 in), has a larger span (69 ft 2 in), 7,034 lbf AE 3007C2 engines and a maximum speed of Mach 0.935 (537 kn). Aviation Week reported FAA certification on 31st May 1996 and delivery in June, while Flight International and Wikipedia give 3rd June and July; this entry follows the latter. Production totals vary: Wikipedia's infobox gives 339 (310 X, 29 X+) and its text 338 deliveries. Unit cost is the average asking price of three airworthy Citation Xs advertised on Controller.com in December 2026 ($4,950,000, $4,600,000 and $4,395,000). That is a small sample of asking prices, not sold prices; other Citation Xs were advertised at up to about $6.5M or as call for price.",
+    "maxSpeed": {
+      "mph": 609,
+      "text": "529 kn (609 mph / 980 km/h)"
+    },
+    "cruiseSpeed": "604 mph (972 km/h, 525 kn)",
+    "range": {
+      "miles": 3980,
+      "text": "3,980 mi (6,410 km, 3,460 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 51000,
+      "text": "51,000 ft (15,545 m)"
+    },
+    "wingspan": {
+      "ft": 63.6,
+      "text": "63 ft 7 in (19.39 m)"
+    },
+    "length": {
+      "ft": 72.5,
+      "text": "72 ft 6 in (22.04 m)"
+    },
+    "height": {
+      "ft": 19.2,
+      "text": "19 ft 2 in (5.85 m)"
+    },
+    "weight": "MTOW: 35,700-36,100 lb (16,193-16,375 kg)",
+    "engines": "2 x Rolls-Royce AE 3007C turbofans, 6,442 lbf (28.66 kN) each; AE 3007C1, 6,764 lbf (30.09 kN), from serial 750-0173",
+    "crew": "2",
+    "capacity": "Up to 12 passengers; typically 8 in a double-club layout",
+    "firstFlight": {
+      "date": "1993-12-21",
+      "year": 1993
+    },
+    "serviceEntryDate": "1996-07",
+    "retiredDate": null,
+    "numberBuilt": 339,
+    "unitCost": {
+      "usd": 4600000,
+      "text": "~$4.6M (avg. of 3 airworthy listings, Dec 2026)",
+      "inflationText": "Originally $15.3M new (1996)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Citation X (Model 750)",
+      "desc": "The original aircraft, built from 1996 to 2012 with Rolls-Royce AE 3007C engines of 6,442 lbf, raised to 6,764 lbf with the AE 3007C1 from serial 750-0173. Aircraft delivered from January 2002 also got 5 percent more thrust, a 400 lb higher maximum weight and improved Honeywell avionics. Wikipedia's delivery table counts 314 between 1996 and 2012, with a peak of 37 in 2000."
+    },
+    {
+      "code": "Winglet retrofit",
+      "desc": "Elliptical winglets developed by Winglet Technology of Wichita with Cessna's help. Flight testing began in 2008 and the first winglet-equipped aircraft was delivered in September 2009. The kit was projected to cost $395,000 before installation and was claimed to add about 150 nm of range, cut fuel burn by 4 to 5 percent and improve climb. Winglets became standard on the X+."
+    },
+    {
+      "code": "Citation X+ (New Citation X)",
+      "desc": "The updated model, launched in 2010 and first flown on 17th January 2012. It has AE 3007C2 engines of 7,034 lbf, Garmin G5000 avionics with three 14-inch displays, autothrottle, standard winglets and a slightly longer cabin, and the FAA certified it at Mach 0.935. It sold for $22.95 million in 2014, and 29 were delivered before production ended in 2018."
+    }
+  ],
+  "operators": [
+    {
+      "name": "NetJets",
+      "role": "Fractional Ownership Operator",
+      "status": "In Service",
+      "since": "1996",
+      "fleetSize": "60 ordered, then 21 more",
+      "homeBase": "United States"
+    },
+    {
+      "name": "XOJET",
+      "role": "Charter Operator",
+      "status": "Retired",
+      "since": "2006",
+      "fleetSize": "20",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Wheels Up",
+      "role": "Private Jet Membership & Charter",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Not published",
+      "homeBase": "United States"
+    },
+    {
+      "name": "flyExclusive",
+      "role": "Charter Operator",
+      "status": "In Service",
+      "since": "Not stated",
+      "fleetSize": "Not published",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Corporate and private owners",
+      "role": "Corporate & Private Transport",
+      "status": "In Service",
+      "since": "1996",
+      "fleetSize": "Including General Motors, Honeywell, Target, Arnold Palmer, Larry Ellison and Steve Fossett",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "C750",
+    "howToFind": "Filter by type code C750. Citation Xs fly mostly in North America, often at very high altitudes on longer business routes, and many fly for charter and membership operators."
+  },
+  "lastUpdated": "2026-12-07",
+  "changelog": [
+    {
+      "date": "2026-12-07",
+      "change": "Added the Cessna Citation X and X+, with Arnold Palmer's first delivery and speed record, the Collier Trophy and the accident record.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "citation x",
+    "citation 10",
+    "citation ten",
+    "citation x+",
+    "cessna 750",
+    "c750",
+    "cessna",
+    "textron",
+    "business jet",
+    "arnold palmer",
+    "fastest business jet"
+  ],
+  "article": {
+    "overview": [
+      "The Cessna Citation X (Model 750) is an American long-range midsize business jet built by Cessna in Wichita, Kansas. It first flew on 21st December 1993, entered service in July 1996, and about 339 were built, including the updated Citation X+, before production ended in 2018.{{ref:wiki-citx}}",
+      "With a maximum operating speed of Mach 0.92, later raised to Mach 0.935, it became the fastest civil aircraft flying after Concorde was withdrawn.{{ref:flightglobal-profile}} It was also the first Cessna with Rolls-Royce engines and a fully integrated avionics system.{{ref:wiki-citx}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: Answering the Learjet",
+        "paragraphs": [
+          "Cessna started the project partly to change the Citation family's image, since earlier Citations were seen as slow next to Learjets. Customers on Cessna's Customer Advisory Council asked for more speed and a pressurised baggage compartment, and Cessna announced the Citation X at the National Business Aviation Association convention in New Orleans in October 1990.{{ref:wiki-citx}}",
+          "The prototype flew on 21st December 1993. Certification, first planned for August 1995, slipped several times before the FAA approved the aircraft under FAR Part 25 on 3rd June 1996.{{ref:wiki-citx}} Arnold Palmer's aircraft was rolled out on 7th December 1995, to fly on 21st December, exactly two years after the prototype,{{ref:flightglobal-1995}} and the first customer delivery went to Palmer in July 1996.{{ref:flightglobal-profile}} Aviation Week put the price at $15.3 million.{{ref:aw-1996}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "The wing is swept 37 degrees at the quarter chord, more than any other business jet; among civil aircraft only the Boeing 747, at 37.5 degrees, has more sweep. It is a supercritical wing mounted beneath the fuselage, and the fuselage is area-ruled for efficient flight near the speed of sound. The cabin uses the same cross-section as the earlier Citation III, VI and VII.{{ref:wiki-citx}}",
+          "Two Rolls-Royce AE 3007C turbofans of 6,442 lbf each give a maximum operating speed of Mach 0.92 (529 knots) and a cruise of 525 knots. The X climbs to 47,000 ft in 24 minutes, is certified to 51,000 ft and has a range of about 3,460 nautical miles.{{ref:wiki-citx}} Cessna said that was enough to fly from New York to Los Angeles in about four hours, and a typical cabin has eight seats in a double-club layout.{{ref:aopa-2013}}"
+        ]
+      },
+      {
+        "heading": "Arnold Palmer, the Collier Trophy & the Speed Record",
+        "paragraphs": [
+          "Arnold Palmer flew Cessna jets for 40 years and gave the company input on new designs from the Citation III to the Citation X.{{ref:nbaa-palmer}} He bought seven Citation models over the years, including the first production Citation X in 1996, and in 2002 he replaced it with a newer Citation X.{{ref:bjt-palmer}}",
+          "In February 1997 the Citation X design team received the National Aeronautic Association's Robert J. Collier Trophy for building the first commercial aircraft in US history to cruise at Mach 0.92. The 2,500th Citation, delivered on 10th September 1997, was a Citation X. During the Reno Air Races in September 1997 Palmer flew one at an average of 473 knots (876 km/h) around a 5,000 km closed course for a speed record.{{ref:aerokurier}}"
+        ]
+      },
+      {
+        "heading": "Fractional Fleets & Famous Owners",
+        "paragraphs": [
+          "Executive Jet Aviation ordered its first 25 Citation Xs for the NetJets fractional programme on 3rd September 1996.{{ref:aerokurier}} NetJets went on to order 60 and then 21 more at a 10.5 percent discount, and its aircraft each flew 1,100 to 1,200 hours a year. XOJET, which started in 2006, flew 20. From 2002 corporate buyers included General Motors, Honeywell and Target, and private owners included film director Sydney Pollack, Larry Ellison, Steve Fossett and racing driver Nelson Piquet.{{ref:wiki-citx}}",
+          "Deliveries peaked at 37 in 2000 and fell to three a year in 2010 and 2011.{{ref:wiki-citx}} Even so, Air & Space magazine noted that it was the only Citation variant sold in every year since its 1996 certification.{{ref:smithsonian}}"
+        ]
+      },
+      {
+        "heading": "The Citation X+",
+        "paragraphs": [
+          "Cessna launched an updated aircraft in 2010, first called the New Citation X or Citation Ten and later the X+.{{ref:jetcraft}} It first flew on 17th January 2012 with AE 3007C2 engines of 7,034 lbf, Garmin G5000 avionics with three 14-inch screens, autothrottle, standard elliptical winglets and a longer cabin. Specific fuel consumption improved by 1.4 percent, payload rose by 214 lb, cruise at 49,000 ft rose from 460 to 479 knots and range grew by 190 nautical miles.{{ref:wiki-citx}}",
+          "At Mach 0.935 the X+ took back the title of fastest business jet from the Gulfstream G650, which was rated at Mach 0.925.{{ref:aopa-2013}} It sold for $22.95 million in 2014.{{ref:senatus}} Sales were slow: Wikipedia's table records 29 X+ deliveries between 2013 and 2018, when production ended.{{ref:wiki-citx}}"
+        ]
+      },
+      {
+        "heading": "Accidents & Current Status",
+        "paragraphs": [
+          "The worst Citation X accident came on 1st March 2012, when N288CX, a 2003-built aircraft flying from Linz in Austria, struck trees about 4 km east of Egelsbach airfield in Germany while approaching in mist after switching from instrument to visual flight rules. All five aboard were killed.{{ref:asn-egelsbach}} On 9th December 2010 the right main landing gear trailing link of G-CDCX failed after a normal touchdown at Doncaster, and both wheels on that side came off. The UK Air Accidents Investigation Branch traced the failure to a long stress corrosion crack and recommended frequent visual inspections of the links.{{ref:aaib-gcdcx}}",
+          "Hydraulic problems figure in several other accidents. On 3rd April 2008 N750WM ran off the side of runway 13L at New York JFK after losing hydraulic fluid, with the NTSB citing the crew's failure to follow the checklist sequence,{{ref:asn-jfk}} and on 7th September 2022 N15TZ was substantially damaged landing near Phoenix after the pilot set off with a known hydraulic leak.{{ref:asn-phoenix}} In December 2026 used Citation Xs were advertised at roughly $4.4 million to $6.5 million.{{ref:controller-citx}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-citx", "name": "Cessna Citation X", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Cessna_Citation_X" },
+    { "id": "flightglobal-profile", "name": "Cessna Citation X", "publisher": "FlightGlobal", "url": "https://flightglobal.com/cessna-citation-x/77678.article" },
+    { "id": "flightglobal-1995", "name": "Citation X changes confirmed by Cessna", "publisher": "Flight International", "url": "https://flightglobal.com/citation-x-changes-confirmed-by-cessna/13411.article" },
+    { "id": "aw-1996", "name": "Cessna starts deliveries of Citation X", "publisher": "Aviation Week", "url": "https://aviationweek.com/cessna-starts-deliveries-citation-x" },
+    { "id": "aopa-2013", "name": "Quick Look: Citation X", "publisher": "AOPA", "url": "https://www.aopa.org/news-and-media/all-news/2013/september/pilot/quick-look-citation-x" },
+    { "id": "nbaa-palmer", "name": "Arnold Palmer and business aviation", "publisher": "NBAA", "url": "https://nbaa.org/?p=16957" },
+    { "id": "bjt-palmer", "name": "Arnold Palmer", "publisher": "Business Jet Traveler", "url": "https://bjtonline.com/business-jet-news/arnold-palmer" },
+    { "id": "aerokurier", "name": "Cessna Citation X: Alle Fakten", "publisher": "aerokurier", "url": "https://www.aerokurier.de/business-aviation/alle-fakten-cessna-citation-x/" },
+    { "id": "smithsonian", "name": "Then & Now: Business Models", "publisher": "Smithsonian Air & Space", "url": "https://www.smithsonianmag.com/air-space-magazine/then-and-now-business-models-198358/" },
+    { "id": "jetcraft", "name": "Cessna Citation X (1995 - present)", "publisher": "Jetcraft", "url": "https://www.jetcraft.com/jetstream/2014/07/cessna-citation-x-1995-present/" },
+    { "id": "senatus", "name": "Citation X (Ten) from Cessna is Fastest Civilian Jet in the World", "publisher": "Senatus", "url": "https://mail.senatus.net/article/citation-ten-cessna-fastest-civilian-jet-world" },
+    { "id": "asn-egelsbach", "name": "Accident Cessna 750 Citation X N288CX, 1st March 2012", "publisher": "Aviation Safety Network", "url": "https://cdn.aviation-safety.net/wikibase/320978" },
+    { "id": "aaib-gcdcx", "name": "Cessna 750 Citation X, G-CDCX, 9th December 2010", "publisher": "Air Accidents Investigation Branch", "url": "https://www.gov.uk/aaib-reports/cessna-750-citation-x-g-cdcx-9-december-2010" },
+    { "id": "asn-jfk", "name": "Accident Cessna 750 Citation X N750WM, 3rd April 2008", "publisher": "Aviation Safety Network", "url": "https://cdn.aviation-safety.net/wikibase/321746" },
+    { "id": "asn-phoenix", "name": "Accident Cessna 750 Citation X N15TZ, 7th September 2022", "publisher": "Aviation Safety Network", "url": "https://aviation-safety.net/wikibase/318764" },
+    { "id": "controller-citx", "name": "Cessna Citation X for sale", "publisher": "Controller.com", "url": "https://www.controller.com/listings/for-sale/cessna/citation-x/jet-aircraft/3" }
+  ],
+  "furtherReading": [
+    { "name": "AOPA - Quick Look: Citation X", "url": "https://www.aopa.org/news-and-media/all-news/2013/september/pilot/quick-look-citation-x" },
+    { "name": "Business Jet Traveler - Arnold Palmer", "url": "https://bjtonline.com/business-jet-news/arnold-palmer" },
+    { "name": "Wikipedia - Cessna Citation X", "url": "https://en.wikipedia.org/wiki/Cessna_Citation_X" }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1993-12-21",
+      "title": "Prototype first flight",
+      "summary": "The Citation X prototype made its first flight, three years after Cessna announced the programme at the NBAA convention in New Orleans.",
+      "tag": "Milestone",
+      "source": "https://en.wikipedia.org/wiki/Cessna_Citation_X"
+    },
+    {
+      "date": "2008-04-03",
+      "title": "Runway excursion at New York JFK",
+      "summary": "N750WM ran off the right side of runway 13L at John F. Kennedy International Airport on its landing roll after losing system A hydraulic fluid. The NTSB found the crew had not followed the checklist sequence or told air traffic control about the hydraulic loss.",
+      "tag": "Runway excursion",
+      "source": "https://cdn.aviation-safety.net/wikibase/321746"
+    },
+    {
+      "date": "2010-12-09",
+      "title": "Main gear failure at Doncaster",
+      "summary": "After a normal touchdown at Doncaster, the right main landing gear trailing link of G-CDCX failed and both wheels on that side came off. The AAIB traced it to a long stress corrosion crack and recommended frequent visual inspection of the links.",
+      "tag": "Landing gear failure",
+      "source": "https://www.gov.uk/aaib-reports/cessna-750-citation-x-g-cdcx-9-december-2010"
+    },
+    {
+      "date": "2012-03-01",
+      "title": "Crash on approach to Egelsbach",
+      "summary": "N288CX, flying from Linz, struck trees about 4 km east of Egelsbach airfield in Germany while approaching in mist after the crew switched from instrument to visual flight rules. The aircraft was destroyed by impact and fire, and all five aboard were killed.",
+      "fatalities": 5,
+      "tag": "Fatal crash",
+      "source": "https://cdn.aviation-safety.net/wikibase/320978"
+    },
+    {
+      "date": "2022-09-07",
+      "title": "Hydraulic failure and landing accident near Phoenix",
+      "summary": "N15TZ was substantially damaged landing near Phoenix. The probable cause was the pilot's decision to depart with a known hydraulic leak, which led to an in-flight hydraulic failure, followed by an unstabilised approach. Both pilots were unhurt.",
+      "fatalities": 0,
+      "tag": "Landing accident",
+      "source": "https://aviation-safety.net/wikibase/318764"
+    },
+    {
+      "date": "2023-04-01",
+      "title": "Runway excursion at Monmouth Executive Airport",
+      "summary": "N85AV ran off runway 32 at Monmouth Executive Airport in Belmar, New Jersey, after the pilots lost directional control while landing in gusting wind. Both pilots were unhurt.",
+      "fatalities": 0,
+      "tag": "Runway excursion",
+      "source": "https://cdn.aviation-safety.net/wikibase/318688"
+    },
+    {
+      "date": "2025-03-09",
+      "title": "Ground collision with a Boeing 757 at Las Vegas",
+      "summary": "While taxiing at Las Vegas Harry Reid International Airport, a Citation X operated for Wheels Up struck the elevator of a parked Boeing 757 with its right horizontal stabiliser, damaging its own tail fin.",
+      "tag": "Ground collision",
+      "source": "https://aviation-safety.net/wikibase/484563"
+    }
+  ]
+}
