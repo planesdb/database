@@ -1,0 +1,467 @@
+{
+  "name": "P-3 Orion",
+  "fullName": "Lockheed P-3 Orion",
+  "manufacturer": "Lockheed (and Kawasaki under licence)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "spy-planes"
+  ],
+  "role": "Maritime Patrol & Anti-Submarine Warfare Aircraft",
+  "tagline": "The Lockheed P-3 Orion is a four-engine turboprop maritime patrol and anti-submarine aircraft developed from the L-188 Electra airliner for the U.S. Navy. 757 were built between 1961 and 1990, and after six decades it still flies with more than a dozen countries and NOAA's hurricane hunters.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "specifications": {
+    "specificationsNote": "Figures are for the U.S. Navy P-3C. Normal maximum take-off weight is 135,000 lb; 142,000 lb is the maximum permissible. First flight is the aerodynamic prototype converted from an Electra, on 19th August 1958; the YP3V-1 prototype flew on 25th November 1959 and the first production P-3A on 15th April 1961. Service entry is given as August 1962 by Wikipedia and July 1962 by the Federation of American Scientists. The number built is Wikipedia's 650 Lockheed and 107 Kawasaki aircraft; the same article's text gives 734 produced through 1990. The unit cost is the Navy's $36 million FY1987 figure, adjusted with US CPI-U (1987 annual average 113.6 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 473,
+      "text": "411 kn (473 mph / 761 km/h)"
+    },
+    "cruiseSpeed": "377 mph (607 km/h, 328 kn) at 25,000 ft",
+    "range": {
+      "miles": 5558,
+      "text": "5,558 mi (8,945 km, 4,830 nmi) ferry"
+    },
+    "serviceCeiling": {
+      "ft": 28300,
+      "text": "28,300 ft (8,630 m)"
+    },
+    "wingspan": {
+      "ft": 99.7,
+      "text": "99 ft 8 in (30.38 m)"
+    },
+    "length": {
+      "ft": 116.8,
+      "text": "116 ft 10 in (35.61 m)"
+    },
+    "height": {
+      "ft": 33.7,
+      "text": "33 ft 8.5 in (10.27 m)"
+    },
+    "weight": "empty: 61,491 lb (27,892 kg); MTOW: 142,000 lb (64,410 kg)",
+    "engines": "4 x Allison T56-A-14 turboprops, 4,910 shp each",
+    "armament": "Up to 20,000 lb on 10 wing and 8 bomb-bay stations: torpedoes, depth charges, mines, AGM-84 Harpoon and AGM-65 Maverick missiles",
+    "crew": "11 (3 pilots, 2 naval flight officers and 6 enlisted aircrew)",
+    "endurance": "12 h 20 min on four engines; 17 h 12 min with two shut down",
+    "combatLosses": "Two VP-26 P-3Bs were lost on Market Time patrols off Vietnam in February and April 1968, and militants destroyed two Pakistan Navy P-3Cs on the ground at PNS Mehran on 22nd May 2011.",
+    "firstFlight": {
+      "date": "1958-08-19",
+      "year": 1958
+    },
+    "serviceEntryDate": "1962-08",
+    "retiredDate": null,
+    "numberBuilt": 757,
+    "unitCost": {
+      "usd": 107000000,
+      "text": "$107M in 2026 dollars (CPI-adjusted, FY1987)",
+      "inflationText": "Originally $36M (FY1987)"
+    }
+  },
+  "variants": [
+    {
+      "code": "P-3A / P-3B",
+      "desc": "The first production versions. The first P3V-1, soon renamed P-3A, was launched on 15th April 1961 and entered service with VP-8 and VP-44 in August 1962, flying blockade patrols around Cuba that October. P-3Bs flew Market Time coastal patrols off Vietnam, where VP-26 lost two in 1968. Ten P-3As later became EP-3Es, and eight more were converted into firefighting tankers by Aero Union."
+    },
+    {
+      "code": "P-3C",
+      "desc": "The main U.S. Navy version, first flown on 18th September 1968 and delivered from 1969, built around a digital computer that tied together its sensors and displays. It was improved through production in Update I (31 built), Update II (44 built, adding infrared sensors and Harpoon missiles), Update II.5 and Update III from August 1983, which became the baseline. Twelve P-3Cs were converted into EP-3E ARIES IIs."
+    },
+    {
+      "code": "P-3C (Kawasaki)",
+      "desc": "Kawasaki built 107 P-3Cs under licence for the Japan Maritime Self-Defense Force, whose first P-3C squadron formed with six aircraft on 30th March 1983. Japan also developed its own EP-3 signals intelligence, OP-3C imagery and UP-3C and UP-3D test versions from it. About 40 were still flying in March 2022, and the four-jet Kawasaki P-1 is replacing them."
+    },
+    {
+      "code": "CP-140 Aurora",
+      "desc": "The Canadian version, combining the P-3C airframe with the mission electronics of the Lockheed S-3 Viking carrier-based anti-submarine aircraft. Eighteen were built for long-range maritime patrol and anti-submarine work, along with three CP-140A Arcturus trainers. After a major upgrade to CP-140M standard, 14 Auroras were still in use with the Royal Canadian Air Force in 2025."
+    },
+    {
+      "code": "AP-3C",
+      "desc": "The Royal Australian Air Force's heavily upgraded P-3C, fitted with new mission systems in place of the original equipment. AP-3Cs flew intelligence, surveillance and reconnaissance missions over Afghanistan from 2008 to 2012, working overland rather than over the sea. The RAAF had flown Orions since 1968, and its last were retired in 2023 after 55 years of service."
+    },
+    {
+      "code": "WP-3D",
+      "desc": "Two weather research aircraft built for the National Oceanic and Atmospheric Administration and flown as hurricane hunters, nicknamed Kermit and Miss Piggy. They fly into tropical storms to gather research data. Kermit, N42RF, nearly crashed in Hurricane Hugo on 15th September 1989 after an engine fire inside the eyewall, and went on to document more than 30 hurricanes."
+    },
+    {
+      "code": "P-3F / P-3K2",
+      "desc": "Two notable export versions. The P-3F was built for Iran, which received six and is still listed among the type's operators. The P-3K2 was New Zealand's upgraded Orion, and six served with the Royal New Zealand Air Force until they were withdrawn by July 2023 and replaced by the P-8A Poseidon."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Launch Customer & Largest Operator",
+      "status": "In Service",
+      "since": "1962",
+      "fleetSize": "24 active and 13 reserve patrol squadrons at the end of the Cold War; front-line service ended May 2020, test units VX-30 and VXS-1 still fly it",
+      "homeBase": "NAS Jacksonville, NAS Whidbey Island, NAS Patuxent River and others"
+    },
+    {
+      "name": "Japan Maritime Self-Defense Force",
+      "role": "Largest Export Operator",
+      "status": "In Service",
+      "since": "1983",
+      "fleetSize": "107 built by Kawasaki; about 40 P-3C in service in March 2022",
+      "homeBase": "Atsugi and other bases"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "CP-140 Aurora",
+      "status": "In Service",
+      "since": "1980",
+      "fleetSize": "18 CP-140 and 3 CP-140A built; 14 CP-140M in 2025",
+      "homeBase": "Canada"
+    },
+    {
+      "name": "National Oceanic and Atmospheric Administration",
+      "role": "Hurricane Hunters (WP-3D)",
+      "status": "In Service",
+      "since": "1970s",
+      "fleetSize": "2 WP-3D (Kermit and Miss Piggy)",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "P-3B, P-3C and AP-3C",
+      "status": "Retired",
+      "since": "1968",
+      "fleetSize": "Flew Orions for 55 years, 1968 to 2023",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "Royal Norwegian Air Force",
+      "role": "Maritime Patrol (333 Squadron)",
+      "status": "Retired",
+      "since": "1969",
+      "fleetSize": "Flew Orions from 1969 to 2023; four were sold to Argentina",
+      "homeBase": "Norway"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "P-3K2",
+      "status": "Retired",
+      "since": "1960s",
+      "fleetSize": "6 P-3K2, withdrawn by July 2023",
+      "homeBase": "New Zealand"
+    },
+    {
+      "name": "Spanish Air and Space Force",
+      "role": "Maritime Patrol",
+      "status": "Retired",
+      "since": "1971",
+      "fleetSize": "Flew Orions from 1971 to 16th December 2022",
+      "homeBase": "Spain"
+    },
+    {
+      "name": "Argentine Navy",
+      "role": "Maritime Patrol",
+      "status": "In Service",
+      "since": "2024",
+      "fleetSize": "4 ex-Norwegian aircraft bought in August 2023",
+      "homeBase": "Argentina"
+    },
+    {
+      "name": "Other operators",
+      "role": "Brazil, Chile, Germany, Greece, Iran, Pakistan, Portugal, South Korea and Taiwan (12 P-3C); Thailand (1995-2014)",
+      "status": "In Service",
+      "since": "1970s",
+      "fleetSize": "Small fleets, mostly second-hand",
+      "homeBase": "Various"
+    }
+  ],
+  "survivors": {
+    "intro": "With hundreds still flying and many more retired, Orions are common in museums worldwide. Listed here is one with a particular claim: the U.S. Navy's last front-line P-3C.",
+    "airframes": [
+      {
+        "serial": "BuNo 162776",
+        "name": null,
+        "location": "National Naval Aviation Museum",
+        "place": "NAS Pensacola, Florida, United States",
+        "url": "https://www.militarytimes.com/news/your-navy/2020/06/04/fair-winds-and-following-seas-to-the-navys-p-3c/",
+        "note": "The last active-duty U.S. Navy P-3C, handed over to the museum when VP-40 completed its move to the P-8A in May 2020.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "P3",
+    "howToFind": "Search public flight trackers for the type designator 'P3'. NOAA's two hurricane hunters are the easiest to follow and are busiest during the Atlantic hurricane season. Military Orions from countries such as Canada and Japan also appear, along with U.S. Navy test aircraft."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": [
+    "p-3",
+    "p3",
+    "p-3a",
+    "p-3b",
+    "p-3c",
+    "orion",
+    "p3v",
+    "cp-140",
+    "aurora",
+    "ap-3c",
+    "wp-3d",
+    "kermit",
+    "miss piggy",
+    "hurricane hunters",
+    "l-188 electra",
+    "maritime patrol",
+    "anti-submarine",
+    "kawasaki",
+    "vp-40"
+  ],
+  "quickFacts": [
+    "Once on patrol, P-3 crews often shut down the outer left engine to save fuel. On two engines an Orion can stay up for over 17 hours, against about 12 hours 20 minutes on all four.",
+    "NOAA's WP-3D Kermit dropped to 880 ft above the sea inside the eye of Hurricane Hugo on 15th September 1989 with one engine on fire, and spent about an hour circling in the eye before it could climb out.",
+    "On 28th March 2011 a U.S. Navy P-3C fired AGM-65 Maverick missiles at the Libyan coast guard ship Vittoria off Misrata, the first time a P-3C had fired Mavericks at a hostile vessel.",
+    "In the 1991 Gulf War, P-3Cs targeted 55 of the 108 Iraqi vessels destroyed.",
+    "Kawasaki built 107 of the 757 Orions, under licence in Japan.",
+    "When VP-40 came home in late 2019, it ended 57 years of regular U.S. Navy patrol squadron deployments with the Orion."
+  ],
+  "article": {
+    "overview": [
+      "The Lockheed P-3 Orion is an American four-engine turboprop maritime patrol and anti-submarine warfare aircraft, developed by Lockheed from its L-188 Electra airliner for the U.S. Navy. It entered service in August 1962, and 650 were built by Lockheed and 107 by Kawasaki in Japan between 1961 and 1990 {{ref:wiki-p3}}.",
+      "The U.S. Navy flew the Orion as its front-line land-based patrol aircraft until May 2020, when its last active-duty squadron completed the move to the P-8A Poseidon {{ref:mt-p3}}. Japan, Canada, NOAA and around a dozen other operators still fly it, and it also formed the basis of the EP-3 signals intelligence aircraft {{ref:wiki-p3}}."
+    ],
+    "sections": [
+      {
+        "heading": "From Electra to Orion",
+        "paragraphs": [
+          "In August 1957 the U.S. Navy asked for a replacement for its P2V Neptune and P5M Marlin patrol aircraft, and in April 1958 Lockheed won with a military version of the Electra {{ref:wiki-p3}}. The aerodynamic prototype, designated YP3V-1, was converted from the third Electra airframe and first flew on 19th August 1958 {{ref:academic-p3}}. A second prototype flew on 25th November 1959 and the first production P-3A on 15th April 1961 {{ref:aerospaceweb-p3}}.",
+          "The Orion entered service in August 1962 with VP-8 and VP-44 at NAS Patuxent River {{ref:wiki-p3}}. It went through one designation change, from P3V to P-3, and three main U.S. models, the P-3A, P-3B and P-3C, and the last Navy P-3 came off Lockheed's production line in April 1990 {{ref:fas-p3}}."
+        ]
+      },
+      {
+        "heading": "Design: Built to Hunt Submarines",
+        "paragraphs": [
+          "The P-3 has four Allison T56 turboprops, a top speed of 411 knots and a tail stinger housing a magnetic anomaly detector, which has a short range and means the aircraft has to fly low over a submarine to find it. Weapons go in a bomb bay under the forward fuselage and on wing pylons, with 10 wing stations and eight in the bay carrying up to 20,000 lb {{ref:wiki-p3}}.",
+          "Endurance is what the aircraft was built for. Once on station the crew often shuts down the No. 1 engine, the outer one on the left, to save fuel, and in some cases both outboard engines. On two engines at 15,000 ft an Orion can stay up for 17 hours 12 minutes, against 12 hours 20 minutes on four. A U.S. Navy crew is 11: three pilots, two naval flight officers and six enlisted aircrew, down from 12 {{ref:wiki-p3}}.",
+          "The P-3C, first delivered in 1969, was built around a digital computer that linked the sensors and displays {{ref:usna-p3}}. It was improved during production through Update I, of which 31 were built, Update II, 44 built, which added infrared detection and Harpoon anti-ship missiles, Update II.5 and Update III, first flown in August 1983 {{ref:aerospaceweb-p3}}. Update III became the Navy's baseline P-3C {{ref:navy-p3}}."
+        ]
+      },
+      {
+        "heading": "Cuba, Vietnam & the Cold War",
+        "paragraphs": [
+          "Two months after entering service, the new P-3As were flying blockade patrols near Cuba during the missile crisis of October 1962. From 1964 Orions flew Operation Market Time coastal patrols off Vietnam, and VP-26 lost two P-3Bs there in February and April 1968 {{ref:wiki-p3}}.",
+          "For most of the Cold War the Orion's main job was finding and tracking Soviet ballistic missile and fast attack submarines. In the 1991 Gulf War, P-3Cs fitted with the \"Outlaw Hunter\" targeting system helped destroy 11 Iraqi vessels, and P-3Cs targeted 55 of the 108 Iraqi vessels destroyed in the war {{ref:wiki-p3}}. When the Cold War ended the Navy cut its active-duty patrol squadrons from 24 to 12 and its reserve squadrons from 13 to two {{ref:seapower-vp40}}."
+        ]
+      },
+      {
+        "heading": "Overland Missions & the Misrata Strike",
+        "paragraphs": [
+          "After 2001 the Orion increasingly flew over land. U.S. Navy P-3s operated from Kandahar in Afghanistan, and RAAF AP-3Cs flew intelligence, surveillance and reconnaissance missions there from 2008 to 2012 {{ref:wiki-p3}}.",
+          "On the evening of 28th March 2011, during Operation Odyssey Dawn over Libya, the coast guard ship Vittoria and two smaller craft were reported firing indiscriminately at merchant ships in the port of Misrata. A U.S. Navy P-3C fired AGM-65F Maverick missiles at the 12 m patrol vessel, which was put out of action and beached, while a USAF A-10 used its 30 mm cannon to destroy one of the small craft and force the crew of the other to abandon it. The destroyer USS Barry managed the airspace {{ref:africom-libya}}. It was the first time a P-3C had fired Mavericks at a hostile vessel {{ref:gcaptain-firsts}}.",
+          "Less than two months later, on 22nd May 2011, militants attacked Pakistan's PNS Mehran naval air base in Karachi and destroyed two of the Pakistan Navy's four P-3Cs {{ref:wiki-p3}}."
+        ]
+      },
+      {
+        "heading": "Hurricane Hunters: Kermit in Hugo",
+        "paragraphs": [
+          "NOAA flies two WP-3D Orions, nicknamed Kermit and Miss Piggy, into tropical storms to gather research data {{ref:discover-noaa}}. On 15th September 1989 Kermit, N42RF, flew out of Barbados into Hurricane Hugo, then a Category 5 storm, and entered the eyewall at 1,500 ft, 3,500 ft lower than the later investigation found was advisable for a storm of that size. Winds approached 200 mph and up and down drafts of 20 to 45 mph loaded the airframe to +5.8 and -3.7 g, far beyond its design limits. The aircraft fell to 880 ft above the sea before it broke into the eye, the No. 3 engine overheated and caught fire and had to be shut down, and the de-icing boot on No. 4 began to tear away {{ref:wiki-noaa42}}.",
+          "With one engine dead, the crew circled inside the 9-mile-wide eye for about an hour, dumping fuel and throwing out equipment while they slowly climbed. A USAF C-130, Teal 57, flew around the aircraft, found no visible damage and on its third pass located a safer way out on the northeast side. Kermit climbed to 7,000 ft, flew out through the eyewall, losing the No. 4 de-icing boot on the way, and was escorted back to Barbados by its sister ship NOAA 43 with nobody hurt. The engine fire turned out to have been caused by a faulty fuel control sensor, the eyewall contained small tornado-like vortices never seen in a hurricane before, and hurricane hunters were afterwards required to enter eyewalls no lower than 5,000 ft. Kermit went on to document more than 30 hurricanes {{ref:wiki-noaa42}}."
+        ]
+      },
+      {
+        "heading": "Retirement & Current Operators",
+        "paragraphs": [
+          "The Navy began moving its patrol squadrons to the P-8A Poseidon in 2013. VP-40 flew the last active-duty P-3C deployment from March 2019, split between Bahrain and Japan {{ref:mt-p3}}, and its return to Whidbey Island in late 2019 ended 57 years of regular squadron deployments with the Orion {{ref:seapower-vp40}}. On 14th May 2020 VP-40 became the 12th and last active squadron to finish converting to the P-8A {{ref:navy-vp40}}, and its last P-3C, 162776, went to the National Naval Aviation Museum in Pensacola {{ref:mt-p3}}. Reserve squadrons kept flying it for a few more years, VQ-1 retired its last P-3C in February 2025, and the test squadrons VX-30 and VXS-1 are now the only U.S. Navy units with the type {{ref:wiki-p3}}.",
+          "Abroad, the Royal Australian Air Force retired its Orions in 2023 after 55 years, New Zealand withdrew its P-3K2s by July 2023, Norway's 333 Squadron stopped flying them in 2023 after 54 years, and Spain retired its last on 16th December 2022. Argentina bought four of the Norwegian aircraft in August 2023 and took delivery of the first in September 2024. Canada had 14 CP-140M Auroras in use in 2025, and Japan, the largest export operator, still had about 40 P-3Cs in March 2022 as the Kawasaki P-1 replaced them {{ref:wiki-p3}}. On 29th May 2025 a Republic of Korea Navy P-3 crashed at Pohang, killing four {{ref:wiki-p3}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-p3",
+      "name": "Lockheed P-3 Orion",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion"
+    },
+    {
+      "id": "mt-p3",
+      "name": "Fair winds and following seas to the Navy's P-3C",
+      "publisher": "Military Times",
+      "url": "https://www.militarytimes.com/news/your-navy/2020/06/04/fair-winds-and-following-seas-to-the-navys-p-3c/"
+    },
+    {
+      "id": "academic-p3",
+      "name": "Lockheed P-3 Orion (archived Wikipedia text)",
+      "publisher": "Academic Dictionaries",
+      "url": "https://en-academic.com/dic.nsf/enwiki/11872065"
+    },
+    {
+      "id": "aerospaceweb-p3",
+      "name": "P-3 Orion",
+      "publisher": "Aerospaceweb.org",
+      "url": "https://aerospaceweb.org/aircraft/maritime/p3/"
+    },
+    {
+      "id": "fas-p3",
+      "name": "P-3 Orion",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/p-3.htm"
+    },
+    {
+      "id": "usna-p3",
+      "name": "P-3C Orion",
+      "publisher": "U.S. Naval Academy",
+      "url": "https://usna.edu/NavalAviation/FixedWingAircraft/P3C_Orion.php"
+    },
+    {
+      "id": "navy-p3",
+      "name": "P-3C Orion fact file",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2166367/p-3c-orion-and-ep-3-aries/"
+    },
+    {
+      "id": "seapower-vp40",
+      "name": "The Fighting Marlins Return: The Navy's Last Active-Duty P-3 Squadron Completes Its Final Deployment",
+      "publisher": "Seapower",
+      "url": "https://seapowermagazine.org/?p=1463"
+    },
+    {
+      "id": "africom-libya",
+      "name": "US Navy P-3C, USAF A-10 and USS Barry Engage Libyan Vessels",
+      "publisher": "U.S. Africa Command",
+      "url": "https://www.africom.mil/article/8170/us-navy-p-3c-usaf-a-10-and-uss-barry-engage-libyan"
+    },
+    {
+      "id": "gcaptain-firsts",
+      "name": "Navy accomplishes firsts during Operation Odyssey Dawn",
+      "publisher": "gCaptain",
+      "url": "https://gcaptain.com/navy-accomplishes-firsts-operation"
+    },
+    {
+      "id": "discover-noaa",
+      "name": "NOAA Plane Nearly Crashed Over North Atlantic Last February",
+      "publisher": "Discover Magazine",
+      "url": "https://discovermagazine.com/planet-earth/noaa-plane-nearly-crashed-over-north-atlantic-last-february"
+    },
+    {
+      "id": "wiki-noaa42",
+      "name": "1989 Hurricane Hunters NOAA 42 incident",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1989_Hurricane_Hunters_NOAA_42_incident"
+    },
+    {
+      "id": "navy-vp40",
+      "name": "VP-40 Completes Fleet's Final Active Duty P-8A Transition",
+      "publisher": "U.S. Navy",
+      "url": "https://www.navy.mil/Press-Office/News-Stories/Article/2284031/vp-40-completes-fleets-final-active-duty-p-8a-transition/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "25th Anniversary of a 'hairy hop' into Hurricane Hugo - NOAA AOML",
+      "url": "https://www.aoml.noaa.gov/hurricane_blog/25th-anniversary-of-a-hairy-hop-into-hurricane-hugo"
+    },
+    {
+      "name": "Hunting Hugo: The Hurricane Hunters' Wildest Ride - Weather Underground",
+      "url": "https://www.wunderground.com/education/hugo1.asp"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-09",
+      "change": "Added the Lockheed P-3 Orion - Electra origins, Cuba and Vietnam, the 2011 Maverick strike off Misrata, NOAA's Kermit in Hurricane Hugo, the end of U.S. front-line service in 2020, and the main crashes.",
+      "author": "planesdb"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1958-08-19",
+      "title": "Aerodynamic prototype first flight",
+      "tag": "First flight",
+      "summary": "The YP3V-1 aerodynamic prototype, converted from the third Lockheed Electra, made its first flight.",
+      "source": "https://en-academic.com/dic.nsf/enwiki/11872065"
+    },
+    {
+      "date": "1963-01-30",
+      "title": "P-3A lost at sea",
+      "tag": "Crash",
+      "summary": "A U.S. Navy P-3A was lost at sea with 14 killed.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "fatalities": 14
+    },
+    {
+      "date": "1972-06-03",
+      "title": "P-3A flies into a mountain in Morocco",
+      "tag": "Controlled flight into terrain",
+      "summary": "A U.S. Navy P-3A crashed into a mountain in Morocco, killing 14.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "fatalities": 14
+    },
+    {
+      "date": "1973-04-12",
+      "title": "Collision with a NASA Convair 990 at Moffett Field",
+      "tag": "Mid-air collision",
+      "summary": "A P-3C collided with a NASA Convair 990 at Moffett Field, California. All but one of the P-3's crew were killed.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion"
+    },
+    {
+      "date": "1983-06-16",
+      "title": "P-3B crash on the Napali Coast, Kauai",
+      "tag": "Crash",
+      "summary": "A P-3B crashed on the Napali Coast of Kauai, Hawaii, killing 14.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "fatalities": 14
+    },
+    {
+      "date": "1989-09-15",
+      "title": "NOAA 42 Kermit nearly lost in Hurricane Hugo",
+      "tag": "Engine fire",
+      "summary": "Entering Hugo's eyewall at 1,500 ft, the WP-3D hit extreme turbulence, fell to 880 ft and lost its No. 3 engine to a fire caused by a faulty fuel control sensor. It circled in the eye for about an hour before climbing out and returning to Barbados with all 16 aboard unhurt.",
+      "source": "https://en.wikipedia.org/wiki/1989_Hurricane_Hunters_NOAA_42_incident",
+      "fatalities": 0
+    },
+    {
+      "date": "1991-03-21",
+      "title": "Two P-3Cs collide off San Diego",
+      "tag": "Mid-air collision",
+      "summary": "Two U.S. Navy P-3Cs collided off San Diego, killing 27.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "fatalities": 27
+    },
+    {
+      "date": "2011-03-28",
+      "title": "Maverick strike on the Libyan ship Vittoria",
+      "tag": "Combat",
+      "summary": "A U.S. Navy P-3C fired AGM-65F Maverick missiles at the Libyan coast guard vessel Vittoria at Misrata, forcing it to be beached. It was the first time a P-3C had fired Mavericks at a hostile vessel.",
+      "source": "https://www.africom.mil/article/8170/us-navy-p-3c-usaf-a-10-and-uss-barry-engage-libyan"
+    },
+    {
+      "date": "2011-05-22",
+      "title": "Two P-3Cs destroyed in the PNS Mehran attack",
+      "tag": "Destroyed on ground",
+      "summary": "Militants attacking the Pakistan Navy's PNS Mehran base destroyed two of its four P-3Cs.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion"
+    },
+    {
+      "date": "2014-02-15",
+      "title": "Hangar collapse at Atsugi destroys three P-3Cs",
+      "tag": "Ground accident",
+      "summary": "Heavy snow collapsed a hangar at Naval Air Facility Atsugi in Japan, destroying three P-3Cs.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion"
+    },
+    {
+      "date": "2020-05-14",
+      "title": "Last active-duty U.S. Navy squadron leaves the P-3C",
+      "tag": "Retirement",
+      "summary": "VP-40 completed its move to the P-8A Poseidon, the 12th and last active-duty patrol squadron to do so.",
+      "source": "https://www.navy.mil/Press-Office/News-Stories/Article/2284031/vp-40-completes-fleets-final-active-duty-p-8a-transition/"
+    },
+    {
+      "date": "2025-05-29",
+      "title": "Republic of Korea Navy P-3 crashes at Pohang",
+      "tag": "Crash",
+      "summary": "A South Korean Navy P-3 crashed at Pohang, killing four.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_P-3_Orion",
+      "fatalities": 4
+    }
+  ]
+}

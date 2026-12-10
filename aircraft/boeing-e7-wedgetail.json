@@ -1,0 +1,137 @@
+{
+  "name": "E-7 Wedgetail",
+  "fullName": "Boeing E-7 Wedgetail",
+  "manufacturer": "Boeing",
+  "originCountry": { "name": "United States", "code": "us" },
+  "category": "military",
+  "categories": ["spy-planes"],
+  "role": "Airborne Early Warning & Control (AEW&C) Aircraft",
+  "tagline": "The Boeing E-7 Wedgetail is an airborne early warning and control aircraft built on the 737 Next Generation airliner, with a fixed Northrop Grumman MESA radar mounted on its spine. Australia, South Korea and Turkey fly it, the UK has three on the way and the U.S. Air Force has two prototypes on contract.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": true,
+  "specifications": {
+    "specificationsNote": "Dimensions, weights and performance are Boeing's figures for the E-7A. Boeing does not publish a maximum speed. Service entry is the RAAF's acceptance of its first two aircraft in May 2010. The number built is 14 delivered to Australia, South Korea and Turkey plus the three UK conversions. No clean per-aircraft price has been published because every contract bundles aircraft with radars, development or support: South Korea signed for four in November 2006 for about $1.6 billion, a 2019 Korean report put procurement at about 400 billion won per aircraft, a 2023 UK parliamentary report put Britain's bill at about $2.5 billion for three aircraft and five radars, and the U.S. Air Force's deal for two prototypes was about $2.6 billion.",
+    "maxSpeed": { "mph": null, "text": "Not published by Boeing" },
+    "cruiseSpeed": "530 mph (853 km/h, 460 kn)",
+    "range": { "miles": 4000, "text": "4,000 mi (6,500 km, 3,500 nmi)" },
+    "serviceCeiling": { "ft": 41000, "text": "41,000 ft (12,500 m)" },
+    "wingspan": { "ft": 117.2, "text": "117 ft 2 in (35.8 m)" },
+    "length": { "ft": 110.3, "text": "110 ft 4 in (33.6 m)" },
+    "height": { "ft": 41.2, "text": "41 ft 2 in (12.5 m)" },
+    "weight": "empty: 102,750 lb (46,606 kg); MTOW: 171,000 lb (77,600 kg)",
+    "engines": "2 x CFM International CFM56-7B27A turbofans, 27,300 lbf (121 kN) each",
+    "armament": "None",
+    "crew": "2 flight crew plus up to 19 mission crew",
+    "combatLosses": "None. No E-7 has been lost.",
+    "firstFlight": { "date": "2004-05-20", "year": 2004 },
+    "serviceEntryDate": "2010-05",
+    "retiredDate": null,
+    "numberBuilt": 17,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - every contract bundles aircraft with radars, development or support",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    { "code": "E-7A Wedgetail (Australia)", "desc": "The original Project Wedgetail aircraft for the Royal Australian Air Force. The contract covered four 737-700 airframes and six radar systems, later extended to six aircraft. Radar and sensor integration problems delayed it by years, and the first two were accepted in May 2010 and the sixth in June 2012. All six fly with No. 2 Squadron at RAAF Base Williamtown, reaching full operational capability in May 2015." },
+    { "code": "Peace Eye (South Korea)", "desc": "Four aircraft for the Republic of Korea Air Force, ordered in November 2006 in a deal worth about $1.6 billion. Deliveries ran from August 2011 to October 2012. A 2019 Korean report found frequent breakdowns between 2013 and 2019 and availability of 63 to 73 percent against a 75 percent target. Korea chose an L3Harris and ELTA design in 2025 for its next four AEW&C aircraft." },
+    { "code": "Peace Eagle (Turkey)", "desc": "Four aircraft for the Turkish Air Force. Boeing flew the first Turkish aircraft in September 2007, but it was not formally accepted until 21st February 2014, when the first aircraft, named Kuzey, was handed over. The fourth and last was delivered in December 2015. A modernisation contract for the fleet was signed at the IDEF defence exhibition in 2023." },
+    { "code": "Wedgetail AEW1 (UK)", "desc": "The Royal Air Force version, ordered in March 2019 as five aircraft for about $1.98 billion and cut to three in the 2021 Integrated Review. The airframes are converted by STS Aviation Group at Birmingham Airport, two of them from used airliners. The first, WT001, reached RAF Lossiemouth on 21st May 2026 for testing before service with No. 8 Squadron, replacing the E-3D Sentry retired in 2021." },
+    { "code": "E-7A (U.S. Air Force)", "desc": "The U.S. Air Force picked the E-7 in April 2022 to replace the E-3 Sentry, signed for two prototypes in February 2023 and planned a fleet of 26. It tried to cancel the programme in June 2025 over cost and survivability, but Congress ordered development to continue. In March 2026 Boeing received a $2.3 billion option and a $99.3 million radar parts contract, taking E-7 contracts past $5 billion." }
+  ],
+  "operators": [
+    { "name": "Royal Australian Air Force", "role": "Launch Customer", "status": "In Service", "since": "2010", "fleetSize": "6", "homeBase": "RAAF Base Williamtown (No. 2 Squadron)" },
+    { "name": "Republic of Korea Air Force", "role": "Export Customer (Peace Eye)", "status": "In Service", "since": "2011", "fleetSize": "4", "homeBase": "South Korea" },
+    { "name": "Turkish Air Force", "role": "Export Customer (Peace Eagle)", "status": "In Service", "since": "2014", "fleetSize": "4", "homeBase": "Turkey" },
+    { "name": "Royal Air Force", "role": "Export Customer (Wedgetail AEW1)", "status": "On Order", "since": "2026", "fleetSize": "3 ordered (cut from 5); first aircraft in testing since May 2026", "homeBase": "RAF Lossiemouth (No. 8 Squadron)" },
+    { "name": "United States Air Force", "role": "E-3 Sentry Replacement", "status": "On Order", "since": "2023", "fleetSize": "Two prototypes on contract; a fleet of up to 26 was planned", "homeBase": "Not yet assigned" }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "E737",
+    "howToFind": "The UK aircraft are the easiest to catch: WT001 was tracked by enthusiasts on its delivery flight from Birmingham to RAF Lossiemouth in May 2026, and the test flying between Lossiemouth and Boscombe Down shows up on public trackers. Australian Wedgetails sometimes appear around RAAF Base Williamtown near Newcastle and on deployments to Europe and the Middle East."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": ["e-7", "e7", "e-7a", "wedgetail", "wedgetail aew1", "peace eye", "peace eagle", "project wedgetail", "boeing 737", "737 aew&c", "mesa radar", "top hat", "aew&c", "awacs", "raaf", "raf", "lossiemouth", "8 squadron"],
+  "quickFacts": [
+    "The RAAF's first operational Wedgetail sortie, on 1st April 2014, was not a combat mission but part of the search for the missing Malaysia Airlines flight MH370.",
+    "In November 2015 an RAAF Wedgetail flew a 17 hour 6 minute mission over Iraq and Syria with two air-to-air refuellings, the longest Australian command-and-control mission ever flown in a war zone.",
+    "The radar never turns. Two side-facing arrays and an end-fire array inside the fixed \"top hat\" on the spine give 360 degrees of coverage, where the E-3 needed a rotating dish.",
+    "Project Wedgetail ran so late that Boeing announced an 18-month delay and took about $770 million in charges in 2006 alone.",
+    "The U.S. Air Force tried to cancel the E-7 in 2025. Congress refused, and by March 2026 Boeing's E-7 contracts were worth just over $5 billion.",
+    "South Korea's four Peace Eyes managed only 63 to 73 percent availability between 2015 and 2019, below the air force's 75 percent target."
+  ],
+  "article": {
+    "overview": [
+      "The Boeing E-7 Wedgetail is an American twin-engine airborne early warning and control (AEW&C) aircraft, built by Boeing on the 737 Next Generation airliner with a Northrop Grumman Multi-role Electronically Scanned Array (MESA) radar fixed to its spine. It was developed for the Royal Australian Air Force under Project Wedgetail, first flew on 20th May 2004 and went on to be bought by South Korea as the Peace Eye and Turkey as the Peace Eagle {{ref:boeing-ff}} {{ref:wiki-e7}}.",
+      "The Royal Air Force has three on order as the Wedgetail AEW1, the first of which arrived at RAF Lossiemouth on 21st May 2026 {{ref:raf-lossie}}. The U.S. Air Force chose the E-7 to replace its E-3 Sentry, tried to cancel it in 2025, and was made to keep it by Congress {{ref:bd-mar2026}}."
+    ],
+    "sections": [
+      {
+        "heading": "Project Wedgetail",
+        "paragraphs": [
+          "Australia issued its request for proposals in 1996 and chose Boeing's 737-based design {{ref:wiki-e7}}. The contract, worth more than $1 billion, covered four 737-700 aircraft and six mission systems, and options for two more aircraft worth about $180 million were taken up in 2004. Wikipedia dates the award to 1999 and Boeing to 2000. The first aircraft flew from Boeing Field in Seattle on 20th May 2004, a flight of about two hours over the Olympic Peninsula with Boeing pilots Charles Gebhardt and Ray Craig, and Boeing then expected to deliver all six by 2008 {{ref:boeing-ff}}.",
+          "That schedule did not hold. In 2006 Boeing announced an 18-month delay over radar and sensor integration and took about $770 million in charges, and a further delay followed in June 2008 over radar and electronic support measures integration. The first two aircraft were delivered in November 2009 but stayed in Boeing's hands until the RAAF accepted them in May 2010, and the sixth was accepted in June 2012. The fleet reached initial operational capability in November 2012 and full capability in May 2015, all six flying with No. 2 Squadron at RAAF Base Williamtown {{ref:wiki-e7}}."
+        ]
+      },
+      {
+        "heading": "Design & the MESA Radar",
+        "paragraphs": [
+          "The airframe is based on the 737 Next Generation, close to the 737-700ER, with ventral fins under the tail, countermeasures on the nose, wingtips and tail, and an air-to-air refuelling receptacle on the forward fuselage. In place of the rotating dish of the E-3 Sentry, the radar is fixed in a dorsal fin nicknamed the \"top hat\" {{ref:wiki-e7}}.",
+          "Inside, two side-facing arrays each cover 120 degrees and an end-fire array covers 60 degrees ahead and behind, adding up to all-round coverage without moving parts. Range in look-up mode is over 600 km and the electronic intelligence system can pick up emitters over 850 km away at 9,000 m. The cabin has eight operator consoles with room for four more, and the Australian aircraft carry ten {{ref:wiki-e7}}. Janes gives more conservative radar figures of over 322 km for aircraft and 241 km for a patrol boat-sized surface target {{ref:janes-wt002}}."
+        ]
+      },
+      {
+        "heading": "From MH370 to Iraq & Ukraine",
+        "paragraphs": [
+          "The Wedgetail's first operational sortie, on 1st April 2014, was part of the search for Malaysia Airlines flight MH370. Six months later, on 1st October 2014, it flew its first mission over Iraq, controlling coalition aircraft striking ISIL. In November 2015 one crew flew for 17 hours 6 minutes with two air-to-air refuellings, the longest Australian command-and-control mission flown in a war zone, and during April 2016 the detachment flew 36 missions of more than 12 hours each, close to 500 flight hours, without a failed mission. The last Middle East rotation ended in early 2019 {{ref:wiki-e7}}.",
+          "In October 2023 Australia sent a Wedgetail to Europe for about six months to help protect the supply routes into Ukraine, and it returned in early April 2024. A second European deployment began in August 2025, and in March 2026 the government announced that an aircraft and 85 personnel would go to the United Arab Emirates {{ref:wiki-e7}}."
+        ]
+      },
+      {
+        "heading": "Peace Eye & Peace Eagle",
+        "paragraphs": [
+          "South Korea signed for four aircraft in November 2006 for about $1.6 billion, with deliveries in August 2011, December 2011, May 2012 and October 2012. The Peace Eye has not been trouble-free. A report in October 2019 found frequent breakdowns between 2013 and 2019 and availability of 63 to 73 percent from 2015 to 2019, against a target of 75 percent, and in 2025 a design from L3Harris and ELTA won Korea's competition for four more AEW&C aircraft {{ref:wiki-e7}}.",
+          "Turkey's first Peace Eagle made its first flight with Boeing in September 2007, but integration problems meant the first aircraft, named Kuzey, was not formally accepted until 21st February 2014. The fourth and last was delivered in December 2015, and a contract to modernise the fleet was signed at the IDEF exhibition in 2023 {{ref:wiki-e7}}."
+        ]
+      },
+      {
+        "heading": "Britain's Wedgetail AEW1",
+        "paragraphs": [
+          "The UK ordered five Wedgetails in March 2019 for about $1.98 billion. Marshall Aerospace was to convert the airframes but withdrew, and STS Aviation Group's UK branch took the work over in May 2020, using two second-hand airliners and new airframes for the rest. The 2021 Integrated Review cut the order to three {{ref:wiki-e7}}. Conversion began at Birmingham in November 2020, and the RAF's E-3D Sentry fleet retired in 2021 with nothing in its place {{ref:janes-wt002}}. A 2023 report by British lawmakers put the bill at about $2.5 billion for three aircraft and five radars {{ref:bd-uk-cost}}.",
+          "Service entry slipped from 2023 to 2024, then 2025, then 2026 {{ref:wiki-e7}}. The UK's National Armaments Director told Parliament's Public Accounts Committee that the aircraft was late and that Boeing had had real technical and delivery problems {{ref:fg-uk-slip}}. The first aircraft, WT001, flew from STS at Birmingham Airport to RAF Lossiemouth on 21st May 2026 with a mixed Boeing UK and RAF crew, to finish its test and evaluation between Lossiemouth and MOD Boscombe Down before handover to No. 8 Squadron {{ref:raf-lossie}}. The second, WT002, was rolled out in 8 Squadron markings on 26th August 2026 {{ref:janes-wt002}}."
+        ]
+      },
+      {
+        "heading": "The U.S. Air Force, NATO & Outlook",
+        "paragraphs": [
+          "In April 2022 the U.S. Air Force said the E-7 would replace the E-3 Sentry, and an initial contract for two aircraft followed in February 2023, with a planned fleet of 26 and the first to be fielded in 2027. NATO set a goal in November 2023 of six E-7s based at Geilenkirchen from 2031. In June 2025 the Air Force cancelled the programme in its fiscal 2026 budget over cost and survivability, and in November 2025 the Dutch Ministry of Defence, acting for NATO, cancelled the alliance's purchase after the U.S. pulled out and chose Saab's GlobalEye instead {{ref:wiki-e7}}.",
+          "Congress rejected the U.S. cancellation and directed the Air Force to keep developing the aircraft. On 12th March 2026 Boeing received a $2.3 billion contract option and a $99.3 million modification covering obsolete parts in the Northrop Grumman radar, bringing E-7 contracts to just over $5 billion, although Air Force Secretary Troy Meink said a fleet plan going to lawmakers did not mean the service would fund it {{ref:bd-mar2026}}. In June 2026 the House Appropriations Committee approved a $1.55 billion request for fiscal 2027. Australia, meanwhile, has set aside A$5 to 7 billion to replace its six aircraft between 2024-25 and 2033-34 {{ref:wiki-e7}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "boeing-ff", "name": "Boeing Conducts Successful First Flight of Australia's 737 Airborne Early Warning & Control Aircraft", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2004-05-20-Boeing-Conducts-Successful-First-Flight-of-Australias-737-Airborne-Early-Warning-Control-Aircraft" },
+    { "id": "wiki-e7", "name": "Boeing E-7 Wedgetail", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail" },
+    { "id": "raf-lossie", "name": "RAF and Boeing UK Welcome the First Wedgetail Aircraft to RAF Lossiemouth", "publisher": "Royal Air Force", "url": "https://www.raf.mod.uk/news/articles/raf-and-boeing-uk-welcome-the-first-wedgetail-aircraft-to-raf-lossiemouth/" },
+    { "id": "bd-mar2026", "name": "Following congressional rebuke, Air Force awards E-7 contracts", "publisher": "Breaking Defense", "url": "https://breakingdefense.com/2026/03/following-congressional-rebuke-air-force-awards-e-7-contracts/" },
+    { "id": "janes-wt002", "name": "Boeing rolls out second Wedgetail for UK", "publisher": "Janes", "url": "https://www.janes.com/defence-intelligence-insights/defence-news/c4isr/boeing-rolls-out-second-wedgetail-for-uk" },
+    { "id": "bd-uk-cost", "name": "UK E-7 Wedgetail costs", "publisher": "Breaking Defense", "url": "https://breakingdefense.com/?p=33210" },
+    { "id": "fg-uk-slip", "name": "UK pushes delayed Wedgetail service entry target into 2026", "publisher": "FlightGlobal", "url": "https://www.flightglobal.com/defence/uk-pushes-delayed-wedgetail-service-entry-target-into-2026/162883.article" }
+  ],
+  "furtherReading": [
+    { "name": "E-7 Wedgetail Arrives At Home Base RAF Lossiemouth for First Time - The Aviationist", "url": "https://theaviationist.com/2026/05/22/e-7-wedgetail-arrives-at-raf-lossiemouth/" }
+  ],
+  "changelog": [
+    { "date": "2026-12-09", "change": "New entry for the E-7 Wedgetail, covering Project Wedgetail's delays, the MH370 search and Iraq missions, the Korean and Turkish fleets, the RAF's first aircraft arriving at Lossiemouth and the U.S. Air Force's attempt to cancel it.", "author": "planesdb" }
+  ],
+  "accidentsAndIncidents": [
+    { "date": "2004-05-20", "title": "First flight from Boeing Field", "tag": "First flight", "summary": "The first Wedgetail flew for about two hours from Boeing Field in Seattle, out over the Olympic Peninsula and back, flown by Boeing pilots Charles Gebhardt and Ray Craig.", "source": "https://boeing.mediaroom.com/2004-05-20-Boeing-Conducts-Successful-First-Flight-of-Australias-737-Airborne-Early-Warning-Control-Aircraft" },
+    { "date": "2014-04-01", "title": "First operational sortie: the MH370 search", "tag": "Milestone", "summary": "The RAAF's first operational Wedgetail sortie supported the search for the missing Malaysia Airlines flight MH370.", "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail" },
+    { "date": "2014-10-01", "title": "First mission over Iraq", "tag": "Milestone", "summary": "An RAAF Wedgetail flew its first sortie over Iraq, controlling coalition aircraft in strikes against ISIL.", "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail" },
+    { "date": "2015-11", "title": "Longest Australian command-and-control mission in a war zone", "tag": "Record", "summary": "A Wedgetail crew flew a 17 hour 6 minute mission over the Middle East with two air-to-air refuellings, the longest Australian command-and-control mission in a war zone.", "source": "https://en.wikipedia.org/wiki/Boeing_E-7_Wedgetail" },
+    { "date": "2026-05-21", "title": "First RAF Wedgetail arrives at Lossiemouth", "tag": "Programme milestone", "summary": "WT001 flew from STS Aviation Services at Birmingham Airport to RAF Lossiemouth with a mixed Boeing UK and RAF crew to complete its test and evaluation before service with No. 8 Squadron.", "source": "https://www.raf.mod.uk/news/articles/raf-and-boeing-uk-welcome-the-first-wedgetail-aircraft-to-raf-lossiemouth/" }
+  ]
+}

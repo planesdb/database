@@ -1,0 +1,141 @@
+{
+  "name": "C-40 Clipper",
+  "fullName": "Boeing C-40 Clipper",
+  "manufacturer": "Boeing",
+  "originCountry": { "name": "United States", "code": "us" },
+  "category": "military",
+  "categories": ["cargo"],
+  "role": "Military Transport & VIP Aircraft",
+  "tagline": "The Boeing C-40 is a military version of the 737-700, flown by the U.S. Navy and Marine Corps as the C-40A Clipper cargo and passenger transport and by the U.S. Air Force as the C-40B and C-40C VIP transports. It joined the Navy Reserve in 2001 to replace the C-9B Skytrain II.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "specifications": {
+    "specificationsNote": "Figures are for the Navy C-40A. Wingspan is NAVAIR's figure with winglets; Wikipedia gives 112 ft 7 in, the span without them. Cruise speed is NAVAIR's Mach 0.78 to 0.82 range. The C-40B and C-40C have a range of 4,500 to 5,000 nmi with extra fuel tanks. The number built is 28 new aircraft (17 C-40A, 4 C-40B and 7 C-40C) plus the two used 737s converted for the Marine Corps in 2023. The unit cost is Boeing's December 2012 Navy order, $145 million for two C-40As, adjusted with US CPI-U (2012 annual average 229.594 to October 2026, 337.511). The Air Force fact sheet gives $70 million for the C-40B/C without a price year.",
+    "maxSpeed": { "mph": 615, "text": "534 kn (615 mph / 989 km/h)" },
+    "cruiseSpeed": "585-615 mph (940-990 km/h), Mach 0.78-0.82",
+    "range": { "miles": 3682, "text": "3,682 mi (5,926 km, 3,200 nmi)" },
+    "serviceCeiling": { "ft": 41000, "text": "41,000 ft (12,500 m)" },
+    "wingspan": { "ft": 117.4, "text": "117 ft 5 in (35.8 m) with winglets" },
+    "length": { "ft": 110.3, "text": "110 ft 4 in (33.63 m)" },
+    "height": { "ft": 41.2, "text": "41 ft 2 in (12.55 m)" },
+    "weight": "empty: 126,000 lb (57,153 kg); MTOW: 171,000 lb (77,564 kg)",
+    "engines": "2 x CFM International CFM56-7B turbofans, 27,300 lbf (121 kN) each",
+    "armament": "None",
+    "crew": "4-6 (pilot, co-pilot, crew chief and one to three loadmasters)",
+    "capacity": "121 passengers, 8 cargo pallets, or 3 pallets and 70 passengers; payload 40,000 lb (18,144 kg)",
+    "combatLosses": "None. No C-40 has been lost.",
+    "firstFlight": { "date": "2000-04", "year": 2000 },
+    "serviceEntryDate": "2001-04-21",
+    "retiredDate": null,
+    "numberBuilt": 30,
+    "unitCost": {
+      "usd": 106600000,
+      "text": "$106.6M in 2026 dollars (CPI-adjusted, 2012 Navy order)",
+      "inflationText": "Originally $72.5M each ($145M for two, 2012)"
+    }
+  },
+  "variants": [
+    { "code": "C-40A Clipper", "desc": "The Navy Reserve's cargo and passenger transport, based on the 737-700C convertible with the stronger wing and landing gear of the 737-800 and a large cargo door. It can carry 121 passengers, eight pallets, or three pallets and 70 passengers. Seventeen were built between 2001 and 2019 to replace the C-9B Skytrain II, and winglets were fitted from the ninth aircraft and retrofitted to the earlier ones." },
+    { "code": "C-40B", "desc": "A military version of the 737-700 Boeing Business Jet for the U.S. Air Force, bought to replace the C-137s that carried combatant commanders. Four were built under a contract awarded in August 2000, fitted out as an office in the sky with two-way broadband, secure voice and data, a distinguished visitor compartment and a crew rest area. They served at Andrews, Hickam and Ramstein from December 2002." },
+    { "code": "C-40C", "desc": "The Air Force's VIP transport for Cabinet members and members of Congress, replacing three C-22s flown by the Air National Guard. Seven were built, with seating for 42 to 111 passengers and without the C-40B's communications fit. The DC Air National Guard's 201st Airlift Squadron took its first two in October 2002, and the Reserve's 932d Airlift Wing at Scott AFB received three in 2007." },
+    { "code": "C-40A (Marine Corps)", "desc": "Two C-40As for Marine Transport Squadron 1, converted from used Boeing 737 airliners rather than built new. They have new engines, winglets and a palletized seating layout that can be reconfigured on the spot for Marines, cargo or both. Funding began in 2017, the first was delivered to NAS Joint Reserve Base Fort Worth on 19th May 2023 and the second followed later that year." }
+  ],
+  "operators": [
+    { "name": "United States Navy Reserve", "role": "Primary Operator (C-40A)", "status": "In Service", "since": "2001", "fleetSize": "17 C-40A", "homeBase": "Fort Worth, Jacksonville, North Island, Oceana, Whidbey Island and Kaneohe Bay (VR-51, 56, 57, 58, 59 and 61)" },
+    { "name": "United States Air Force", "role": "C-40B Executive Transport", "status": "In Service", "since": "2002", "fleetSize": "4 (active force)", "homeBase": "Joint Base Andrews (89th Airlift Wing), with aircraft also assigned to Hickam and Ramstein" },
+    { "name": "Air National Guard", "role": "C-40C VIP Transport", "status": "In Service", "since": "2002", "fleetSize": "3", "homeBase": "Joint Base Andrews (201st Airlift Squadron, DC Air National Guard)" },
+    { "name": "Air Force Reserve Command", "role": "C-40C VIP Transport", "status": "In Service", "since": "2007", "fleetSize": "4", "homeBase": "Scott AFB, Illinois (932d Airlift Wing)" },
+    { "name": "United States Marine Corps", "role": "C-40A Transport", "status": "In Service", "since": "2023", "fleetSize": "2", "homeBase": "NAS Joint Reserve Base Fort Worth (VMR-1)" }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "B737",
+    "howToFind": "Navy C-40As often appear on public trackers under the type code B737, flying logistics runs from NAS Joint Reserve Base Fort Worth, NAS Jacksonville, NAS North Island and NAS Whidbey Island. The Air Force C-40B and C-40C VIP aircraft fly out of Joint Base Andrews near Washington and Scott AFB in Illinois."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": ["c-40", "c40", "c-40a", "c-40b", "c-40c", "clipper", "boeing 737", "737-700c", "boeing business jet", "navy reserve", "nufea", "vr-59", "vr-57", "vmr-1", "logistics", "vip transport", "combi"],
+  "quickFacts": [
+    "The C-40A is a hybrid 737: the fuselage of the 737-700 on the stronger wing and landing gear of the larger 737-800.",
+    "On 23rd January 2010, eleven days after the earthquake, VR-57 sent a C-40A and 14 sailors to Haiti, flying it in all-cargo configuration with water, medical supplies and rations.",
+    "In October 2023 VR-57 reached 200,000 consecutive flight hours without a mishap.",
+    "The Marine Corps' two C-40As are not new-build aircraft but converted second-hand 737 airliners, and the effort to get them took from 2017 until the first arrived in May 2023.",
+    "The Navy Reserve was the first customer anywhere for a 737 Next Generation combi aircraft."
+  ],
+  "article": {
+    "overview": [
+      "The Boeing C-40 is an American military transport aircraft based on the Boeing 737-700, built for the U.S. Navy as the C-40A Clipper and for the U.S. Air Force as the C-40B and C-40C. The Navy version is a convertible combi that can carry passengers, cargo pallets or a mix of both, while the Air Force versions carry senior commanders, Cabinet members and members of Congress {{ref:wiki-c40}}.",
+      "The C-40A entered service with the Navy Reserve on 21st April 2001 to replace the C-9B Skytrain II, and 17 were delivered by 2019. The Air Force received four C-40Bs and seven C-40Cs, and the Marine Corps added two converted C-40As in 2023 {{ref:wiki-c40}} {{ref:navair-usmc}}."
+    ],
+    "sections": [
+      {
+        "heading": "Replacing the Skytrain II",
+        "paragraphs": [
+          "The Navy needed a replacement for its ageing C-9B Skytrain IIs under the Navy Unique Fleet Essential Airlift Replacement Aircraft programme, and in 1998 it ordered three 737-700s {{ref:boeing-1998}}. It bought them using standard commercial practices, and the Navy Reserve became the first customer for any 737 Next Generation combi aircraft {{ref:wiki-c40}}. A fifth aircraft was ordered in June 2000 {{ref:gs-fifth}}.",
+          "The C-40A first flew in April 2000. The first was delivered to VR-59 at NAS Joint Reserve Base Fort Worth, Texas, on 21st April 2001, with two more following that year. The fifth and sixth went to VR-58 at NAS Jacksonville in August 2002, and later aircraft equipped VR-57 at NAS North Island in California {{ref:wiki-c40}}. The early aircraft were delivered with standard wingtips, but airline experience with winglets showed enough fuel saving that every C-40A from the ninth onward was built with them and the first eight were retrofitted {{ref:did-c40}}."
+        ]
+      },
+      {
+        "heading": "Design: Passengers, Pallets or Both",
+        "paragraphs": [
+          "The C-40A puts the fuselage of a 737-700 on the strengthened wings and landing gear of the 737-800, and adds a large cargo door {{ref:wiki-c40}} {{ref:did-c40}}. Boeing builds the airframe at Renton, Washington, and flies it to San Antonio, Texas, where an FAA-certified modification turns it into a C-40A {{ref:boeing-c40a}}. It can be set up for 121 passengers, eight pallets of cargo, or three pallets with 70 passengers, and it carries up to 40,000 lb {{ref:wiki-c40}}.",
+          "The crew is a pilot, co-pilot, crew chief and loadmaster, with a second loadmaster when passengers are aboard and two when there are more than 100. Auxiliary fuel tanks give the C-40A a range of about 3,200 nmi, and up to 5,000 nmi in the Air Force versions. The type also meets international noise rules and burns less fuel than the C-9B it replaced {{ref:wiki-c40}}."
+        ]
+      },
+      {
+        "heading": "The Air Force C-40B & C-40C",
+        "paragraphs": [
+          "The Air Force picked a military version of the 737-700 Boeing Business Jet in August 2000 to replace the C-137s that flew America's combatant commanders. The four C-40Bs were fitted out as an \"office in the sky\" with two-way broadband, secure voice and data, a distinguished visitor compartment, a crew rest area and two galleys. The first went to the 89th Airlift Wing at Andrews in December 2002, another to the 15th Airlift Wing at Hickam in February 2003 for U.S. Pacific Command, and one to the 86th Airlift Wing at Ramstein in December 2004 for U.S. Air Forces in Europe {{ref:wiki-c40}}.",
+          "The seven C-40Cs carry Cabinet members and members of Congress. They replaced three C-22s flown by the Air National Guard, seat 42 to 111 passengers and leave out the C-40B's advanced communications. The DC Air National Guard's 201st Airlift Squadron received two in October 2002, and the Reserve's 932d Airlift Wing at Scott AFB in Illinois took three in 2007 {{ref:wiki-c40}}. The Air Force gives 28th February 2003 as the date the type entered its inventory {{ref:amc-c40}}."
+        ]
+      },
+      {
+        "heading": "Hurricanes, Haiti & Afghanistan",
+        "paragraphs": [
+          "C-40A squadrons have flown in disaster relief many times. After Hurricane Katrina in 2005, VR-57 crews spent six days flying Seabees from San Diego to Biloxi, Mississippi, and helped evacuate Louis Armstrong New Orleans International Airport, returning home on 6th September {{ref:gs-katrina}}. VR-58 converted two of its aircraft from combi to all-passenger layout for the same effort {{ref:gs-vr58}}.",
+          "When a magnitude 7.0 earthquake struck Haiti on 12th January 2010, VR-57 deployed 14 sailors and a C-40A to Haiti on 23rd January for Operation Unified Response. Rigged in its all-cargo configuration, the aircraft carried hundreds of pallets of bottled water, clothing, medical supplies and ready-to-eat meals {{ref:gs-haiti}}. In 2009 VR-58 flew U.S. Public Health Service staff, aid workers and medical students to Panama City to join the hospital ship USNS Comfort {{ref:gs-comfort}}, and in 2021 VR-59 crews supported the evacuation from Afghanistan, an operation that took more than 120,000 people out of the country {{ref:nan-vr59}}."
+        ]
+      },
+      {
+        "heading": "Fleet Growth & the Marine Corps",
+        "paragraphs": [
+          "The Navy kept adding aircraft in small batches. The tenth was delivered in November 2010 {{ref:upi-10th}}, and in December 2012 Boeing received a $145 million order for the 13th and 14th {{ref:boeing-2012}}. The 13th went to a new squadron, VR-61 at NAS Whidbey Island, a month ahead of schedule, by which point the fleet had flown nearly 176,000 hours, including more than 16,500 hours on over 1,700 missions in 2014 alone {{ref:navair-13th}}. The 16th and 17th aircraft were delivered in June and on 26th September 2019, completing the planned buy, and a sixth squadron, VR-51, was formed at Kaneohe Bay in Hawaii that September {{ref:navair-17th}}.",
+          "In June 2023 VR-57 carried out the first reconfiguration of a C-40A away from home base, at Naval Air Facility Atsugi with help from the Japan Maritime Self-Defense Force {{ref:navy-atsugi}}, and that October the squadron reached 200,000 consecutive mishap-free flight hours {{ref:nr-vr57}}. The Marine Corps retired its C-9Bs in 2017, and Marine Transport Squadron 1 moved to Fort Worth to share VR-59's Clippers {{ref:seapower-usmc}}. Efforts to get the Marines their own aircraft began in the summer of 2017, and the first of two C-40As converted from used 737 airliners arrived at Fort Worth on 19th May 2023 {{ref:dvids-vmr1}} {{ref:navair-usmc}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-c40", "name": "Boeing C-40 Clipper", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_C-40_Clipper" },
+    { "id": "navair-usmc", "name": "PMA-207 delivers C-40A to the U.S. Marine Corps", "publisher": "NAVAIR", "url": "https://www.navair.navy.mil/news/PMA-207-delivers-C-40A-US-Marine-Corps/Wed-05242023-1102" },
+    { "id": "boeing-1998", "name": "C-40A", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/1998-06-10-C-40A?asPDF=1" },
+    { "id": "gs-fifth", "name": "U.S. Navy Orders Fifth Boeing C-40A Airlifter", "publisher": "GlobalSecurity.org (Boeing release)", "url": "https://www.globalsecurity.org/military/library/news/2000/06/mil-000607-boeing02.htm" },
+    { "id": "did-c40", "name": "C-40 Clippers Hitting Their Stride, Despite Past Controversy", "publisher": "Defense Industry Daily", "url": "https://www.defenseindustrydaily.com/c40-clippers-hitting-their-stride-despite-past-controversy-01559/" },
+    { "id": "boeing-c40a", "name": "C-40A", "publisher": "Boeing", "url": "https://boeing.com/defense/c-40a" },
+    { "id": "amc-c40", "name": "C-40B/C fact sheet", "publisher": "Air Mobility Command", "url": "https://www.amc.af.mil/About-Us/Fact-Sheets/Display/Article/977532/c-40bc" },
+    { "id": "gs-katrina", "name": "VR-57 Returns From Hurricane Relief Efforts", "publisher": "Navy NewsStand via GlobalSecurity.org", "url": "https://www.globalsecurity.org/security/library/news/2005/09/sec-050913-nns02.htm" },
+    { "id": "gs-vr58", "name": "VR-58 Surges to Aid Hurricane Relief Efforts", "publisher": "Navy NewsStand via GlobalSecurity.org", "url": "https://www.globalsecurity.org/security/library/news/2005/09/sec-050917-nns02.htm" },
+    { "id": "gs-haiti", "name": "VR-57 supports Operation Unified Response", "publisher": "Navy NewsStand via GlobalSecurity.org", "url": "https://www.globalsecurity.org/military/library/news/2010/02/mil-100209-nns03.htm" },
+    { "id": "gs-comfort", "name": "Logistics Squadron Delivers New Wave of Support for Hospital Ship", "publisher": "Navy NewsStand via GlobalSecurity.org", "url": "https://www.globalsecurity.org/security/library/news/2009/06/sec-090603-nns01.htm" },
+    { "id": "nan-vr59", "name": "The Global Reach of the Lone Star Express", "publisher": "Naval Aviation News", "url": "https://navalaviationnews.navy.mil/Editorial-Staff-Tools/Article-Submission/Article/3515381/the-global-reach-of-the-lone-star-express/" },
+    { "id": "upi-10th", "name": "Boeing delivers 10th C-40A", "publisher": "UPI", "url": "https://www.upi.com/Business_News/Security-Industry/2010/11/22/Boeing-delivers-10th-C-40A/UPI-38921290437731/" },
+    { "id": "boeing-2012", "name": "Boeing to Provide 2 More C-40A Transport Aircraft to US Navy", "publisher": "Boeing", "url": "https://boeing.mediaroom.com/2012-12-27-Boeing-to-Provide-2-More-C-40A-Transport-Aircraft-to-US-Navy?asPDF=1" },
+    { "id": "navair-13th", "name": "C-40A Clipper delivered to U.S. Naval Reserve ahead of schedule", "publisher": "NAVAIR", "url": "https://www.navair.navy.mil/node/21821" },
+    { "id": "navair-17th", "name": "Navy C-40 fleet deliveries complete", "publisher": "NAVAIR", "url": "https://www.navair.navy.mil/news/Navy-C-40-fleet-deliveries-complete/Tue-10222019-1218" },
+    { "id": "navy-atsugi", "name": "Navy Reserve Squadron Completes First-Ever Deployed C-40A Clipper Reconfiguration", "publisher": "U.S. Navy", "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/3441871/navy-reserve-squadron-completes-first-ever-deployed-c-40a-clipper-reconfigurati/" },
+    { "id": "nr-vr57", "name": "Navy Reserve Squadron VR-57 Reaches 200K Mishap-Free Flight Hours", "publisher": "U.S. Navy Reserve", "url": "https://www.navyreserve.navy.mil/News/Article-View-News/article/3583695/navy-reserve-squadron-vr-57-reaches-200k-mishap-free-flight-hours" },
+    { "id": "seapower-usmc", "name": "Marine Corps Receives First of Two C-40A Transport Aircraft", "publisher": "Seapower", "url": "https://old.seapowermagazine.org/?p=24574" },
+    { "id": "dvids-vmr1", "name": "VMR-1 Welcomes First C-40A to the Marine Corps", "publisher": "DVIDS", "url": "https://www.dvidshub.net/news/printable/445783" }
+  ],
+  "furtherReading": [
+    { "name": "C-40 Clipper - NAVAIR", "url": "https://www.navair.navy.mil/product/C-40-Clipper/" }
+  ],
+  "changelog": [
+    { "date": "2026-12-09", "change": "New page for the Boeing C-40 Clipper and the Air Force C-40B/C, including the Katrina and Haiti relief flights and the Marine Corps' first C-40A in 2023.", "author": "planesdb" }
+  ],
+  "accidentsAndIncidents": [
+    { "date": "2001-04-21", "title": "First C-40A delivered to VR-59", "tag": "Milestone", "summary": "The Navy Reserve's first C-40A was delivered to VR-59 at NAS Joint Reserve Base Fort Worth, Texas, the start of the C-9B's replacement.", "source": "https://en.wikipedia.org/wiki/Boeing_C-40_Clipper" },
+    { "date": "2010-01-23", "title": "Haiti earthquake relief", "tag": "Milestone", "summary": "VR-57 deployed a C-40A and 14 sailors for Operation Unified Response, flying it in all-cargo configuration with hundreds of pallets of water, clothing, medical supplies and rations.", "source": "https://www.globalsecurity.org/military/library/news/2010/02/mil-100209-nns03.htm" },
+    { "date": "2019-09-26", "title": "17th and final Navy C-40A delivered", "tag": "Programme milestone", "summary": "The last aircraft of the Navy's planned buy left Boeing in Seattle for VR-57, completing the C-40A fleet.", "source": "https://www.navair.navy.mil/news/Navy-C-40-fleet-deliveries-complete/Tue-10222019-1218" },
+    { "date": "2023-05-19", "title": "First Marine Corps C-40A arrives", "tag": "Milestone", "summary": "The first of two C-40As converted from used 737 airliners was delivered to VMR-1 at NAS Joint Reserve Base Fort Worth.", "source": "https://www.dvidshub.net/news/printable/445783" }
+  ]
+}

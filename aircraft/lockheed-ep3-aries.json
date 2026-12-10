@@ -1,0 +1,330 @@
+{
+  "name": "EP-3 Aries",
+  "fullName": "Lockheed EP-3E ARIES II",
+  "manufacturer": "Lockheed",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "spy-planes"
+  ],
+  "role": "Signals Intelligence (SIGINT) Reconnaissance Aircraft",
+  "tagline": "The Lockheed EP-3 is a signals intelligence version of the P-3 Orion, best known as the U.S. Navy's EP-3E ARIES II and for the 2001 Hainan Island collision with a Chinese fighter. The Navy flew it from 1969 until February 2025, and Japan still operates five.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "specifications": {
+    "specificationsNote": "Dimensions, weights and performance are Wikipedia's P-3C baseline figures, which the EP-3E shares. Every EP-3 was converted from an existing P-3 airframe, so no first flight date or new-build unit cost is published for the type. Service entry is the year the first EP-3 joined VQ-1. The number built is the 26 EP-3Es that served the U.S. Navy, counted by Seapower; Japan's five EP-3s and the earlier EP-3A, EP-3B and EP-3J conversions are on top of that. The type stays In Service because Japan still flies it; the U.S. Navy retired its last EP-3E on 13th February 2025.",
+    "maxSpeed": {
+      "mph": 437,
+      "text": "380 kn (437 mph / 704 km/h)"
+    },
+    "cruiseSpeed": "207 mph (333 km/h, 180 kn) patrol",
+    "range": {
+      "miles": 2532,
+      "text": "2,532 mi (4,074 km, 2,200 nmi) combat range"
+    },
+    "serviceCeiling": {
+      "ft": 28000,
+      "text": "28,000 ft (8,500 m)"
+    },
+    "wingspan": {
+      "ft": 99.7,
+      "text": "99 ft 8 in (30.38 m)"
+    },
+    "length": {
+      "ft": 116.8,
+      "text": "116 ft 10 in (35.61 m)"
+    },
+    "height": {
+      "ft": 33.7,
+      "text": "33 ft 8.5 in (10.27 m)"
+    },
+    "weight": "empty: 61,491 lb (27,892 kg); MTOW: 142,000 lb (64,410 kg)",
+    "engines": "4 x Allison T56-A-14 turboprops, 4,910 shp each",
+    "armament": "None",
+    "crew": "Typically 24 (6 flight crew and 18 reconnaissance crew, including linguists and cryptologic technicians)",
+    "combatLosses": "None lost to enemy action. EP-3E BuNo 156511 was badly damaged in a mid-air collision with a Chinese J-8II on 1st April 2001 and held in China for three months, but was returned and repaired.",
+    "firstFlight": {
+      "date": null,
+      "year": null
+    },
+    "serviceEntryDate": "1969",
+    "retiredDate": null,
+    "numberBuilt": 26,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - every EP-3 was converted from an existing P-3 airframe",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "EP-3A",
+      "desc": "Seven P-3 Orions were modified as EP-3As for electronic reconnaissance testing rather than front-line intelligence work. One of them flew with Air Test and Evaluation Squadron VX-1, the Pioneers, in 1983 on the EMPASS project, short for Electromagnetic Performance of Air and Ship Systems, before the definitive EP-3E versions took over the operational role."
+    },
+    {
+      "code": "EP-3B \"Bat Rack\"",
+      "desc": "Two of three P-3As obtained by the CIA in May 1963 and flown by Taiwan's \"Black Bat\" squadron, converted by Lockheed into EP-3Bs in September 1967. The name Bat Rack came from that Taiwanese service. They joined VQ-1 in 1969 and deployed to Da Nang in Vietnam, were based at Atsugi in Japan in the 1980s, and were later rebuilt as EP-3Es."
+    },
+    {
+      "code": "EP-3E ARIES",
+      "desc": "The first standard U.S. Navy signals intelligence version, the Airborne Reconnaissance Integrated Electronic System. Ten P-3A patrol aircraft and the two EP-3Bs were converted, and the first EP-3 joined VQ-1 in 1969, replacing its EC-121 Super Constellations by 1974. These P-3A-based aircraft were replaced from the 1990s by the ARIES II conversions of newer P-3Cs."
+    },
+    {
+      "code": "EP-3E ARIES II",
+      "desc": "The definitive version, created by converting 12 P-3Cs under a mid-1980s programme that rebuilt existing airframes instead of buying new ones. The last was delivered in 1997, followed by four more conversions in the early 2000s. Fitted with sensitive receivers and high-gain dish antennas, it grew from a SIGINT platform into a multi-intelligence aircraft and served with VQ-1 and VQ-2 until February 2025."
+    },
+    {
+      "code": "EP-3J",
+      "desc": "Two heavily modified P-3Bs used as simulated adversary electronic warfare aircraft in fleet training. They flew first with VAQ-33, then with VP-66 and finally with VQ-11. Unlike the other EP-3s they gathered no intelligence of their own: their job was to give ships and aircrews a realistic electronic threat to train against."
+    },
+    {
+      "code": "EP-3 (Japan)",
+      "desc": "Five electronic intelligence aircraft built by Kawasaki on the licence-built P-3C for the Japan Maritime Self-Defense Force, in service since 1991. They collect communications and electronic signals with Air Reconnaissance Squadron 81 of Fleet Air Wing 31 at Iwakuni. Japan is developing an electronic warfare version of the Kawasaki P-1 to replace them, and asked for 41.4 billion yen for it in fiscal 2025."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1969",
+      "fleetSize": "26 EP-3Es over 55 years, plus 2 EP-3Bs",
+      "homeBase": "NAS Whidbey Island (VQ-1); NS Rota, Spain, then Whidbey Island (VQ-2)"
+    },
+    {
+      "name": "Japan Maritime Self-Defense Force",
+      "role": "Export Operator (Kawasaki-built EP-3)",
+      "status": "In Service",
+      "since": "1991",
+      "fleetSize": "5",
+      "homeBase": "Iwakuni (Air Reconnaissance Squadron 81)"
+    }
+  ],
+  "survivors": {
+    "intro": "The U.S. Navy's EP-3Es were only retired in early 2025, so few have reached museums yet. The most famous one has: the aircraft from the Hainan Island collision.",
+    "airframes": [
+      {
+        "serial": "BuNo 156511",
+        "name": null,
+        "location": "Pima Air & Space Museum",
+        "place": "Tucson, Arizona, United States",
+        "url": "https://pimaair.org/designation/ep-3e/",
+        "note": "The EP-3E that collided with a Chinese J-8II on 1st April 2001 and was returned from China in pieces. Built as a P-3C in 1969 and converted to ARIES II for VQ-1 in April 1991, it was towed from the AMARG boneyard to the museum in October 2024.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "P3",
+    "howToFind": "The U.S. Navy's EP-3Es no longer fly. Japan's five EP-3s are based at Iwakuni and rarely show on public trackers, so the most reliable way to see one is the Hainan Island aircraft, BuNo 156511, at the Pima Air & Space Museum in Tucson."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": [
+    "ep-3",
+    "ep3",
+    "ep-3e",
+    "aries",
+    "aries ii",
+    "ep-3b",
+    "bat rack",
+    "p-3 orion",
+    "sigint",
+    "elint",
+    "spy plane",
+    "hainan island incident",
+    "vq-1",
+    "world watchers",
+    "vq-2",
+    "jmsdf",
+    "iwakuni",
+    "156511"
+  ],
+  "quickFacts": [
+    "After the 2001 collision with a Chinese J-8II over the South China Sea, EP-3E 156511 fell about 14,000 ft before Lt. Shane Osborn regained control, then landed at Lingshui after at least 15 distress calls went unanswered.",
+    "The crew used improvised methods, including coffee and an axe, to destroy their equipment and papers, but some cryptographic keys, signals intelligence manuals and NSA staff names survived.",
+    "China kept the aircraft for three months and sent it back to the United States in pieces aboard two Antonov An-124s.",
+    "In January 2018 a Russian Su-27 passed within five feet of an EP-3E over the Black Sea, forcing the crew to abort their mission.",
+    "The two EP-3B \"Bat Rack\" aircraft took their name from the Taiwanese \"Black Bat\" squadron that had flown them for the CIA."
+  ],
+  "article": {
+    "overview": [
+      "The Lockheed EP-3 is an American signals intelligence (SIGINT) reconnaissance aircraft, converted by Lockheed and the U.S. Navy from the P-3 Orion maritime patrol aircraft. Its main version, the EP-3E ARIES II (Airborne Reconnaissance Integrated Electronic System), carried a crew of about 24, including linguists, cryptographers and technicians, to collect communications and electronic signals {{ref:wiki-ep3}}.",
+      "Twenty-six EP-3Es served the U.S. Navy from 1970, and the last was retired on 13th February 2025 {{ref:seapower-retire}}. The type is best known for the Hainan Island incident of 1st April 2001, when an EP-3E collided with a Chinese fighter and its crew of 24 was held in China for 11 days {{ref:wiki-hainan}}. Japan's Maritime Self-Defense Force still flies five EP-3s {{ref:wiki-ep3}}."
+    ],
+    "sections": [
+      {
+        "heading": "From Orion to ARIES",
+        "paragraphs": [
+          "The first electronic reconnaissance Orions were seven EP-3As used for testing. The EP-3Bs had a stranger background: the CIA obtained three P-3As in May 1963 for Taiwan's \"Black Bat\" squadron, and Lockheed converted two of them into EP-3Bs in September 1967. Known as \"Bat Rack\" after that Taiwanese service, they were issued to VQ-1 in 1969 and flew from Da Nang during the Vietnam War, and in the 1980s they were based at Atsugi in Japan {{ref:wiki-ep3}} {{ref:wiki-ep3-variants}}.",
+          "VQ-1, the \"World Watchers\", was flying EC-121M Warning Stars when North Korean MiG-21s shot one down over the Sea of Japan on 15th April 1969. The first EP-3 joined the squadron that same year and had replaced its Super Constellations by 1974, and in 1971 VQ-1 moved its home to NAS Agana on Guam {{ref:wiki-vq1}} {{ref:gs-vq1}}. Ten P-3As and the two EP-3Bs were converted to the first EP-3E ARIES standard {{ref:wiki-ep3}}."
+        ]
+      },
+      {
+        "heading": "ARIES II & Its Crew",
+        "paragraphs": [
+          "In the mid-1980s a programme that converted existing airframes in place of buying new ones turned 12 newer P-3Cs into EP-3E ARIES II aircraft, extending their lives into the 21st century. Fitted with sensitive receivers and high-gain dish antennas, they could pick up electronic emissions from deep inside hostile territory {{ref:pima-ep3e}}. The last production ARIES II was delivered in 1997, and four more P-3 conversions followed in the early 2000s {{ref:navair-final}}.",
+          "A typical mission carried six flight crew and an 18-strong reconnaissance crew drawn from the Navy, the Marine Corps and the Air Force. The EP-3E began as a pure SIGINT platform and grew into a multi-intelligence aircraft, and its regular hunting grounds were the Chinese coast, the Mediterranean, the Middle East and the Caribbean {{ref:twz-lastop}}. VQ-2 flew the type from Naval Station Rota in Spain until 2006, then moved to Whidbey Island and was disestablished on 17th May 2012, leaving VQ-1 as the only EP-3E squadron {{ref:wiki-ep3}}."
+        ]
+      },
+      {
+        "heading": "The Hainan Island Incident",
+        "paragraphs": [
+          "On 1st April 2001 EP-3E BuNo 156511 of VQ-1, flying from Kadena Air Base on Okinawa, was over the South China Sea about 70 miles from Hainan Island, roughly midway between Hainan and the Paracel Islands, when two Chinese Navy J-8II fighters came up from Lingshui to intercept it. Lt. Cdr. Wang Wei made two close passes and collided with the EP-3 on the third. His J-8 broke apart and his body was never found. The EP-3 lost its nose radome, the No. 1 propeller was badly damaged, and the crew lost airspeed and altitude readings as the aircraft dropped about 8,000 ft in 30 seconds and another 6,000 ft before the pilot, Lt. Shane Osborn, regained control {{ref:wiki-hainan}}.",
+          "Osborn put the aircraft down at Lingshui without permission after at least 15 distress calls went unanswered. In the 26 minutes before landing and 15 minutes after, the crew of 21 men and three women tried to destroy their equipment and documents with whatever came to hand, including coffee and an axe, but some cryptographic keys, signals intelligence manuals and names of NSA employees were left intact {{ref:wiki-hainan}}.",
+          "The crew was held at Lingshui and then Haikou, and was released on 11th April after the U.S. ambassador, Joseph Prueher, delivered what became known as the \"letter of the two sorries\", saying the U.S. was very sorry for Wang Wei's death and for the aircraft entering Chinese airspace. China kept the EP-3 until 3rd July 2001 and returned it dismantled aboard two Antonov An-124s operated by Polet. It was repaired by Lockheed Martin at Marietta, Georgia, and by L3 at Waco, Texas, and Osborn received the Distinguished Flying Cross. China honoured Wang Wei as a \"Guardian of Territorial Airspace and Waters\" and has never released the data from either aircraft's flight recorders {{ref:wiki-hainan}}."
+        ]
+      },
+      {
+        "heading": "Intercepts & the EP-X",
+        "paragraphs": [
+          "EP-3Es were intercepted often by Russian and Chinese fighters {{ref:aviationist-delay}}. On 29th January 2018 a Russian Su-27 passed within five feet of an EP-3E over the Black Sea, forcing the crew to abort the mission {{ref:twz-lastop}}. Another Su-27 made a close pass in international airspace on 5th November 2018, and on 19th July 2019 a Venezuelan Su-30 shadowed an EP-3 aggressively over the Caribbean {{ref:wiki-ep3}}.",
+          "The Navy planned a 737-based replacement, the EP-X, which was studied in August 2009, delayed that September and cancelled in the February 2010 budget. The Navy turned instead to the MQ-4C Triton and MQ-8B Fire Scout unmanned aircraft {{ref:wiki-ep3}}, and in the end the EP-3E's work was split between the P-8A Poseidon, the Triton and other assets, including ones in space {{ref:twz-lastop}}."
+        ]
+      },
+      {
+        "heading": "Retirement & Japan's EP-3",
+        "paragraphs": [
+          "VQ-1 was due to stop flying the EP-3E by 30th September 2024, but the Navy kept its last detachment flying past that date for operational needs. Once a Triton base opened in the 5th Fleet area on 1st October 2024, BuNo 159893 flew the type's last operational mission there on 29th October, and BuNo 161410 returned from Souda Bay in Crete on 4th November {{ref:twz-lastop}}. At an informal ceremony at Whidbey Island on 12th February 2025 the squadron said goodbye to 159893, the last of the 26 EP-3Es, which flew away for the last time the next day {{ref:seapower-retire}}. VQ-1 retired its last P-3C on 21st February and was decommissioned on 28th March 2025 {{ref:wiki-vq1}}. The Hainan aircraft, 156511, had already been towed from the boneyard at Davis-Monthan to the Pima Air & Space Museum in October 2024 {{ref:twz-lastop}}.",
+          "Japan's five EP-3s have flown with the Maritime Self-Defense Force since 1991 {{ref:janes-p1ew}}, operating with Air Reconnaissance Squadron 81 at Iwakuni, which held a bilateral exercise with VQ-1's EP-3Es from 29th August to 1st September 2023 {{ref:jmsdf-2023}}. Japan's defence ministry has said the EP-3 will become harder to maintain, and it requested 41.4 billion yen ($288.2 million) for fiscal 2025 to develop an electronic warfare version of the Kawasaki P-1 to replace it {{ref:defensepost-p1ew}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-ep3",
+      "name": "Lockheed EP-3",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lockheed_EP-3"
+    },
+    {
+      "id": "seapower-retire",
+      "name": "Navy Retires Last EP-3E Electronic Reconnaissance Aircraft",
+      "publisher": "Seapower",
+      "url": "https://seapowermagazine.org/?p=30609"
+    },
+    {
+      "id": "wiki-hainan",
+      "name": "Hainan Island incident",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hainan_Island_incident"
+    },
+    {
+      "id": "wiki-ep3-variants",
+      "name": "EP-3E (variants)",
+      "publisher": "Wikiwand / Wikipedia",
+      "url": "https://www.wikiwand.com/en/articles/EP-3E"
+    },
+    {
+      "id": "wiki-vq1",
+      "name": "VQ-1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/VQ-1"
+    },
+    {
+      "id": "gs-vq1",
+      "name": "Fleet Air Recon Squadron ONE [VQ-1]",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/agency/navy/vq-1.htm"
+    },
+    {
+      "id": "pima-ep3e",
+      "name": "Lockheed EP-3E ARIES II",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/designation/ep-3e/"
+    },
+    {
+      "id": "navair-final",
+      "name": "Maritime Patrol and Reconnaissance Aircraft Program Office Celebrates Final Visit by EP-3E ARIES II Aircraft",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/news/Maritime-Patrol-and-Reconnaissance-Aircraft-Program-Office-Celebrates-Final-Visit-EP-3E-ARIES"
+    },
+    {
+      "id": "twz-lastop",
+      "name": "EP-3E Aries II Spy Plane Has Flown Its Last Operational Mission",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/air/ep-3e-aries-ii-spy-plane-has-flown-its-last-operational-mission"
+    },
+    {
+      "id": "aviationist-delay",
+      "name": "U.S. Navy Postpones Retirement Of The EP-3E Spyplane Amid Ongoing Operational Commitments",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/10/11/ep-3e-retirement/"
+    },
+    {
+      "id": "janes-p1ew",
+      "name": "Japan seeks additional funding for new electronic warfare aircraft",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/japan-seeks-additional-funding-for-new-electronic-warfare-aircraft"
+    },
+    {
+      "id": "jmsdf-2023",
+      "name": "EP-3 and OP-3C from Air Reconnaissance Squadron 81 conduct bilateral exercise with U.S. Navy EP-3E",
+      "publisher": "Japan Maritime Self-Defense Force",
+      "url": "https://www.mod.go.jp/msdf/sf/english/news/2023/09/0901.html"
+    },
+    {
+      "id": "defensepost-p1ew",
+      "name": "Japan electronic warfare aircraft based on Kawasaki P-1",
+      "publisher": "The Defense Post",
+      "url": "https://thedefensepost.com/2024/09/23/japan-electronic-warfare-aircraft-kawasaki-p1/amp/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "EP-3E Aries II Completes Final Flight in U.S. 5th Fleet Area of Operations - DVIDS",
+      "url": "https://www.dvidshub.net/news/printable/484798"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-09",
+      "change": "Added the Lockheed EP-3 - the Bat Rack and ARIES versions, the full Hainan Island story, the 2018 Black Sea intercept, the Navy's last EP-3E flight in February 2025 and Japan's five aircraft.",
+      "author": "planesdb"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2001-04-01",
+      "title": "Hainan Island collision with a Chinese J-8II",
+      "tag": "Mid-air collision",
+      "summary": "EP-3E BuNo 156511 collided with a PLA Navy J-8II about 70 miles from Hainan. The J-8 pilot, Lt. Cdr. Wang Wei, was killed. The EP-3 dropped about 14,000 ft before Lt. Shane Osborn regained control and landed at Lingshui. The 24 crew were held until 11th April and the dismantled aircraft was returned on 3rd July 2001.",
+      "source": "https://en.wikipedia.org/wiki/Hainan_Island_incident",
+      "fatalities": 1
+    },
+    {
+      "date": "2018-01-29",
+      "title": "Su-27 passes within five feet over the Black Sea",
+      "tag": "Intercept",
+      "summary": "A Russian Su-27 came within about five feet of an EP-3E in international airspace over the Black Sea, forcing the crew to abort the mission.",
+      "source": "https://www.twz.com/air/ep-3e-aries-ii-spy-plane-has-flown-its-last-operational-mission"
+    },
+    {
+      "date": "2019-07-19",
+      "title": "Shadowed by a Venezuelan Su-30",
+      "tag": "Intercept",
+      "summary": "A Venezuelan Su-30 aggressively shadowed a U.S. EP-3 over the Caribbean Sea.",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_EP-3"
+    },
+    {
+      "date": "2024-10-29",
+      "title": "Last operational mission",
+      "tag": "Milestone",
+      "summary": "EP-3E BuNo 159893 flew the type's final operational mission in the U.S. 5th Fleet area before returning to NAS Whidbey Island.",
+      "source": "https://www.dvidshub.net/news/printable/484798"
+    },
+    {
+      "date": "2025-02-13",
+      "title": "Last U.S. Navy EP-3E retired",
+      "tag": "Retirement",
+      "summary": "After a farewell at NAS Whidbey Island the day before, BuNo 159893, the last of 26 EP-3Es, flew away for the last time.",
+      "source": "https://seapowermagazine.org/?p=30609"
+    }
+  ]
+}

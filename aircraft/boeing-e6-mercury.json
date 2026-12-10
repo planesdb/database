@@ -1,0 +1,135 @@
+{
+  "name": "E-6 Mercury",
+  "fullName": "Boeing E-6 Mercury",
+  "manufacturer": "Boeing",
+  "originCountry": { "name": "United States", "code": "us" },
+  "category": "military",
+  "categories": ["spy-planes"],
+  "role": "Airborne Command Post & Nuclear Communications Relay",
+  "tagline": "The Boeing E-6 Mercury is a 707-based airborne command post and communications relay aircraft flown by the U.S. Navy, linking the President to ballistic missile submarines and able to launch Minuteman III missiles from the air. Sixteen were built and all still fly from Tinker AFB as E-6Bs.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "specifications": {
+    "specificationsNote": "Figures are for the E-6B. Wikipedia's infobox gives the airframe as a 707-300 and its text as a 707-320. Service entry with VQ-3 is given as August 1989, and as July 1989 in one place. The unit cost is the figure quoted in the press in October 2019; no source says what it covers or what year's dollars it is in, so it has not been adjusted for inflation.",
+    "maxSpeed": { "mph": 601, "text": "522 kn (601 mph / 967 km/h)" },
+    "cruiseSpeed": "524 mph (842 km/h, 455 kn) at 40,000 ft",
+    "range": { "miles": 7595, "text": "7,595 mi (12,223 km, 6,600 nmi)" },
+    "serviceCeiling": { "ft": 40000, "text": "40,000 ft (12,200 m)" },
+    "wingspan": { "ft": 148.3, "text": "148 ft 4 in (45.21 m)" },
+    "length": { "ft": 150.3, "text": "150 ft 4 in (45.82 m)" },
+    "height": { "ft": 42.4, "text": "42 ft 5 in (12.93 m)" },
+    "weight": "empty: 172,795 lb (78,378 kg); MTOW: 342,000 lb (155,129 kg)",
+    "engines": "4 x CFM International CFM56-2A-2 turbofans",
+    "armament": "None",
+    "crew": "22",
+    "endurance": "10 h 30 min unrefuelled; 72 h with repeated air-to-air refuelling",
+    "combatLosses": "None. No E-6 has been lost. Two Class A mishaps in 2019, a hangar strike at Tinker AFB and a bird strike during a touch-and-go, damaged one aircraft each.",
+    "firstFlight": { "date": "1987-02-19", "year": 1987 },
+    "serviceEntryDate": "1989-08",
+    "retiredDate": null,
+    "numberBuilt": 16,
+    "unitCost": {
+      "usd": 141700000,
+      "text": "$141.7M (figure quoted in 2019, not inflation-adjusted)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    { "code": "E-6A", "desc": "The original TACAMO version, built to replace the Navy's EC-130Q Hercules in relaying orders to ballistic missile submarines over very low frequency radio. Boeing built 16 on the 707 airframe with four CFM56-2A-2 turbofans. The first flew on 19th February 1987, VQ-3 took it into service in 1989 and VQ-4 followed in January 1991. All were later rebuilt as E-6Bs." },
+    { "code": "E-6B", "desc": "The dual-role upgrade that added the Looking Glass airborne command post mission for U.S. Strategic Command to TACAMO. All 16 E-6As were converted, with the first E-6B accepted in December 1997 and the final upgrade delivered in December 2006. It added a battle staff area and the Airborne Launch Control System for Minuteman III missiles, deployed in October 1998, and later received a 737 Next Generation cockpit." }
+  ],
+  "operators": [
+    { "name": "United States Navy", "role": "Sole Operator", "status": "In Service", "since": "1989", "fleetSize": "16 E-6B (all 16 built)", "homeBase": "Tinker AFB, Oklahoma (VQ-3, VQ-4 and VQ-7)" }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "E6",
+    "howToFind": "E-6Bs regularly appear on public trackers flying from Tinker AFB in Oklahoma. A long session of tight, slow circles over the sea is the trailing wire antenna in use - that is how one was spotted off the northeastern U.S. coast in December 2019. The aircraft have also been seen on deployment in Europe, Guam and, since 2025, Greenland."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": ["e-6", "e6", "e-6a", "e-6b", "mercury", "tacamo", "take charge and move out", "looking glass", "doomsday plane", "boeing 707", "vlf", "airborne launch control system", "alcs", "vq-3", "vq-4", "tinker afb", "us navy", "nuclear command and control"],
+  "quickFacts": [
+    "The main VLF antenna trailed by the E-6B is just over five miles long, and crews fly steep circles close to the stall for hours so that it hangs almost straight down.",
+    "On 5th November 2024 Air Force missileers on board a Navy E-6B launched an unarmed Minuteman III from Vandenberg, and its re-entry vehicles travelled about 4,200 miles to Kwajalein Atoll.",
+    "Its endurance is 10 h 30 min on internal fuel, but with repeated air-to-air refuelling an E-6B can stay airborne for 72 hours.",
+    "2019 brought two Class A mishaps in eight months: one E-6B hit a hangar with its tail while being towed at Tinker AFB, and another swallowed a bird during a touch-and-go.",
+    "Its replacement, the C-130J-based E-130J, is planned as a fleet of 31 aircraft, almost twice the 16 E-6Bs in service."
+  ],
+  "article": {
+    "overview": [
+      "The Boeing E-6 Mercury is an American airborne command post and communications relay aircraft, built by Boeing for the U.S. Navy on the airframe of the 707 airliner. It carries two nuclear missions: TACAMO (\"Take Charge And Move Out\"), which relays orders from the National Command Authority to the Navy's ballistic missile submarines, and Looking Glass, U.S. Strategic Command's airborne command post, which can take over if the command centre at Offutt AFB loses contact with nuclear forces {{ref:wiki-e6}}. Sixteen were delivered between 1988 and 1992, all have since been rebuilt as E-6Bs, and the fleet is based at Tinker AFB in Oklahoma {{ref:wiki-e6}}.",
+      "The E-6B is one of the few aircraft able to launch an intercontinental ballistic missile, using the Airborne Launch Control System it carries for the Air Force's Minuteman III force {{ref:wiki-e6}}. The Navy is replacing it with the C-130J-based E-130J, and a Pentagon report in April 2026 put the planned successor fleet at 31 aircraft {{ref:twz-e130j-fleet}}."
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the TACAMO Mission",
+        "paragraphs": [
+          "The E-6 was ordered to take the TACAMO role over from the Navy's EC-130Q Hercules. The first aircraft was rolled out at Renton in December 1986 and flew on 19th February 1987, and it went to the Navy for testing in July 1988. VQ-3 began flying it operationally in 1989, VQ-4 received its first E-6As in January 1991, and the last EC-130Q was withdrawn that June. The aircraft was given the name Mercury in the autumn of 1991 {{ref:wiki-e6}}.",
+          "The mission exists because radio struggles to reach a submerged submarine. Very low frequency signals can reach a boat about 60 feet under the surface, but they carry data so slowly that only short, simple traffic such as Emergency Action Messages can be sent. The submarine trails its own long antenna to listen, or floats it up on a buoy while staying deep, which lets ballistic missile submarines keep hidden without surfacing {{ref:twz-wire}}."
+        ]
+      },
+      {
+        "heading": "Design & the Five-Mile Wire",
+        "paragraphs": [
+          "The airframe is a 707 with four CFM56-2A-2 turbofans in place of the airliner's original engines, and a refuelling receptacle on the upper forward fuselage so it can take fuel from KC-135 and KC-46 tankers. On internal fuel an E-6B can stay up for 10 hours 30 minutes. One refuelling stretches that to nearly 29 hours, and with repeated refuelling it can remain airborne for 72 hours {{ref:wiki-e6}}.",
+          "To transmit, the E-6B unreels a primary VLF antenna just over five miles long, steadied by a drogue at its end, and a shorter second antenna that drops out of a trapdoor in the tail. The crew then flies a steep, tight turn above 20,000 feet at a speed close to the stall, repeated for hours, so that the wire hangs as close to vertical as possible. In December 2019 a flight tracker caught an E-6B doing this hundreds of miles off the northeastern U.S. coast, which is how the pattern became widely known {{ref:twz-wire}}."
+        ]
+      },
+      {
+        "heading": "The E-6B & Looking Glass",
+        "paragraphs": [
+          "The E-6B upgrade turned the Mercury into a dual-role aircraft by adding the Looking Glass airborne command post mission alongside TACAMO. Each aircraft gained a battle staff area for a team of senior officers, and the Airborne Launch Control System was deployed in October 1998. The first E-6B was accepted in December 1997, and the last of the 16 conversions was delivered in December 2006. The fleet was later given the flight deck of the 737 Next Generation {{ref:wiki-e6}}.",
+          "As Looking Glass, an E-6B provides survivable airborne nuclear command, control and communications for the President, the Secretary of Defense and U.S. Strategic Command, and it can launch land-based missiles through the airborne launch system {{ref:navy-e130j}}. The fleet is flown by VQ-3, VQ-4 and the training squadron VQ-7 {{ref:wiki-e6}}."
+        ]
+      },
+      {
+        "heading": "Launching Minuteman III from the Air",
+        "paragraphs": [
+          "The Air Force's 625th Strategic Operations Squadron at Offutt AFB operates the launch system, the only alternative way of launching a Minuteman III other than from its own launch control centre. On 16th August 2022 its missileers flew aboard a Navy E-6B with crew from the Navy's Strategic Communications Wing and launched an unarmed Minuteman III from Vandenberg at 12:49 a.m. Pacific time, to show the system worked {{ref:afgsc-2022}}.",
+          "The same kind of launch was flown in Glory Trip 220, an operational test of the ICBM force chosen at random by Air Force Global Strike Command, which sent a single re-entry vehicle 4,200 miles to the Ronald Reagan Test Site at Kwajalein Atoll in the Marshall Islands {{ref:afgsc-gt220}}. On 5th November 2024 another unarmed Minuteman III, this one carrying multiple re-entry vehicles, was launched from an E-6B at 11:01 p.m. Pacific time and travelled about 4,200 miles to Kwajalein {{ref:kirtland-2024}}."
+        ]
+      },
+      {
+        "heading": "Mishaps & Deployments",
+        "paragraphs": [
+          "On 7th February 2019 an E-6B was damaged while being towed out of a hangar at Tinker AFB when its tail fin struck the building. The only person aboard was the brake rider, nobody was hurt, and the Naval Safety Center classed it as a Class A mishap, meaning at least $2 million of damage {{ref:nt-hangar}}. On 2nd October 2019 an E-6B from the test squadron VX-20 at Patuxent River ingested a bird during a touch-and-go with a test team aboard. The damage came to at least $2 million, making it a second Class A mishap for the year, and the aircraft returned to service once the engine had been replaced. It was the second E-6B bird strike after one in 2018 {{ref:mt-birdstrike}}.",
+          "E-6Bs have flown regularly over the northeastern Pacific and northwestern Atlantic and have been forward-deployed to Guam, Norway, Germany, Spain and the UK. In August 2025 one flew from Tinker AFB to Pituffik Space Base in Greenland, the first E-6B deployment there, and spent several hours over the Labrador Sea. The Navy described the flights as routine work with nuclear submarines {{ref:armyrec-greenland}}."
+        ]
+      },
+      {
+        "heading": "The E-130J & Current Status",
+        "paragraphs": [
+          "The Navy picked a version of the Lockheed Martin C-130J as the next TACAMO aircraft and announced the name E-130J in October 2024 {{ref:wiki-e6}}. Northrop Grumman received a $3.5 billion contract to integrate the mission systems, covering three engineering development aircraft with options for up to three test aircraft and six in the first production lot {{ref:navy-e130j}}. The Navy bought its first three C-130J-30s in September 2024 and accepted the first of them at Marietta, Georgia, on 15th October 2026, with the programme now named Phoenix II {{ref:twz-phoenix}}.",
+          "A Pentagon report dated 21st April 2026 set the plan at 31 E-130Js, six pre-production and 25 production aircraft, and said operational testing cannot begin before June 2033. The E-6Bs will only be retired as E-130Js arrive. Keeping the 16 Mercurys flying has become harder: pilot training has eaten into the operational fleet, the Navy now trains pilots on a contractor-owned 737NG, and a plan to turn a former RAF E-3D into a trainer was dropped {{ref:twz-e130j-fleet}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-e6", "name": "Boeing E-6 Mercury", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Boeing_E-6_Mercury" },
+    { "id": "twz-e130j-fleet", "name": "Navy Doomsday Plane Fleet To Almost Double In Size With New E-130Js", "publisher": "The War Zone", "url": "https://www.twz.com/air/navy-doomsday-plane-fleet-to-almost-double-in-size-with-new-e-130js" },
+    { "id": "twz-wire", "name": "Here's Why An E-6B Doomsday Plane Was Flying Tight Circles Off The Jersey Shore Today", "publisher": "The War Zone", "url": "https://www.twz.com/31477/heres-why-an-e-6b-doomsday-plane-was-flying-tight-circles-off-the-jersey-shore-today" },
+    { "id": "navy-e130j", "name": "Navy Awards $3.5B Contract to Northrop Grumman to Develop Successor to E-6B Mercury", "publisher": "U.S. Navy", "url": "https://www.navy.mil/Press-Office/News-Stories/Article/4166093/navy-awards-35b-contract-to-northrop-grumman-to-develop-successor-to-e-6b-mercu/" },
+    { "id": "afgsc-2022", "name": "AFGSC tests unarmed Minuteman III from airborne control center", "publisher": "Air Force Global Strike Command", "url": "https://www.afgsc.af.mil/News/Article-Display/Article/3128925/afgsc-tests-unarmed-minuteman-iii-from-airborne-control-center" },
+    { "id": "afgsc-gt220", "name": "Glory Trip 220: An aircrew's perspective", "publisher": "Air Force Global Strike Command", "url": "https://www.afgsc.af.mil/News/Article-Display/Article/1173936/glory-trip-220-an-aircrews-perspective/" },
+    { "id": "kirtland-2024", "name": "Minuteman III test launch showcases readiness of U.S. nuclear forces", "publisher": "Kirtland Air Force Base", "url": "https://www.kirtland.af.mil/News/Article-Display/Article/3958773/minuteman-iii-test-launch-showcases-readiness-of-us-nuclear-forces-safe-effecti/" },
+    { "id": "nt-hangar", "name": "Here's what happened to a Navy plane that's vital to America's nuclear triad", "publisher": "Navy Times", "url": "https://www.navytimes.com/news/your-navy/2019/02/20/heres-what-happened-to-a-navy-plane-thats-vital-to-americas-nuclear-triad" },
+    { "id": "mt-birdstrike", "name": "Bird strike grounds Navy 'doomsday' aircraft", "publisher": "Military Times", "url": "https://www.militarytimes.com/news/your-military/2019/10/17/bird-strike-grounds-navy-doomsday-aircraft/" },
+    { "id": "armyrec-greenland", "name": "US Navy deploys first E-6B Mercury nuclear command aircraft in Greenland", "publisher": "Army Recognition", "url": "https://www.armyrecognition.com/archives/archives-aerospace-defense/defense-news-aerospace-2025/us-navy-deploys-first-e-6b-mercury-nuclear-command-aircraft-in-greenland-for-arctic-defense" },
+    { "id": "twz-phoenix", "name": "First C-130J For Navy's New E-130J Phoenix II Ballistic Submarine Communications Fleet Delivered", "publisher": "The War Zone", "url": "https://www.twz.com/air/first-c-130j-for-navys-new-e-130j-phoenix-ii-ballistic-submarine-communications-fleet-delivered" }
+  ],
+  "furtherReading": [
+    { "name": "Navy 'doomsday plane' grounded after bird strike - The Spokesman-Review", "url": "https://www.spokesman.com/stories/2019/oct/23/navy-doomsday-plane-grounded-after-bird-strike" }
+  ],
+  "changelog": [
+    { "date": "2026-12-09", "change": "Added the Boeing E-6 Mercury - the TACAMO and Looking Glass story, the five-mile trailing wire, airborne Minuteman launches, the 2019 mishaps and the E-130J replacement.", "author": "planesdb" }
+  ],
+  "accidentsAndIncidents": [
+    { "date": "1987-02-19", "title": "First flight", "tag": "First flight", "summary": "The first E-6, rolled out at Renton in December 1986, made its first flight.", "source": "https://en.wikipedia.org/wiki/Boeing_E-6_Mercury" },
+    { "date": "2019-02-07", "title": "Tail strikes hangar while under tow at Tinker AFB", "tag": "Ground accident", "summary": "An E-6B's tail fin struck a hangar as it was being towed out at Tinker AFB, Oklahoma. Only the brake rider was aboard and nobody was hurt. The Naval Safety Center classed it as a Class A mishap ($2 million or more).", "source": "https://www.navytimes.com/news/your-navy/2019/02/20/heres-what-happened-to-a-navy-plane-thats-vital-to-americas-nuclear-triad", "fatalities": 0 },
+    { "date": "2019-10-02", "title": "Bird strike during touch-and-go", "tag": "Bird strike", "summary": "A VX-20 test E-6B ingested a bird into one engine during a touch-and-go with a test team aboard. Damage was at least $2 million, a Class A mishap. Nobody was hurt and the aircraft returned to service after an engine change.", "source": "https://www.militarytimes.com/news/your-military/2019/10/17/bird-strike-grounds-navy-doomsday-aircraft/", "fatalities": 0 },
+    { "date": "2022-08-16", "title": "Unarmed Minuteman III launched from an E-6B", "tag": "Milestone", "summary": "Missileers of the 625th Strategic Operations Squadron, flying aboard a Navy E-6B, launched an unarmed Minuteman III from Vandenberg using the Airborne Launch Control System.", "source": "https://www.afgsc.af.mil/News/Article-Display/Article/3128925/afgsc-tests-unarmed-minuteman-iii-from-airborne-control-center" },
+    { "date": "2024-11-05", "title": "Airborne launch with multiple re-entry vehicles", "tag": "Milestone", "summary": "An unarmed Minuteman III carrying multiple re-entry vehicles was launched from an E-6B and travelled about 4,200 miles to Kwajalein Atoll.", "source": "https://www.kirtland.af.mil/News/Article-Display/Article/3958773/minuteman-iii-test-launch-showcases-readiness-of-us-nuclear-forces-safe-effecti/" },
+    { "date": "2026-10-15", "title": "First aircraft for the E-130J replacement delivered", "tag": "Programme milestone", "summary": "The Navy accepted the first C-130J-30 for the E-130J Phoenix II programme at Marietta, Georgia. It still needs its mission systems before it can take over from the E-6B.", "source": "https://www.twz.com/air/first-c-130j-for-navys-new-e-130j-phoenix-ii-ballistic-submarine-communications-fleet-delivered" }
+  ]
+}

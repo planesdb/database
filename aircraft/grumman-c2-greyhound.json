@@ -1,0 +1,155 @@
+{
+  "name": "C-2 Greyhound",
+  "fullName": "Grumman C-2 Greyhound",
+  "manufacturer": "Grumman (later Northrop Grumman)",
+  "originCountry": { "name": "United States", "code": "us" },
+  "category": "military",
+  "categories": ["cargo"],
+  "role": "Carrier Onboard Delivery (COD) Transport",
+  "tagline": "The Grumman C-2 Greyhound was a twin-turboprop carrier onboard delivery aircraft, developed from the E-2 Hawkeye to fly passengers, mail and cargo between shore bases and U.S. Navy aircraft carriers. It served from 1966 until its last flight on 28th July 2026, when the CMV-22B Osprey took over.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "specifications": {
+    "specificationsNote": "Figures are for the C-2A(R). Height is Wikipedia's 15 ft 10.5 in; the U.S. Naval Academy gives 17 ft 2 in. Range is with a 10,000 lb payload (1,500 nmi lightly loaded, 2,000 nmi ferry). Service entry is 1966; no exact date is published. The number built is 17 C-2As and 39 C-2A(R)s, not counting the two YC-2A prototypes. The unit cost is the U.S. Navy fact file figure, which does not say what year's dollars it is in, so it has not been adjusted for inflation.",
+    "maxSpeed": { "mph": 395, "text": "343 kn (395 mph / 635 km/h)" },
+    "cruiseSpeed": "289 mph (465 km/h, 251 kn) at 28,700 ft",
+    "range": { "miles": 1496, "text": "1,496 mi (2,408 km, 1,300 nmi) with 10,000 lb" },
+    "serviceCeiling": { "ft": 33500, "text": "33,500 ft (10,210 m)" },
+    "wingspan": { "ft": 80.6, "text": "80 ft 7 in (24.56 m)" },
+    "length": { "ft": 56.8, "text": "56 ft 10 in (17.3 m)" },
+    "height": { "ft": 15.9, "text": "15 ft 10.5 in (4.84 m)" },
+    "weight": "empty: 33,746 lb (15,307 kg); MTOW: 60,000 lb (27,216 kg)",
+    "engines": "2 x Allison T56-A-425 turboprops, 4,600 shp each, with 8-blade NP2000 propellers",
+    "armament": "None",
+    "crew": "4 (2 pilots and 2 loadmasters)",
+    "capacity": "26 passengers, 12 stretcher patients, or 10,000 lb (4,536 kg) of cargo",
+    "combatLosses": "None to enemy action. Accidents were frequent in the Vietnam years, including a VRC-50 aircraft that disappeared over the Gulf of Tonkin on 2nd October 1969 with 27 aboard, and the last loss was in the Philippine Sea on 22nd November 2017, when three of 11 aboard were killed.",
+    "firstFlight": { "date": "1964-11-18", "year": 1964 },
+    "serviceEntryDate": "1966",
+    "retiredDate": "2026-07-28",
+    "numberBuilt": 56,
+    "unitCost": {
+      "usd": 38960000,
+      "text": "$38.96M (U.S. Navy figure, price year not stated)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    { "code": "YC-2A", "desc": "Two prototypes built by Grumman from the E-2A Hawkeye, keeping its wing, engines and four-fin tail but with a wider fuselage and a rear loading ramp. The first flew on 18th November 1964. One was lost on 29th April 1965 when it ditched in Long Island Sound, killing four, but production of the C-2A went ahead that year." },
+    { "code": "C-2A", "desc": "The original production version, 17 of which were built between 1965 and 1968 and entered service in 1966. They flew passengers, mail and cargo to carriers off Vietnam, where VRC-50 lost several in accidents between 1969 and 1971. The surviving aircraft were overhauled in 1973 to extend their lives, and the very first Greyhound delivered, in 1966, was still flying to USS John F. Kennedy in 1984." },
+    { "code": "C-2A(R)", "desc": "The Reprocured C-2A. With the original fleet worn out, the Navy ordered 39 new aircraft in 1984, built between 1985 and 1989 with a stronger airframe and avionics based on the E-2C. From 2010 the whole fleet received eight-blade NP2000 propellers and navigation updates, and a service life extension programme kept them flying until VRC-40 made the last flight on 28th July 2026." }
+  ],
+  "operators": [
+    { "name": "United States Navy", "role": "Sole Operator", "status": "Retired", "since": "1966", "fleetSize": "56 built (17 C-2A and 39 C-2A(R)); fewer than 15 still flying at retirement", "homeBase": "NS Norfolk (VRC-40), NAS North Island (VRC-30) and Cubi Point (VRC-50)" }
+  ],
+  "survivors": {
+    "intro": "With the last Greyhounds retired in July 2026 the museum list is still growing, but four are already accounted for, including the aircraft that made the type's final flight.",
+    "airframes": [
+      { "serial": "BuNo 162159", "name": null, "location": "National Naval Aviation Museum", "place": "NAS Pensacola, Florida, United States", "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4559787/c-2a-greyhounds-six-decades-of-service-ends-with-landing-at-nas-pensacola/", "note": "The VRC-40 aircraft that made the C-2's final in-service flight on 28th July 2026, after a formation flypast with the Blue Angels. It is being restored for public display in 2027.", "featured": true, "countryCode": "us", "country": "United States" },
+      { "serial": "BuNo 162157", "name": null, "location": "Valiant Air Command Warbird Museum", "place": "Titusville, Florida, United States", "url": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "note": "A second retired VRC-40 Greyhound, transferred to the museum after the squadron's sundown in July 2026.", "featured": false, "countryCode": "us", "country": "United States" },
+      { "serial": "BuNo 162142", "name": null, "location": "Patuxent River Naval Air Museum", "place": "Lexington Park, Maryland, United States", "url": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "note": "A C-2A(R) on display next to the Navy's main test centre at NAS Patuxent River.", "featured": false, "countryCode": "us", "country": "United States" },
+      { "serial": "BuNo 162174", "name": null, "location": "Museu Aeroespacial Paulista", "place": "São Paulo, Brazil", "url": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "note": "The only Greyhound listed on display outside the United States.", "featured": false, "countryCode": "br", "country": "Brazil" }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "No C-2 flies any more. The last one landed at NAS Pensacola on 28th July 2026 and is due to go on display at the National Naval Aviation Museum there in 2027."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": ["c-2", "c2", "c-2a", "c-2a(r)", "greyhound", "cod", "carrier onboard delivery", "e-2 hawkeye", "vrc-40", "rawhides", "vrc-30", "providers", "vrc-50", "password 33", "cmv-22b", "carrier aviation", "us navy"],
+  "quickFacts": [
+    "Over 60 years the Greyhound flew more than 500,000 hours and carried over 2.5 million passengers and 100 million pounds of cargo to and from the fleet.",
+    "Its last flight, on 28th July 2026, ended at NAS Pensacola after a formation with the Blue Angels, watched by nearly 6,000 people.",
+    "The Navy took the unusual step of reopening production in 1984, ordering 39 new C-2A(R)s almost two decades after the original batch.",
+    "Of its four tail fins, three carry rudders. The fourth, on the inner left, is known as the \"executive tail\".",
+    "In June and July 2011 two VRC-40 Greyhounds flew from the French base at Toulon-Hyères to supply the French carrier Charles de Gaulle during the Libya campaign.",
+    "When the call sign Password 33 crashed in the Philippine Sea in 2017, eight of the 11 aboard survived. The wreck sank to 5,640 m, and the remains of the three lost were recovered in May 2019."
+  ],
+  "article": {
+    "overview": [
+      "The Grumman C-2 Greyhound is an American twin-engine carrier onboard delivery (COD) aircraft, developed by Grumman (later Northrop Grumman) from the E-2 Hawkeye to carry passengers, mail and cargo between shore bases and U.S. Navy aircraft carriers. It shared the Hawkeye's folding wings and engines but had a wider fuselage with a rear loading ramp {{ref:wiki-c2}}.",
+      "Two prototypes first flew on 18th November 1964 and 56 production aircraft were built in two batches, the second ordered in 1984 to replace the first {{ref:wiki-c2}}. The Greyhound served from 1966 until 28th July 2026, when its final flight ended at NAS Pensacola and the CMV-22B Osprey took over the carrier delivery role {{ref:navy-final}}."
+    ],
+    "sections": [
+      {
+        "heading": "From Hawkeye to Greyhound",
+        "paragraphs": [
+          "Grumman based the C-2 on the E-2 Hawkeye airborne early warning aircraft, keeping its wings, which fold for stowage on a carrier, its engines and its tail of four vertical fins, three of which carry rudders. The fourth, on the inner left, is nicknamed the \"executive tail\". The fuselage was widened and given a rear ramp, a powered winch and a cage system for tying down cargo {{ref:wiki-c2}}. Some parts were shared with the E-2 and the A-6 Intruder to make support easier {{ref:wikiwand-c2}}.",
+          "Two YC-2A prototypes were built, and the first flew on 18th November 1964. One was lost on 29th April 1965 when it ditched in Long Island Sound, killing four. Production of the C-2A began in 1965 and the type was introduced in 1966, with 17 built by 1968 {{ref:wiki-c2}}. The original aircraft were overhauled in 1973 to extend their working lives {{ref:usna-c2}}."
+        ]
+      },
+      {
+        "heading": "Vietnam & the VRC-50 Losses",
+        "paragraphs": [
+          "During the Vietnam War, VRC-50 flew Greyhounds from Cubi Point in the Philippines to the carriers off Vietnam, and the work was costly. On 2nd October 1969 one of its aircraft disappeared over the Gulf of Tonkin with 27 people aboard, all of whom were listed as missing in action. On 15th December 1970 another crashed after launching from USS Ranger, killing four crew and five passengers, and on 12th December 1971 a C-2 flying from Cubi Point to Tan Son Nhat crashed, killing four crew and six passengers {{ref:wiki-c2}}.",
+          "Not every emergency ended in loss. On 2nd July 1969 a VRC-50 aircraft suffered an engine and propeller failure that depressurised the cabin, and the crew brought it back safely, earning the pilot the Air Medal. The run of losses continued beyond the war zone, though: a Naval Test Pilot School aircraft crashed after leaving NAS Patuxent River on 23rd August 1971, killing three, one crashed while landing aboard USS Independence on 29th January 1972, killing two, and on 16th November 1973 a Greyhound crashed after taking off from Chania in Crete, killing seven of the 10 aboard {{ref:wiki-c2}}."
+        ]
+      },
+      {
+        "heading": "The Carrier's Delivery Van",
+        "paragraphs": [
+          "The Greyhound could carry 26 passengers, 12 stretcher patients or 10,000 lb of cargo, including jet engines and special stores, and was flown by two pilots and two loadmasters {{ref:wiki-c2}}. Its cargo hold had 860 cu ft of space {{ref:wikiwand-c2}}. The ramp could be opened in flight to airdrop supplies and people, and an onboard auxiliary power unit let it start its engines and run its systems at remote airfields without ground equipment {{ref:navair-c2}}.",
+          "The aircraft also carried the Navy's last enlisted aircrew in tailhook aircraft. Speaking at the final landing, Goodspeed of the National Naval Aviation Museum pointed out that the Greyhound's retirement ended that era too {{ref:dvids-final}}. From 2010 the C-2A(R) fleet received new eight-blade propellers in place of the original four-blade units, along with navigation updates, and every aircraft was to complete a service life extension programme by 2015 {{ref:wiki-c2}}."
+        ]
+      },
+      {
+        "heading": "The Reprocured C-2A(R)",
+        "paragraphs": [
+          "By the early 1980s the original fleet was worn out, and in 1984 the Navy reopened production with a contract for 39 new aircraft. Called the Reprocured C-2A because they looked so similar to the originals, they had substantial airframe and avionics improvements {{ref:navy-c2}}, and they were built between 1985 and 1989 {{ref:wiki-c2}}. Between November 1985 and February 1987 VR-24, flying seven of the new aircraft, delivered two million pounds of cargo, two million pounds of mail and 14,000 passengers to the fleet in European and Mediterranean waters {{ref:navy-c2}}.",
+          "Greyhounds supported carriers through Operations Desert Shield and Desert Storm and Operation Enduring Freedom. In June and July 2011 two VRC-40 aircraft were sent to the French Navy base at Toulon-Hyères to supply the French carrier Charles de Gaulle during the NATO operation over Libya {{ref:wiki-c2}}."
+        ]
+      },
+      {
+        "heading": "Password 33: The 2017 Crash",
+        "paragraphs": [
+          "On the afternoon of 22nd November 2017 a C-2A of VRC-30's Detachment Five, forward-deployed at Naval Air Facility Atsugi in Japan, was flying from Marine Corps Air Station Iwakuni to USS Ronald Reagan in the Philippine Sea under the call sign Password 33. The weather was clear. The aircraft hit the sea at roughly 126 mph, leaving the crew no time to set up a controlled ditching, and sank 18,500 ft to the sea floor {{ref:mt-pw33}}.",
+          "Of the 11 sailors aboard, eight were rescued by helicopters of HSC-12 and flown to the carrier {{ref:c7f-names}}. A search by U.S. and Japanese ships and aircraft, led by Ronald Reagan and covering almost 1,000 square nautical miles, found no trace of the other three {{ref:usni-names}}, and on 25th November the Navy named them as Lt. Steven Combs, Airman Matthew Chialastri and Airman Apprentice Bryan Grosso {{ref:cpf-names}}. The command investigation said the crew should be commended for the efforts that let eight survive {{ref:mt-pw33}}. The wreck was found at a depth of 5,640 m and the remains of the three were recovered in May 2019 {{ref:wiki-c2}}."
+        ]
+      },
+      {
+        "heading": "Sundown & the Last Flight",
+        "paragraphs": [
+          "The Navy chose the CMV-22B Osprey to replace the Greyhound and ordered 44, with deliveries starting in 2020 {{ref:wiki-c2}}. VRC-30, which had flown the C-2A since 1981, sent its last one on an 11-hour flight from NAS North Island to Norfolk, arriving on 20th September 2023, where VRC-40 took it over {{ref:navy-vrc30}}. The training squadron VAW-120 flew its last Greyhound sortie, a ceremonial flight over the Outer Banks, on 30th October 2023 {{ref:nan-vaw120}}. The last carrier landing came aboard USS Nimitz in June 2026 {{ref:wiki-c2}}.",
+          "VRC-40, the Rawhides, held its sundown ceremony on 27th July 2026. Speakers at the ceremony said the squadron had at one point supported every deployed carrier in both fleets at the same time, the first and only squadron in Navy history to do so, and one retired aircraft was assigned to the Valiant Air Command Warbird Museum {{ref:dvids-sundown}}. The next day a Greyhound flew from Norfolk to NAS Pensacola, joined the Blue Angels for a formation flypast in front of nearly 6,000 people at the National Naval Aviation Museum and landed on Sherman Field, ending the type's service {{ref:seapower-final}}. Over six decades the C-2 flew more than 500,000 hours and carried more than 2.5 million passengers and 100 million pounds of cargo {{ref:avweb-final}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "wiki-c2", "name": "Grumman C-2 Greyhound", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound" },
+    { "id": "navy-final", "name": "C-2A Greyhound's Six Decades of Service Ends with Landing at NAS Pensacola", "publisher": "U.S. Navy", "url": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4559787/c-2a-greyhounds-six-decades-of-service-ends-with-landing-at-nas-pensacola/" },
+    { "id": "wikiwand-c2", "name": "Grumman C-2 Greyhound", "publisher": "Wikiwand / Wikipedia", "url": "https://www.wikiwand.com/en/articles/C-2A" },
+    { "id": "usna-c2", "name": "C-2A Greyhound", "publisher": "U.S. Naval Academy", "url": "https://usna.edu/NavalAviation/FixedWingAircraft/C2A_Greyhound.php" },
+    { "id": "navair-c2", "name": "C-2", "publisher": "NAVAIR", "url": "https://www.navair.navy.mil/product/C-2" },
+    { "id": "dvids-final", "name": "C-2A Greyhound's Six Decades of Service Ends with Landing at NAS Pensacola", "publisher": "DVIDS", "url": "https://www.dvidshub.net/news/printable/570994" },
+    { "id": "navy-c2", "name": "C-2A Greyhound logistics aircraft fact file", "publisher": "U.S. Navy", "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2160705/c-2a-greyhound-logistics-aircraft" },
+    { "id": "mt-pw33", "name": "Inside the harrowing final minutes before a C-2A Greyhound's fatal 2017 crash into the sea", "publisher": "Military Times", "url": "https://www.militarytimes.com/news/your-navy/2020/05/07/inside-the-harrowing-final-minutes-before-a-c-2a-greyhounds-fatal-2017-crash-into-the-sea/" },
+    { "id": "c7f-names", "name": "Navy identifies Sailors lost in C-2A crash", "publisher": "U.S. 7th Fleet", "url": "https://www.c7f.navy.mil/Media/News/Display/Article/1380397/navy-identifies-sailors-lost-in-c-2a-crash/" },
+    { "id": "usni-names", "name": "Navy Identifies 3 Sailors Presumed Dead Following C-2A Crash in Philippine Sea", "publisher": "USNI News", "url": "https://news.usni.org/2017/11/25/navy-identifies-3-sailors-presumed-dead-following-c-2a-crash-philippine-sea" },
+    { "id": "cpf-names", "name": "Navy identifies Sailors lost in C-2A crash", "publisher": "U.S. Pacific Fleet", "url": "https://www.cpf.navy.mil/Newsroom/News/Article/2693074/navy-identifies-sailors-lost-in-c-2a-crash" },
+    { "id": "navy-vrc30", "name": "VRC-30 Flies its Last C-2A Greyhound to Norfolk", "publisher": "U.S. Navy", "url": "https://www.navy.mil/Press-Office/News-Stories/Article/3536569/vrc-30-flies-its-last-c-2a-greyhound-to-norfolk/" },
+    { "id": "nan-vaw120", "name": "VAW-120 Participates in Final Flight of C-2A Greyhound", "publisher": "Naval Aviation News", "url": "https://navalaviationnews.navy.mil/Editorial-Staff-Tools/Article-Submission/Article/3729067/vaw-120-participates-in-final-flight-of-c-2a-greyhound-signifies-end-of-squadro/" },
+    { "id": "dvids-sundown", "name": "VRC-40 Holds Sundown Ceremony, Closing the Final Chapter of the C-2A Greyhound Era", "publisher": "DVIDS", "url": "https://www.dvidshub.net/news/printable/571056" },
+    { "id": "seapower-final", "name": "C-2A Greyhound's Six Decades of Service Ends with Landing at NAS Pensacola", "publisher": "Seapower", "url": "https://seapowermagazine.org/c-2a-greyhounds-six-decades-of-service-ends-with-landing-at-nas-pensacola/?print=pdf" },
+    { "id": "avweb-final", "name": "C-2A Greyhound's Six Decades of Service End at NAS Pensacola", "publisher": "AVweb", "url": "https://avweb.com/aviation-news/military-aviation/c2a-greyound-ends-service-nas-pensacola/" }
+  ],
+  "furtherReading": [
+    { "name": "C-2 Greyhound Flies for the Last Time - The Aviationist", "url": "https://theaviationist.com/2026/07/29/c-2-greyhound-flies-for-the-last-time/" }
+  ],
+  "changelog": [
+    { "date": "2026-12-09", "change": "Added the Grumman C-2 Greyhound, from the 1964 prototypes and the Vietnam losses to the 2017 Password 33 crash and the last flight to Pensacola on 28th July 2026. Four museum aircraft listed.", "author": "planesdb" }
+  ],
+  "accidentsAndIncidents": [
+    { "date": "1964-11-18", "title": "First flight", "tag": "First flight", "summary": "The first YC-2A prototype, developed from the E-2 Hawkeye, made its first flight.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound" },
+    { "date": "1965-04-29", "title": "YC-2A prototype ditches in Long Island Sound", "tag": "Crash", "summary": "One of the two YC-2A prototypes ditched in Long Island Sound, killing four.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "fatalities": 4 },
+    { "date": "1969-10-02", "title": "VRC-50 Greyhound lost over the Gulf of Tonkin", "tag": "Disappearance", "summary": "A VRC-50 C-2A disappeared over the Gulf of Tonkin with 27 people aboard, all of whom were listed as missing in action.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound" },
+    { "date": "1970-12-15", "title": "Crash after launch from USS Ranger", "tag": "Crash", "summary": "A C-2A crashed after launching from USS Ranger, killing four crew and five passengers.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "fatalities": 9 },
+    { "date": "1971-08-23", "title": "Test Pilot School crash near Patuxent River", "tag": "Crash", "summary": "A Naval Test Pilot School C-2A crashed after departing NAS Patuxent River, killing three.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "fatalities": 3 },
+    { "date": "1971-12-12", "title": "Crash en route from Cubi Point to Tan Son Nhat", "tag": "Crash", "summary": "A C-2A crashed on a flight from Cubi Point in the Philippines to Tan Son Nhat, killing four crew and six passengers.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "fatalities": 10 },
+    { "date": "1972-01-29", "title": "Landing crash aboard USS Independence", "tag": "Crash", "summary": "A C-2A crashed while landing on USS Independence, killing two.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "fatalities": 2 },
+    { "date": "1973-11-16", "title": "Crash after take-off from Chania, Crete", "tag": "Crash", "summary": "A C-2A crashed after taking off from Chania, killing seven of the 10 aboard.", "source": "https://en.wikipedia.org/wiki/Grumman_C-2_Greyhound", "fatalities": 7 },
+    { "date": "2017-11-22", "title": "Password 33 crashes in the Philippine Sea", "tag": "Crash", "summary": "A VRC-30 C-2A flying from MCAS Iwakuni to USS Ronald Reagan crashed into the sea with 11 aboard. Eight were rescued by HSC-12. Lt. Steven Combs, Airman Matthew Chialastri and Airman Apprentice Bryan Grosso were lost, and their remains were recovered from 5,640 m in May 2019.", "source": "https://www.militarytimes.com/news/your-navy/2020/05/07/inside-the-harrowing-final-minutes-before-a-c-2a-greyhounds-fatal-2017-crash-into-the-sea/", "fatalities": 3 },
+    { "date": "2026-07-28", "title": "Final flight to NAS Pensacola", "tag": "Retirement", "summary": "A VRC-40 Greyhound flew from Norfolk to NAS Pensacola, joined the Blue Angels for a formation flypast and landed to be handed to the National Naval Aviation Museum, ending the C-2's service.", "source": "https://www.navy.mil/Press-Office/News-Stories/display-news/Article/4559787/c-2a-greyhounds-six-decades-of-service-ends-with-landing-at-nas-pensacola/" }
+  ]
+}

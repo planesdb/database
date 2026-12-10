@@ -1,0 +1,147 @@
+{
+  "name": "E-8 Joint STARS",
+  "fullName": "Northrop Grumman E-8 Joint STARS",
+  "manufacturer": "Grumman (later Northrop Grumman)",
+  "originCountry": { "name": "United States", "code": "us" },
+  "category": "military",
+  "categories": ["spy-planes"],
+  "role": "Airborne Ground Surveillance & Battle Management Aircraft",
+  "tagline": "The Northrop Grumman E-8 Joint STARS was a 707-based ground surveillance and battle management aircraft that used a 24 ft side-looking radar to track vehicles on the ground for the U.S. Air Force and Army. Rushed to Desert Storm as a prototype in 1991, it flew its last mission in 2023.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "specifications": {
+    "specificationsNote": "Figures are for the E-8C from the U.S. Air Force fact sheet. The Air Force gives only an orbit speed range and a nine-hour unrefuelled endurance, with no top speed or range in miles. The fact sheet lists TF33-102C engines while Air & Space Forces Magazine describes them as JT3D-3Bs of 18,000 lb thrust - the TF33 is the military designation of the same engine family. Service entry is the first Desert Storm mission by the development aircraft. The number built is 17 production E-8Cs, plus two E-8A development aircraft. The unit cost is the Air Force's $244.4 million in fiscal 1998 constant dollars, adjusted with US CPI-U (1998 annual average 163.0 to October 2026, 337.511). Air & Space Forces Magazine (1991) gives 54 Desert Storm missions and over 600 hours, while Wikipedia and a 2009 Air & Space Forces article give 49 sorties and over 500 combat hours.",
+    "maxSpeed": { "mph": null, "text": "Not published by the USAF" },
+    "cruiseSpeed": "449-587 mph (720-945 km/h, 390-510 kn) at orbit",
+    "range": { "miles": null, "text": "Not published as a distance - 9 h endurance unrefuelled" },
+    "serviceCeiling": { "ft": 42000, "text": "42,000 ft (12,800 m)" },
+    "wingspan": { "ft": 145.8, "text": "145 ft 9 in (44.42 m)" },
+    "length": { "ft": 152.9, "text": "152 ft 11 in (46.61 m)" },
+    "height": { "ft": 42.5, "text": "42 ft 6 in (12.95 m)" },
+    "weight": "empty: 171,000 lb (77,564 kg); MTOW: 336,000 lb (152,407 kg)",
+    "engines": "4 x Pratt & Whitney TF33-102C turbofans, 19,200 lbf (85 kN) each",
+    "armament": "None",
+    "crew": "4 flight crew; normally 15 Air Force and 3 Army mission crew",
+    "combatLosses": "None. One E-8C, 93-0597, was written off after an air-to-air refuelling accident over the Middle East on 13th March 2009; the crew landed safely at Al Udeid.",
+    "firstFlight": { "date": "1988-04-01", "year": 1988 },
+    "serviceEntryDate": "1991-01-14",
+    "retiredDate": "2023-11-15",
+    "numberBuilt": 17,
+    "unitCost": {
+      "usd": 506100000,
+      "text": "$506.1M in 2026 dollars (CPI-adjusted, FY1998)",
+      "inflationText": "Originally $244.4M (FY1998 constant dollars)"
+    }
+  },
+  "variants": [
+    { "code": "E-8A", "desc": "The two development aircraft built by Grumman under its September 1985 contract, converted from used 707 airliners. The first flew on 1st April 1988 and made the first flight with the radar working on 22nd December 1988. Still unfinished, both were sent to the Gulf in January 1991 and flew every night of Desert Storm, then deployed again for the Bosnia peacekeeping mission in 1995 and 1996." },
+    { "code": "TE-8A", "desc": "The designation given to the first E-8A, 86-0416, when it became a crew training aircraft in 1998. Built as a 707-338C, it had flown with Qantas and Korean Air before Grumman bought it in 1987. After its flying days ended it went to Sowela Technical Community College in Lake Charles, Louisiana, in September 2023 for aircraft maintenance training." },
+    { "code": "E-8C", "desc": "The production version, built on remanufactured 707-300 airframes, some second-hand and one taken from a Canadian CC-137. The first was accepted on 22nd March 1996 and the 17th and last on 23rd March 2005. A programme to replace its engines with JT8D-219s flew a test aircraft in December 2008, but funding stopped in 2009. Retirements began in February 2022 and ended in November 2023." }
+  ],
+  "operators": [
+    { "name": "United States Air Force", "role": "Primary Operator", "status": "Retired", "since": "1991", "fleetSize": "17 E-8C delivered, plus 2 E-8A development aircraft", "homeBase": "Robins AFB, Georgia (93d, then 461st Air Control Wing)" },
+    { "name": "Georgia Air National Guard", "role": "116th Air Control Wing (blended wing)", "status": "Retired", "since": "2002", "fleetSize": "Flew the shared E-8C fleet with active-duty crews", "homeBase": "Robins AFB, Georgia" },
+    { "name": "United States Army", "role": "Joint Mission Crew", "status": "Retired", "since": "1991", "fleetSize": "Normally 3 Army specialists in each mission crew", "homeBase": "Robins AFB, Georgia" }
+  ],
+  "survivors": {
+    "intro": "Most of the fleet went to the boneyard at Davis-Monthan after retirement, but four airframes are accounted for, including the original Desert Storm prototype and the aircraft that made the type's last flight.",
+    "airframes": [
+      { "serial": "00-2000", "name": null, "location": "Museum of Aviation", "place": "Robins AFB, Georgia, United States", "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-8_Joint_STARS", "note": "An E-8C moved to the museum at the type's home base in July 2023 for static display.", "featured": true, "countryCode": "us", "country": "United States" },
+      { "serial": "86-0416", "name": null, "location": "Sowela Technical Community College", "place": "Lake Charles, Louisiana, United States", "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-8_Joint_STARS", "note": "The first E-8A, later the TE-8A trainer. It flew in Desert Storm and the Bosnia mission and has been used for maintenance training since September 2023.", "featured": false, "countryCode": "us", "country": "United States" },
+      { "serial": "02-9111", "name": null, "location": "Kelly Field", "place": "San Antonio, Texas, United States", "url": "https://www.airandspaceforces.com/last-jstars-e-8-retires/", "note": "The last E-8C to fly, delivered from Robins on 15th November 2023 to serve as a ground training aircraft.", "featured": false, "countryCode": "us", "country": "United States" },
+      { "serial": "92-3289", "name": null, "location": "309th AMARG", "place": "Davis-Monthan AFB, Arizona, United States", "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-8_Joint_STARS", "note": "The first aircraft to arrive at Robins AFB in 1996, now held in storage at the boneyard.", "featured": false, "countryCode": "us", "country": "United States" }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "No E-8 flies any more. The last flight was from Robins AFB to Kelly Field in Texas on 15th November 2023, and the best place to see one now is the Museum of Aviation at Robins AFB in Georgia."
+  },
+  "lastUpdated": "2026-12-09",
+  "tags": ["e-8", "e8", "e-8a", "e-8c", "te-8a", "joint stars", "jstars", "j-stars", "apy-7", "boeing 707", "ground surveillance", "moving target indicator", "gmti", "battle management", "desert storm", "robins afb", "116th air control wing", "461st air control wing"],
+  "quickFacts": [
+    "Joint STARS went to war before it was finished. When the order came in December 1990, Grumman was one day away from shutting its Melbourne, Florida, plant for a two-week Christmas break.",
+    "A Pentagon report after the Gulf War credited strikes cued by the E-8 with destroying 58 of 61 vehicles in one convoy of Iraq's retreating III Corps.",
+    "Its 24 ft radar, in a 40 ft canoe under the forward fuselage, covered about 19,305 sq mi of ground at a time.",
+    "One E-8C was written off in 2009 because a test plug left in a fuel vent caused an overpressure while it was refuelling from a KC-135T.",
+    "The old JT3D engines had to come off every 3,000 to 4,000 hours, against an expected 30,000 to 40,000 for the JT8Ds meant to replace them.",
+    "In about 32 years the fleet flew roughly 14,000 operational sorties and more than 141,000 hours."
+  ],
+  "article": {
+    "overview": [
+      "The Northrop Grumman E-8 Joint STARS (Joint Surveillance Target Attack Radar System) was an American airborne ground surveillance, battle management and command and control aircraft, built by Grumman (later Northrop Grumman) on remanufactured Boeing 707-300 airframes. Its long side-looking radar tracked vehicles moving on the ground and passed that picture in near-real time to Army and Marine Corps ground stations and other command posts {{ref:usaf-e8}}.",
+      "Two development aircraft flew in Desert Storm in 1991, 17 production E-8Cs were delivered between 1996 and 2005, and the fleet was flown by Air Force and Air National Guard crews from Robins AFB in Georgia, with Army specialists in every mission crew {{ref:wiki-e8}}. The last E-8C was retired on 15th November 2023, judged too vulnerable to modern air defences {{ref:asf-last}}."
+    ],
+    "sections": [
+      {
+        "heading": "Origins & First Flights",
+        "paragraphs": [
+          "Joint STARS came from separate U.S. Army and Air Force programmes to find, locate and attack enemy armour well beyond the front line, which were merged in 1982 with the Air Force in charge. The radar concept was tried on the Tacit Blue experimental aircraft, and Grumman Aerospace won the prime contract for two E-8A development aircraft in September 1985 {{ref:wiki-e8}}. The work drew on Grumman's earlier ground moving target radar work on the Pave Mover programme, and Grumman test pilots took the first development aircraft up at 1:15 p.m. on 1st April 1988 from Melbourne, Florida, for a flight of about two hours {{ref:ng-30th}}.",
+          "The radar itself first flew on 22nd December 1988 {{ref:ng-30th}}. Early tests calibrated it against off-road vehicles driving around a 100 sq km patch of Florida, and teething troubles included an inertial navigation fault that led the radar to mistake one Florida causeway for another nearby {{ref:asf-1989}}."
+        ]
+      },
+      {
+        "heading": "Desert Storm Before It Was Finished",
+        "paragraphs": [
+          "General Norman Schwarzkopf's staff asked for the system, and the order to get the two E-8As ready came on 18th December 1990, when Grumman was a day from shutting its Melbourne operation for a two-week Christmas break. After a three-week effort the aircraft left Florida on 11th January 1991 and flew their first mission over Saudi Arabia on 14th January. From then on one was airborne every night of the war, flying orbits of 10 to 12 hours, and four of the 18 people on each crew were Grumman employees. The magazine Air Force reported 54 missions and over 600 flight hours {{ref:asf-1991}}, and Wikipedia gives 49 sorties and more than 500 combat hours {{ref:wiki-e8}}.",
+          "The crews found an Iraqi convoy carrying FROG missiles with chemical warheads, which F-16s then destroyed with cluster bombs. During the battle of Khafji they told coalition commanders that no Iraqi units were moving up to reinforce the troops in the town, which cleared the way for a counterattack, and an MLRS battery of VII Corps used E-8 data to destroy an SA-8 missile site. Lt. Gen. Gordon Fornell called it a \"gods-eye view of the battle\" {{ref:asf-1991}}. As Iraq's III Corps pulled back out of Kuwait in late February, a Pentagon postwar report credited strikes cued by the E-8 with destroying 58 of the 61 vehicles in one convoy {{ref:asf-2009}}."
+        ]
+      },
+      {
+        "heading": "Design & the APY-7 Radar",
+        "paragraphs": [
+          "Every E-8 began as a Boeing 707-300 series airliner, some of them second-hand and one taken from a Canadian CC-137, and was stripped and rebuilt with radar, communications and command systems {{ref:wiki-e8}}. The AN/APY-7 radar was a 24 ft phased array inside a 40 ft canoe-shaped radome under the forward fuselage. It could tilt to look out of either side, covering a 120 degree arc of about 50,000 sq km (19,305 sq mi) and seeing targets more than 250 km away, although it had only limited ability to pick up helicopters, rotating antennas and slow, low-flying fixed-wing aircraft {{ref:usaf-e8}}. Crews worked with 22 radios and eight data links {{ref:asf-2009}}.",
+          "The engines were the type's weak point. The JT3D-3Bs gave 18,000 lb of thrust each and had to be removed every 3,000 to 4,000 hours, while the JT8Ds proposed to replace them were expected to last 30,000 to 40,000. By 2009 one aircraft at Robins had more than 71,000 hours on the airframe {{ref:asf-2009}}. Pratt & Whitney was contracted in late 2005 to supply JT8D-219 engines and a test aircraft flew with them in December 2008, but the Air Force stopped funding the work in 2009 {{ref:wiki-e8}}."
+        ]
+      },
+      {
+        "heading": "Production & the Blended Wing",
+        "paragraphs": [
+          "The first production E-8C was accepted on 22nd March 1996 at Northrop Grumman's Melbourne facility, where the radar and mission systems were installed and tested {{ref:fas-1996}}. The 93d Air Control Wing was activated at Robins AFB on 29th January 1996 and received its first aircraft on 11th June 1996, and initial operational capability followed on 18th December 1997. The 17th and last E-8C was delivered on 23rd March 2005 {{ref:wiki-e8}}. Before that, the development aircraft had already gone back to war, monitoring treaty compliance in Bosnia for Operation Joint Endeavor from December 1995 {{ref:wiki-e8}}.",
+          "On 1st October 2002 the 93d was merged with the Georgia Air National Guard's 116th Bomb Wing to form the 116th Air Control Wing, the first Air Force wing to blend active-duty and Guard airmen in one unit {{ref:usaf-e8}}. The arrangement ended on 1st October 2011, when the active-duty 461st Air Control Wing took over as a separate wing and the 116th went back to being a traditional Guard wing {{ref:wiki-e8}}."
+        ]
+      },
+      {
+        "heading": "Kosovo, Iraq & Afghanistan",
+        "paragraphs": [
+          "During Operation Allied Force over Kosovo, from February to June 1999, the E-8 flew more than 1,000 hours with 94.5 percent mission effectiveness {{ref:wiki-e8}}. Seven aircraft deployed for the invasion of Iraq in 2003. When a sandstorm blinded most optical sensors, the radar kept tracking Iraqi forces on the move, and former Air Force Chief of Staff Gen. John Jumper later described watching units leave Baghdad to reinforce the Medina Division before bombers struck them {{ref:asf-2009}}. Between 2001 and January 2011 the fleet flew more than 63,000 hours and 5,200 combat missions over Iraq and Afghanistan {{ref:wiki-e8}}.",
+          "In late 2008 an E-8 crew over southern Afghanistan picked up a \"danger close\" call from a British controller whose firebase had about 70 Taliban fighters in a date palm grove roughly 219 yards away. The crew alerted the air operations centre by chat, gave up its own refuelling slot to stay on station, and directed two A-10s that destroyed the grove {{ref:asf-2009}}. The type's only hull loss came on 13th March 2009, when E-8C 93-0597 was overpressured during refuelling from a KC-135T because a test plug had been left in a fuel vent. The crew landed safely at Al Udeid Air Base, but the aircraft was written off with about $25 million of damage {{ref:wiki-e8}}.",
+          "The E-8's presence in U.S. Central Command ended on 1st October 2019 after 18 years, 10,938 sorties and 114,426.6 combat hours. From late 2021 until the Russian invasion in February 2022 it flew from Europe watching Russian forces around Ukraine {{ref:wiki-e8}}."
+        ]
+      },
+      {
+        "heading": "Retirement",
+        "paragraphs": [
+          "The Air Force looked for a replacement from 2012, when an analysis recommended a business-jet-sized aircraft, and in August 2015 Boeing, Lockheed Martin and Northrop Grumman received pre-development contracts for a \"Joint STARS Recap\". The fiscal 2019 budget dropped it in favour of satellites, aircraft sensors and ground radars {{ref:wiki-e8}}. The first E-8 to be retired flew its final mission on 11th February 2022, the first of four allowed under that year's defence authorisation act {{ref:wiki-e8}} {{ref:eglin-first}}.",
+          "The last operational sortie was flown from Ramstein Air Base in Germany on 21st September 2023. More than 800 former crew attended a farewell at Robins on 4th November, and on 15th November the last E-8C left Robins for Kelly Field in Texas to become a ground training aircraft. In about 32 years the fleet flew roughly 14,000 operational sorties and more than 141,000 hours. The Air Force retired it because flying it in airspace defended by modern air defence systems was judged too risky {{ref:asf-last}}."
+        ]
+      }
+    ]
+  },
+  "references": [
+    { "id": "usaf-e8", "name": "E-8C Joint STARS fact sheet", "publisher": "U.S. Air Force", "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104507/e-8c-joint-stars/" },
+    { "id": "wiki-e8", "name": "Northrop Grumman E-8 Joint STARS", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-8_Joint_STARS" },
+    { "id": "asf-last", "name": "Last JSTARS E-8 Retires", "publisher": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/last-jstars-e-8-retires/" },
+    { "id": "ng-30th", "name": "Northrop Grumman celebrates 30-year anniversary of first Joint STARS flight", "publisher": "Info Aéro Québec (Northrop Grumman release)", "url": "https://infoaeroquebec.net/northrop-grumman-celebrates-30-year-anniversary-of-first-joint-stars-flight/" },
+    { "id": "asf-1989", "name": "Vision of Joint STARS", "publisher": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/article/0689jstars/" },
+    { "id": "asf-1991", "name": "Joint STARS Does Its Stuff", "publisher": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/article/0691stars/" },
+    { "id": "asf-2009", "name": "JSTARS Wars", "publisher": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/article/1109jstars/" },
+    { "id": "fas-1996", "name": "First production E-8C accepted", "publisher": "Federation of American Scientists (ESC release)", "url": "https://irp.fas.org/news/1996/960322_esc.htm" },
+    { "id": "eglin-first", "name": "First JSTARS aircraft flies final mission", "publisher": "Eglin Air Force Base", "url": "https://www.eglin.af.mil/News/Article-Display/Article/2940938/first-jstars-aircraft-flies-final-mission/" }
+  ],
+  "furtherReading": [
+    { "name": "History made as JSTARS completes final operational sortie - Robins AFB", "url": "https://www.robins.af.mil/News/Article-Display/Article/3544769/history-made-as-jstars-completes-final-operational-sortie/" },
+    { "name": "JSTARS plays critical role in Operation Desert Storm - U.S. Army", "url": "https://www.army.mil/article/141322/jstars_plays_critical_role_in_operation_desert_storm" }
+  ],
+  "changelog": [
+    { "date": "2026-12-09", "change": "Added the E-8 Joint STARS - from the Grumman prototypes rushed to Desert Storm to the last flight in November 2023, with specs, variants, the 2009 write-off and four surviving airframes.", "author": "planesdb" }
+  ],
+  "accidentsAndIncidents": [
+    { "date": "1988-04-01", "title": "First flight at Melbourne, Florida", "tag": "First flight", "summary": "Grumman test pilots flew the first E-8A development aircraft for about two hours. The first flight with the radar working followed on 22nd December 1988.", "source": "https://infoaeroquebec.net/northrop-grumman-celebrates-30-year-anniversary-of-first-joint-stars-flight/" },
+    { "date": "1991-01-14", "title": "First combat mission, Desert Storm", "tag": "Milestone", "summary": "The two unfinished E-8As, sent from Florida on 11th January, flew their first mission over Saudi Arabia. One was airborne every night of the war that followed.", "source": "https://www.airandspaceforces.com/article/0691stars/" },
+    { "date": "2009-03-13", "title": "E-8C 93-0597 written off after refuelling overpressure", "tag": "Maintenance error", "summary": "A test plug left in a fuel vent caused an overpressure while the aircraft took fuel from a KC-135T. The crew landed safely at Al Udeid Air Base, but damage of about $25 million meant the aircraft was written off.", "source": "https://en.wikipedia.org/wiki/Northrop_Grumman_E-8_Joint_STARS", "fatalities": 0 },
+    { "date": "2022-02-11", "title": "First E-8C retired", "tag": "Retirement", "summary": "The first of four aircraft cleared for retirement under the fiscal 2022 defence authorisation act flew its final mission.", "source": "https://www.eglin.af.mil/News/Article-Display/Article/2940938/first-jstars-aircraft-flies-final-mission/" },
+    { "date": "2023-09-21", "title": "Final operational sortie, from Ramstein", "tag": "Milestone", "summary": "Joint STARS flew its last operational mission from Ramstein Air Base in Germany.", "source": "https://www.airandspaceforces.com/last-jstars-e-8-retires/" },
+    { "date": "2023-11-15", "title": "Last E-8C leaves Robins AFB", "tag": "Retirement", "summary": "The final E-8C flew from Robins AFB to Kelly Field in Texas to become a ground training aircraft, ending about 32 years of service.", "source": "https://www.airandspaceforces.com/last-jstars-e-8-retires/" }
+  ]
+}
