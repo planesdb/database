@@ -1,0 +1,381 @@
+{
+  "name": "Swordfish",
+  "fullName": "Fairey Swordfish",
+  "manufacturer": "Fairey Aviation (most built by Blackburn Aircraft)",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": [
+    "bombers"
+  ],
+  "role": "Carrier-Borne Torpedo Bomber",
+  "tagline": "The Fairey Swordfish is a British three-seat biplane torpedo bomber flown by the Fleet Air Arm throughout the Second World War. Despite open cockpits and a top speed of 143 mph with a torpedo, Swordfish crippled the Italian fleet at Taranto, jammed the Bismarck's rudder and sank 14 U-boats, and the type outlasted the aircraft meant to replace it.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "Its nickname 'Stringbag' came from crews comparing it to a string shopping bag, which could carry almost anything.",
+    "On the night of 11th November 1940, 21 Swordfish from HMS Illustrious put three Italian battleships out of action at Taranto for the loss of two aircraft.",
+    "On 26th May 1941 a Swordfish torpedo jammed the Bismarck's rudders, leaving the battleship steaming in circles until British battleships caught her the next day.",
+    "Earlier that day, Ark Royal's first Swordfish strike attacked the British cruiser HMS Sheffield by mistake, but some torpedoes had faulty magnetic pistols and exploded as they hit the sea.",
+    "Lieutenant Commander Eugene Esmonde won a posthumous Victoria Cross leading six Swordfish against the German battlecruisers in the Channel Dash of 12th February 1942.",
+    "The Fairey Albacore was designed to replace the Swordfish, but the Swordfish stayed in service longer."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Swordfish Mk I. Speed and range are with a torpedo. First flight is the T.S.R. II prototype K4190 on 17th April 1934; the earlier T.S.R. I, F1875, flew on 21st March 1933. Retirement is the disbandment of the last squadron, 836 Naval Air Squadron, on 21st May 1945. Number built is 2,391: 692 by Fairey and 1,699 by Blackburn. No unit price has been published - wartime Air Ministry contract prices were not made public.",
+    "maxSpeed": {
+      "mph": 143,
+      "text": "124 kn (143 mph / 230 km/h)"
+    },
+    "range": {
+      "miles": 522,
+      "text": "522 mi (840 km)"
+    },
+    "serviceCeiling": {
+      "ft": 16500,
+      "text": "16,500 ft (5,000 m)"
+    },
+    "wingspan": {
+      "ft": 45.5,
+      "text": "45 ft 6 in (13.87 m)"
+    },
+    "length": {
+      "ft": 35.7,
+      "text": "35 ft 8 in (10.87 m)"
+    },
+    "height": {
+      "ft": 12.3,
+      "text": "12 ft 4 in (3.76 m)"
+    },
+    "weight": "empty: 4,195 lb (1,903 kg); MTOW: 7,580 lb (3,438 kg)",
+    "engines": "1 x Bristol Pegasus IIIM.3 nine-cylinder radial, 690 hp (510 kW)",
+    "armament": "1 x fixed forward .303 in Vickers machine gun; 1 x .303 in Lewis or Vickers K gun in the rear cockpit; one 1,670 lb (760 kg) torpedo, a 1,500 lb (680 kg) mine or bombs; Mk II and later could carry eight 60 lb RP-3 rockets",
+    "crew": "3 (pilot, observer, telegraphist/air gunner)",
+    "capacity": "One 1,670 lb (760 kg) torpedo, or up to 1,500 lb (680 kg) of mines or bombs",
+    "firstFlight": {
+      "date": "1934-04-17",
+      "year": 1934
+    },
+    "serviceEntryDate": "1936-07",
+    "retiredDate": "1945-05-21",
+    "numberBuilt": 2391,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - wartime Air Ministry contract prices were never published",
+      "inflationText": null
+    },
+    "combatLosses": "No overall figure published. Two were lost at Taranto in November 1940, and all six that attacked the German battlecruisers during the Channel Dash in February 1942 were shot down."
+  },
+  "variants": [
+    {
+      "code": "T.S.R. I / T.S.R. II",
+      "desc": "The prototypes. The T.S.R. I (torpedo-spotter-reconnaissance), F1875, first flew on 21st March 1933 with a 645 hp Bristol Pegasus IIM and was lost in spinning tests on 11th September 1933, its pilot escaping. The revised T.S.R. II, K4190, built to Specification S.15/33 which added the torpedo role, first flew on 17th April 1934 flown by Chris Staniland."
+    },
+    {
+      "code": "Swordfish Mk I",
+      "desc": "The first production version, which entered Fleet Air Arm service with 825 Naval Air Squadron in July 1936. It had folding wings for carrier stowage, a fabric-covered metal airframe and three open cockpits. Floatplane versions were catapulted from battleships and cruisers, and one from HMS Warspite sank U-64 in Herjangsfjord, Norway, on 13th April 1940."
+    },
+    {
+      "code": "Swordfish Mk II",
+      "desc": "Introduced in 1943 with strengthened lower wings so that it could carry eight 60 lb RP-3 rockets under them, and fitted with ASV Mk II radar for finding surface ships and submarines. Swordfish of this period flew from escort carriers and merchant aircraft carriers (MAC ships) protecting convoys. Over the war Swordfish sank 14 U-boats in total."
+    },
+    {
+      "code": "Swordfish Mk III",
+      "desc": "Also introduced in 1943, with the more advanced centimetric ASV Mk XI radar. The Mk III did not carry a torpedo, so it was used purely for anti-submarine and anti-shipping patrols rather than torpedo attack. HS554, a surviving Mk III, flew with Vintage Wings of Canada in 2006 and is being restored to flying condition in England."
+    },
+    {
+      "code": "Swordfish Mk IV",
+      "desc": "The last version, with an enclosed cabin in place of the open cockpits, made for the Royal Canadian Air Force. Production of all versions ended on 18th August 1944. Of the 2,391 Swordfish built, Fairey built 692 and Blackburn Aircraft built 1,699 under licence, and the Blackburn-built aircraft were nicknamed 'Blackfish'."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Fleet Air Arm",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1936",
+      "fleetSize": "Most of the 2,391 built; front-line service from July 1936 until 836 NAS disbanded on 21st May 1945",
+      "homeBase": "Aircraft carriers, escort carriers, MAC ships and shore stations including Malta"
+    },
+    {
+      "name": "Royal Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Number not published"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Number not published; the enclosed-cabin Mk IV was built for it"
+    },
+    {
+      "name": "Royal Netherlands Navy",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Number not published"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "The two airworthy Swordfish, W5856 and LS326, are operated by Navy Wings in Somerset and appear at airshows in the UK. They are not regularly seen on Flightradar24."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Fairey Swordfish - Taranto, the Bismarck chase and John Moffat's torpedo, Esmonde and the Channel Dash, U-boat hunting, and the Navy Wings aircraft still flying.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Swordfish",
+    "Stringbag",
+    "Fairey",
+    "Blackfish",
+    "Taranto",
+    "Bismarck",
+    "Torpedo bomber",
+    "Biplane",
+    "Fleet Air Arm"
+  ],
+  "article": {
+    "overview": [
+      "The Fairey Swordfish is a British single-engine biplane torpedo bomber designed by the Fairey Aviation Company and operated mainly by the Fleet Air Arm of the Royal Navy. The prototype first flew in 1934, the type entered service in 1936, and 2,391 were built before production ended in 1944, most of them by Blackburn Aircraft. {{ref:wiki-swordfish}}",
+      "The Swordfish was an open-cockpit biplane with a top speed of 143 mph with a torpedo, yet it took part in some of the Royal Navy's most important actions of the war. Swordfish crippled the Italian battle fleet at Taranto in 1940, disabled the Bismarck in 1941, and sank 14 U-boats. It stayed in front-line service until May 1945. {{ref:wiki-swordfish}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the T.S.R. Prototypes",
+        "paragraphs": [
+          "The Swordfish began as a Fairey torpedo-spotter-reconnaissance design that drew on work for a Greek Naval Air Service requirement and on Air Ministry specifications M.1/30 and S.9/30. The first prototype, the T.S.R. I F1875, flew on 21st March 1933 with a 645 hp Bristol Pegasus IIM, and was lost in spinning tests on 11th September 1933. Its pilot survived. {{ref:wiki-swordfish}}",
+          "The Air Ministry's Specification S.15/33 added the torpedo bomber role, and Fairey built the revised T.S.R. II, K4190, which Chris Staniland first flew on 17th April 1934. Three pre-production aircraft were ordered in 1935, the first flying on 31st December 1935, and 825 Naval Air Squadron received the first Swordfish in July 1936. {{ref:wiki-swordfish}}"
+        ]
+      },
+      {
+        "heading": "The 'Stringbag'",
+        "paragraphs": [
+          "The Swordfish had a fabric-covered metal airframe, folding wings for stowage in carrier hangars and three crew in open cockpits: a pilot, an observer and a telegraphist/air gunner. It carried a 1,670 lb torpedo, a 1,500 lb mine or bombs, and from 1943 the Mk II could carry eight RP-3 rockets on strengthened lower wings. Crews called it the 'Stringbag', comparing it to a string shopping bag that could carry almost anything. {{ref:wiki-swordfish}}",
+          "The Fairey Albacore was designed as its replacement, but the Swordfish stayed in service longer, and it was finally replaced by the Fairey Barracuda. Fairey built 692 and Blackburn built 1,699, and Blackburn's aircraft were nicknamed 'Blackfish'. Production ended on 18th August 1944. {{ref:wiki-swordfish}}"
+        ]
+      },
+      {
+        "heading": "Taranto",
+        "paragraphs": [
+          "On the night of 11th to 12th November 1940, Swordfish from HMS Illustrious attacked the Italian fleet at anchor in Taranto harbour. Twenty-four were assigned from 813, 815, 819 and 824 Naval Air Squadrons and 21 attacked. The first wave of 12, led by Lieutenant Commander Kenneth 'Hooch' Williamson, took off at 20:30 and reached the harbour at about 23:00. The second wave, led by Lieutenant Commander J. D. Hale, lost one aircraft that turned back with a detached fuel tank, and the last aircraft landed back on Illustrious at 02:39. {{ref:wiki-taranto}}",
+          "Torpedoes hit three battleships. Littorio took three hits and was beached, and was out of action for about four months. Caio Duilio took one and was beached for about seven months, and Conte di Cavour took one and was never fully repaired. Italian casualties are listed as 59 killed. Two Swordfish were lost: Williamson and his observer were captured, and Lieutenants G. Bayley and H. Slaughter were killed. The next day the Italian navy moved its undamaged ships from Taranto to Naples. Japanese naval staff studied the raid while planning the attack on Pearl Harbor, and Lieutenant Commander Takeshi Naito visited Taranto before discussing it with Mitsuo Fuchida, who led the Pearl Harbor attack. {{ref:wiki-taranto}}"
+        ]
+      },
+      {
+        "heading": "Sinking the Bismarck",
+        "paragraphs": [
+          "In May 1941 Swordfish twice attacked the German battleship Bismarck. On the evening of 24th May aircraft of 825 Naval Air Squadron from HMS Victorious, led by Eugene Esmonde, scored one hit that did only superficial damage to her armour belt. On 26th May Ark Royal launched 15 Swordfish at 14:50 in bad weather. They had been told no other ships were nearby and attacked the British cruiser HMS Sheffield by mistake, but some of their torpedoes had faulty magnetic pistols and exploded as they hit the sea, and Sheffield avoided the rest. {{ref:wiki-bismarck}}",
+          "The Swordfish were relaunched at 19:10 with contact-pistol torpedoes. Sheffield guided them to Bismarck, and the attack began at 20:47 and lasted about half an hour. One torpedo hit amidships with little effect. A second hit astern and jammed her rudders 12 degrees to port, leaving Bismarck able only to steam in a large circle. British battleships caught her the next morning, and on 27th May she was scuttled and sank, with more than 2,200 of her crew lost and 114 survivors. {{ref:wiki-bismarck}}",
+          "Nobody recorded at the time whose torpedo hit the rudder. After the wreck was found in 1989, historian Mike Rossiter studied the attack paths and named Sub-Lieutenant John 'Jock' Moffat, flying Swordfish L9726 with observer J. D. 'Dusty' Miller and air gunner A. J. Hayman, as 'by far the most likely'. The son of another pilot, Kenneth Pattisson, believes his father made the hit. Moffat co-wrote a memoir with Rossiter, I Sank the Bismarck, and died in 2016 aged 97. {{ref:wiki-moffat}}"
+        ]
+      },
+      {
+        "heading": "The Channel Dash",
+        "paragraphs": [
+          "On 12th February 1942 the German battlecruisers Scharnhorst and Gneisenau and the cruiser Prinz Eugen made a daylight run from Brest up the English Channel. Six Swordfish of 825 Naval Air Squadron, led by Lieutenant Commander Eugene Esmonde, had moved from Lee-on-Solent to RAF Manston in Kent. They took off at 12:20 and met the Spitfires of 72 Squadron at 12:28, but the other escort squadrons were late and missed the rendezvous, and German fighters attacked the Spitfires that did arrive, which lost contact with the Swordfish. {{ref:wiki-channel-dash}}",
+          "Esmonde's aircraft was shot down before he could launch his torpedo. Two more dropped their torpedoes through the flak before ditching, and the last section of three was last seen flying into cloud and smoke beyond the destroyer screen. All six Swordfish were lost and 13 of their 18 crew were killed. No hits were recorded. Esmonde was awarded a posthumous Victoria Cross. Admiral Bertram Ramsay called the attack one of the finest examples of self-sacrifice of the war, and even the German commander, Vice-Admiral Otto Ciliax, described it as 'the mothball attack of a handful of ancient planes' flown with great bravery. {{ref:wiki-channel-dash}} {{ref:wiki-swordfish}}"
+        ]
+      },
+      {
+        "heading": "U-boats, Malta & Survivors",
+        "paragraphs": [
+          "On 13th April 1940 a Swordfish floatplane catapulted from HMS Warspite sank U-64 in Herjangsfjord, Norway. From Malta, Swordfish attacking Axis shipping sank an average of 50,000 tons of shipping a month over nine months. Later in the war they flew from escort carriers and merchant aircraft carriers with radar and rockets, and in total Swordfish sank 14 U-boats. The last squadron, 836 Naval Air Squadron, disbanded on 21st May 1945. {{ref:wiki-swordfish}}",
+          "Two Swordfish still fly: W5856, a Mk I, and LS326, a Mk II, both operated by Navy Wings in Somerset. A Mk III, HS554, flew with Vintage Wings of Canada in 2006 and is being restored to flying condition at White Waltham. Others are on display at the Fleet Air Arm Museum, IWM Duxford, the RAF Museum at Cosford, the Canada Aviation and Space Museum and in Dallas, Texas. {{ref:wiki-swordfish}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-swordfish",
+      "name": "Fairey Swordfish",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish"
+    },
+    {
+      "id": "wiki-taranto",
+      "name": "Battle of Taranto",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Taranto"
+    },
+    {
+      "id": "wiki-bismarck",
+      "name": "Last battle of the battleship Bismarck",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck"
+    },
+    {
+      "id": "wiki-moffat",
+      "name": "John Moffat (Royal Navy officer)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/John_Moffat_(Royal_Navy_officer)"
+    },
+    {
+      "id": "wiki-channel-dash",
+      "name": "Channel Dash",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Channel_Dash"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Fairey Swordfish - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish"
+    },
+    {
+      "name": "Battle of Taranto - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Taranto"
+    },
+    {
+      "name": "Channel Dash - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Channel_Dash"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1933-09-11",
+      "title": "T.S.R. I prototype lost in spinning tests",
+      "tag": "Test flight loss",
+      "summary": "The first prototype, F1875, was lost during spinning trials. The pilot survived.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Fairey_Swordfish"
+    },
+    {
+      "date": "1940-04-13",
+      "title": "Warspite's Swordfish sinks U-64, Norway",
+      "tag": "U-boat kill",
+      "summary": "A Swordfish floatplane from the battleship HMS Warspite sank the German submarine U-64 in Herjangsfjord during the Norwegian campaign.",
+      "source": "https://en.wikipedia.org/wiki/Fairey_Swordfish"
+    },
+    {
+      "date": "1940-11-11",
+      "title": "The raid on Taranto",
+      "tag": "Carrier strike",
+      "summary": "21 Swordfish from HMS Illustrious torpedoed three Italian battleships at anchor in Taranto. Two Swordfish were lost: one crew was captured and the other killed.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Taranto"
+    },
+    {
+      "date": "1941-05-24",
+      "title": "Victorious's Swordfish attack the Bismarck",
+      "tag": "Carrier strike",
+      "summary": "Swordfish of 825 Naval Air Squadron from HMS Victorious, led by Eugene Esmonde, scored one torpedo hit on Bismarck that caused only superficial damage.",
+      "source": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck"
+    },
+    {
+      "date": "1941-05-26",
+      "title": "Ark Royal's Swordfish jam the Bismarck's rudder",
+      "tag": "Carrier strike",
+      "summary": "After a first strike mistakenly attacked HMS Sheffield, a second wave of Swordfish from Ark Royal hit Bismarck twice, jamming her rudders and leaving her unable to escape. She was sunk the next day.",
+      "source": "https://en.wikipedia.org/wiki/Last_battle_of_the_battleship_Bismarck"
+    },
+    {
+      "date": "1942-02-12",
+      "title": "The Channel Dash attack",
+      "tag": "Shot down",
+      "summary": "Six Swordfish of 825 Naval Air Squadron attacked the German battlecruisers in the English Channel. All six were shot down and 13 of the 18 crew were killed, including the leader, Eugene Esmonde, who was awarded a posthumous Victoria Cross.",
+      "fatalities": 13,
+      "source": "https://en.wikipedia.org/wiki/Channel_Dash"
+    }
+  ],
+  "survivors": {
+    "intro": "Two Swordfish are airworthy with Navy Wings, a third is being restored to fly, and several more are on display in museums in Britain, Canada and the United States.",
+    "airframes": [
+      {
+        "serial": "W5856",
+        "name": null,
+        "location": "Navy Wings",
+        "place": "Ilchester, Somerset, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "Airworthy Swordfish Mk I.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "LS326",
+        "name": null,
+        "location": "Navy Wings",
+        "place": "Ilchester, Somerset, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "Airworthy Swordfish Mk II.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "HS554",
+        "name": null,
+        "location": "Private owners, White Waltham",
+        "place": "Berkshire, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "Swordfish Mk III under restoration to flying condition. It flew with Vintage Wings of Canada in 2006.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "HS618",
+        "name": null,
+        "location": "Fleet Air Arm Museum",
+        "place": "Yeovilton, Somerset, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "On static display.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "NF370",
+        "name": null,
+        "location": "IWM Duxford",
+        "place": "Cambridgeshire, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "On static display.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "HS503",
+        "name": null,
+        "location": "RAF Museum Cosford",
+        "place": "Shropshire, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "On static display.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "NS122",
+        "name": null,
+        "location": "Canada Aviation and Space Museum",
+        "place": "Ottawa, Canada",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "On static display.",
+        "featured": false,
+        "countryCode": "ca",
+        "country": "Canada"
+      },
+      {
+        "serial": "HS164",
+        "name": null,
+        "location": "On display in Dallas",
+        "place": "Dallas, Texas, United States",
+        "url": "https://en.wikipedia.org/wiki/Fairey_Swordfish",
+        "note": "On static display.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  }
+}

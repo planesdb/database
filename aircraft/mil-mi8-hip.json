@@ -1,0 +1,337 @@
+{
+  "name": "Mi-8 / Mi-17 Hip",
+  "fullName": "Mil Mi-8 / Mi-17",
+  "manufacturer": "Mil Moscow Helicopter Plant (built by Kazan Helicopter Plant and Ulan-Ude Aviation Plant)",
+  "originCountry": {
+    "name": "Russia",
+    "code": "ru"
+  },
+  "category": "military",
+  "categories": [
+    "helicopters"
+  ],
+  "role": "Twin-Turbine Medium Transport Helicopter",
+  "tagline": "The Mil Mi-8 is a Soviet twin-turbine medium transport helicopter, built in Russia since 1965 and exported as the Mi-17. With more than 17,000 built it is the most-produced helicopter in history, flown by armies, airlines and rescue services in around 80 countries.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": true,
+  "quickFacts": [
+    "More than 17,000 Mi-8s and Mi-17s have been built, more than any other helicopter.",
+    "After the Chernobyl disaster in 1986, Mi-8s helped drop more than 5,000 tonnes of sand, lead, clay and boron onto the burning reactor.",
+    "In July 2010 a mixed U.S. Air Force and Afghan crew used two Mi-17s to rescue 2,080 civilians from floods, the largest rescue by two helicopters in USAF history.",
+    "A Ukrainian Mi-8MSB set an altitude record of 9,150 m (30,020 ft) in August 2013.",
+    "Thailand's army explained one purchase by saying it could buy three Mi-17s for the price of one Black Hawk.",
+    "Mi-17s have been among the most-lost helicopters of the war in Ukraine: by November 2025, 41 Russian and 28 Ukrainian Mi-8s had been recorded destroyed."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the current Mi-17 family with Klimov VK-2500PS-03 engines, from Russian Helicopters data. Earlier Mi-8s with TV2-117 engines were slower and lower-powered. First flight is the V-8 prototype's, given as 7th July 1961 in the Wikipedia infobox and June 1961 in its text. The twin-engine V-8A flew on 2nd August 1962. Service entry is given only as a year, 1967. Number built is the 'over 17,000' figure for the whole Mi-8/Mi-17 family. No current list price is published. The cost is the $16.4M to $18.4M each reported for the 63 Mi-17s the US bought for Afghanistan (Christian Science Monitor/AP, December 2013), adjusted with US CPI-U (2013 annual average 232.957 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 174,
+      "text": "151 kn (174 mph / 280 km/h)"
+    },
+    "cruiseSpeed": "162 mph (260 km/h)",
+    "range": {
+      "miles": 497,
+      "text": "497 mi (800 km)"
+    },
+    "serviceCeiling": {
+      "ft": 19685,
+      "text": "19,685 ft (6,000 m)"
+    },
+    "hoverCeiling": "13,123 ft (4,000 m) out of ground effect",
+    "rateOfClimb": "1,575 ft/min (8 m/s)",
+    "mainRotorDiameter": {
+      "ft": 69.7,
+      "text": "69 ft 9 in (21.25 m)"
+    },
+    "length": {
+      "ft": 60.6,
+      "text": "60 ft 7 in (18.47 m)"
+    },
+    "height": {
+      "ft": 18.5,
+      "text": "18 ft 6 in (5.65 m)"
+    },
+    "weight": "empty: 16,510 lb (7,489 kg); MTOW: 28,660 lb (13,000 kg), or 29,762 lb (13,500 kg) with a sling load",
+    "engines": "2 x Klimov VK-2500PS-03 turboshafts, 1,800 kW (2,414 shp) each for take-off",
+    "armament": "Varies by version: S-8 rocket pods, UPK-23-250 gun pods, Ataka anti-tank missiles, PK machine guns and up to 4,000 kg (8,818 lb) of bombs on armed variants",
+    "crew": "3 (pilot, co-pilot, flight engineer)",
+    "capacity": "24 troops or 12 stretchers, or 8,818 lb (4,000 kg) of internal cargo",
+    "externalLoad": "11,023 lb (5,000 kg) on the sling",
+    "firstFlight": {
+      "date": "1961-07-07",
+      "year": 1961
+    },
+    "serviceEntryDate": "1967",
+    "retiredDate": null,
+    "numberBuilt": 17000,
+    "unitCost": {
+      "usd": 23800000,
+      "text": "$24M-$27M in 2026 dollars (CPI-adjusted, 2013 US Mi-17 purchase)",
+      "inflationText": "Originally $16.4M-$18.4M each (2013)"
+    },
+    "combatLosses": "Lost in large numbers in Afghanistan in the 1980s, where the Mi-8 family was the main Soviet aircraft type lost, and in Chechnya, Abkhazia and Yugoslavia. In the war in Ukraine, 41 Russian Mi-8s had been recorded destroyed and 12 damaged by 17th November 2025, along with 28 Ukrainian losses."
+  },
+  "variants": [
+    {
+      "code": "V-8 / V-8A",
+      "desc": "The prototypes. The V-8, a 1958 design based on the piston-engined Mi-4, flew in mid-1961 with a single AI-24 turboshaft of 2,700 shp. Mikhail Mil then moved to two engines, and the V-8A, with two 1,500 shp Isotov TV2 turboshafts, first flew on 2nd August 1962 with Nikolai Ilyushin flying it. A fourth prototype, built in 1963 as a VIP aircraft, had a five-blade main rotor."
+    },
+    {
+      "code": "Mi-8T / Mi-8P",
+      "desc": "The first-generation production versions, built at Kazan from 1965. The Mi-8T is the military transport, carrying 24 troops, with rocket pods and side-mounted PK machine guns, and the Mi-8TV and related models added anti-tank missiles and more rockets. The Mi-8P is the civil passenger version with 28 to 32 seats, later followed by the modernised Mi-8MSB."
+    },
+    {
+      "code": "Mi-8MT / Mi-17",
+      "desc": "The second generation, introduced as the Mi-8MT in 1977 and exported as the Mi-17 from 1981. It has more powerful TV3-117 engines, dust shields on the intakes, extra armour, a different exhaust shape and a tail rotor on the other side of the tail boom. About 12,000 of the Mi-17 family had been built by 2007, according to a figure Wikipedia marks as needing a citation."
+    },
+    {
+      "code": "Mi-171 / Mi-172",
+      "desc": "Later export models. The Mi-171 is the export Mi-8AMT built at Ulan-Ude, and the armed Mi-171Sh is its assault version. The Mi-172 is a civil passenger version built at Kazan and based on the Mi-8MTV-3. China builds the type under licence through Sichuan Lantian in Chengdu, which completed 20 in 2008."
+    },
+    {
+      "code": "Mi-17V-5",
+      "desc": "The export version of the Mi-8MTV-5. India ordered 80 in December 2008, and Canada leased six to eight for its operations in Afghanistan in 2007, where they were designated CH-178. The US bought 63 Mi-17s for the Afghan Air Force at $16.4M to $18.4M each, and 16 of those were later passed on to Ukraine."
+    },
+    {
+      "code": "Mi-171A2 / Mi-171A3",
+      "desc": "Modernised civil versions with VK-2500PS-03 engines rated at 1,800 kW each for take-off. The Mi-171A2 was certified in India, Colombia and South Korea in late 2020 and in Vietnam in June 2021. The first three Mi-171A3s were delivered to the Russian energy company Gazprom in June 2026."
+    },
+    {
+      "code": "Special mission versions",
+      "desc": "The airframe has been adapted for many specialist roles. These include the Mi-8IV airborne command post, the Mi-8PP, SMV and VKP electronic warfare and communications aircraft, the Mi-8MPS search-and-rescue version, the Mi-8MA for Arctic work, the Mi-8MT flying crane, the lengthened Mi-18 with retractable gear and the Mi-8SP used to recover returning spacecraft."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Russian Aerospace Forces",
+      "role": "Largest Operator",
+      "status": "In Service",
+      "fleetSize": "Largest Mi-8 fleet; no current total published",
+      "homeBase": "Bases throughout Russia"
+    },
+    {
+      "name": "Soviet Air Forces",
+      "role": "Original Operator",
+      "status": "Retired",
+      "since": "1967",
+      "fleetSize": "The main Soviet transport helicopter from the late 1960s until 1991",
+      "homeBase": "Bases across the Soviet Union"
+    },
+    {
+      "name": "Indian Air Force",
+      "role": "Major Export Operator",
+      "status": "In Service",
+      "fleetSize": "80 Mi-17V-5s ordered in December 2008, plus a further 71 contracted in December 2012",
+      "homeBase": "Bases throughout India"
+    },
+    {
+      "name": "Ukrainian Air Force",
+      "role": "Operator",
+      "status": "In Service",
+      "fleetSize": "Ex-Soviet Mi-8s plus 16 former Afghan Mi-17s supplied by the US; 28 lost by November 2025",
+      "homeBase": "Bases in Ukraine"
+    },
+    {
+      "name": "Afghan Air Force",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "63 Mi-17s bought for it by the US",
+      "homeBase": "Kabul"
+    },
+    {
+      "name": "Pakistan Army",
+      "role": "Operator",
+      "status": "In Service",
+      "since": "2009",
+      "fleetSize": "Four handed over by the US in 2009",
+      "homeBase": "Pakistan"
+    },
+    {
+      "name": "Mexican Navy",
+      "role": "Operator",
+      "status": "In Service",
+      "fleetSize": "Used for anti-narcotics operations",
+      "homeBase": "Mexico"
+    },
+    {
+      "name": "Royal Thai Army",
+      "role": "Operator",
+      "status": "In Service",
+      "fleetSize": "Used in the 2018 Tham Luang cave rescue",
+      "homeBase": "Thailand"
+    },
+    {
+      "name": "Around 80 other air arms and civil operators worldwide",
+      "role": "Military and Civil Operators",
+      "status": "In Service",
+      "fleetSize": "Russia plus about 60 other countries flying the Mi-17 family; about 80 countries have operated the type in total",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "MI8",
+    "howToFind": "Filter by MI8. Military Mi-8s rarely show up with their transponders on, but civil Mi-8s and Mi-171s working for energy companies and rescue services are sometimes visible, mostly over Russia and Central Asia."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Mil Mi-8 and Mi-17 family - development, Chernobyl, Afghanistan and the 2010 flood rescue, the VIP crashes, losses in Ukraine and the main versions.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Mi-8",
+    "Mi-17",
+    "Mi-171",
+    "Mi-172",
+    "Mi-17V-5",
+    "Hip",
+    "Mil",
+    "Kazan",
+    "Ulan-Ude",
+    "CH-178"
+  ],
+  "article": {
+    "overview": [
+      "The Mil Mi-8 is a Soviet-designed twin-turbine medium transport helicopter, built by the Kazan Helicopter Plant and the Ulan-Ude Aviation Plant to designs from the Mil Moscow Helicopter Plant. It first flew in 1961, entered service in 1967 and is still in production, mainly in its Mi-17 and Mi-171 forms. More than 17,000 have been built, more than any other helicopter. {{ref:wiki-mi8}} {{ref:wiki-mi17}}",
+      "The Mi-8 carries 24 troops or 4,000 kg of cargo and has been used as a troop carrier, gunship, airliner, ambulance, command post and electronic warfare platform. About 80 countries have operated it, and both sides fly it in the war in Ukraine. {{ref:wiki-mi8}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Switch to Two Engines",
+        "paragraphs": [
+          "Mikhail Mil proposed a twin-turbine helicopter to the Soviet government in 1959, and the order came in May 1960. The first prototype, the V-8, was a 1958 design based on the piston-engined Mi-4 and used a single AI-24 turboshaft of 2,700 shp. It first flew in mid-1961, with sources giving both June and 7th July. {{ref:wiki-mi8}}",
+          "The V-8A, powered by two 1,500 shp Isotov TV2 turboshafts in place of the single engine, first flew on 2nd August 1962 with Nikolai Ilyushin at the controls. A fourth prototype, completed in 1963 as a VIP aircraft, had a five-blade main rotor. Joint state testing ended in November 1964, mass production began at Kazan in 1965 and the Mi-8 entered service in 1967. {{ref:wiki-mi8}}"
+        ]
+      },
+      {
+        "heading": "The Mi-17 & Later Versions",
+        "paragraphs": [
+          "The second-generation Mi-8MT entered service in 1977 and was exported as the Mi-17 from 1981. It has more powerful TV3-117 engines, dust shields on the intakes, extra armour and a different exhaust, and its tail rotor sits on the other side of the boom. About 12,000 of the Mi-17 family had been built by 2007, according to a figure Wikipedia marks as needing a citation. {{ref:wiki-mi17}} {{ref:wiki-mi8}}",
+          "Production is split between Kazan and Ulan-Ude. Ulan-Ude builds the Mi-171 and the armed Mi-171Sh, and Kazan builds the civil Mi-172. China builds the type under licence through Sichuan Lantian in Chengdu. The modernised Mi-171A2, with 1,800 kW VK-2500PS-03 engines, was certified in India, Colombia and South Korea in late 2020 and in Vietnam in June 2021, and the first three Mi-171A3s went to Gazprom in June 2026. {{ref:wiki-mi17}}"
+        ]
+      },
+      {
+        "heading": "Chernobyl & Afghanistan",
+        "paragraphs": [
+          "After the Chernobyl reactor explosion in April 1986, Soviet helicopter crews spent April and May dropping more than 5,000 tonnes of sand, lead, clay and boron onto the burning core. One Mi-8 crashed after its rotor struck a crane cable near the reactor building, killing its crew of four. The accident table on Wikipedia dates the crash to 2nd October 1986 and says the pilot was blinded by the sun. {{ref:wiki-mi8}}",
+          "In the Soviet war in Afghanistan in the 1980s, the Mi-8 family carried troops and supplies across the country and was the main Soviet aircraft type lost there. The type then returned to Afghanistan on the other side. U.S. Army Special Forces and the CIA flew Mi-17s early in Operation Enduring Freedom, and the US later bought 63 Mi-17s for the Afghan Air Force at $16.4M to $18.4M each. In July 2010 a mixed USAF and Afghan crew flying two Mi-17s rescued 2,080 civilians from flooding, the largest rescue by two helicopters in USAF history. {{ref:wiki-mi8}} {{ref:wiki-mi17}}"
+        ]
+      },
+      {
+        "heading": "Rescues, Records & VIP Crashes",
+        "paragraphs": [
+          "Thailand's army said in 2008 that it could buy three Mi-17s for the price of one Black Hawk, and Thai Mi-17s later took part in the 2018 Tham Luang cave rescue. Mexico's navy flies them against drug traffickers, and Indian Air Force Mi-17s were sent on flood relief in August 2025. In August 2013 a Ukrainian Mi-8MSB climbed to 9,150 m (30,020 ft), a record for the type. {{ref:wiki-mi17}} {{ref:wiki-mi8}}",
+          "Several Mi-8 crashes have killed or endangered national leaders. On 4th December 2003 a Polish Mi-8 carrying Prime Minister Leszek Miller crashed near Piaseczno after its engines iced up. Nobody died and the pilot was later found not guilty. In 2005 South Sudan's leader John Garang died in a Mi-17 crash in poor visibility, along with six colleagues and seven Ugandan crew. In 2021 an Indian Air Force Mi-17 crashed near Coonoor, killing India's Chief of Defence Staff, General Bipin Rawat, and 12 others of the 14 aboard. {{ref:wiki-mi8}} {{ref:wiki-mi17}}"
+        ]
+      },
+      {
+        "heading": "War in Ukraine & Current Status",
+        "paragraphs": [
+          "Both Russia and Ukraine fly the Mi-8 in the war that began in 2022, and both have lost large numbers. By 17th November 2025, 41 Russian Mi-8s had been recorded destroyed and 12 damaged, with one more flown to Ukraine by a defecting crew, and Ukraine had lost 28. The US supplied Ukraine with 16 Mi-17s originally bought for Afghanistan. On 1st October 2026 a Russian Mi-8 was shot down over Voronezh Oblast by a Russian Su-35S, killing all three crew. {{ref:wiki-mi8}} {{ref:wiki-mi17}}",
+          "The Mi-8 remains in production more than 60 years after its first flight. Russia is the largest user, about 60 other countries fly the Mi-17 family, and civil versions are used for Arctic work and passenger flights. Recent fatal crashes include one at Deputatsky in Yakutia on 2nd July 2013, which killed 24 of the 28 aboard, and one in Kamchatka on 31st August 2024, which killed all 22 aboard. {{ref:wiki-mi17}} {{ref:wiki-mi8}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-mi8",
+      "name": "Mil Mi-8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "id": "wiki-mi17",
+      "name": "Mil Mi-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-17"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Mil Mi-8 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "name": "Mil Mi-17 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mil_Mi-17"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1974-11-01",
+      "title": "Mid-air collision with an An-2, Surgut",
+      "tag": "Mid-air collision",
+      "summary": "A Mi-8 collided with an An-2 near Surgut in Siberia. 38 people died across both aircraft.",
+      "fatalities": 38,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "1981-09-18",
+      "title": "Collision with a Yak-40, Zheleznogorsk-Ilimsky",
+      "tag": "Collision",
+      "summary": "A Mi-8 collided with a Yak-40 airliner at Zheleznogorsk-Ilimsky. 40 people were killed in total.",
+      "fatalities": 40,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "1986-10-02",
+      "title": "Crash at Chernobyl",
+      "tag": "Wire strike",
+      "summary": "During the clean-up at Chernobyl, a Mi-8's rotor struck a crane cable near the reactor and the helicopter fell to the ground. All four crew died.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "2001-09-17",
+      "title": "Shot down over Grozny",
+      "tag": "Shot down",
+      "summary": "A Russian Mi-8 was shot down over Grozny during the Second Chechen War. 13 people were killed.",
+      "fatalities": 13,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "2002-01-27",
+      "title": "Shot down near Shelkovskaya",
+      "tag": "Shot down",
+      "summary": "A Russian Mi-8 was shot down near Shelkovskaya in Chechnya. 14 people were killed.",
+      "fatalities": 14,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "2003-12-04",
+      "title": "Polish Prime Minister's Mi-8 crash, Piaseczno",
+      "tag": "Engine icing",
+      "summary": "A Polish Mi-8 carrying Prime Minister Leszek Miller crashed near Warsaw after engine icing. Nobody died, though several people were injured, and the pilot was later found not guilty.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "2013-07-02",
+      "title": "Crash at Deputatsky, Yakutia",
+      "tag": "Crash",
+      "summary": "A Mi-8 crashed at Deputatsky in Russia's Sakha Republic. 24 of the 28 people aboard died.",
+      "fatalities": 24,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "2024-08-31",
+      "title": "Crash in Kamchatka",
+      "tag": "Crash",
+      "summary": "A Mi-8 crashed in Kamchatka in Russia's Far East. All 22 people aboard died.",
+      "fatalities": 22,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Shot down by a Russian Su-35S, Voronezh Oblast",
+      "tag": "Friendly fire",
+      "summary": "A Russian Mi-8 was shot down over Voronezh Oblast by a Russian Su-35S fighter. All three crew died.",
+      "fatalities": 3,
+      "source": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+    }
+  ]
+}

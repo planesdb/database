@@ -1,0 +1,346 @@
+{
+  "name": "Boeing 757",
+  "fullName": "Boeing 757",
+  "manufacturer": "Boeing Commercial Airplanes",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "cargo"
+  ],
+  "role": "Narrow-Body Jet Airliner and Freighter",
+  "tagline": "The Boeing 757 is a twin-engine narrow-body airliner built by Boeing between 1981 and 2004 as a replacement for the 727. Boeing built 1,050, and once it was cleared for long overwater flights in 1986 airlines used it on transatlantic routes as well as domestic ones.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "Pilots nicknamed the 757 the 'Atari Ferrari' for its glass cockpit and its performance.",
+    "The 757 and the 767 share a common type rating, so a pilot qualified on one can fly the other.",
+    "On typical medium-haul flights the 757 burned about 42 percent less fuel per seat than the 707 and 40 percent less than the 727.",
+    "Its wake turbulence caught out small aircraft so often that the FAA classed it alongside the wide-bodies as a 'heavy' for separation, the only jet under 300,000 lb treated that way.",
+    "Two of the four aircraft hijacked on 11th September 2001 were 757s: American Airlines Flight 77, which hit the Pentagon, and United Airlines Flight 93, which crashed near Shanksville.",
+    "The U.S. Air Force flies the 757 as the C-32A, the aircraft that usually carries the Vice President as Air Force Two."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the 757-200 with Pratt & Whitney PW2040 engines. Boeing quotes the maximum speed only as Mach 0.86. The knots and mph figures here assume a standard atmosphere at 35,000 ft and are approximate. Number built is 1,050, of which 1,049 were delivered. The unit cost is the widely quoted 2002 list price of $65M for the 757-200 (AeroCorner, Deagel), adjusted with US CPI-U (2002 annual average 179.9 to October 2026, 337.511). Used 757s change hands privately rather than through priced listings, so no used-market average is given.",
+    "maxSpeed": {
+      "mph": 570,
+      "text": "~495 kn (~570 mph / 917 km/h)"
+    },
+    "cruiseSpeed": "533 mph (858 km/h), Mach 0.80",
+    "range": {
+      "miles": 4505,
+      "text": "4,505 mi (7,250 km, 3,915 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 42000,
+      "text": "42,000 ft (12,800 m)"
+    },
+    "wingspan": {
+      "ft": 124.8,
+      "text": "124 ft 10 in (38.0 m)"
+    },
+    "length": {
+      "ft": 155.3,
+      "text": "155 ft 3 in (47.3 m)"
+    },
+    "height": {
+      "ft": 44.5,
+      "text": "44 ft 6 in (13.6 m)"
+    },
+    "weight": "empty: 130,440 lb (59,160 kg); MTOW: 255,000 lb (115,660 kg)",
+    "engines": "2 x Pratt & Whitney PW2040 turbofans, 40,100 lbf each (Rolls-Royce RB211-535 also offered)",
+    "crew": "2 pilots",
+    "capacity": "200 passengers in two classes, 228 in all-economy, 239 maximum certified",
+    "firstFlight": {
+      "date": "1982-02-19",
+      "year": 1982
+    },
+    "serviceEntryDate": "1983-01-01",
+    "retiredDate": null,
+    "numberBuilt": 1050,
+    "unitCost": {
+      "usd": 122000000,
+      "text": "$122M in 2026 dollars (CPI-adjusted, 2002 list price)",
+      "inflationText": "Originally $65M (2002 list price, 757-200)"
+    }
+  },
+  "variants": [
+    {
+      "code": "757-200",
+      "desc": "The original and by far the most common 757, with 913 built for passenger service. Eastern Air Lines introduced it on 1st January 1983, and its two-crew glass cockpit matched the 767's. It typically seats 200 in two classes and was approved for long overwater ETOPS flights from 1986, which opened up transatlantic routes to a narrow-body."
+    },
+    {
+      "code": "757-200PF",
+      "desc": "A dedicated package freighter built for UPS, which put it into service in September 1987. It has a large main-deck cargo door and carries freight in place of the passenger cabin. Boeing built 80 of them, and the type became the starting point for the many later 757 freighter conversions flown by the parcel airlines."
+    },
+    {
+      "code": "757-200M Combi",
+      "desc": "A combined passenger and cargo version with a main-deck cargo door, allowing freight and passengers to share the main deck on the same flight. Only one was built, delivered to Royal Nepal Airlines in 1988, which makes it the rarest of the factory-built 757 models alongside the 55 stretched 757-300s."
+    },
+    {
+      "code": "757-300",
+      "desc": "A stretched version of the 757-200 with a longer fuselage and more seats, first delivered to the German charter airline Condor in March 1999. It arrived late in the programme, when orders for the 757 were already slowing, and only 55 were built before production ended in 2004, making it a rare sight compared with the -200."
+    },
+    {
+      "code": "757-200SF / 757-200PCF",
+      "desc": "Passenger-to-freighter conversions of second-hand 757-200s. DHL launched the Boeing 757-200SF Special Freighter with an order for 34 plus 10 options, and the first was delivered in March 2001. Precision Aircraft Solutions' 757-200PCF conversion followed, with 120 delivered by April 2020."
+    },
+    {
+      "code": "C-32A / C-32B",
+      "desc": "Military versions of the 757-200 operated by the U.S. Air Force, which acquired its first C-32s in 1998. The four C-32As carry the Vice President, the First Lady, the Secretary of State and other senior officials, and fly as Air Force Two when the Vice President is aboard. The Air Force also operates two C-32Bs."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Delta Air Lines",
+      "role": "Largest Passenger Operator",
+      "status": "In Service",
+      "fleetSize": "104 (February 2025); 127 in August 2018",
+      "homeBase": "Hartsfield-Jackson Atlanta International Airport"
+    },
+    {
+      "name": "FedEx Express",
+      "role": "Largest Freighter Operator",
+      "status": "In Service",
+      "fleetSize": "92 converted freighters (February 2025); 111 in 2018",
+      "homeBase": "Memphis International Airport"
+    },
+    {
+      "name": "UPS Airlines",
+      "role": "Launch Freighter Customer",
+      "status": "In Service",
+      "since": "1987",
+      "fleetSize": "75 in 2018",
+      "homeBase": "Louisville Muhammad Ali International Airport"
+    },
+    {
+      "name": "United Airlines",
+      "role": "Passenger Operator",
+      "status": "In Service",
+      "fleetSize": "61 (February 2025); 77 in 2018",
+      "homeBase": "Newark Liberty, Chicago O'Hare and others"
+    },
+    {
+      "name": "Icelandair",
+      "role": "Passenger Operator",
+      "status": "In Service",
+      "fleetSize": "26 in 2018, being replaced by the Airbus A321XLR",
+      "homeBase": "Keflavik International Airport"
+    },
+    {
+      "name": "DHL Aviation",
+      "role": "Freighter Operator",
+      "status": "In Service",
+      "since": "2001",
+      "fleetSize": "Launch customer for the 757-200SF conversion, with 34 ordered plus 10 options"
+    },
+    {
+      "name": "United States Air Force",
+      "role": "Government VIP Transport (C-32)",
+      "status": "In Service",
+      "since": "1998",
+      "fleetSize": "6 (4 C-32A, 2 C-32B)",
+      "homeBase": "Joint Base Andrews, Maryland"
+    },
+    {
+      "name": "American Airlines",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "142 at peak; last retired in 2020",
+      "homeBase": "Dallas/Fort Worth International Airport"
+    },
+    {
+      "name": "British Airways",
+      "role": "Launch Customer",
+      "status": "Retired",
+      "fleetSize": "Launch order with Eastern for 40 aircraft between them in 1978; retired November 2010",
+      "homeBase": "London Heathrow"
+    },
+    {
+      "name": "Eastern Air Lines",
+      "role": "Launch Customer",
+      "status": "Retired",
+      "since": "1983",
+      "fleetSize": "First airline to fly the 757, from 1st January 1983",
+      "homeBase": "Miami International Airport"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "B752 (757-200); B753 (757-300)",
+    "howToFind": "Filter by B752 or B753. Delta and United still fly 757s on US domestic and transatlantic routes, Icelandair 757s connect Keflavik with Europe and North America, and FedEx, UPS and DHL freighters are easiest to find at night around their hubs."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Boeing 757 - the 727 replacement story, freighters and the C-32, the wake turbulence rules, Aeroperu 603, Cali and Überlingen, plus the current fleets at Delta, United and FedEx.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "757",
+    "B757",
+    "B752",
+    "B753",
+    "757-200",
+    "757-300",
+    "Atari Ferrari",
+    "7N7",
+    "C-32",
+    "Air Force Two"
+  ],
+  "article": {
+    "overview": [
+      "The Boeing 757 is an American twin-engine, single-aisle jet airliner built by Boeing Commercial Airplanes as a successor to the 727. It first flew on 19th February 1982 and entered service with Eastern Air Lines on 1st January 1983. Boeing built 1,050 between 1981 and 2004. {{ref:wiki-757}}",
+      "The 757 was designed alongside the wide-body 767, and the two share a cockpit layout and a common pilot type rating. Production ended without a direct replacement, so airlines such as Delta, United and Icelandair have kept flying it into the mid-2020s, and many retired passenger aircraft have been converted into freighters. {{ref:wiki-757}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the 7N7",
+        "paragraphs": [
+          "Boeing began looking for a 727 replacement in the 1970s, as fuel prices rose after the 1973 oil shock. It studied a stretched 727-300 and an all-new twinjet code-named 7N7, and chose the 7N7 because new engines and a new wing promised much lower fuel and operating costs. The design targets were a 20 percent cut in fuel use from the engines and another 10 percent from aerodynamics. {{ref:wiki-757}}",
+          "Eastern Air Lines and British Airways announced launch orders for 40 aircraft between them on 31st August 1978, and Boeing named the type the 757 in March 1979, dropping a shorter 757-100 at the same time. Rolls-Royce's RB211-535C, rated at 37,400 lbf, was the launch engine. Delta then ordered 60 aircraft with Pratt & Whitney PW2037 engines in November 1980, so the 757 went into production with a choice of two engine makers. Final assembly began at Renton in January 1981. {{ref:wiki-757}}"
+        ]
+      },
+      {
+        "heading": "Design & the Shared Cockpit",
+        "paragraphs": [
+          "The 757 has a long, narrow fuselage with a single aisle and a wing designed for good take-off performance. It has a two-crew glass cockpit, and the 767 has the same layout. The FAA issued a common type rating for the two, so airlines could crew both types from one pool of pilots. Pilots nicknamed it the 'Atari Ferrari'. {{ref:wiki-757}}",
+          "Its power-to-weight ratio let it operate from short runways and from hot and high airports that larger jets struggled with. The FAA approved RB211-powered 757s for ETOPS long-range overwater flying in 1986 and PW2000-powered aircraft in 1992, which opened up transatlantic and Hawaii routes to a narrow-body. American Trans Air flew it between Tucson and Honolulu from 1992, and United's Newark to Berlin service, at over 4,000 nmi, became the longest 757 route, though it could not be flown at full payload. {{ref:wiki-757}}"
+        ]
+      },
+      {
+        "heading": "Wake Turbulence & the 'Heavy' Rule",
+        "paragraphs": [
+          "In the early 1990s the FAA, NASA and the NTSB studied the 757's wake after small aircraft lost control while following one. Three general aviation crashes were blamed on its wake turbulence: a Cessna Citation near Billings in 1992, an IAI Westwind near John Wayne Airport in 1993 and a Beechcraft Baron near Columbus in 1998. Investigators focused on the 757's aft-loaded wing, which left unusually strong wingtip vortices for an aircraft of its weight. {{ref:wiki-757}}",
+          "The FAA first increased the separation for small aircraft behind large ones from 4 to 5 nmi, and in 1994 and 1996 added extra spacing behind the 757 specifically. Under the resulting rules the 757 became the only jet under 300,000 lb treated like the 'heavy' wide-bodies for separation behind it. {{ref:wiki-757}}"
+        ]
+      },
+      {
+        "heading": "Accidents & Hijackings",
+        "paragraphs": [
+          "On 20th December 1995 American Airlines Flight 965 from Miami flew into a mountain near Buga while descending towards Cali, Colombia. 159 of the 163 people aboard died. The crew had selected 'R' from the flight management system's waypoint list, which picked the Romeo beacon near Bogotá rather than the Rozo beacon on their approach, and the autopilot turned the aircraft towards Bogotá and into high terrain. Colombian investigators blamed the crew's approach planning and their failure to abandon the approach. The crash added to the case for the enhanced ground proximity warning system, introduced in 1996, and later US rules required terrain awareness systems on turbine aircraft carrying more than six passengers. {{ref:wiki-aa965}}",
+          "Less than a year later two 757s were lost to faulty instrument readings. On 6th February 1996 Birgenair Flight 301 stalled and crashed into the sea after take-off from Puerto Plata, killing all 189 aboard. On 2nd October 1996 Aeroperú Flight 603 crashed into the Pacific off Pasamayo, Peru, killing all 70 aboard, because adhesive tape had been left over the static ports after the aircraft was cleaned. The blocked ports gave the crew false airspeed and altitude readings at night over water, and the left wingtip struck the sea about 25 minutes after they declared an emergency. In 1998 a Peruvian court convicted the maintenance worker who left the tape of negligent homicide and gave him a two-year suspended sentence. {{ref:wiki-757}} {{ref:wiki-aeroperu-603}}",
+          "On 11th September 2001 American Airlines Flight 77 was hijacked and flown into the Pentagon, killing 64 people aboard and 125 on the ground, and United Airlines Flight 93 crashed near Shanksville, Pennsylvania, after passengers and crew fought back against the hijackers, killing all 44 aboard. On 1st July 2002 DHL Flight 611, a 757 freighter, collided over Überlingen in southern Germany with a Bashkirian Airlines Tu-154 carrying 69 people. Both 757 pilots and everyone on the Tu-154 died. By the mid-2020s the 757 had suffered ten hull-loss accidents, and accidents and hijackings had killed 575 people. {{ref:wiki-757}}"
+        ]
+      },
+      {
+        "heading": "Freighters, the C-32 & Trump Force One",
+        "paragraphs": [
+          "UPS put the purpose-built 757-200PF freighter into service in September 1987, and Boeing built 80. After passenger airlines began retiring their aircraft, DHL launched Boeing's 757-200SF conversion in 2001, and Precision Aircraft Solutions had delivered 120 of its 757-200PCF conversions by April 2020. FedEx had 92 converted 757s in early 2025, making it the largest operator of 757 freighters. {{ref:wiki-757}}",
+          "The U.S. Air Force bought its first C-32s, militarised 757-200s, in 1998. Four C-32As carry the Vice President, the First Lady and the Secretary of State, and the presidents of Argentina and Mexico have also used 757s for official travel. Microsoft co-founder Paul Allen flew a private 757 from 2005 to 2011. Donald Trump later owned it, and it became known as 'Trump Force One' during his 2016 presidential campaign. {{ref:wiki-757}}"
+        ]
+      },
+      {
+        "heading": "End of Production & Current Status",
+        "paragraphs": [
+          "Boeing announced the end of 757 production in October 2003. The last aircraft, a 757-200 for Shanghai Airlines, rolled out of Renton on 28th October 2004 and was delivered on 28th November 2005. Of the 1,050 built, 913 were passenger 757-200s, 80 were 757-200PF freighters, 55 were stretched 757-300s and one was the 757-200M combi for Royal Nepal Airlines. {{ref:wiki-757}}",
+          "Boeing considered re-engining the 757 but decided against it, so airlines have looked to the Airbus A321 for a replacement. Icelandair ordered A321XLRs in 2023 to replace its 757s, and United has said the A321XLR will take over its 757 routes. British Airways retired its last 757 in November 2010 and American Airlines in 2020. In February 2025 Delta still had 104 in service and United 61. Delta's N608DA is on display at the Delta Flight Museum in Atlanta. {{ref:wiki-757}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-757",
+      "name": "Boeing 757",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "id": "wiki-aa965",
+      "name": "American Airlines Flight 965",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965"
+    },
+    {
+      "id": "wiki-aeroperu-603",
+      "name": "Aeroperú Flight 603",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aeroper%C3%BA_Flight_603"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Boeing 757 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "name": "American Airlines Flight 965 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965"
+    },
+    {
+      "name": "Aeroperú Flight 603 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aeroper%C3%BA_Flight_603"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1990-10-02",
+      "title": "CAAC Flight 3523 struck on the ground at Guangzhou",
+      "tag": "Ground collision",
+      "summary": "A hijacked Xiamen Airlines 737 struck the 757 on the ground at Guangzhou Baiyun Airport. 46 people died on the 757 and 82 on the 737.",
+      "fatalities": 46,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "date": "1995-12-20",
+      "title": "American Airlines Flight 965, Buga, Colombia",
+      "tag": "Controlled flight into terrain",
+      "summary": "Flying from Miami to Cali, the crew selected the wrong waypoint in the flight management system and the aircraft flew into a mountain near Buga. 159 of 163 aboard died.",
+      "fatalities": 159,
+      "source": "https://en.wikipedia.org/wiki/American_Airlines_Flight_965"
+    },
+    {
+      "date": "1996-02-06",
+      "title": "Birgenair Flight 301, Puerto Plata",
+      "tag": "Stall",
+      "summary": "The 757 stalled and crashed into the Atlantic after take-off from Puerto Plata in the Dominican Republic. All 189 aboard died.",
+      "fatalities": 189,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "date": "1996-10-02",
+      "title": "Aeroperú Flight 603, Pasamayo, Peru",
+      "tag": "Instrument failure",
+      "summary": "Tape left over the static ports after cleaning gave the crew false airspeed and altitude readings at night over the sea. The aircraft hit the water off Pasamayo and all 70 aboard died.",
+      "fatalities": 70,
+      "source": "https://en.wikipedia.org/wiki/Aeroper%C3%BA_Flight_603"
+    },
+    {
+      "date": "1999-09-14",
+      "title": "Britannia Airways Flight 226A, Girona",
+      "tag": "Runway overrun",
+      "summary": "After an unstable approach in a thunderstorm the 757 overran the runway at Girona. All 245 aboard got out, but one passenger died five days later.",
+      "fatalities": 1,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "date": "2001-09-11",
+      "title": "American Airlines Flight 77, the Pentagon",
+      "tag": "Hijacking",
+      "summary": "Hijackers flew the 757 into the Pentagon, killing 64 people aboard and 125 on the ground.",
+      "fatalities": 189,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "date": "2001-09-11",
+      "title": "United Airlines Flight 93, Shanksville",
+      "tag": "Hijacking",
+      "summary": "Passengers and crew fought back against the hijackers and the 757 crashed in a field near Shanksville, Pennsylvania. All 44 aboard died.",
+      "fatalities": 44,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "date": "2002-07-01",
+      "title": "DHL Flight 611 mid-air collision, Überlingen",
+      "tag": "Mid-air collision",
+      "summary": "The DHL 757 freighter collided with a Bashkirian Airlines Tu-154 over southern Germany. Both 757 pilots and all 69 people on the Tu-154 died.",
+      "fatalities": 71,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    }
+  ]
+}

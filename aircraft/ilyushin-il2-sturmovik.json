@@ -1,0 +1,397 @@
+{
+  "name": "Il-2 Sturmovik",
+  "fullName": "Ilyushin Il-2 Sturmovik",
+  "manufacturer": "Ilyushin Design Bureau",
+  "originCountry": {
+    "name": "Soviet Union",
+    "code": "ru"
+  },
+  "category": "military",
+  "categories": [],
+  "role": "Armoured Ground-Attack Aircraft",
+  "tagline": "The Ilyushin Il-2 is a Soviet single-engine armoured ground-attack aircraft of the Second World War, built around a steel shell that protected the engine and crew. With 36,183 built between 1941 and 1945 it was the most-produced combat aircraft of the war, and Stalin told its factory directors the Red Army needed it like air and bread.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "36,183 Il-2s were built, more than any other combat aircraft of the Second World War.",
+    "On 23rd December 1941 Stalin telegrammed two factory directors that the Red Army needed the Il-2 'like air, like bread' and accused them of letting the country down.",
+    "The engine, cockpit and fuel sat inside an armoured steel tub 5 to 12 mm thick, with windscreen glass up to 65 mm thick.",
+    "Soviet ground troops called it the 'Flying Tank' and 'Hunchback', and German soldiers called it the 'black death'.",
+    "The first Il-2s had no rear gunner, and after heavy losses to fighters a two-seat version went back into production in 1942.",
+    "The Germans' highest-scoring ace to be killed in action, Otto Kittel, was shot down by return fire from an Il-2 in February 1945."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the two-seat Il-2M3, the most common version. Number built is 36,183 Il-2s during the war; 42,330 including its successor, the Il-10. The Smithsonian gives a range of 31,000 to 36,000. Retirement is the last front-line service, with the Bulgarian and Yugoslav air forces in 1954. No reliable unit cost has been published.",
+    "maxSpeed": {
+      "mph": 255,
+      "text": "222 kn (255 mph / 410 km/h)"
+    },
+    "range": {
+      "miles": 475,
+      "text": "475 mi (765 km)"
+    },
+    "serviceCeiling": {
+      "ft": 14846,
+      "text": "14,846 ft (4,525 m)"
+    },
+    "wingspan": {
+      "ft": 47.9,
+      "text": "47 ft 11 in (14.60 m)"
+    },
+    "length": {
+      "ft": 38.25,
+      "text": "38 ft 3 in (11.65 m)"
+    },
+    "height": {
+      "ft": 13.7,
+      "text": "13 ft 8 in (4.17 m)"
+    },
+    "weight": "empty: 9,755 lb (4,425 kg); MTOW: 14,021 lb (6,360 kg)",
+    "engines": "1 x Mikulin AM-38F liquid-cooled V12, 1,720 hp (1,280 kW) for take-off",
+    "armament": "2 x 23 mm VYa-23 cannon and 2 x 7.62 mm ShKAS machine guns in the wings; 1 x 12.7 mm UBT machine gun for the rear gunner; RS-82 or RS-132 rockets; up to 600 kg of bombs, including up to 192 PTAB-2.5-1.5 anti-tank bomblets",
+    "crew": "2 (pilot and rear gunner); 1 in early versions",
+    "capacity": "Up to 600 kg (1,323 lb) of bombs in single-seaters, cut to 400 kg (882 lb) in the two-seat version",
+    "firstFlight": {
+      "date": "1939-10-02",
+      "year": 1939
+    },
+    "serviceEntryDate": "1941-05",
+    "retiredDate": "1954",
+    "numberBuilt": 36183,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - no reliable Soviet production cost has been published",
+      "inflationText": null
+    },
+    "combatLosses": "10,762 lost between 1941 and 1945 (533 in 1941, 1,676 in 1942, 3,515 in 1943, 3,347 in 1944 and 1,691 in 1945). Soviet records quoted by the Smithsonian give about 11,570, roughly 30 percent of all Soviet combat aircraft losses."
+  },
+  "variants": [
+    {
+      "code": "TsKB-55 / BSh-2",
+      "desc": "The original two-seat prototype, designed by Sergey Ilyushin's team in 1938 after he pitched a 'flying tank' to Stalin. It had a 700 kg armoured shell around the engine and crew and an AM-35 engine of 1,371 hp, and first flew on 2nd October 1939 as the BSh-2. It was followed by the single-seat TsKB-57 with the more powerful AM-38."
+    },
+    {
+      "code": "TsKB-57 / Il-2 (single-seat)",
+      "desc": "The single-seat version with the more powerful AM-38 engine. The TsKB-57 first flew on 12th October 1940, and the production aircraft flew on 29th December 1940, passed state trials in March 1941 and was named Il-2 in April. Depending on the factory it carried 20 mm ShVAK or 23 mm VYa cannon. About 249 had been built by the German invasion in June 1941."
+    },
+    {
+      "code": "Il-2 (two-seat)",
+      "desc": "After heavy losses to German fighters attacking from behind, the rear gunner position was revived in February 1942 with a 12.7 mm UBT machine gun. Factory tests began in March 1942 and the two-seater first saw combat on 30th October 1942. The extra crew member and armour cut the maximum bomb load from 600 kg to 400 kg."
+    },
+    {
+      "code": "Il-2M3 (Type 3)",
+      "desc": "The most common version, with outer wing panels swept back slightly, known as the 'arrow wing', and later all-metal wing panels in place of wooden ones. It used the uprated AM-38F engine of 1,720 hp for take-off and carried a rear gunner. Most of the Il-2s preserved in museums are Il-2M3s, including the airworthy example at Everett."
+    },
+    {
+      "code": "Il-2-37",
+      "desc": "An anti-tank version armed with two 37 mm NS-37 cannon in place of the usual 23 mm guns, intended for attacking German armour directly. About 3,500 were built. It served alongside the standard Il-2M3 in the second half of the war, when the PTAB anti-tank bomblet also came into large-scale use from the Battle of Kursk onwards."
+    },
+    {
+      "code": "Il-2U / UIl-2",
+      "desc": "A two-seat training version used to convert pilots to the type. Several post-war air forces flew a handful alongside their combat aircraft, including Bulgaria with 10 and Czechoslovakia with two. Prototypes also tested an Il-2I fighter and an Il-2R reconnaissance version, and a torpedo-carrying Il-2T was designed, but none went into production."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Soviet Air Forces",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1941",
+      "fleetSize": "The vast majority of 36,183 built; about 30 percent of Soviet tactical combat aircraft for most of the war",
+      "homeBase": "Eastern Front"
+    },
+    {
+      "name": "Polish Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1944",
+      "fleetSize": "About 230, used 1944-1946 and all retired by 1949",
+      "homeBase": "Poland"
+    },
+    {
+      "name": "Yugoslav Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1944",
+      "fleetSize": "213 Il-2M3s and UIl-2s, flown until 1954",
+      "homeBase": "Yugoslavia"
+    },
+    {
+      "name": "Bulgarian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1945",
+      "fleetSize": "120 Il-2s and 10 Il-2Us, flown 1945-1954",
+      "homeBase": "Bulgaria"
+    },
+    {
+      "name": "Mongolian People's Army Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1945",
+      "fleetSize": "71 received in 1945, flown until 1954",
+      "homeBase": "Mongolia"
+    },
+    {
+      "name": "Czechoslovak Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1944",
+      "fleetSize": "33 Il-2s and 2 Il-2Us, flown 1944-1949",
+      "homeBase": "Czechoslovakia"
+    },
+    {
+      "name": "Hungarian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1945",
+      "fleetSize": "Number not published; flown 1945-1952",
+      "homeBase": "Hungary"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Only two Il-2s fly today: one with the Wings of Victory group in Moscow and one with the Flying Heritage collection at Everett, Washington. Neither appears regularly on Flightradar24, so museum visits and airshows are the way to see one."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Ilyushin Il-2 - the armoured shell, Stalin's 'air and bread' telegram, the return of the rear gunner, Kursk and the PTAB bomb, famous pilots, post-war users and surviving aircraft.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Il-2",
+    "IL2",
+    "Sturmovik",
+    "Shturmovik",
+    "Flying Tank",
+    "Black Death",
+    "Ilyusha",
+    "Bark",
+    "Ilyushin"
+  ],
+  "article": {
+    "overview": [
+      "The Ilyushin Il-2 is a Soviet single-engine ground-attack aircraft of the Second World War, designed by Sergey Ilyushin's bureau. It first flew in 1939, entered service in 1941 and was built until 1945. With 36,183 produced it was the most-produced combat aircraft of the war, and the Smithsonian ranks it second among all aircraft behind the Cessna 172. {{ref:wiki-il2}} {{ref:nasm-il2}}",
+      "The Il-2 was built around an armoured steel tub that protected the engine, fuel and crew. It attacked German tanks, columns and airfields at very low level from the first week of the German invasion until 1945, and more than 10,000 were lost. {{ref:wiki-il2}} {{ref:nasm-il2}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Armoured Shell",
+        "paragraphs": [
+          "In early 1938 Sergey Ilyushin pitched a 'flying tank' to Stalin, and two prototypes were ordered without a design competition. The two-seat TsKB-55 had a 700 kg armoured shell and an AM-35 engine, and first flew on 2nd October 1939 as the BSh-2. Ilyushin then produced the single-seat TsKB-57 with the more powerful AM-38. It flew on 12th October 1940, and the production aircraft flew on 29th December 1940, passed state trials in March 1941 and was named Il-2 in April. {{ref:nasm-il2}} {{ref:wiki-il2}}",
+          "Steel 5 to 12 mm thick enclosed the engine, the cockpit and the fuel, the windscreen glass was up to 65 mm thick, and the rear fuselage was largely wooden. The aircraft carried two 23 mm cannon, two machine guns, rockets and up to 600 kg of bombs, and the Smithsonian says machine guns and 20 mm cannon could rarely bring one down. {{ref:wiki-il2}} {{ref:nasm-il2}}"
+        ]
+      },
+      {
+        "heading": "Barbarossa & Stalin's Telegram",
+        "paragraphs": [
+          "About 249 Il-2s had been built by the German invasion on 22nd June 1941, but only about 70 were with front-line units, and only 20 of those were in the frontier districts. Five Il-2s attacked a German convoy of tanks and infantry on 27th June 1941, the type's first action. Losses were heavy: the 4th Ground Attack Regiment lost 10 Il-2s to enemy action, 19 to other causes and 20 pilots in its first three days, and by 10th July it was down to 10 of its 65 aircraft. {{ref:nasm-il2}} {{ref:wiki-il2}}",
+          "As the Germans advanced, Aviation Plant No. 18 was evacuated from Voronezh to Kuibyshev (now Samara), and output fell. On 23rd December 1941 Stalin sent its director, Matvei Shenkman, and Tretyakov, director of Plant No. 1, a telegram saying they had let down the country and the Red Army, that Shenkman was producing only one Il-2 a day, and that the army needed the Il-2 'like air, like bread'. He called it his final warning. Shenkman replied that the plant would build three a day from 19th January, six from 26th January and seven after that, and blamed unfinished, unheated buildings and the lack of housing for workers. Shenkman died in a transport aircraft crash on 12th May 1942. Over the war, the factory listed as State Aviation Factory No. 1 at Kuibyshev built 11,863 Il-2s. {{ref:novaya-shenkman}} {{ref:wiki-il2}}"
+        ]
+      },
+      {
+        "heading": "The Rear Gunner Returns",
+        "paragraphs": [
+          "The single-seat Il-2 was vulnerable to fighters attacking from behind, because its escorts flew higher while it attacked at very low level. Crews fitted makeshift gunner positions in the field, and a pilot wrote to Stalin asking for a rear gunner. The two-seat version was revived in February 1942, factory tests began in March and it first saw combat on 30th October 1942. The gunner had a 12.7 mm UBT machine gun, and the bomb load fell from 600 kg to 400 kg. {{ref:wiki-il2}} {{ref:nasm-il2}}",
+          "The later Il-2M3, with its outer wing panels swept back slightly, became the most common version. About 3,500 Il-2-37s were built with two 37 mm cannon for attacking tanks. Losses fell but stayed high: one Il-2 was lost for every 24 sorties in spring and summer 1942, one for every 10 to 12 during Stalingrad, and one for every 26 in 1943. {{ref:wiki-il2}} {{ref:nasm-il2}}"
+        ]
+      },
+      {
+        "heading": "Kursk & the PTAB Bomb",
+        "paragraphs": [
+          "The PTAB-2.5-1.5 was a small anti-tank bomblet, and an Il-2 could carry up to 192 of them in four external dispensers. The first large-scale use came at Kursk in summer 1943. On 5th June 1943 the 291st Ground Attack Regiment claimed 15 tanks in one attack, and on 7th July Soviet sources claimed Il-2s destroyed 70 tanks of the 9th Panzer Division in 20 minutes. {{ref:wiki-il2}} {{ref:nasm-il2}}",
+          "Later research has been less generous. Studies of the German Operation Citadel offensive counted 323 German tanks destroyed in total, most of them by ground weapons rather than aircraft. In January 1943 Il-2s reportedly destroyed 72 German aircraft on Salsk airfield. The Germans claimed 6,900 Il-2s shot down in 1943 and 7,300 in 1944, which the Smithsonian notes may be exaggerated, while Soviet records show about 11,570 lost during the war. {{ref:wiki-il2}} {{ref:nasm-il2}}"
+        ]
+      },
+      {
+        "heading": "Pilots & Nicknames",
+        "paragraphs": [
+          "Il-2 pilots included some of the Soviet Union's best-known airmen. Anna Yegorova flew 243 missions, was taken prisoner and survived a German prisoner-of-war camp. Ivan Drachenko lost his right eye on 14th August 1943 and returned to fly the Il-2, becoming a Hero of the Soviet Union and a full holder of the Order of Glory. Nelson Stepanyan flew 239 sorties according to Soviet sources, and on 14th December 1944, badly wounded after being hit by anti-aircraft fire over Liepāja, he flew his Il-2 into a German warship. Georgy Beregovoy flew 185 sorties and later became a cosmonaut. {{ref:wiki-il2}} {{ref:nasm-il2}}",
+          "Pilots called the aircraft 'Ilyusha'. Soviet infantry called it the 'Hunchback', the 'Flying Tank' and the 'Flying Infantryman', German soldiers called it the 'black death' and the Luftwaffe called it the 'Zementbomber' or 'concrete plane'. Its rear gunners also fought back: Otto Kittel, the highest-scoring German ace killed in action, was shot down by return fire from an Il-2 in February 1945. {{ref:wiki-il2}} {{ref:nasm-il2}}"
+        ]
+      },
+      {
+        "heading": "Post-War Service & Survivors",
+        "paragraphs": [
+          "After the war the Il-2 equipped the new air forces of Soviet-aligned states. Poland flew about 230 between 1944 and 1946 and retired the last in 1949, Czechoslovakia flew 33 plus two trainers until 1949, and Hungary flew them until 1952. Bulgaria (120 plus 10 trainers), Yugoslavia (213) and Mongolia (71) kept theirs until 1954, the last front-line service. Its successor was the Il-10, and including the Il-10 the family reached 42,330 aircraft. NATO gave the Il-2 the reporting name 'Bark'. {{ref:wiki-il2}}",
+          "About a dozen Il-2s survive. Several were recovered from lakes in Russia, Norway and Hungary. Two fly: Il-2 1872452 with the Wings of Victory group in Moscow, raised from a lake near Murmansk in 2015, and Il-2M3 305401 with the Flying Heritage collection in Everett, Washington, which flies with a reversed Allison V-1710 engine in place of its original Mikulin. Another, 1870710, is being restored for the RAF Museum in London. {{ref:nasm-il2}} {{ref:wiki-il2}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-il2",
+      "name": "Ilyushin Il-2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+    },
+    {
+      "id": "nasm-il2",
+      "name": "Stalin's Ilyushin Il-2 Shturmovik",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/stalins-ilyushin-il-2-shturmovik"
+    },
+    {
+      "id": "novaya-shenkman",
+      "name": "Director Shenkman (Директор Шенкман)",
+      "publisher": "Novaya Gazeta",
+      "url": "https://novayagazeta.ru/articles/2019/06/22/80997-direktor-shenkman"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Stalin's Ilyushin Il-2 Shturmovik - Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/stories/editorial/stalins-ilyushin-il-2-shturmovik"
+    },
+    {
+      "name": "Ilyushin Il-2 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1941-06-27",
+      "title": "First combat action",
+      "tag": "First combat",
+      "summary": "Five days after the German invasion, five Il-2s attacked a German convoy of tanks and mechanised infantry, the type's first action.",
+      "source": "https://airandspace.si.edu/stories/editorial/stalins-ilyushin-il-2-shturmovik"
+    },
+    {
+      "date": "1941-12-23",
+      "title": "Stalin's 'air and bread' telegram",
+      "tag": "Production crisis",
+      "summary": "Stalin telegrammed the directors of Plants No. 18 and No. 1 that the Red Army needed the Il-2 'like air, like bread' and called it his final warning. Plant No. 18 raised output from one to seven a day by late January 1942.",
+      "source": "https://novayagazeta.ru/articles/2019/06/22/80997-direktor-shenkman"
+    },
+    {
+      "date": "1943-06-05",
+      "title": "First PTAB anti-tank bomb claims",
+      "tag": "Combat record",
+      "summary": "In one of the first large-scale uses of the PTAB anti-tank bomblet, the 291st Ground Attack Regiment claimed 15 German tanks in a single attack.",
+      "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+    },
+    {
+      "date": "1943-07-07",
+      "title": "Kursk: 70 tanks claimed in 20 minutes",
+      "tag": "Combat record",
+      "summary": "Soviet sources claimed Il-2s destroyed 70 tanks of the German 9th Panzer Division in 20 minutes. Later studies counted 323 German tanks destroyed in the whole offensive, mostly by ground weapons.",
+      "source": "https://airandspace.si.edu/stories/editorial/stalins-ilyushin-il-2-shturmovik"
+    },
+    {
+      "date": "1944-12-14",
+      "title": "Nelson Stepanyan's final attack, Liepāja",
+      "tag": "Ramming attack",
+      "summary": "Badly wounded after being hit by anti-aircraft fire, Lieutenant Colonel Nelson Stepanyan flew his Il-2 into a German warship at Liepāja, Latvia.",
+      "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+    }
+  ],
+  "survivors": {
+    "intro": "About a dozen Il-2s survive, several of them recovered from lakes where they sank during the war. Two are airworthy.",
+    "airframes": [
+      {
+        "serial": "1872452",
+        "name": null,
+        "location": "Wings of Victory",
+        "place": "Moscow, Russia",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Airworthy. Recovered in 2015 from a lake near Murmansk and restored to flying condition.",
+        "featured": true,
+        "countryCode": "ru",
+        "country": "Russia"
+      },
+      {
+        "serial": "305401",
+        "name": null,
+        "location": "Flying Heritage collection",
+        "place": "Everett, Washington, United States",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Airworthy Il-2M3, flying with a reversed Allison V-1710 engine in place of the original Mikulin.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "301060",
+        "name": null,
+        "location": "Central Air Force Museum",
+        "place": "Monino, Russia",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Il-2M3 on static display.",
+        "featured": false,
+        "countryCode": "ru",
+        "country": "Russia"
+      },
+      {
+        "serial": "12438",
+        "name": null,
+        "location": "Kbely",
+        "place": "Prague, Czech Republic",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Il-2M3 on static display.",
+        "featured": false,
+        "countryCode": "cz",
+        "country": "Czech Republic"
+      },
+      {
+        "serial": "308831",
+        "name": null,
+        "location": "Aviation museum, Belgrade",
+        "place": "Belgrade, Serbia",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Il-2M3 on static display.",
+        "featured": false,
+        "countryCode": "rs",
+        "country": "Serbia"
+      },
+      {
+        "serial": "3035560",
+        "name": null,
+        "location": "Kirkenes",
+        "place": "Kirkenes, Norway",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Il-2M3 recovered from a lake in 1985.",
+        "featured": false,
+        "countryCode": "no",
+        "country": "Norway"
+      },
+      {
+        "serial": "5612",
+        "name": null,
+        "location": "Pima Air & Space Museum",
+        "place": "Tucson, Arizona, United States",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "On static display.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "1870930",
+        "name": null,
+        "location": "Under restoration",
+        "place": "Moscow, Russia",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "The only surviving single-seat Il-2 from before 1942.",
+        "featured": false,
+        "countryCode": "ru",
+        "country": "Russia"
+      },
+      {
+        "serial": "1870710",
+        "name": null,
+        "location": "RAF Museum London (under restoration)",
+        "place": "London, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+        "note": "Il-2M3 being restored for display at the RAF Museum.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "name": "Tiger Moth",
+  "fullName": "de Havilland DH.82 Tiger Moth",
+  "manufacturer": "de Havilland Aircraft Company",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": [],
+  "role": "Primary Training Biplane",
+  "tagline": "The de Havilland Tiger Moth is a British two-seat biplane trainer of the 1930s, the standard first aircraft for RAF and Commonwealth pilots through the Second World War. Of 8,868 built, around 250 are still flying, and its radio-controlled Queen Bee version is said to have given 'drone' its meaning.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "The upper wing was moved forward and swept back so that a pupil in the front cockpit, wearing a parachute, could climb out quickly in an emergency.",
+    "The Queen Bee, a radio-controlled Tiger Moth used as an anti-aircraft gunnery target from 1935, is said to be where the word 'drone' for a pilotless aircraft comes from.",
+    "In December 1939 RAF Coastal Command flew Tiger Moths in pairs over the sea to deter U-boats, armed only with a flare pistol and carrying homing pigeons.",
+    "In August 1940, 350 Tiger Moths were fitted with bomb racks under Operation Banquet, a plan to use training aircraft against a German invasion.",
+    "When it was launched in 1931, de Havilland priced the Tiger Moth at £1,045.",
+    "Three Tiger Moths were specially converted for the 1962 film Lawrence of Arabia."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the DH.82A Tiger Moth II with the 130 hp Gipsy Major. Retirement is 1959, the date Wikipedia gives for the RAF. Its text says the RAF replaced the type with the Chipmunk in the early 1950s, and Royal Navy examples flew as target tugs and air experience aircraft from 1956. Many still fly privately. The unit cost is de Havilland's 1931 launch price of £1,045 (All-Aero), converted at the 1931 average rate of $4.54 to the pound (MeasuringWorth) and adjusted with US CPI-U (1931 annual average 15.2 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 109,
+      "text": "95 kn (109 mph / 175 km/h)"
+    },
+    "cruiseSpeed": "67 mph (108 km/h)",
+    "range": {
+      "miles": 302,
+      "text": "302 mi (486 km)"
+    },
+    "serviceCeiling": {
+      "ft": 13600,
+      "text": "13,600 ft (4,100 m)"
+    },
+    "wingspan": {
+      "ft": 29.3,
+      "text": "29 ft 4 in (8.94 m)"
+    },
+    "length": {
+      "ft": 23.9,
+      "text": "23 ft 11 in (7.29 m)"
+    },
+    "height": {
+      "ft": 8.75,
+      "text": "8 ft 9 in (2.67 m)"
+    },
+    "weight": "empty: 1,115 lb (506 kg); MTOW: 1,825 lb (828 kg)",
+    "engines": "1 x de Havilland Gipsy Major I inline four-cylinder piston engine, 130 hp (97 kW)",
+    "armament": "None as a trainer; up to 8 x 20 lb (9.1 kg) bombs when fitted with racks in 1940",
+    "crew": "2 (instructor and pupil, in tandem open cockpits)",
+    "capacity": "Two seats",
+    "rateOfClimb": "673 ft/min",
+    "firstFlight": {
+      "date": "1931-10-26",
+      "year": 1931
+    },
+    "serviceEntryDate": "1932-02",
+    "retiredDate": "1959",
+    "numberBuilt": 8868,
+    "unitCost": {
+      "usd": 105000,
+      "text": "~$105,000 in 2026 dollars (CPI-adjusted, 1931 price)",
+      "inflationText": "Originally £1,045 new (1931), about $4,700 at the time"
+    }
+  },
+  "variants": [
+    {
+      "code": "DH.60T Moth Trainer",
+      "desc": "The military trainer version of the DH.60 Moth that led to the Tiger Moth, with the 'T' standing for both 'Tiger' and 'Trainer'. To make the front cockpit easier to leave for a pupil wearing a parachute, de Havilland moved the upper wing forward and swept it back, strengthened the structure and revised the exhaust, and the redesigned aircraft became the DH.82."
+    },
+    {
+      "code": "DH.82 Tiger Moth (Tiger Moth I)",
+      "desc": "The first production version, powered by a 120 hp de Havilland Gipsy III. The prototype, E6, first flew at Stag Lane on 26th October 1931 with Hubert Broad at the controls, and the type reached the RAF's Central Flying School in February 1932. It introduced the swept upper wing, fold-down cockpit doors and ailerons on the lower wing only."
+    },
+    {
+      "code": "DH.82A Tiger Moth II",
+      "desc": "The main production version from 1934, with the 130 hp Gipsy Major engine, plywood rear decking and a hood over the rear cockpit for blind-flying instruction. The RAF ordered 50 in 1934, and it became the standard elementary trainer of the RAF and the Commonwealth air forces through the Second World War."
+    },
+    {
+      "code": "DH.82C / PT-24",
+      "desc": "A cold-weather version built by de Havilland Canada for the Royal Canadian Air Force, with a 145 hp Gipsy Major and a sliding canopy. De Havilland Canada built 1,548 Tiger Moths of all versions from 1937, including 200 PT-24s for the US Army Air Forces under Lend-Lease and the Menasco Moths, which used the 125 hp Menasco Super Pirate engine."
+    },
+    {
+      "code": "DH.82 Queen Bee",
+      "desc": "A pilotless, radio-controlled target version introduced in 1935 for training anti-aircraft gunners. The radio equipment in the rear cockpit worked the controls through pneumatic servos, and the front cockpit was kept for test and ferry flights. About 400 were built at Hatfield and 70 by Scottish Aviation, in wheeled and float versions."
+    },
+    {
+      "code": "Thruxton Jackaroo",
+      "desc": "A post-war civil conversion that turned the Tiger Moth into a four-seat cabin aircraft. Nineteen were converted in the UK. Other post-war conversions included single-seat air racers such as G-APDZ, G-ANZZ and G-ANMZ, and agricultural Tiger Moths in New Zealand that carried a fertiliser hopper in place of the front seat."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Royal Air Force",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1932",
+      "fleetSize": "About 500 at the start of the Second World War, plus impressed civil aircraft and wartime production",
+      "homeBase": "Elementary flying training schools across the UK"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "Major Operator",
+      "status": "Retired",
+      "fleetSize": "De Havilland Canada built 1,548 Tiger Moths of all versions from 1937 for Canadian and Lend-Lease use",
+      "homeBase": "Canada"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "Major Operator",
+      "status": "Retired",
+      "fleetSize": "1,070 DH.82As built by de Havilland Australia; primary trainer until the mid-1950s",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "132 built locally by de Havilland Aircraft of New Zealand",
+      "homeBase": "New Zealand"
+    },
+    {
+      "name": "Fleet Air Arm",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1956",
+      "fleetSize": "Ex-civil aircraft bought in 1956 as target tugs and air experience aircraft",
+      "homeBase": "United Kingdom"
+    },
+    {
+      "name": "Imperial Iranian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1938",
+      "fleetSize": "99 imported and 10 built locally",
+      "homeBase": "Iran"
+    },
+    {
+      "name": "Belgian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1945",
+      "fleetSize": "31",
+      "homeBase": "Belgium"
+    },
+    {
+      "name": "Uruguayan Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1935",
+      "fleetSize": "18, flown 1935-1949",
+      "homeBase": "Uruguay"
+    },
+    {
+      "name": "Royal Indian Air Force, Yugoslav Air Force, Royal Thai Armed Forces, Brazilian Navy and others",
+      "role": "Other Military Operators",
+      "status": "Retired",
+      "fleetSize": "Including 24 in Yugoslavia, plus licence-built examples in Sweden (23), Portugal (91) and Norway (37 or 38)",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "DH82",
+    "howToFind": "Filter by DH82. Private Tiger Moths with transponders sometimes show up on summer weekends, especially around grass airfields in southern England, but many fly without one, so fly-ins and airshows are the most reliable way to see one."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the de Havilland Tiger Moth - the swept upper wing, wartime training, scarecrow patrols and Operation Banquet, the Queen Bee drone, post-war civil life and recent accidents.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Tiger Moth",
+    "DH.82",
+    "DH82A",
+    "Tiger Moth II",
+    "Queen Bee",
+    "de Havilland",
+    "Biplane",
+    "Trainer",
+    "PT-24"
+  ],
+  "article": {
+    "overview": [
+      "The de Havilland DH.82 Tiger Moth is a British single-engine biplane trainer designed by Geoffrey de Havilland and built by the de Havilland Aircraft Company. It first flew on 26th October 1931 and served as the RAF's elementary trainer from 1932 until the 1950s. 8,868 were built in Britain, Canada, Australia, New Zealand and elsewhere. {{ref:wiki-tiger}}",
+      "Most RAF and Commonwealth pilots of the Second World War learned to fly in a Tiger Moth. After the war thousands of surplus aircraft were sold to flying clubs and private owners, and around 250 are still airworthy. {{ref:wiki-tiger}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Swept Wing",
+        "paragraphs": [
+          "The Tiger Moth grew out of the DH.60 Moth. A trainer version, the DH.60T Moth Trainer, was offered to the RAF, but a pupil wearing a parachute found the front cockpit hard to get out of in an emergency. To meet Air Ministry Specification 15/31, de Havilland moved the upper wing forward and swept it back, which cleared the way out of the front cockpit, and also strengthened the structure and revised the exhaust. {{ref:wiki-tiger}}",
+          "The prototype, E6, first flew from Stag Lane Aerodrome on 26th October 1931 with Hubert Broad at the controls, and the first aircraft reached the RAF's Central Flying School in February 1932. De Havilland priced it at £1,045. The ailerons were on the lower wing only, with heavy differential travel to reduce adverse yaw, and the cockpits had fold-down doors. The Tiger Moth II of 1934 added the 130 hp Gipsy Major engine and became the main production version. {{ref:wiki-tiger}} {{ref:allaero}}"
+        ]
+      },
+      {
+        "heading": "Training the Commonwealth's Pilots",
+        "paragraphs": [
+          "By the outbreak of war in September 1939, 1,424 Tiger Moths had been built and the RAF had about 500 in service. Most civil Tiger Moths in Britain and the Commonwealth were impressed into military service, and the type became the principal basic trainer of the British Commonwealth Air Training Plan. {{ref:wiki-tiger}}",
+          "To keep up with demand, main British production moved from de Havilland's Hatfield factory to Morris Motors at Cowley, Oxford, in 1941, and British output reached 3,433 by 1945. De Havilland Canada built 1,548, including the enclosed-cockpit DH.82C for Canadian winters and 200 PT-24s for the US Army Air Forces. De Havilland Australia built 1,070 and the New Zealand company 132, with smaller numbers built under licence in Sweden, Portugal and Norway. {{ref:wiki-tiger}}"
+        ]
+      },
+      {
+        "heading": "Scarecrow Patrols & Operation Banquet",
+        "paragraphs": [
+          "The Tiger Moth's first operational job was over the sea. In December 1939 RAF Coastal Command formed six flights of Tiger Moths to patrol coastal waters in pairs to deter U-boats, which earned them the name 'scarecrow patrols'. They carried no weapons other than a Very flare pistol, and homing pigeons in case they came down in the water. {{ref:wiki-tiger}}",
+          "In August 1940, with a German invasion expected, Operation Banquet planned to throw training aircraft into the fighting, and 350 Tiger Moths were fitted with bomb racks for up to eight 20 lb bombs. Two stranger devices, the 'paraslasher' and a dispenser for Paris green, were tested but not adopted. The invasion never came. {{ref:wiki-tiger}}"
+        ]
+      },
+      {
+        "heading": "The Queen Bee & the First 'Drone'",
+        "paragraphs": [
+          "In 1935 de Havilland produced the Queen Bee, a Tiger Moth that could fly without a pilot. A radio-control system in the rear cockpit moved the controls through pneumatically driven servos, so the aircraft could be flown from the ground as a target for anti-aircraft gunners. The front cockpit was kept so that a pilot could fly it on test and ferry flights. About 400 were built at Hatfield and 70 by Scottish Aviation, in wheeled and float versions. {{ref:wiki-queen-bee}}",
+          "Wikipedia says the word 'drone' for a pilotless aircraft apparently comes from the Queen Bee's name and role, and a 2013 Wall Street Journal article on the term is among its sources. Production ran from 1935 to 1943. {{ref:wiki-queen-bee}}"
+        ]
+      },
+      {
+        "heading": "Post-War Civil Life",
+        "paragraphs": [
+          "The RAF replaced the Tiger Moth with the de Havilland Chipmunk in the early 1950s, and Wikipedia gives 1959 as its final retirement. The Royal Australian Air Force kept it as its primary trainer until the mid-1950s. The Royal Navy bought refurbished ex-civil Tiger Moths in 1956 as target tugs and air experience aircraft. {{ref:wiki-tiger}} {{ref:museums-victoria}}",
+          "Surplus aircraft went to flying clubs and private owners in large numbers. They were used for aerial advertising, as air ambulances, aerobatic display aircraft, crop dusters and glider tugs, and in New Zealand for agricultural topdressing with a hopper fitted in place of the front seat. Single-seat conversions were raced, and the Thruxton Jackaroo turned 19 into four-seat cabin aircraft. Three were converted for the 1962 film Lawrence of Arabia, and several flew in The Great Waldo Pepper. {{ref:wiki-tiger}}"
+        ]
+      },
+      {
+        "heading": "Flying Today",
+        "paragraphs": [
+          "Around 250 Tiger Moths are still airworthy, according to Warbird Alley. Preserved examples are on display at the Shuttleworth Collection, IWM Duxford, the de Havilland Aircraft Museum, the Canada Aviation and Space Museum in Ottawa, the National Museum of the US Air Force in Dayton and the EAA museum at Oshkosh. One Uruguayan Air Force aircraft written off in 1941 was rebuilt and returned to flying condition in 1971. {{ref:wiki-tiger}}",
+          "The UK's Air Accidents Investigation Branch has investigated several Tiger Moth accidents in recent years. On 21st July 2019 a US-registered Tiger Moth, N54556, spun into the ground near Hythe in Kent during a familiarisation flight, killing one person, and the AAIB could not rule out that the pilot had become incapacitated. G-AXBW, a 1940 Tiger Moth II, lost control on take-off at Wishanger Park in Surrey in April 2018 and overturned on start-up at the Bossington Estate airstrip in Hampshire in August 2021, striking two other Tiger Moths. Former British Airways Concorde captain John 'Stack' Butterly, one of its owners, died at the controls of G-AXBW in 2020, aged 82. His co-pilot landed the aircraft. {{ref:aaib-n54556}} {{ref:aaib-axbw-2018}} {{ref:asn-axbw-2021}} {{ref:portsmouth-butterly}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-tiger",
+      "name": "de Havilland Tiger Moth",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_DH.82_Tiger_Moth"
+    },
+    {
+      "id": "allaero",
+      "name": "de Havilland DH 82 Tiger Moth",
+      "publisher": "All-Aero",
+      "url": "https://all-aero.com/2024/01/25/de-havilland-dh-82-tiger-moth"
+    },
+    {
+      "id": "wiki-queen-bee",
+      "name": "de Havilland Queen Bee",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Queen_Bee"
+    },
+    {
+      "id": "museums-victoria",
+      "name": "de Havilland DH82 Tiger Moth",
+      "publisher": "Museums Victoria",
+      "url": "https://collections.museumsvictoria.com.au/articles/6222"
+    },
+    {
+      "id": "aaib-n54556",
+      "name": "AAIB Report: DH-82A Tiger Moth, fatal accident",
+      "publisher": "Air Accidents Investigation Branch",
+      "url": "https://gov.uk/government/news/aaib-report-dh-82a-tiger-moth-fatal-accident"
+    },
+    {
+      "id": "aaib-axbw-2018",
+      "name": "AAIB investigation to DH82A Tiger Moth, G-AXBW",
+      "publisher": "Air Accidents Investigation Branch",
+      "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-dh82a-tiger-moth-g-axbw"
+    },
+    {
+      "id": "asn-axbw-2021",
+      "name": "ASN Wikibase Occurrence 266803",
+      "publisher": "Aviation Safety Network",
+      "url": "https://aviation-safety.net/wikibase/266803"
+    },
+    {
+      "id": "portsmouth-butterly",
+      "name": "Family and colleagues pay heart felt tribute to former British Airways Concorde pilot",
+      "publisher": "The News, Portsmouth",
+      "url": "https://www.portsmouth.co.uk/news/people/family-and-colleagues-pay-heart-felt-tribute-to-former-british-airways-concorde-pilot-3009583"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "de Havilland Tiger Moth - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_DH.82_Tiger_Moth"
+    },
+    {
+      "name": "de Havilland Tiger Moth II - RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/collections/de-havilland-tiger-moth-ii/"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2018-04-17",
+      "title": "G-AXBW loss of control on take-off, Wishanger Park",
+      "tag": "Loss of control",
+      "summary": "The 1940 Tiger Moth II lost control during take-off at Wishanger Park near Frensham, Surrey. Nobody was killed.",
+      "fatalities": 0,
+      "source": "https://www.gov.uk/aaib-reports/aaib-investigation-to-dh82a-tiger-moth-g-axbw"
+    },
+    {
+      "date": "2019-07-21",
+      "title": "N54556 fatal crash near Hythe, Kent",
+      "tag": "Loss of control",
+      "summary": "During a familiarisation flight the Tiger Moth rolled into a steep turn and struck the ground nose-down. One person died, and the AAIB could not rule out pilot incapacitation.",
+      "fatalities": 1,
+      "source": "https://gov.uk/government/news/aaib-report-dh-82a-tiger-moth-fatal-accident"
+    },
+    {
+      "date": "2020-07-12",
+      "title": "G-BAFG ground collision, Birdsedge",
+      "tag": "Ground collision",
+      "summary": "A Bristell NG5 struck the parked Tiger Moth G-BAFG at a private strip in Yorkshire. The AAIB found the Tiger Moth's position close to the runway edge left the other pilot little time to react.",
+      "source": "https://www.gov.uk/aaib-reports/aaib-investigation-to-bristell-ng5-speed-wing-g-colf-and-dh82a-tiger-moth-g-bafg"
+    },
+    {
+      "date": "2021-08-13",
+      "title": "G-AXBW runaway on start-up, Bossington",
+      "tag": "Ground accident",
+      "summary": "G-AXBW ran away on start-up at the Malshanger-Bossington Estate airstrip in Hampshire with a passenger aboard, struck Tiger Moth G-AXXV, overturned and damaged two other Tiger Moths.",
+      "fatalities": 0,
+      "source": "https://aviation-safety.net/wikibase/266803"
+    }
+  ],
+  "survivors": {
+    "intro": "Around 250 Tiger Moths are still airworthy, and preserved examples are on display at the Shuttleworth Collection, IWM Duxford, the de Havilland Aircraft Museum and museums in Canada and the United States. Listed here are two documented flying examples.",
+    "airframes": [
+      {
+        "serial": "G-AXBW",
+        "name": null,
+        "location": "Privately owned",
+        "place": "England, United Kingdom",
+        "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-dh82a-tiger-moth-g-axbw",
+        "note": "A 1940 Tiger Moth II, still flying in July 2025 after being restored following its 2018 accident. Former Concorde captain John 'Stack' Butterly, one of its owners, died at its controls in 2020.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "N5444",
+        "name": null,
+        "location": "Privately owned",
+        "place": "California, United States",
+        "url": "https://en.wikipedia.org/wiki/De_Havilland_DH.82_Tiger_Moth",
+        "note": "A 1935 DH.82A, recorded as flying in recent photographs.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  }
+}
