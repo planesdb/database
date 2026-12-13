@@ -1,0 +1,346 @@
+{
+  "name": "F6F Hellcat",
+  "fullName": "Grumman F6F Hellcat",
+  "manufacturer": "Grumman",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "fighter-jets"
+  ],
+  "role": "Carrier-Based Fighter",
+  "tagline": "The Grumman F6F Hellcat is an American single-seat carrier fighter of the Second World War, built as the US Navy's successor to the Wildcat. Grumman built 12,275 in three years, and Hellcat pilots were credited with 5,163 victories in the Pacific, more than any other Allied naval aircraft.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "Grumman built 12,275 Hellcats between 1942 and November 1945, about 11,000 of them in just over two years.",
+    "US Navy and Marine Hellcat pilots were credited with 5,163 aircraft destroyed in the Pacific for 270 Hellcats lost in the air, a ratio of about 19 to 1.",
+    "On 24th October 1944 Commander David McCampbell shot down nine Japanese aircraft in a single mission, a US record, and landed with two rounds left in his guns.",
+    "305 pilots became aces flying the Hellcat.",
+    "The Royal Navy first named its Hellcats 'Gannet' before switching to the American name in early 1943.",
+    "In late 1952, radio-controlled F6F-5K Hellcat drones, each carrying a 2,000 lb bomb, were flown into bridges in Korea."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the F6F-5. Range is combat range; ferry range is 1,530 mi (2,460 km). Retirement is the Uruguayan Navy's, given as 1961 on Wikipedia (earlier versions of the page said 1960). No official unit price has been published. The commonly quoted figure of $35,000 in 1945 appears in AeroCorner and older versions of Wikipedia, and MigFlug calls it poorly documented; other sources give $50,000 (Warbirds and Airshows) and $65,000-70,000 (a ww2aircraft.net forum estimate). The most-quoted figure is used here, adjusted with US CPI-U (1945 annual average 18.0 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 391,
+      "text": "340 kn (391 mph / 629 km/h)"
+    },
+    "range": {
+      "miles": 945,
+      "text": "945 mi (1,521 km)"
+    },
+    "serviceCeiling": {
+      "ft": 37300,
+      "text": "37,300 ft (11,370 m)"
+    },
+    "wingspan": {
+      "ft": 42.8,
+      "text": "42 ft 10 in (13.06 m)"
+    },
+    "length": {
+      "ft": 33.6,
+      "text": "33 ft 7 in (10.24 m)"
+    },
+    "height": {
+      "ft": 13.1,
+      "text": "13 ft 1 in (3.99 m)"
+    },
+    "weight": "empty: 9,238 lb (4,190 kg); MTOW: 15,415 lb (6,992 kg)",
+    "engines": "1 x Pratt & Whitney R-2800-10W Double Wasp radial, 2,200 hp (1,640 kW)",
+    "armament": "6 x .50 in (12.7 mm) M2 Browning machine guns, or 2 x 20 mm cannon and 4 x .50 in guns; up to 4,000 lb (1,814 kg) of bombs; six 5 in HVAR rockets",
+    "crew": "1",
+    "capacity": "Single-seat fighter; up to 4,000 lb (1,814 kg) of bombs or six HVAR rockets",
+    "rateOfClimb": "2,600 ft/min",
+    "firstFlight": {
+      "date": "1942-06-26",
+      "year": 1942
+    },
+    "serviceEntryDate": "1943",
+    "retiredDate": "1961",
+    "numberBuilt": 12275,
+    "unitCost": {
+      "usd": 656000,
+      "text": "Reported: ~$656,000 in 2026 dollars (unconfirmed)",
+      "inflationText": "Commonly quoted as $35,000 (1945)"
+    },
+    "combatLosses": "270 Hellcats lost in air-to-air combat, against 5,163 enemy aircraft credited in the Pacific (about 19 to 1)."
+  },
+  "variants": [
+    {
+      "code": "XF6F-1 / XF6F-3",
+      "desc": "The prototypes. Grumman began work on a Wildcat successor in 1938 and signed the XF6F-1 contract on 30th June 1941. The XF6F-1 was designed around the 1,700 hp Wright R-2600 Cyclone and first flew on 26th June 1942. On 26th April 1942 the Navy directed the more powerful Pratt & Whitney R-2800 Double Wasp, and the re-engined aircraft became the XF6F-3."
+    },
+    {
+      "code": "F6F-3",
+      "desc": "The first production version, which entered combat in September 1943. It carried six .50 in machine guns with 400 rounds each, 212 lb of armour around the cockpit and a 250 US gallon self-sealing fuel tank, and late examples could carry more than 2,000 lb of bombs. It remained in production until April 1944, when Grumman switched to the F6F-5."
+    },
+    {
+      "code": "F6F-3N / F6F-3E",
+      "desc": "Night fighter versions of the F6F-3, fitted with radar. Night victories by radar-equipped Hellcats began in November 1943, making them among the US Navy's first carrier night fighters. They were followed in 1944 by the F6F-5N, based on the improved F6F-5 airframe with AN/APS-6 radar in a pod on the right wing."
+    },
+    {
+      "code": "F6F-5",
+      "desc": "The main production version from April 1944. It had a flat armoured-glass front windscreen in place of the F6F-3's curved one, a strengthened rear fuselage and tail units, and the 2,200 hp R-2800-10W engine. All F6F-5s could carry one 20 mm cannon in each wing in place of the inner machine guns, along with bombs and six HVAR rockets."
+    },
+    {
+      "code": "F6F-5N / F6F-5P",
+      "desc": "The F6F-5N was the radar-equipped night fighter version of the F6F-5, carrying AN/APS-6 radar in a pod on the right wing, and some remained in service until 1954. A few standard F6F-5s were fitted with cameras for reconnaissance and designated F6F-5P. BuNo 94204, an F6F-5N, is one of the airworthy Hellcats flying today."
+    },
+    {
+      "code": "F6F-5K",
+      "desc": "A radio-controlled drone conversion of surplus Hellcats. In late 1952, F6F-5Ks launched from the carrier USS Boxer, each carrying a 2,000 lb bomb, were steered into bridges in Korea by controllers flying in AD Skyraiders. It was the Hellcat's last combat use, seven years after the final example was built."
+    },
+    {
+      "code": "Hellcat Mk I / Mk II",
+      "desc": "The Royal Navy's Fleet Air Arm received 1,263 Hellcats under Lend-Lease. They were at first named Gannet Mk I and renamed Hellcat in early 1943. FAA Hellcats were credited with 52 enemy aircraft destroyed, and a preserved F6F-5 is on display at the Fleet Air Arm Museum at Yeovilton in Somerset."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1943",
+      "fleetSize": "The large majority of the 12,275 built; F6F-5N night fighters served until 1954",
+      "homeBase": "Fast carriers and escort carriers in the Pacific"
+    },
+    {
+      "name": "United States Marine Corps",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1943",
+      "fleetSize": "Day and night fighter squadrons in the Pacific",
+      "homeBase": "Pacific shore bases and escort carriers"
+    },
+    {
+      "name": "Fleet Air Arm",
+      "role": "Lend-Lease Operator",
+      "status": "Retired",
+      "since": "1943",
+      "fleetSize": "1,263 received under Lend-Lease",
+      "homeBase": "Royal Navy carriers"
+    },
+    {
+      "name": "French Navy",
+      "role": "Post-war Operator",
+      "status": "Retired",
+      "fleetSize": "Used in the First Indochina War",
+      "homeBase": "Indochina"
+    },
+    {
+      "name": "Uruguayan Navy",
+      "role": "Last Operator",
+      "status": "Retired",
+      "fleetSize": "Flown until 1961",
+      "homeBase": "Uruguay"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "F6F",
+    "howToFind": "Filter by F6F. The handful of airworthy Hellcats are all in the United States and occasionally appear on transit flights, but warbird airshows are the most reliable place to see one fly."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Grumman F6F Hellcat - the switch to the Double Wasp, the Marianas 'turkey shoot', David McCampbell's nine kills in one mission, night fighters, Korean War drone strikes and the airworthy survivors.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Hellcat",
+    "F6F",
+    "F6F-3",
+    "F6F-5",
+    "Gannet",
+    "Grumman",
+    "Marianas Turkey Shoot",
+    "McCampbell",
+    "Pacific War"
+  ],
+  "article": {
+    "overview": [
+      "The Grumman F6F Hellcat is an American single-seat, single-engine carrier fighter of the Second World War, built by Grumman for the US Navy as the successor to the F4F Wildcat. It first flew on 26th June 1942, entered combat in September 1943 and was built until November 1945, by which time 12,275 had been completed. {{ref:wiki-f6f}}",
+      "The Hellcat was the US Navy's main carrier fighter for the last two years of the Pacific war. Navy and Marine pilots flying it were credited with 5,163 enemy aircraft destroyed for 270 Hellcats lost in air combat, and 305 of them became aces. It also flew with the Royal Navy's Fleet Air Arm, and after the war with the French and Uruguayan navies. {{ref:wiki-f6f}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Double Wasp",
+        "paragraphs": [
+          "Grumman began work on a successor to the Wildcat in 1938, and the Navy signed the contract for the XF6F-1 prototype on 30th June 1941. The first prototype was designed around the 1,700 hp Wright R-2600 Cyclone. Combat reports from the Pacific showed the need for more power, and on 26th April 1942 the Navy's Bureau of Aeronautics directed that the fighter use the Pratt & Whitney R-2800 Double Wasp, the engine already fitted to the Vought Corsair. The XF6F-1 first flew on 26th June 1942. {{ref:wiki-f6f}}",
+          "Pilots' complaints about the Wildcat shaped the cockpit. Lieutenant Commander A. M. Jackson told Grumman that 'you can't hit 'em if you can't see 'em', and the cockpit was raised to improve the view over the nose. The Hellcat had wide-set landing gear that retracted into the wings, Grumman's Sto-Wing folding wings for carrier stowage, 212 lb of armour around the pilot and a 250 US gallon self-sealing fuel tank in the fuselage. {{ref:wiki-f6f}}"
+        ]
+      },
+      {
+        "heading": "Production at Scale",
+        "paragraphs": [
+          "Grumman built about 11,000 Hellcats in just over two years, and 12,275 by the time the last one rolled out in November 1945. Production switched from the F6F-3 to the F6F-5 in April 1944. The F6F-5 had a flat armoured-glass windscreen, a strengthened rear fuselage and tail, and a 2,200 hp R-2800-10W, and all F6F-5s could carry a 20 mm cannon in each wing in place of two of the six .50 in machine guns. {{ref:wiki-f6f}}",
+          "Its first victory came on 1st September 1943, when Hellcats from the carrier USS Independence shot down a Kawanishi H8K flying boat. By the end of the war the Hellcat had been credited with 5,163 Japanese aircraft in the Pacific, and the Royal Navy's Hellcats with 52 more, against 270 Hellcats lost in the air, a ratio of about 19 to 1. {{ref:wiki-f6f}}"
+        ]
+      },
+      {
+        "heading": "The Great Marianas Turkey Shoot",
+        "paragraphs": [
+          "On 19th June 1944, the first day of the Battle of the Philippine Sea, Japanese carrier aircraft attacked the American fleet off the Marianas. Hellcats and anti-aircraft fire destroyed 346 Japanese carrier aircraft that day, and Japanese losses exceeded 350 aircraft in total. The American side lost between 23 and about 30 aircraft, and fewer than two dozen Hellcats in air-to-air combat. In one early engagement 35 Japanese aircraft were shot down for the loss of one Hellcat. A pilot from USS Lexington compared it to an old-fashioned turkey shoot back home, which gave the day its name. {{ref:wiki-philippine-sea}}",
+          "The next evening, 226 American aircraft were launched against the Japanese fleet at the limit of their range. Twenty were lost to enemy action, and 80 more were lost when they ran out of fuel or crashed while landing in the dark. Joseph J. Clark, commanding from USS Hornet, ordered his carrier's searchlights switched on, Marc Mitscher backed him, and every ship in Task Force 58 lit up to guide the returning crews, about three-quarters of whom were rescued. {{ref:wiki-philippine-sea}}"
+        ]
+      },
+      {
+        "heading": "McCampbell & the Hellcat Aces",
+        "paragraphs": [
+          "Commander David McCampbell scored all 34 of his victories in the Hellcat, flying a series of aircraft named Minsi. On 19th June 1944 he shot down five dive bombers in one sortie and two Zeros in another. On 24th October 1944, during the Battle of Leyte Gulf, he shot down nine Japanese aircraft in a single mission, a US record, while his wingman shot down six more. {{ref:wiki-mccampbell}}",
+          "McCampbell landed on USS Langley because the deck of Essex was not clear. His six guns had two rounds left between them and his aircraft was out of fuel, and it had to be pushed clear of the arresting wire by hand. He was awarded the Medal of Honor for the two actions, and finished the war as the US Navy's leading ace and the highest-scoring American ace to survive the war. Alexander Vraciu, with 19 victories, was another of the 305 Hellcat aces. {{ref:wiki-mccampbell}} {{ref:wiki-f6f}}"
+        ]
+      },
+      {
+        "heading": "Night Fighters, the Royal Navy & Korea",
+        "paragraphs": [
+          "Radar-equipped Hellcats were among the first carrier night fighters. Night victories began in November 1943, and the F6F-5N carried AN/APS-6 radar in a pod on its right wing. Some F6F-5Ns stayed in service until 1954. The Royal Navy received 1,263 Hellcats under Lend-Lease. It first called them Gannet Mk I and switched to the American name in early 1943, and its pilots were credited with 52 victories. {{ref:wiki-f6f}}",
+          "After the war France flew Hellcats in the First Indochina War, and the Uruguayan Navy kept them until 1961. The Hellcat's last combat use was as an unmanned weapon. In late 1952, F6F-5K drones were launched from USS Boxer, each carrying a 2,000 lb bomb, and steered by radio from AD Skyraiders into bridges in Korea. {{ref:wiki-f6f}}"
+        ]
+      },
+      {
+        "heading": "Survivors",
+        "paragraphs": [
+          "Several Hellcats are still airworthy in the United States. Flying F6F-3s include BuNo 41476 with the Collings Foundation, and flying F6F-5s include 70222 with the Commemorative Air Force at Camarillo, 78645 with Fagen Fighters in Minnesota, 79863 with the Flying Heritage collection in Everett and 94473 at Palm Springs. F6F-5N 94204 flies with the Erickson collection in Oregon. {{ref:wiki-f6f}}",
+          "Others are on static display, including F6F-5 79779 at the Fleet Air Arm Museum at Yeovilton, and further F6F-3s and F6F-5s in American museums. McCampbell scored 23 and a half of his 34 victories in Minsi III, BuNo 70143. {{ref:wiki-f6f}} {{ref:wiki-mccampbell}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-f6f",
+      "name": "Grumman F6F Hellcat",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat"
+    },
+    {
+      "id": "wiki-philippine-sea",
+      "name": "Battle of the Philippine Sea",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea"
+    },
+    {
+      "id": "wiki-mccampbell",
+      "name": "David McCampbell",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/David_McCampbell"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Grumman F6F Hellcat - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat"
+    },
+    {
+      "name": "Battle of the Philippine Sea - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1943-09-01",
+      "title": "First Hellcat victory",
+      "tag": "First combat",
+      "summary": "Hellcats from USS Independence shot down a Kawanishi H8K flying boat, the type's first aerial victory.",
+      "source": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat"
+    },
+    {
+      "date": "1944-06-19",
+      "title": "The Great Marianas Turkey Shoot",
+      "tag": "Combat record",
+      "summary": "During the Battle of the Philippine Sea, Hellcats and anti-aircraft fire destroyed 346 Japanese carrier aircraft in a day, while fewer than two dozen Hellcats were lost in air combat.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea"
+    },
+    {
+      "date": "1944-06-20",
+      "title": "The night recovery after the Philippine Sea strike",
+      "tag": "Night landings",
+      "summary": "Of 226 aircraft sent against the Japanese fleet at long range, 80 were lost to fuel exhaustion or night landing accidents. Task Force 58 turned on its lights to guide them home, and about three-quarters of the crews were rescued.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_Philippine_Sea"
+    },
+    {
+      "date": "1944-10-24",
+      "title": "McCampbell's nine victories in one mission",
+      "tag": "Combat record",
+      "summary": "Commander David McCampbell shot down nine Japanese aircraft in a single mission during the Battle of Leyte Gulf, a US record, and landed on USS Langley out of fuel with two rounds left.",
+      "source": "https://en.wikipedia.org/wiki/David_McCampbell"
+    }
+  ],
+  "survivors": {
+    "intro": "Several Hellcats are still airworthy, all in the United States, and more are on static display in the US and the UK.",
+    "airframes": [
+      {
+        "serial": "BuNo 70222",
+        "name": null,
+        "location": "Commemorative Air Force",
+        "place": "Camarillo, California, United States",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat",
+        "note": "Airworthy F6F-5.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 41476",
+        "name": null,
+        "location": "Collings Foundation",
+        "place": "United States",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat",
+        "note": "Airworthy F6F-3.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 78645",
+        "name": null,
+        "location": "Fagen Fighters",
+        "place": "Minnesota, United States",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat",
+        "note": "Airworthy F6F-5.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 79863",
+        "name": null,
+        "location": "Flying Heritage collection",
+        "place": "Everett, Washington, United States",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat",
+        "note": "Airworthy F6F-5.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 94204",
+        "name": null,
+        "location": "Erickson collection",
+        "place": "Oregon, United States",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat",
+        "note": "Airworthy F6F-5N night fighter.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 79779",
+        "name": null,
+        "location": "Fleet Air Arm Museum",
+        "place": "Yeovilton, Somerset, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F6F_Hellcat",
+        "note": "F6F-5 on static display.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      }
+    ]
+  }
+}

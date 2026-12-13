@@ -1,0 +1,339 @@
+{
+  "name": "SBD Dauntless",
+  "fullName": "Douglas SBD Dauntless",
+  "manufacturer": "Douglas Aircraft",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "bombers"
+  ],
+  "role": "Carrier-Based Scout & Dive Bomber",
+  "tagline": "The Douglas SBD Dauntless is an American two-seat carrier-based scout and dive bomber of the Second World War, built by Douglas from 1940 to 1944. At Midway in June 1942, Navy SBDs sank or fatally damaged all four Japanese fleet carriers present, and over the war SBDs sank six Japanese carriers in total.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "At Midway on 4th June 1942, SBDs disabled the carriers Akagi, Kaga and Soryu in about six minutes, and hit Hiryu later the same day.",
+    "Richard Best of VB-6 may have been the first pilot to bomb two Japanese carriers in one day, hitting Akagi in the morning and possibly Hiryu in the afternoon.",
+    "Its perforated split flaps, or dive brakes, were added to stop tail buffeting in steep dives.",
+    "The Dauntless's wings did not fold, a choice made to keep the structure strong.",
+    "The initials SBD gave it the nickname 'Slow But Deadly'.",
+    "In the Army Air Forces' hands, as the A-24 Banshee, it did poorly and was withdrawn from combat by mid-1943 as too vulnerable."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the SBD-5, the most-produced version. Range is normal range; ferry range is 1,565 mi (2,519 km). Number built is 5,936, as in the Wikipedia infobox; its USAAF section gives 5,937. First flight is the 1st May 1940 date given in the infobox. Retirement is Mexico's, in 1959. No unit price has been published that could be checked: Wikipedia gives none, and MigFlug says no single reliable figure exists.",
+    "maxSpeed": {
+      "mph": 255,
+      "text": "222 kn (255 mph / 410 km/h)"
+    },
+    "cruiseSpeed": "185 mph (298 km/h)",
+    "range": {
+      "miles": 1115,
+      "text": "1,115 mi (1,794 km)"
+    },
+    "serviceCeiling": {
+      "ft": 25530,
+      "text": "25,530 ft (7,782 m)"
+    },
+    "wingspan": {
+      "ft": 41.5,
+      "text": "41 ft 6.4 in (12.66 m)"
+    },
+    "length": {
+      "ft": 33.1,
+      "text": "33 ft 1.25 in (10.09 m)"
+    },
+    "height": {
+      "ft": 13.6,
+      "text": "13 ft 7 in (4.14 m)"
+    },
+    "weight": "empty: 6,404 lb (2,905 kg); MTOW: 10,700 lb (4,853 kg)",
+    "engines": "1 x Wright R-1820-60 Cyclone radial, 1,200 hp (895 kW)",
+    "armament": "2 x forward-firing .50 in machine guns; 2 x .30 in machine guns for the rear gunner; up to 2,250 lb (1,021 kg) of bombs",
+    "crew": "2 (pilot and rear gunner)",
+    "capacity": "Up to 2,250 lb (1,021 kg) of bombs",
+    "rateOfClimb": "1,700 ft/min",
+    "firstFlight": {
+      "date": "1940-05-01",
+      "year": 1940
+    },
+    "serviceEntryDate": "1940",
+    "retiredDate": "1959",
+    "numberBuilt": 5936,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - no reliable wartime unit price has been published",
+      "inflationText": null
+    },
+    "combatLosses": "No overall figure published. Most Navy and Marine SBDs at Pearl Harbor were destroyed on the ground on 7th December 1941, and Marine squadron VMSB-241 suffered heavy losses at Midway."
+  },
+  "variants": [
+    {
+      "code": "Northrop BT-1 / XBT-2",
+      "desc": "The Dauntless grew from the Northrop BT-1, a dive bomber design begun in 1935. Douglas took over Northrop in 1937, and Ed Heinemann's team developed the BT into the XBT-2 prototype. Perforated split flaps were added to the BT-1 to stop tail buffeting in dives, and became the Dauntless's best-known feature."
+    },
+    {
+      "code": "SBD-1 / SBD-2",
+      "desc": "The first production versions. 57 SBD-1s went to the Marine Corps in late 1940, and 87 SBD-2s, with more fuel and different armament, went to the Navy in early 1941. SBD-2 BuNo 02106, a veteran of both Pearl Harbor and Midway, is preserved at the National Naval Aviation Museum in Pensacola, Florida."
+    },
+    {
+      "code": "SBD-3 / SBD-4",
+      "desc": "Two versions with 584 SBD-3s and 780 SBD-4s produced. In the carrier battles of 1942, SBDs sank the light carriers Shoho and Ryujo and sank or fatally damaged the four Japanese fleet carriers at Midway. One of the two airworthy Dauntlesses today is an Army A-24A listed as an SBD-3."
+    },
+    {
+      "code": "SBD-5 / SBD-6",
+      "desc": "The SBD-5 was the most-produced version, with 2,965 built according to the variant list, powered by the 1,200 hp Wright R-1820-60. It carried two .50 in guns forward, twin .30 in guns for the gunner and up to 2,250 lb of bombs. The SBD-6 was the last production model, with 450 built."
+    },
+    {
+      "code": "A-24 Banshee",
+      "desc": "The US Army Air Forces version, of which 168 A-24s, 170 A-24As and 615 A-24Bs were built. Without specialised dive-bombing training its crews had poor results, and the 91st Bomb Squadron in Java and the 8th in New Guinea suffered heavy losses. By mid-1943 it was considered too vulnerable and moved to non-combat roles."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1941",
+      "fleetSize": "Main carrier scout and dive bomber from mid-1940 to mid-1944, replaced by the SB2C Helldiver",
+      "homeBase": "US fleet carriers in the Pacific"
+    },
+    {
+      "name": "United States Marine Corps",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1940",
+      "fleetSize": "First to receive the SBD-1 in late 1940; Marine squadrons flew SBDs to the end of the war",
+      "homeBase": "Pacific shore bases, including Ewa on Oahu"
+    },
+    {
+      "name": "United States Army Air Forces",
+      "role": "Operator (A-24 Banshee)",
+      "status": "Retired",
+      "fleetSize": "168 A-24, 170 A-24A and 615 A-24B",
+      "homeBase": "Java, New Guinea and the United States"
+    },
+    {
+      "name": "Free French Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Used by the Free French Air Force and French Naval Aviation; A-24Bs flew as trainers in Morocco in 1946",
+      "homeBase": "France and Morocco"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "No. 25 Squadron"
+    },
+    {
+      "name": "Chilean Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "A-24Bs; number not published"
+    },
+    {
+      "name": "Mexico",
+      "role": "Last Operator",
+      "status": "Retired",
+      "fleetSize": "Flown until 1959; number not published"
+    },
+    {
+      "name": "Fleet Air Arm",
+      "role": "Evaluation",
+      "status": "Retired",
+      "fleetSize": "Evaluated by the Royal Navy and RAF"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "The two airworthy Dauntlesses are both Army A-24 versions, with Fagen Fighters in Minnesota and the Erickson Aircraft Collection in Oregon, and fly at warbird airshows in the United States."
+  },
+  "lastUpdated": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "change": "Added the Douglas SBD Dauntless - the dive brakes, Coral Sea, the six minutes at Midway and Richard Best's two carriers, Guadalcanal, the A-24 Banshee, and the survivors including the Pearl Harbor and Midway veteran at Pensacola.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Dauntless",
+    "SBD",
+    "SBD-3",
+    "SBD-5",
+    "A-24 Banshee",
+    "Dive bomber",
+    "Midway",
+    "Slow But Deadly",
+    "Douglas"
+  ],
+  "article": {
+    "overview": [
+      "The Douglas SBD Dauntless is an American two-seat, single-engine scout plane and dive bomber built by Douglas Aircraft from 1940 to 1944. It was the US Navy's main carrier-based scout and dive bomber from mid-1940 to mid-1944, and was also flown by the Marine Corps and, as the A-24 Banshee, by the Army Air Forces. 5,936 were built. {{ref:wiki-sbd}}",
+      "SBDs sank or fatally damaged all four Japanese fleet carriers at the Battle of Midway in June 1942. Over the war they sank six Japanese carriers, 14 cruisers, six destroyers and 15 transports or cargo ships. {{ref:wiki-sbd}}"
+    ],
+    "sections": [
+      {
+        "heading": "From Northrop BT to Dauntless",
+        "paragraphs": [
+          "The Dauntless was developed from the Northrop BT-1, a dive bomber designed from 1935. Douglas took over Northrop in 1937, and Ed Heinemann's team turned the BT into the XBT-2, which became the SBD. The BT-1's tail had buffeted in dives, so perforated split flaps were added to act as dive brakes, and they became the SBD's most recognisable feature. Its wings did not fold, a decision taken to keep the structure strong. {{ref:wiki-sbd}}",
+          "The Marine Corps received the first SBD-1s in late 1940, and the Navy's SBD-2s arrived in early 1941. The SBD-3 and SBD-4 fought the carrier battles of 1942, and the SBD-5, with a 1,200 hp Wright R-1820-60, was the most-produced version. {{ref:wiki-sbd}}"
+        ]
+      },
+      {
+        "heading": "Pearl Harbor & Coral Sea",
+        "paragraphs": [
+          "The war began badly for the SBD. During the attack on Pearl Harbor on 7th December 1941, the SBDs of Marine squadron VMSB-232 were destroyed on the ground at Ewa, and most of the Navy's SBDs at Pearl Harbor were also destroyed on the ground. {{ref:wiki-sbd}}",
+          "At the Battle of the Coral Sea, SBDs and TBD Devastators sank the light carrier Shoho and damaged the fleet carrier Shokaku. Two SBD pilots, Lieutenant William E. Hall and Lieutenant John J. Powers, were awarded the Medal of Honor. {{ref:wiki-sbd}}"
+        ]
+      },
+      {
+        "heading": "Six Minutes at Midway",
+        "paragraphs": [
+          "On 4th June 1942 Wade McClusky, commander of USS Enterprise's air group, led a strike of 14 torpedo bombers, 34 dive bombers and 10 fighters against the Japanese carrier force. The formation split up, and the dive bombers found the carriers on their own. Navy SBDs disabled Akagi, Kaga and Soryu in about six minutes, and hit Hiryu later in the day. All four fleet carriers were sunk or fatally damaged, and the cruiser Mikuma was later sunk after heavy damage. {{ref:wiki-sbd}} {{ref:wiki-best}}",
+          "Richard Best, commanding Bombing Squadron Six (VB-6) from Enterprise, dropped the bomb that probably went through Akagi's flight deck and exploded in the upper hangar at about 10:26 a.m., setting off secondary explosions. That afternoon he took part in the attack on Hiryu and possibly scored one of the four hits that sank her. Historian Stephen L. Moore says Best may have been the first pilot to bomb two Japanese carriers in one day. {{ref:wiki-best}}",
+          "Best breathed caustic soda fumes from an overheated oxygen rebreather during the battle, which reactivated latent tuberculosis. He spent until September 1943 in hospital and retired from the Navy in 1944, 100 percent disabled, having been awarded the Navy Cross and the Distinguished Flying Cross for Midway. Marine squadron VMSB-241, which used glide bombing at Midway, suffered heavy losses. {{ref:wiki-best}} {{ref:wiki-sbd}}"
+        ]
+      },
+      {
+        "heading": "Guadalcanal to the Philippine Sea",
+        "paragraphs": [
+          "Around Guadalcanal, SBDs sank the light carrier Ryujo and took part in the Naval Battle of Guadalcanal in November 1942. The initials SBD gave the aircraft its nickname, 'Slow But Deadly'. {{ref:wiki-sbd}}",
+          "By 1944 the Navy had begun replacing the Dauntless with the Curtiss SB2C Helldiver, though Marine squadrons flew SBDs to the end of the war. At the Battle of the Philippine Sea in June 1944, a long-range strike at dusk lost 80 aircraft that ran out of fuel or crashed landing in the dark, but all 26 SBDs that took part came back. {{ref:wiki-sbd}}"
+        ]
+      },
+      {
+        "heading": "The A-24 Banshee",
+        "paragraphs": [
+          "The US Army Air Forces bought the Dauntless as the A-24 Banshee, taking 168 A-24s, 170 A-24As and 615 A-24Bs. Its crews had not been trained in dive bombing, and the results were poor. The 91st Bomb Squadron in Java and the 8th Bomb Squadron in New Guinea suffered heavy losses, and by mid-1943 the A-24 was considered too vulnerable and moved to non-combat roles. {{ref:wiki-sbd}}",
+          "Ex-Army A-24s gave the Dauntless a second life after the war. The French Air Force used A-24Bs as trainers in Morocco in 1946, Chile flew A-24Bs, and both of the Dauntlesses still flying today are A-24s. {{ref:wiki-sbd}}"
+        ]
+      },
+      {
+        "heading": "Foreign Users & Survivors",
+        "paragraphs": [
+          "Outside the United States, the Dauntless was flown by the Free French Air Force and French Naval Aviation, and by No. 25 Squadron of the Royal New Zealand Air Force. The Royal Navy and RAF evaluated it, and Mexico, the last user, retired its SBDs in 1959. {{ref:wiki-sbd}}",
+          "SBD-2 BuNo 02106, which served at both Pearl Harbor and Midway, is displayed at the National Naval Aviation Museum in Pensacola. Two Dauntlesses are airworthy: A-24B 42-54682 at the Fagen Fighters WWII Museum in Granite Falls, Minnesota, formerly with the Lone Star Flight Museum in Houston, and A-24A 42-60817 at the Erickson Aircraft Collection in Madras, Oregon. Other survivors include SBD-5 BuNo 28536 at Planes of Fame and SBD-5 BuNo 54532 with the Commemorative Air Force's Airbase Georgia. {{ref:wiki-sbd}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-sbd",
+      "name": "Douglas SBD Dauntless",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless"
+    },
+    {
+      "id": "wiki-best",
+      "name": "Richard Halsey Best",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_Halsey_Best"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Douglas SBD-6 Dauntless - Smithsonian National Air and Space Museum",
+      "url": "https://www.si.edu/es/object/douglas-sbd-6-dauntless%3Anasm_A19610109000"
+    },
+    {
+      "name": "Douglas SBD Dauntless - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1941-12-07",
+      "title": "SBDs destroyed at Pearl Harbor and Ewa",
+      "tag": "Destroyed on ground",
+      "summary": "Marine SBDs of VMSB-232 were destroyed on the ground at Ewa, and most Navy SBDs at Pearl Harbor were also destroyed on the ground.",
+      "source": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless"
+    },
+    {
+      "date": "1942-06-04",
+      "title": "Battle of Midway",
+      "tag": "Carrier strike",
+      "summary": "Navy SBDs disabled the carriers Akagi, Kaga and Soryu in about six minutes and hit Hiryu later that day. All four Japanese fleet carriers present were sunk or fatally damaged.",
+      "source": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless"
+    },
+    {
+      "date": "1942-08-24",
+      "title": "Ryujo sunk in the Eastern Solomons",
+      "tag": "Carrier strike",
+      "summary": "During the fighting around Guadalcanal, SBDs and TBF Avengers attacked and sank the Japanese light carrier Ryujo.",
+      "source": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "date": "1944-06-20",
+      "title": "Dusk strike at the Philippine Sea",
+      "tag": "Night recovery",
+      "summary": "A long-range dusk strike against the Japanese fleet lost 80 aircraft to fuel exhaustion and night landing accidents, but all 26 SBDs that took part returned.",
+      "source": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless"
+    }
+  ],
+  "survivors": {
+    "intro": "Several Dauntlesses survive in US museums, including a veteran of both Pearl Harbor and Midway. Two are airworthy, both Army A-24 versions.",
+    "airframes": [
+      {
+        "serial": "BuNo 02106",
+        "name": null,
+        "location": "National Naval Aviation Museum",
+        "place": "Pensacola, Florida, United States",
+        "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless",
+        "note": "SBD-2 that served at both Pearl Harbor and Midway.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "42-54682",
+        "name": null,
+        "location": "Fagen Fighters WWII Museum",
+        "place": "Granite Falls, Minnesota, United States",
+        "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless",
+        "note": "Airworthy A-24B Banshee, equivalent to an SBD-5, formerly with the Lone Star Flight Museum.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "42-60817",
+        "name": null,
+        "location": "Erickson Aircraft Collection",
+        "place": "Madras, Oregon, United States",
+        "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless",
+        "note": "Airworthy A-24A Banshee, listed as an SBD-3.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 28536",
+        "name": null,
+        "location": "Planes of Fame Air Museum",
+        "place": "California, United States",
+        "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless",
+        "note": "Restored SBD-5.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "BuNo 54532",
+        "name": null,
+        "location": "Commemorative Air Force, Airbase Georgia",
+        "place": "Georgia, United States",
+        "url": "https://en.wikipedia.org/wiki/Douglas_SBD_Dauntless",
+        "note": "SBD-5.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  }
+}

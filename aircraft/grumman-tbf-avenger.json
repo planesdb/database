@@ -1,0 +1,341 @@
+{
+  "name": "TBF Avenger",
+  "fullName": "Grumman TBF / TBM Avenger",
+  "manufacturer": "Grumman (most built by General Motors' Eastern Aircraft Division as the TBM)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "bombers"
+  ],
+  "role": "Carrier-Based Torpedo Bomber",
+  "tagline": "The Grumman TBF Avenger is an American three-seat carrier-based torpedo bomber of the Second World War, built as the TBF by Grumman and the TBM by General Motors. 9,839 were built, and Avengers helped sink the battleships Yamato and Musashi, flew from escort carriers against U-boats, and fought forest fires in Canada until 2012.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "The name 'Avenger' was chosen in October 1941, before Pearl Harbor, and Grumman's new factory was formally opened on 7th December 1941.",
+    "Of the six TBF-1s of VT-8 that flew the type's first mission at Midway, five were shot down and the sixth returned heavily damaged.",
+    "Future President George H. W. Bush was shot down in a TBM over Chichi Jima on 2nd September 1944; he bailed out over the sea and was rescued by the submarine USS Finback.",
+    "Flight 19, five Avengers lost on a training flight from Fort Lauderdale on 5th December 1945, disappeared in the area known as the Bermuda Triangle.",
+    "Nearly three-quarters of all Avengers were built by General Motors, which designated them TBM.",
+    "Avengers fought forest fires in New Brunswick for Forest Protection Limited from 1958 until the last was retired on 26th July 2012."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for an early Avenger with the 1,700 hp Wright R-2600-8, from the specification table on Wikipedia; later TBM-3s had the 1,900 hp R-2600-20. Wikipedia gives only the gross weight, not empty or maximum take-off weight. Retirement is the 1960s, as in the Wikipedia infobox: the Royal Canadian Navy retired its Avengers in July 1960 and Uruguay flew them until 1963. Forest Protection Limited retired its last water-bombing Avenger in 2012. No reliable unit price has been published; MigFlug notes that no wartime figure was reliably recorded.",
+    "maxSpeed": {
+      "mph": 278,
+      "text": "242 kn (278 mph / 447 km/h)"
+    },
+    "cruiseSpeed": "215 mph (346 km/h)",
+    "range": {
+      "miles": 905,
+      "text": "905 mi (1,456 km)"
+    },
+    "serviceCeiling": {
+      "ft": 22600,
+      "text": "22,600 ft (6,900 m)"
+    },
+    "wingspan": {
+      "ft": 54.2,
+      "text": "54 ft 2 in (16.51 m)"
+    },
+    "length": {
+      "ft": 40,
+      "text": "40 ft 0.125 in (12.20 m)"
+    },
+    "height": {
+      "ft": 16.4,
+      "text": "16 ft 5 in (5.00 m)"
+    },
+    "weight": "gross: 15,536 lb (7,047 kg)",
+    "engines": "1 x Wright R-2600-8 Twin Cyclone radial, 1,700 hp (1,268 kW)",
+    "armament": "1 x .30 in nose gun (later replaced by 2 x .50 in wing guns), 1 x .50 in gun in a dorsal turret, 1 x .30 in ventral gun; up to 2,000 lb (907 kg) of bombs or one Mark 13 torpedo; up to eight rockets",
+    "crew": "3",
+    "capacity": "One Mark 13 torpedo or up to 2,000 lb (907 kg) of bombs",
+    "firstFlight": {
+      "date": "1941-08-07",
+      "year": 1941
+    },
+    "serviceEntryDate": "1942",
+    "retiredDate": "1960s",
+    "numberBuilt": 9839,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - no reliable wartime unit price has been published",
+      "inflationText": null
+    },
+    "combatLosses": "No overall figure published. Five of the six VT-8 TBF-1s were shot down at Midway on 4th June 1942."
+  },
+  "variants": [
+    {
+      "code": "XTBF-1 / TBF-1",
+      "desc": "The US Navy ordered two XTBF-1 prototypes from Grumman in April 1940 to replace the Douglas TBD Devastator. The first flew on 7th August 1941, and one prototype crashed near Brentwood, New York, without stopping production. Grumman built 1,526 TBF-1s, which entered combat at Midway in June 1942."
+    },
+    {
+      "code": "TBF-1C / TBM-1 / TBM-1C",
+      "desc": "From 1942 nearly three-quarters of production moved to General Motors' Eastern Aircraft Division at Ewing, New Jersey, whose aircraft were designated TBM. Grumman built 765 TBF-1Cs, and Eastern built 550 TBM-1s and 2,336 TBM-1Cs. Later models replaced the single cowl-mounted .30 in gun with two .50 in guns in the wings, at the request of pilots."
+    },
+    {
+      "code": "TBM-3",
+      "desc": "The main late-war version, built by General Motors' Eastern Aircraft Division. Later TBM-3s used the 1,900 hp Wright R-2600-20. Wikipedia's variant list gives 4,011 built, while its text gives about 4,600. George H. W. Bush was flying a TBM when he was shot down over Chichi Jima in 1944, and Flight 19 included one TBM-3."
+    },
+    {
+      "code": "TBM-3E",
+      "desc": "A late version with a strengthened airframe and search radar, with the ventral gun removed. 646 were built. In 1953 the Royal Navy received 100 TBM-3E and TBM-3S aircraft under the Mutual Defense Assistance Program, and in 1958 Forest Protection Limited began its water-bombing fleet with 12 TBM-3Es."
+    },
+    {
+      "code": "Post-war conversions",
+      "desc": "Many Avengers were converted after the war for new roles, including the TBM-3W airborne early warning aircraft, the TBM-3S anti-submarine version and the TBM-3R transport. The Royal Canadian Navy converted 98 of its 125 Avengers to the AS3 anti-submarine standard, and Cuba received seven TBM-3S2s in 1956."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1942",
+      "fleetSize": "Most of the 9,839 built, from fleet and escort carriers",
+      "homeBase": "Pacific and Atlantic carriers"
+    },
+    {
+      "name": "United States Marine Corps",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Marine Avengers helped sink the battleship Hiei in November 1942",
+      "homeBase": "Pacific"
+    },
+    {
+      "name": "Fleet Air Arm",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Wartime Avenger Mk I to III, at first named Tarpon; 100 TBM-3E/3S supplied in 1953, transferred to France in 1957-58",
+      "homeBase": "Royal Navy carriers"
+    },
+    {
+      "name": "Royal Canadian Navy",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1950",
+      "fleetSize": "125 obtained 1950-1952, 98 converted to AS3; retired July 1960",
+      "homeBase": "Canada"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Nos. 30 and 31 Squadrons in the Bougainville campaign, 1944",
+      "homeBase": "Pacific"
+    },
+    {
+      "name": "French Navy",
+      "role": "Post-war Operator",
+      "status": "Retired",
+      "fleetSize": "Including ex-Royal Navy aircraft from 1957-58",
+      "homeBase": "France"
+    },
+    {
+      "name": "Japan Maritime Self-Defense Force",
+      "role": "Post-war Operator",
+      "status": "Retired",
+      "fleetSize": "Used in hunter-killer groups in the 1950s and 1960s",
+      "homeBase": "Japan"
+    },
+    {
+      "name": "Uruguayan Navy",
+      "role": "Operator",
+      "status": "Retired",
+      "since": "1949",
+      "fleetSize": "16, flown 1949-1963",
+      "homeBase": "Uruguay"
+    },
+    {
+      "name": "Netherlands, Brazil and Cuba",
+      "role": "Other Post-war Operators",
+      "status": "Retired",
+      "fleetSize": "The Netherlands in the 1950s, Brazil three in the 1950s and Cuba seven TBM-3S2s in 1956",
+      "homeBase": "Worldwide"
+    },
+    {
+      "name": "Forest Protection Limited",
+      "role": "Civil Water Bomber Operator",
+      "status": "Retired",
+      "since": "1958",
+      "fleetSize": "12 at first, 43 at peak in 1971; last retired 26th July 2012",
+      "homeBase": "Fredericton, New Brunswick"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "A few Avengers still fly with US warbird groups such as the Commemorative Air Force, which had three flying in 2020, and are most easily seen at American airshows."
+  },
+  "lastUpdated": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "change": "Added the Grumman TBF/TBM Avenger - the Midway debut, the warships and U-boats it helped sink, George H. W. Bush's shootdown, Flight 19, and post-war service through to Canada's water bombers.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Avenger",
+    "TBF",
+    "TBM",
+    "TBM-3",
+    "Tarpon",
+    "Torpedo bomber",
+    "Flight 19",
+    "George H. W. Bush",
+    "Grumman",
+    "Water bomber"
+  ],
+  "article": {
+    "overview": [
+      "The Grumman TBF Avenger is an American three-seat, single-engine torpedo bomber of the Second World War, designed by Grumman for the US Navy. Aircraft built by General Motors were designated TBM. The prototype first flew on 7th August 1941, the type entered service in 1942, and 9,839 were built. {{ref:wiki-avenger}}",
+      "The Avenger replaced the Douglas TBD Devastator as the Navy's carrier torpedo bomber and flew with the Navy, the Marine Corps, the Royal Navy and the Royal New Zealand Air Force. After the war it served with navies in Canada, Europe, Japan and South America, and as a forest-fire water bomber in Canada until 2012. {{ref:wiki-avenger}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & Production",
+        "paragraphs": [
+          "The Navy ordered two prototypes from Grumman in April 1940 to replace the Douglas TBD Devastator. One of them crashed near Brentwood, New York, but production went ahead. The name Avenger was assigned in October 1941, and Grumman held the opening ceremony for its new plant on 7th December 1941, the day of the attack on Pearl Harbor. {{ref:wiki-avenger}}",
+          "From 1942 nearly three-quarters of production was handed to General Motors' Eastern Aircraft Division at Ewing, New Jersey, whose aircraft were designated TBM. Grumman built 1,526 TBF-1s and 765 TBF-1Cs, and General Motors built most of the rest, including the TBM-3 with the 1,900 hp R-2600-20 engine. {{ref:wiki-avenger}}"
+        ]
+      },
+      {
+        "heading": "Midway Debut",
+        "paragraphs": [
+          "The first Avengers in combat were six TBF-1s of Torpedo Squadron 8 (VT-8) at the Battle of Midway on 4th June 1942. Five were shot down, and the sixth returned heavily damaged. {{ref:wiki-avenger}}",
+          "Later in 1942 Avengers began to score. On 24th August 1942, in the Battle of the Eastern Solomons, TBFs sank the light carrier Ryujo, and in November 1942 Marine and Navy Avengers helped sink the battleship Hiei off Guadalcanal. {{ref:wiki-avenger}}"
+        ]
+      },
+      {
+        "heading": "Battleships, Carriers & U-boats",
+        "paragraphs": [
+          "Avengers took part in sinking the Japanese battleships Yamato and Musashi. In the Battle of the Philippine Sea, Avengers from USS Belleau Wood sank the light carrier Hiyo. {{ref:wiki-avenger}}",
+          "Avengers flying from escort carriers hunted submarines in the Atlantic and Pacific and are credited with about 30 kills, including the Japanese submarine I-52. In the Atlantic, escort-carrier Avengers helped counter the U-boats attacking Allied convoys. {{ref:wiki-avenger}}"
+        ]
+      },
+      {
+        "heading": "George H. W. Bush over Chichi Jima",
+        "paragraphs": [
+          "George H. W. Bush was commissioned as a naval aviator in June 1943, shortly before his 19th birthday, making him the youngest naval aviator at the time. On 2nd September 1944, flying a TBM with VT-51 from USS San Jacinto, he attacked a radio tower on Chichi Jima. His aircraft was hit, but he completed the attack and hit the target before bailing out over the sea. {{ref:wiki-avenger}}",
+          "Both of his crewmen were killed. Bush was rescued by the submarine USS Finback and was later awarded the Distinguished Flying Cross. The actor Paul Newman also served in Avengers as a rear gunner, having been unable to qualify as a pilot because he was colour blind. {{ref:wiki-avenger}}"
+        ]
+      },
+      {
+        "heading": "Flight 19",
+        "paragraphs": [
+          "On 5th December 1945 five Avengers, three TBM-1Cs, a TBM-1E and a TBM-3, set out from Naval Air Station Fort Lauderdale on 'Navigation problem No. 1', a combined navigation and bombing exercise that included low-level bombing at Hens and Chickens Shoals. Take-off was delayed from 13:45 to 14:10 because the leader, Lieutenant Charles C. Taylor, arrived late. Taylor, who had about 2,500 flight hours, reported that both his compasses had failed and became convinced he was over the Florida Keys. {{ref:wiki-flight19}}",
+          "His last messages were heard at about 18:20, saying the flight would have to ditch unless it reached land. All 14 men were lost. A PBM-5 Mariner flying boat sent to search for them took off from NAS Banana River at 19:27 with 13 crew and also disappeared; the tanker SS Gaines Mills reported a fireball at about 21:15, and the Navy put that loss down to an explosion in the air. The Navy's 500-page report was amended to 'cause unknown' after Taylor's mother objected. {{ref:wiki-flight19}}"
+        ]
+      },
+      {
+        "heading": "Post-war Navies & Canada's Water Bombers",
+        "paragraphs": [
+          "The Royal Navy, which at first called the aircraft the Tarpon, received 100 TBM-3E and TBM-3S aircraft in 1953 and passed them to France in 1957-58. The Royal Canadian Navy obtained 125 between 1950 and 1952, converted 98 to the AS3 anti-submarine standard and retired them in July 1960 in favour of the Grumman S-2 Tracker. Avengers also served with the Netherlands, Japan's Maritime Self-Defense Force, Brazil, Cuba and Uruguay, which flew 16 from 1949 to 1963. In New Zealand, No. 42 Squadron tried the Avenger for spreading fertiliser in 1945. {{ref:wiki-avenger}}",
+          "Forest Protection Limited of Fredericton, New Brunswick, began fighting forest fires with 12 TBM-3Es in 1958, and its fleet peaked at 43 aircraft in 1971. Its last Avenger was retired on 26th July 2012. Three Commemorative Air Force TBMs were still flying in 2020, and one ditched off Cocoa Beach, Florida, on 17th April 2021. {{ref:wiki-avenger}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-avenger",
+      "name": "Grumman TBF Avenger",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "id": "wiki-flight19",
+      "name": "Flight 19",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flight_19"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Grumman TBF Avenger - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "name": "Flight 19 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Flight_19"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1942-06-04",
+      "title": "VT-8's Avengers at Midway",
+      "tag": "Shot down",
+      "summary": "Six TBF-1s of VT-8 flew the Avenger's first combat mission at Midway. Five were shot down and the sixth returned heavily damaged.",
+      "source": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "date": "1942-08-24",
+      "title": "Ryujo sunk in the Eastern Solomons",
+      "tag": "Carrier strike",
+      "summary": "TBF Avengers sank the Japanese light carrier Ryujo during the Battle of the Eastern Solomons.",
+      "source": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "date": "1944-09-02",
+      "title": "George H. W. Bush shot down over Chichi Jima",
+      "tag": "Shot down",
+      "summary": "Flying a TBM from USS San Jacinto, Bush hit his radio tower target before bailing out over the sea. Both crewmen were killed, and Bush was rescued by the submarine USS Finback.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "date": "1945-12-05",
+      "title": "Flight 19 disappears",
+      "tag": "Disappearance",
+      "summary": "Five Avengers on a training flight from NAS Fort Lauderdale were lost with all 14 men after their leader became lost. A PBM Mariner sent to search for them also disappeared with 13 crew.",
+      "fatalities": 14,
+      "source": "https://en.wikipedia.org/wiki/Flight_19"
+    },
+    {
+      "date": "2012-07-26",
+      "title": "Last Forest Protection Limited Avenger retired",
+      "tag": "Retirement",
+      "summary": "Forest Protection Limited of New Brunswick retired its last water-bombing Avenger, ending 54 years of Avenger firefighting.",
+      "source": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    },
+    {
+      "date": "2021-04-17",
+      "title": "TBM ditches off Cocoa Beach",
+      "tag": "Ditching",
+      "summary": "A TBM Avenger ditched off Cocoa Beach, Florida. It was sold in 2022 before repairs were complete.",
+      "source": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger"
+    }
+  ],
+  "survivors": {
+    "intro": "Many Avengers survived into the 21st century as water bombers in New Brunswick, and several still fly with US warbird groups. Wikipedia does not give a total count of survivors.",
+    "airframes": [
+      {
+        "serial": "Not published",
+        "name": null,
+        "location": "Atlantic Canada Aviation Museum",
+        "place": "Nova Scotia, Canada",
+        "url": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger",
+        "note": "Avenger on static display.",
+        "featured": true,
+        "countryCode": "ca",
+        "country": "Canada"
+      },
+      {
+        "serial": "Not published",
+        "name": null,
+        "location": "Central New Brunswick Woodsmen's Museum",
+        "place": "New Brunswick, Canada",
+        "url": "https://en.wikipedia.org/wiki/Grumman_TBF_Avenger",
+        "note": "Avenger on static display.",
+        "featured": false,
+        "countryCode": "ca",
+        "country": "Canada"
+      }
+    ]
+  }
+}

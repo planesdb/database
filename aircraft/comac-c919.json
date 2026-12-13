@@ -1,0 +1,227 @@
+{
+  "name": "Comac C919",
+  "fullName": "Comac C919",
+  "manufacturer": "Comac (Commercial Aircraft Corporation of China)",
+  "originCountry": {
+    "name": "China",
+    "code": "cn"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Narrow-Body Jet Airliner",
+  "tagline": "The Comac C919 is a Chinese twin-engine, single-aisle airliner seating 158 to 192 passengers, built to compete with the Airbus A320 and Boeing 737. It entered service with China Eastern on 28th May 2023, and Chinese airlines have ordered more than 1,000, although it still relies on Western engines and systems.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": true,
+  "quickFacts": [
+    "The first commercial C919 flight was China Eastern's MU9191 from Shanghai Hongqiao to Beijing Capital on 28th May 2023.",
+    "Comac's announced budget for the programme was ¥58 billion, but its actual cost has been estimated at more than ¥125 billion (about $20 billion).",
+    "The C919's engines are CFM LEAP-1Cs, and much of its avionics, landing gear, hydraulics and flight controls come from Western suppliers.",
+    "In May 2025 the US suspended sales of the LEAP-1C engine to China, before lifting the suspension in July 2025.",
+    "The whole flight-test fleet was grounded for three months in 2023 because of a LEAP-1C thrust reverser problem.",
+    "Europe's EASA now expects to certify the C919 between 2028 and 2031; Comac had hoped for approval by the end of 2025."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the C919 STD with LEAP-1C28 engines. Comac has not published a maximum speed, only a cruise of Mach 0.785. Wikipedia gives slightly different figures in its table and text: range 4,139 km (table) or 4,075 km (text), and service ceiling 12,100 m or 12,200 m; the lower figures are used here. The C919 ER has a range of about 5,555-5,576 km and a 78,900 kg MTOW. Number built is 50 including eight prototypes; 44 to 45 had been delivered by November 2026. The cost is the May 2022 list price of ¥653 million (US$101M).",
+    "maxSpeed": {
+      "mph": null,
+      "text": "??"
+    },
+    "cruiseSpeed": "Mach 0.785",
+    "range": {
+      "miles": 2532,
+      "text": "2,532 mi (4,075 km, 2,200 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 39700,
+      "text": "39,700 ft (12,100 m)"
+    },
+    "wingspan": {
+      "ft": 116.1,
+      "text": "116 ft 2 in (35.4 m) with winglets; 110 ft 3 in (33.6 m) without"
+    },
+    "length": {
+      "ft": 127.6,
+      "text": "127 ft 7 in (38.9 m)"
+    },
+    "height": {
+      "ft": 39.2,
+      "text": "39 ft 2 in (11.95 m)"
+    },
+    "weight": "empty (operating): 100,751 lb (45,700 kg); MTOW: 165,568 lb (75,100 kg)",
+    "engines": "2 x CFM LEAP-1C28 turbofans, 130.0 kN (29,225 lbf) each",
+    "crew": "2 pilots",
+    "capacity": "158 in two classes (8 business, 150 economy) to 192 in high-density single class; max payload 41,667 lb (18,900 kg)",
+    "firstFlight": {
+      "date": "2017-05-05",
+      "year": 2017
+    },
+    "serviceEntryDate": "2023-05-28",
+    "retiredDate": null,
+    "numberBuilt": 50,
+    "unitCost": {
+      "usd": 101000000,
+      "text": "$101M (May 2022 list price)",
+      "inflationText": "Listed at ¥653M in 2022; the 2012 order book averaged $68.4M per aircraft"
+    }
+  },
+  "variants": [
+    {
+      "code": "C919 STD",
+      "desc": "The standard version, powered by two LEAP-1C28 engines of 130 kN each, with a maximum take-off weight of 75,100 kg and a range of about 4,075 to 4,139 km. It seats 158 in a two-class layout or up to 192 in one class. China Eastern put it into service on 28th May 2023, and Air China and China Southern followed."
+    },
+    {
+      "code": "C919 ER",
+      "desc": "An extended-range version with a higher maximum take-off weight of 78,900 kg and more powerful LEAP-1C30 engines of 137.1 kN, giving a range of about 5,555 to 5,576 km. It carries no more fuel than the standard aircraft. Air China is the only confirmed operator of the ER, and its take-off distance at maximum weight is 2,125 m against 2,052 m for the standard version."
+    },
+    {
+      "code": "C919-600",
+      "desc": "A shortened version seating 140 to 160, developed with Tibet Airlines, which has ordered 40 C919-family aircraft. The prototype was rolled out in January 2026 and first flew on 29th July 2026, about nine years after the original C919's first flight. It gives the C919 family a smaller member alongside the standard aircraft."
+    },
+    {
+      "code": "C919-800",
+      "desc": "A planned stretched version seating up to 240 passengers, being developed with China Eastern, the C919's launch customer and largest operator. Comac expects it to enter service by 2030. Together with the C919-600 and the standard aircraft, it would give Comac a family of three fuselage lengths."
+    }
+  ],
+  "operators": [
+    {
+      "name": "China Eastern Airlines",
+      "role": "Launch Customer & Largest Operator",
+      "status": "In Service",
+      "since": "2023",
+      "fleetSize": "18 delivered by November 2026; 105 ordered plus 15 options",
+      "homeBase": "Shanghai Hongqiao and Pudong"
+    },
+    {
+      "name": "China Southern Airlines",
+      "role": "Operator",
+      "status": "In Service",
+      "fleetSize": "13 delivered by November 2026; 100 ordered plus 15 options",
+      "homeBase": "Guangzhou Baiyun"
+    },
+    {
+      "name": "Air China",
+      "role": "Operator",
+      "status": "In Service",
+      "fleetSize": "12 delivered by November 2026, including the only C919 ERs; 105 ordered plus 15 options",
+      "homeBase": "Beijing Capital"
+    },
+    {
+      "name": "COMAC Express",
+      "role": "Operator",
+      "status": "In Service",
+      "fleetSize": "1 delivered by November 2026",
+      "homeBase": "China"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "C919",
+    "howToFind": "Filter by C919. All delivered aircraft fly with Chinese airlines, mainly on domestic routes from Shanghai, Beijing and Guangzhou, and they are easy to find on Flightradar24 during Chinese daytime."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Comac C919 - the programme's cost, its Western suppliers and the 2025 engine export halt, certification and the first MU9191 flight, deliveries to November 2026 and the -600 and -800 versions.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "C919",
+    "Comac",
+    "COMAC",
+    "C919 ER",
+    "C919-600",
+    "MU9191",
+    "China Eastern",
+    "LEAP-1C"
+  ],
+  "article": {
+    "overview": [
+      "The Comac C919 is a Chinese twin-engine, single-aisle jet airliner built by the Commercial Aircraft Corporation of China. It first flew on 5th May 2017, received its Chinese type certificate on 29th September 2022 and entered service with China Eastern on 28th May 2023. Fifty had been built by late 2026, including eight prototypes. {{ref:wiki-c919}}",
+      "The C919 seats 158 to 192 passengers and is aimed at the same market as the Airbus A320 and Boeing 737. Chinese airlines have placed most of its orders, while its engines and many of its main systems come from American and European companies. {{ref:wiki-c919}}"
+    ],
+    "sections": [
+      {
+        "heading": "Programme & Cost",
+        "paragraphs": [
+          "The C919 programme was launched in 2008. Comac announced a budget of ¥58 billion (about $9.5 billion), but the actual cost has been estimated at more than ¥125 billion (about $20 billion). In 2012 the aircraft on order averaged $68.4 million each, and in May 2022 the C919 was listed at ¥653 million, or $101 million. {{ref:wiki-c919}}",
+          "The airframe is built by AVIC, but much of the rest comes from Western suppliers. The engines are CFM LEAP-1Cs in Nexcelle nacelles, Honeywell supplies the auxiliary power unit, flight controls and brakes, Collins the avionics, Liebherr the landing gear, Parker the hydraulics, Moog the high-lift system, Thales the entertainment system and Michelin the tyres. {{ref:wiki-c919}}"
+        ]
+      },
+      {
+        "heading": "Testing, Setbacks & Certification",
+        "paragraphs": [
+          "The C919 first flew on 5th May 2017. Development ran into problems: a static test wing bent in 2018, elevators on flight-test aircraft had to be modified for delamination, and in February 2023 a LEAP-1C thrust reverser fault grounded the whole flight-test fleet for three months, until 7th May 2023. The flight-test programme was planned at 4,200 hours, compared with 5,000 for Comac's earlier ARJ21 regional jet. {{ref:wiki-c919}}",
+          "China's aviation regulator, the CAAC, awarded the C919 its type certificate on 29th September 2022, and the first aircraft was delivered to China Eastern on 9th December 2022. The programme has also been linked to industrial espionage: in 2018 the US indicted ten Chinese nationals, and in November 2022 Yanjun Xu was convicted and was later sentenced to 20 years. {{ref:wiki-c919}}"
+        ]
+      },
+      {
+        "heading": "Into Service",
+        "paragraphs": [
+          "The first commercial C919 flight, China Eastern MU9191, flew from Shanghai Hongqiao to Beijing Capital on 28th May 2023. Air China and China Southern followed, and by November 2026 China Eastern had 18 C919s, China Southern 13, Air China 12 and COMAC Express one. {{ref:wiki-c919}}",
+          "Deliveries have grown more slowly than Comac planned. One aircraft was delivered in 2022, two in 2023, 13 in 2024, 16 in 2025 against a target of 30, and 12 in 2026 up to November. In January 2023 Comac set a goal of building 150 a year within five years. Firm orders stood at about 1,150, with Air China, China Eastern and China Southern each ordering more than 100 and Tibet Airlines 40. {{ref:wiki-c919}}"
+        ]
+      },
+      {
+        "heading": "Export Controls & the CJ-1000A",
+        "paragraphs": [
+          "The C919's dependence on American parts has made it exposed to trade disputes. In May 2025 the US suspended sales of LEAP-1C engines to China, and lifted the suspension in July 2025. A 2026 report said the US slowed export licensing for C919 parts again in August and September 2026. {{ref:wiki-c919}}",
+          "China is developing its own engine, the CJ-1000A, which began flight tests on a Y-20 transport aircraft in March 2023. Analysts at OAG expect it to be certified and delivered in 2027-2028, with installation on a C919 possibly in 2028-2029. {{ref:wiki-c919}}"
+        ]
+      },
+      {
+        "heading": "New Versions & Current Status",
+        "paragraphs": [
+          "Comac is turning the C919 into a family. The extended-range C919 ER, flown only by Air China, raises the take-off weight to 78,900 kg and uses more powerful LEAP-1C30 engines. The shortened C919-600, developed with Tibet Airlines and seating 140 to 160, was rolled out in January 2026 and first flew on 29th July 2026. The stretched C919-800, with up to 240 seats, is being developed with China Eastern and is expected in service by 2030. {{ref:wiki-c919}}",
+          "Outside China, the C919 needs certification from Europe's EASA, which has been working on it under a 2020 bilateral agreement. Comac had hoped for approval by the end of 2025, but EASA now estimates it will come between 2028 and 2031. {{ref:wiki-c919}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-c919",
+      "name": "Comac C919",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comac_C919"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Comac C919 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Comac_C919"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2017-05-05",
+      "title": "First flight",
+      "tag": "Milestone",
+      "summary": "The first C919 made its maiden flight.",
+      "source": "https://en.wikipedia.org/wiki/Comac_C919"
+    },
+    {
+      "date": "2022-09-29",
+      "title": "CAAC type certificate",
+      "tag": "Milestone",
+      "summary": "China's aviation regulator certified the C919, clearing it for delivery to Chinese airlines.",
+      "source": "https://en.wikipedia.org/wiki/Comac_C919"
+    },
+    {
+      "date": "2023-05-07",
+      "title": "Flight-test fleet returns after thrust reverser grounding",
+      "tag": "Grounding",
+      "summary": "A LEAP-1C thrust reverser malfunction in February 2023 grounded the whole flight-test fleet for three months, until 7th May 2023.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Comac_C919"
+    },
+    {
+      "date": "2023-05-28",
+      "title": "First commercial flight, MU9191",
+      "tag": "Milestone",
+      "summary": "China Eastern flew the first C919 passenger service from Shanghai Hongqiao to Beijing Capital.",
+      "source": "https://en.wikipedia.org/wiki/Comac_C919"
+    }
+  ]
+}

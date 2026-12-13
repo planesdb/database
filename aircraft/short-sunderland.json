@@ -1,0 +1,339 @@
+{
+  "name": "Sunderland",
+  "fullName": "Short Sunderland",
+  "manufacturer": "Short Brothers",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": [],
+  "role": "Maritime Patrol Flying Boat",
+  "tagline": "The Short Sunderland is a British four-engine flying boat used by RAF Coastal Command and Commonwealth air forces for maritime patrol and anti-submarine work. It flew from 1938 until 1967 in military service, through the Battle of the Atlantic, the Berlin Airlift and the Korean War.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "Its lower deck had six bunks, a galley with a twin kerosene stove, a flush toilet, an anchor winch and a small workshop.",
+    "Germans reputedly nicknamed it the 'Fliegendes Stachelschwein', or 'Flying Porcupine', after a Sunderland fought off six Ju 88s on 3rd April 1940.",
+    "On 21st September 1939 two Sunderlands rescued the 34-man crew of the merchant ship Kensington Court.",
+    "During the evacuation of Crete in May 1941, one Sunderland carried up to 82 passengers and armed men in a single load.",
+    "Prince George, Duke of Kent, was killed when Sunderland W4026 flew into a hillside near Dunbeath in Caithness on 25th August 1942; only the rear gunner survived.",
+    "In the Berlin Airlift, RAF Sunderlands landed on the Havel lake beside RAF Gatow, until the lake froze over."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Sunderland with Bristol Pegasus XVIII engines (Mk II/III). The weight given is the gross weight; Wikipedia gives no separate maximum. The Mk V used 1,200 hp Pratt & Whitney Twin Wasps. Number built is 749, as in the Wikipedia infobox; its text gives 777. Retirement is the Royal New Zealand Air Force's, in 1967; the RAF retired its Sunderlands in 1959 and the French Navy in December 1960, and Ansett flew civil Sandringhams until 1974. No official unit price has been published. The figure used is the £55,000-£65,000 range for a Sunderland III in the 1945-46 price list for RAF aircraft sold to France (National Archives file AVIA 15/2389), as quoted on the ww2aircraft.net forum. Converted at the 1945 rate of $4.03 to the pound (MeasuringWorth) and adjusted with US CPI-U (1945 annual average 18.0 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 210,
+      "text": "182 kn (210 mph / 338 km/h)"
+    },
+    "cruiseSpeed": "178 mph (286 km/h) at 5,000 ft",
+    "range": {
+      "miles": 1780,
+      "text": "1,780 mi (2,860 km)"
+    },
+    "serviceCeiling": {
+      "ft": 17200,
+      "text": "17,200 ft (5,200 m)"
+    },
+    "wingspan": {
+      "ft": 112.8,
+      "text": "112 ft 9.5 in (34.38 m)"
+    },
+    "length": {
+      "ft": 85.3,
+      "text": "85 ft 4 in (26.01 m)"
+    },
+    "height": {
+      "ft": 32.9,
+      "text": "32 ft 10.5 in (10.02 m)"
+    },
+    "weight": "empty: 34,500 lb (15,649 kg); gross: 58,000 lb (26,308 kg)",
+    "engines": "4 x Bristol Pegasus XVIII radial engines, 1,065 hp (794 kW) each",
+    "armament": "Up to 12 x .303 in Browning machine guns; up to 2,000 lb (910 kg) of bombs, mines or depth charges",
+    "crew": "9 to 11",
+    "capacity": "Up to 2,000 lb (910 kg) of weapons; endurance about 13 hours",
+    "firstFlight": {
+      "date": "1937-10-16",
+      "year": 1937
+    },
+    "serviceEntryDate": "1938-06",
+    "retiredDate": "1967",
+    "numberBuilt": 749,
+    "unitCost": {
+      "usd": 4200000,
+      "text": "Reported: ~$4.2M-$4.9M (unconfirmed)",
+      "inflationText": "Reported as £55,000-£65,000 for a Mk III (1945-46 price list)"
+    },
+    "combatLosses": "No overall figure published."
+  },
+  "variants": [
+    {
+      "code": "S.25 prototype / Mk I",
+      "desc": "Short's S.25, built to Specification R.2/33 for a military patrol flying boat. The prototype, K4774, first flew on 16th October 1937, after the rival Saro A.33 was damaged beyond repair in a structural failure. The first RAF Mk I was delivered in June 1938, and 75 were built with Bristol Pegasus engines."
+    },
+    {
+      "code": "Mk II / Mk III",
+      "desc": "The Mk II, of which 43 were built, kept Bristol Pegasus engines, as did the Mk III, the most-produced version with 461 built. A Sunderland III was quoted at £55,000 to £65,000 per aircraft in the 1945-46 price list for RAF aircraft sold to France."
+    },
+    {
+      "code": "Mk V",
+      "desc": "The final military version, powered by four 1,200 hp Pratt & Whitney R-1830 Twin Wasp engines in place of the Bristol Pegasus. It became operational in February 1945, in the last months of the war in Europe. 155 were built new and 33 more were converted from Mk IIIs, making about 188 Mk Vs in total."
+    },
+    {
+      "code": "S.45 Seaford (Mk IV)",
+      "desc": "A larger development of the Sunderland, the S.45, originally designated Sunderland Mk IV and renamed the Seaford. Only eight production examples were completed. NJ203, a surviving Seaford, has been on display at the Oakland Aviation Museum in California since 1990."
+    },
+    {
+      "code": "Hythe and Sandringham",
+      "desc": "Civil conversions. BOAC had converted 29 Sunderlands into Hythe airliners by the end of the war, and the Sandringham conversions followed, the Mk I with Pegasus engines and the Mk II with Twin Wasps. Ansett Flying Boat Services flew from Rose Bay in Sydney to Lord Howe Island until 10th September 1974."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Royal Air Force",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1938",
+      "fleetSize": "Most of the 749 built, with Coastal Command and overseas squadrons until 1959",
+      "homeBase": "UK and overseas, including Iwakuni, Japan, during the Korean War"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "No. 10 Squadron RAAF, which made the first unassisted Sunderland U-boat kill on 17th July 1940"
+    },
+    {
+      "name": "Royal New Zealand Air Force",
+      "role": "Last Military Operator",
+      "status": "Retired",
+      "fleetSize": "Including NZ4111, NZ4112 and NZ4115; flown until 1967",
+      "homeBase": "New Zealand"
+    },
+    {
+      "name": "French Navy",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Escadrille 7FE, flown until December 1960",
+      "homeBase": "France"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Sunderland's primary users; number not published"
+    },
+    {
+      "name": "South African Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Sunderland's primary users; number not published"
+    },
+    {
+      "name": "Ansett Flying Boat Services",
+      "role": "Civil Operator (Sandringham)",
+      "status": "Retired",
+      "fleetSize": "Sydney to Lord Howe Island services until 10th September 1974",
+      "homeBase": "Rose Bay, Sydney"
+    },
+    {
+      "name": "Antilles Air Boats",
+      "role": "Civil Operator",
+      "status": "Retired",
+      "fleetSize": "Listed as a civil operator; number not published",
+      "homeBase": "US Virgin Islands"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "No Sunderland flies regularly today. Preserved examples are at the RAF Museum in London, IWM Duxford, the Museum of Transport and Technology in Auckland and Fantasy of Flight in Florida."
+  },
+  "lastUpdated": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "change": "Added the Short Sunderland - its two-deck layout, the 'Flying Porcupine' story, the Kensington Court rescue, Crete, the Duke of Kent crash, the Berlin Airlift and Korea, and the surviving flying boats.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Sunderland",
+    "Short Sunderland",
+    "Flying boat",
+    "Flying Porcupine",
+    "Coastal Command",
+    "Sandringham",
+    "Seaford",
+    "Hythe"
+  ],
+  "article": {
+    "overview": [
+      "The Short Sunderland is a British four-engine flying boat built by Short Brothers for maritime patrol and anti-submarine work. The prototype first flew on 16th October 1937, the RAF took delivery of its first in June 1938, and 749 were built by 1946. {{ref:wiki-sunderland}}",
+      "Sunderlands flew with RAF Coastal Command and the Australian, Canadian, New Zealand and South African air forces through the Second World War, and afterwards in the Berlin Airlift and the Korean War. The RAF retired them in 1959 and the Royal New Zealand Air Force in 1967, and civil conversions flew into the 1970s. {{ref:wiki-sunderland}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the S.25",
+        "paragraphs": [
+          "In November 1933 the Air Ministry issued Specification R.2/33 for a military patrol flying boat. Short's S.25 is often described as a military version of its S.23 Empire flying boat, built for Imperial Airways, though Wikipedia notes that this is not strictly true. The rival design, the Saro A.33, was damaged beyond repair after a structural failure, which left the S.25 as the only candidate. {{ref:wiki-sunderland}}",
+          "The prototype, K4774, first flew on 16th October 1937, and the first Mk I was delivered to the RAF in June 1938. The wings were swept back by 4 degrees 15 minutes. Production ran from 1938 to 1946, through the Mk I, II and III with Bristol Pegasus engines and the Mk V with American Twin Wasps. {{ref:wiki-sunderland}}"
+        ]
+      },
+      {
+        "heading": "Two Decks & the Flying Porcupine",
+        "paragraphs": [
+          "The Sunderland's hull had two decks. The lower deck held six bunks, a galley with a twin kerosene pressure stove, a porcelain flush toilet, an anchoring winch and a small machine shop. Its endurance was about 13 hours, and the crew grew from seven at first to about 11. {{ref:wiki-sunderland}}",
+          "Sunderlands could carry up to twelve .303 in machine guns as well as up to 2,000 lb of bombs, mines or depth charges. On 3rd April 1940 a Sunderland fought off six Ju 88C fighters, and the Germans reputedly called the type the 'Fliegendes Stachelschwein', or 'Flying Porcupine'. {{ref:wiki-sunderland}}"
+        ]
+      },
+      {
+        "heading": "Rescues, Crete & the Atlantic",
+        "paragraphs": [
+          "On 21st September 1939 two Sunderlands rescued all 34 crew of the merchant ship Kensington Court. During the evacuation of Crete in May 1941, Sunderlands carried up to 82 passengers and armed men in a single load. {{ref:wiki-sunderland}}",
+          "The first unassisted U-boat kill by a Sunderland was made on 17th July 1940 by No. 10 Squadron of the Royal Australian Air Force. Sunderlands flew anti-submarine patrols with Coastal Command for the rest of the war. {{ref:wiki-sunderland}}"
+        ]
+      },
+      {
+        "heading": "The Duke of Kent's Last Flight",
+        "paragraphs": [
+          "On 25th August 1942 Prince George, Duke of Kent, left Invergordon in Sunderland W4026 on a non-operational flight to Iceland. The flying boat flew into Eagle's Rock, a hillside near Dunbeath in Caithness. The Duke and all but one of the 15 people aboard were killed. {{ref:wiki-duke-of-kent}}",
+          "The only survivor was the rear gunner, Flight Sergeant Andrew Jack. Jack's niece later claimed that the Duke had been at the controls and that an unidentified extra person had been aboard. {{ref:wiki-duke-of-kent}}"
+        ]
+      },
+      {
+        "heading": "Berlin, Korea & the Last Sunderlands",
+        "paragraphs": [
+          "During the Berlin Airlift, from June 1948 to August 1949, ten RAF Sunderlands and two civil Hythes flew from Finkenwerder in Hamburg and landed on the Havel lake beside RAF Gatow, carrying cargo including salt. They stopped when the lake froze, and Halifaxes took over. From mid-1950 to September 1954 Nos. 88, 205 and 209 Squadrons flew Sunderlands in the Korean War from Iwakuni in Japan. {{ref:wiki-sunderland}}",
+          "The RAF retired its Sunderlands in 1959, the French Navy's Escadrille 7FE in December 1960 and the Royal New Zealand Air Force in 1967. BOAC had converted 29 into Hythe airliners by the end of the war, and Ansett Flying Boat Services flew civil Sandringhams from Rose Bay in Sydney to Lord Howe Island until 10th September 1974. {{ref:wiki-sunderland}}"
+        ]
+      },
+      {
+        "heading": "Survivors",
+        "paragraphs": [
+          "ML824 has been at the RAF Museum in London since 1971 and visitors can go inside it, and ML796 is at IWM Duxford. NZ4115 has been restored at the Museum of Transport and Technology in Auckland. ML814, at Fantasy of Flight in Florida, is described by Wikipedia as the last four-engined passenger flying boat that can still fly, though its current flying status is unclear. {{ref:wiki-sunderland}}",
+          "Other remains include the Seaford NJ203 at the Oakland Aviation Museum in California, the cockpit and front fuselage of NZ4112 at Ferrymead Heritage Park in Christchurch, the wreck of NZ4111 at the Chatham Islands, where it sank in 1959, and T9044 on the seabed off Pembroke Dock, where the site is protected and recovery is under way. {{ref:wiki-sunderland}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-sunderland",
+      "name": "Short Sunderland",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Short_Sunderland"
+    },
+    {
+      "id": "wiki-duke-of-kent",
+      "name": "Prince George, Duke of Kent",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Prince_George,_Duke_of_Kent"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Short Sunderland - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Short_Sunderland"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1939-09-21",
+      "title": "Kensington Court rescue",
+      "tag": "Rescue",
+      "summary": "Two Sunderlands rescued all 34 crew of the merchant ship Kensington Court.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Short_Sunderland"
+    },
+    {
+      "date": "1940-04-03",
+      "title": "Fight with six Ju 88s",
+      "tag": "Air combat",
+      "summary": "A Sunderland fought off six Ju 88C fighters, the engagement said to have earned the type its German nickname, the 'Flying Porcupine'.",
+      "source": "https://en.wikipedia.org/wiki/Short_Sunderland"
+    },
+    {
+      "date": "1940-07-17",
+      "title": "First unassisted U-boat kill",
+      "tag": "U-boat kill",
+      "summary": "A Sunderland of No. 10 Squadron RAAF made the type's first unassisted U-boat kill.",
+      "source": "https://en.wikipedia.org/wiki/Short_Sunderland"
+    },
+    {
+      "date": "1942-08-25",
+      "title": "Duke of Kent killed in W4026, Dunbeath",
+      "tag": "Controlled flight into terrain",
+      "summary": "Sunderland W4026, flying from Invergordon to Iceland, crashed into a hillside near Dunbeath in Caithness. Prince George, Duke of Kent, and all but one of the 15 aboard were killed.",
+      "fatalities": 14,
+      "source": "https://en.wikipedia.org/wiki/Prince_George,_Duke_of_Kent"
+    },
+    {
+      "date": "1974-09-10",
+      "title": "Last scheduled Sandringham service to Lord Howe Island",
+      "tag": "Retirement",
+      "summary": "Ansett Flying Boat Services ended its flying boat service from Rose Bay in Sydney to Lord Howe Island.",
+      "source": "https://en.wikipedia.org/wiki/Short_Sunderland"
+    }
+  ],
+  "survivors": {
+    "intro": "Several Sunderlands and their civil and Seaford derivatives survive in museums in the UK, New Zealand and the United States, along with wrecks and partial airframes.",
+    "airframes": [
+      {
+        "serial": "ML824",
+        "name": null,
+        "location": "RAF Museum London",
+        "place": "Hendon, London, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Short_Sunderland",
+        "note": "Acquired in 1971; visitors can go inside.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "ML796",
+        "name": null,
+        "location": "IWM Duxford",
+        "place": "Cambridgeshire, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Short_Sunderland",
+        "note": "On display.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "NZ4115",
+        "name": null,
+        "location": "Museum of Transport and Technology",
+        "place": "Auckland, New Zealand",
+        "url": "https://en.wikipedia.org/wiki/Short_Sunderland",
+        "note": "Restored former RNZAF Sunderland.",
+        "featured": true,
+        "countryCode": "nz",
+        "country": "New Zealand"
+      },
+      {
+        "serial": "ML814",
+        "name": null,
+        "location": "Fantasy of Flight",
+        "place": "Florida, United States",
+        "url": "https://en.wikipedia.org/wiki/Short_Sunderland",
+        "note": "Described as the last four-engined passenger flying boat able to fly; current flying status unclear.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NJ203",
+        "name": null,
+        "location": "Oakland Aviation Museum",
+        "place": "Oakland, California, United States",
+        "url": "https://en.wikipedia.org/wiki/Short_Sunderland",
+        "note": "Short Seaford, on display since 1990.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  }
+}

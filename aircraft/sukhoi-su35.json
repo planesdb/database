@@ -1,0 +1,272 @@
+{
+  "name": "Su-35 Flanker-E",
+  "fullName": "Sukhoi Su-35",
+  "manufacturer": "Sukhoi (United Aircraft Corporation)",
+  "originCountry": {
+    "name": "Russia",
+    "code": "ru"
+  },
+  "category": "military",
+  "categories": [
+    "fighter-jets"
+  ],
+  "role": "Multirole Air Superiority Fighter",
+  "tagline": "The Sukhoi Su-35 is a Russian single-seat, twin-engine multirole fighter, a heavily modernised development of the Su-27 Flanker with thrust-vectoring engines and the Irbis-E radar. It entered Russian service in 2014, more than 155 have been built, and it has flown in combat over Syria and Ukraine.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": true,
+  "quickFacts": [
+    "The Su-35's AL-41F1S engines have nozzles that swivel on canted axes, so thrust vectoring helps the aircraft roll and yaw as well as pitch.",
+    "Its Irbis-E radar is claimed to detect targets at up to 400 km, track 30 and engage eight at once.",
+    "China was the first export customer, signing for 24 in November 2015 in a deal Kommersant reported at about $83 million per aircraft.",
+    "Egypt and Indonesia both signed for Su-35s but neither took delivery, after US warnings of sanctions under the CAATSA law.",
+    "On 28th September 2023 a Russian Su-35 was shot down near Tokmak by a Russian S-300, one of several Su-35s lost over Ukraine.",
+    "On 7th September 2026 two Russian Su-35Ss collided over Kursk Oblast, killing one pilot."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Su-35S. Range is at altitude; at sea level it is 1,580 km, combat radius is about 1,600 km and ferry range 4,500 km. Engine thrust is 86.3 kN dry and 142.2 kN in emergency afterburner (137.3 kN normal afterburner). First flight is the Su-35 prototype of 19th February 2008; the first production Su-35S flew in May 2011, and the earlier Su-27M that first used the Su-35 name flew on 28th June 1988. Number built is Wikipedia's 'Su-35S 155+', which does not include the 12 Su-27Ms. No official unit price has been published. The figure used is Kommersant's report of about $83M per aircraft in China's 2015 contract (via The Moscow Times; single source), adjusted with US CPI-U (2015 annual average 237.017 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 1491,
+      "text": "1,296 kn (1,491 mph / 2,400 km/h)"
+    },
+    "range": {
+      "miles": 2237,
+      "text": "2,237 mi (3,600 km)"
+    },
+    "serviceCeiling": {
+      "ft": 59000,
+      "text": "59,000 ft (18,000 m)"
+    },
+    "wingspan": {
+      "ft": 50.2,
+      "text": "50 ft 2 in (15.3 m)"
+    },
+    "length": {
+      "ft": 71.8,
+      "text": "71 ft 10 in (21.9 m)"
+    },
+    "height": {
+      "ft": 19.4,
+      "text": "19 ft 4 in (5.9 m)"
+    },
+    "weight": "empty: 41,888 lb (19,000 kg); MTOW: 76,059 lb (34,500 kg)",
+    "engines": "2 x Saturn AL-41F1S afterburning turbofans with thrust vectoring, 86.3 kN (19,400 lbf) dry and 142.2 kN (31,970 lbf) emergency afterburner each",
+    "armament": "1 x 30 mm GSh-30-1 cannon (150 rounds); up to 8,000 kg (17,630 lb) on 12 hardpoints, including air-to-air missiles, Kh-31, Kh-35U and Kh-59MK missiles, P-800 Oniks and KAB-500/1500 guided bombs",
+    "crew": "1",
+    "capacity": "Up to 8,000 kg (17,630 lb) of weapons on 12 hardpoints",
+    "rateOfClimb": "55,100 ft/min (280 m/s)",
+    "firstFlight": {
+      "date": "2008-02-19",
+      "year": 2008
+    },
+    "serviceEntryDate": "2014-02",
+    "retiredDate": null,
+    "numberBuilt": 155,
+    "unitCost": {
+      "usd": 118000000,
+      "text": "Reported: ~$118M (unconfirmed)",
+      "inflationText": "Reported as ~$83M each in China's 2015 contract"
+    },
+    "combatLosses": "Several lost over Ukraine since 2022, including near Izyum on 3rd April 2022, two reported shot down by Patriot missiles over Bryansk in May 2023, and one shot down by a Russian S-300 near Tokmak on 28th September 2023. Further losses claimed by Ukraine in 2024-2026 have not all been verified."
+  },
+  "variants": [
+    {
+      "code": "Su-27M / Su-35 (1988)",
+      "desc": "The first aircraft to carry the Su-35 name: a modernised Su-27 with canard foreplanes and the N011 Bars radar, which first flew as the T-10M on 28th June 1988. After the Soviet Union broke up, Sukhoi renamed it Su-35 to attract export orders. Twelve were built for testing and demonstrations, and the type made its Western debut at Farnborough in 1992."
+    },
+    {
+      "code": "Su-37",
+      "desc": "One of the Su-27M airframes fitted with thrust-vectoring engines and redesignated Su-37, used as a thrust-vectoring demonstrator. The later production Su-35S also uses thrust vectoring, through its AL-41F1S engines, but unlike the Su-37 and the rest of the Su-27M family it has no canard foreplanes."
+    },
+    {
+      "code": "Su-35UB",
+      "desc": "A two-seat version of the Su-27M family, of which only one was built. It never went into production, and the Su-35 that Russia and its export customers fly today is a single-seat aircraft. The Su-35UB remains a one-off from the type's first, pre-production generation in the late 1980s and 1990s."
+    },
+    {
+      "code": "Su-35BM / Su-35S",
+      "desc": "The 'deep modernisation' of the Su-27 begun in 2003, which removed the canards and dorsal air brake and added the Irbis-E radar and AL-41F1S thrust-vectoring engines. The prototype flew on 19th February 2008 and the first production Su-35S in May 2011. It entered Russian service in February 2014, and more than 155 have been built."
+    },
+    {
+      "code": "Su-35SM",
+      "desc": "A planned upgrade of the Su-35S that would replace the Irbis-E passive electronically scanned array radar with the newer N036 active electronically scanned array. The Irbis-E can track 30 targets and engage eight at once, and the upgrade is intended to keep the Su-35 current as it continues in Russian service and production."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Russian Aerospace Forces",
+      "role": "Primary Operator",
+      "status": "In Service",
+      "since": "2014",
+      "fleetSize": "Most of the 155+ Su-35S built",
+      "homeBase": "Bases across Russia"
+    },
+    {
+      "name": "People's Liberation Army Air Force",
+      "role": "First Export Customer",
+      "status": "In Service",
+      "since": "2018",
+      "fleetSize": "24, delivered 2016-2018",
+      "homeBase": "China"
+    },
+    {
+      "name": "Algerian Air Force",
+      "role": "Export Customer",
+      "status": "In Service",
+      "since": "2025",
+      "fleetSize": "Deliveries began in 2025, reportedly including aircraft originally built for Egypt",
+      "homeBase": "Algeria"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Military Su-35s do not appear on Flightradar24. Airshows such as MAKS in Russia have been the best places to see the type's thrust-vectoring display."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Sukhoi Su-35 - from the 1988 Su-27M to the Su-35S, thrust vectoring and the Irbis-E radar, Syria, the China, Egypt, Indonesia and Algeria deals, and losses over Ukraine including the 2023 friendly-fire shootdown.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Su-35",
+    "Su-35S",
+    "Flanker-E",
+    "Flanker",
+    "Sukhoi",
+    "Su-27M",
+    "Irbis-E",
+    "Thrust vectoring"
+  ],
+  "article": {
+    "overview": [
+      "The Sukhoi Su-35 is a Russian single-seat, twin-engine multirole fighter, developed from the Su-27 and known to NATO as the Flanker-E. The current Su-35S first flew in prototype form on 19th February 2008 and entered service with the Russian Aerospace Forces in February 2014. More than 155 have been built. {{ref:wiki-su35}}",
+      "The Su-35 combines the Su-27's airframe with thrust-vectoring engines, a passive electronically scanned array radar and a wide range of weapons. It has flown combat missions over Syria and Ukraine, and has been exported to China and Algeria, while US sanctions threats derailed sales to Egypt and Indonesia. {{ref:wiki-su35}}"
+    ],
+    "sections": [
+      {
+        "heading": "The First Su-35",
+        "paragraphs": [
+          "The Su-35 name was first used for a modernised Su-27, the Su-27M or T-10M, which first flew on 28th June 1988. It had canard foreplanes ahead of the wings and the N011 Bars radar. After the Soviet Union broke up, Sukhoi renamed it the Su-35 to attract export customers. Twelve were built, and one, fitted with thrust-vectoring engines, became the Su-37 demonstrator. {{ref:wiki-su35}}",
+          "The aircraft made its Western debut at Farnborough in 1992, and at the 1993 Dubai Airshow it flew a mock dogfight with an Su-30MK. No export orders followed, and only 12 Su-27Ms and one two-seat Su-35UB were built. {{ref:wiki-su35}}"
+        ]
+      },
+      {
+        "heading": "Su-35BM & the Su-35S",
+        "paragraphs": [
+          "In 2003 Sukhoi began a second 'deep' modernisation of the Su-27 as an interim fighter for export while the Su-57 was developed. The new Su-35BM dropped the canards and the dorsal air brake and was built around the Irbis-E radar and AL-41F1S engines. The prototype flew on 19th February 2008. On 26th April 2009 a prototype was destroyed in a taxiing accident, and the pilot was burned. Production began at Komsomolsk-on-Amur, the first production Su-35S flew in May 2011, and the type entered Russian service in February 2014. {{ref:wiki-su35}} {{ref:armyrecognition}}",
+          "The Irbis-E is a passive electronically scanned array radar with a claimed detection range of 400 km against large targets. It can track 30 targets and engage eight at the same time. A planned Su-35SM upgrade would replace it with the N036 active array radar. {{ref:wiki-su35}}"
+        ]
+      },
+      {
+        "heading": "Thrust Vectoring & Airshows",
+        "paragraphs": [
+          "The AL-41F1S engines each produce 86.3 kN dry and up to 142.2 kN in emergency afterburner, and their nozzles swivel on axes canted outwards, so the vectored thrust can help the aircraft roll and yaw as well as pitch. The Su-35 is credited with supercruise above Mach 1.1 without afterburner and with post-stall manoeuvres at low speed, and it is rated to +9 g. {{ref:wiki-su35}}",
+          "The Su-35S made its international debut at the Paris Air Show at Le Bourget in 2013, and went on to appear regularly at Berlin, Paris and Russia's MAKS show. {{ref:wiki-su35}}"
+        ]
+      },
+      {
+        "heading": "Exports & CAATSA",
+        "paragraphs": [
+          "China was the first export customer, signing for 24 aircraft in November 2015 in a deal reported at $2 billion, or about $83 million per aircraft according to Kommersant. Four were delivered in December 2016, ten in 2017 and ten in 2018, and they entered Chinese service in April 2018. {{ref:wiki-su35}} {{ref:moscow-times}}",
+          "Other sales ran into US sanctions under the Countering America's Adversaries Through Sanctions Act. Indonesia signed for 11 Su-35s in February 2018 for about $1.14 billion, but none had been delivered by May 2024, and an Indonesian ministry cited CAATSA pressure in June 2023. Egypt agreed a deal worth about $2 billion in 2018-2019, and about 17 aircraft had been built for it by June 2021, but its cancellation was reported in 2022. Algeria began receiving Su-35s in 2025, reportedly including former Egyptian airframes. Iran said in January 2025 that it had bought Su-35s, but no delivery has been confirmed. {{ref:wiki-su35}}"
+        ]
+      },
+      {
+        "heading": "Syria & Ukraine",
+        "paragraphs": [
+          "The Su-35's first combat deployment was to Syria in January 2016, when four were sent to the Russian air base there. Russian Su-35s were later reported to have intercepted Turkish and Israeli aircraft in 2019. {{ref:wiki-su35}}",
+          "Russian Su-35s have flown throughout the war in Ukraine since 2022 and have suffered losses. One was shot down near Izyum on 3rd April 2022 and its pilot captured. Two were reported shot down over Bryansk by Patriot missiles in May 2023, and on 28th September 2023 a Su-35 was shot down near Tokmak by a Russian S-300 in a friendly-fire incident. Ukraine has claimed further shootdowns in 2024, 2025 and 2026, not all of them verified. On 7th September 2026 two Su-35Ss collided over Kursk Oblast, and one pilot was killed. {{ref:wiki-su35}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-su35",
+      "name": "Sukhoi Su-35",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "id": "moscow-times",
+      "name": "China Buys Russian Advanced Fighter Jets for $2 Billion",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2015/11/19/china-buys-russian-advanced-fighter-jets-for-2-billion"
+    },
+    {
+      "id": "armyrecognition",
+      "name": "Hackers reveal Ethiopia's secret Su-35 fighter jet deal with Russia",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/aerospace-news/2025/hackers-reveal-ethiopias-secret-su-35-fighter-jet-deal-with-russia"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Sukhoi Su-35 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2009-04-26",
+      "title": "Prototype destroyed in taxiing accident",
+      "tag": "Ground accident",
+      "summary": "A Su-35 prototype was destroyed in a taxiing accident, and the pilot suffered burns.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2021-07-31",
+      "title": "Engine failure crash, Khabarovsk",
+      "tag": "Engine failure",
+      "summary": "A Su-35 crashed in the Khabarovsk region after an engine failure.",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2022-04-03",
+      "title": "Shot down near Izyum",
+      "tag": "Shot down",
+      "summary": "A Russian Su-35 was shot down near Izyum in eastern Ukraine, and the pilot was captured.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2023-05-14",
+      "title": "Shot down over Bryansk",
+      "tag": "Shot down",
+      "summary": "A Russian Su-35 was reported shot down over Bryansk Oblast by a Patriot missile, one of two lost there in May 2023.",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2023-05-22",
+      "title": "Second Bryansk shootdown",
+      "tag": "Shot down",
+      "summary": "A second Su-35 was reported shot down over Bryansk Oblast by a Patriot missile.",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2023-09-28",
+      "title": "Friendly-fire shootdown near Tokmak",
+      "tag": "Friendly fire",
+      "summary": "A Russian Su-35 was shot down by a Russian S-300 surface-to-air missile near Tokmak.",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2024-03-28",
+      "title": "Crash into the sea off Sevastopol",
+      "tag": "Crash",
+      "summary": "A Su-35 crashed into the sea off Sevastopol. The pilot ejected.",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    },
+    {
+      "date": "2026-09-07",
+      "title": "Mid-air collision over Kursk Oblast",
+      "tag": "Mid-air collision",
+      "summary": "Two Su-35Ss collided over Kursk Oblast. One pilot was killed.",
+      "fatalities": 1,
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-35"
+    }
+  ]
+}

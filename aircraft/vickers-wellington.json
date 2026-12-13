@@ -1,0 +1,306 @@
+{
+  "name": "Wellington",
+  "fullName": "Vickers Wellington",
+  "manufacturer": "Vickers-Armstrongs",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": [
+    "bombers"
+  ],
+  "role": "Twin-Engine Medium Bomber & Anti-Submarine Aircraft",
+  "tagline": "The Vickers Wellington is a British twin-engine medium bomber of the Second World War, built around Barnes Wallis's geodetic lattice structure. With 11,461 built it was the most-produced British bomber, and it flew with Bomber Command, Coastal Command and in the Middle East and India.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "RAF crews nicknamed it the 'Wimpy', after J. Wellington Wimpy from the Popeye cartoons.",
+    "Its fuselage was a lattice of 1,650 geodetic elements, duralumin W-beams with wooden battens, covered in doped Irish linen.",
+    "In October 1943 workers at Broughton assembled Wellington LN514 in 23 hours 50 minutes, and it took off 24 hours 48 minutes after work began.",
+    "Of the 24 Wellingtons sent to attack German warships on 18th December 1939, twelve were destroyed, and the RAF gave up unescorted daylight bombing.",
+    "599 of the 1,046 aircraft sent on the first 1,000-bomber raid, against Cologne on 30th May 1942, were Wellingtons.",
+    "N2980 ditched in Loch Ness in 1940 and was raised in September 1985; it is now at Brooklands Museum."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Mk I/II with Bristol Pegasus engines. Number built is 11,461, the figure most often quoted; Andrews and Morgan give 11,462. Retirement is March 1953, when the last trainers left RAF service. No official unit price has been published, and sources disagree. The figure used is £26,000 for a Wellington XIII in the 1945-46 price list for RAF aircraft sold to France (National Archives file AVIA 15/2389), as quoted on the ww2aircraft.net forum. A PPRuNe forum post gives £20,606 as the average of all prices in the Ministry of Aircraft Production price books, and the historian Fahey gives an average of £14,368 by 1946. Converted at the 1945 rate of $4.03 to the pound (MeasuringWorth) and adjusted with US CPI-U (1945 annual average 18.0 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 235,
+      "text": "204 kn (235 mph / 378 km/h)"
+    },
+    "range": {
+      "miles": 2550,
+      "text": "2,550 mi (4,104 km)"
+    },
+    "serviceCeiling": {
+      "ft": 18000,
+      "text": "18,000 ft (5,486 m)"
+    },
+    "wingspan": {
+      "ft": 86.2,
+      "text": "86 ft 2 in (26.26 m)"
+    },
+    "length": {
+      "ft": 64.6,
+      "text": "64 ft 7 in (19.69 m)"
+    },
+    "height": {
+      "ft": 17.4,
+      "text": "17 ft 5 in (5.31 m)"
+    },
+    "weight": "empty: 18,556 lb (8,417 kg); MTOW: 28,500 lb (12,927 kg)",
+    "engines": "2 x Bristol Pegasus XVIII radial engines, 1,050 hp (783 kW) each",
+    "armament": "6 to 8 x .303 in Browning Mk II machine guns; up to 4,500 lb (2,000 kg) of bombs",
+    "crew": "5 or 6",
+    "capacity": "Up to 4,500 lb (2,000 kg) of bombs",
+    "rateOfClimb": "1,120 ft/min",
+    "firstFlight": {
+      "date": "1936-06-15",
+      "year": 1936
+    },
+    "serviceEntryDate": "1938-10",
+    "retiredDate": "1953",
+    "numberBuilt": 11461,
+    "unitCost": {
+      "usd": 2000000,
+      "text": "Reported: ~$2.0M (unconfirmed)",
+      "inflationText": "Reported as £26,000 for a Mk XIII (1945-46 price list)"
+    },
+    "combatLosses": "1,332 lost on Bomber Command operations, including twelve of 24 in the Battle of Heligoland Bight on 18th December 1939."
+  },
+  "variants": [
+    {
+      "code": "Prototype K4049 / Mk I",
+      "desc": "The prototype, K4049, first flew at Brooklands on 15th June 1936 with Joseph Summers at the controls, and the Wellington entered service with No. 9 Squadron in October 1938. The Mk I used Bristol Pegasus engines. Wikipedia's variant list gives 183 Mk Is, and 187 of the improved Mk IA followed."
+    },
+    {
+      "code": "Mk IC",
+      "desc": "The main early-war bomber version, with 2,685 built, powered by Bristol Pegasus engines. The Coastal Command version had an endurance of more than ten hours. Wellingtons flew the first night raid on Berlin on 25th August 1940, after the daylight losses at Heligoland Bight in December 1939 forced Bomber Command to switch to night operations."
+    },
+    {
+      "code": "Mk II / Mk III / Mk IV",
+      "desc": "Versions with different engines. The Mk II used Rolls-Royce Merlin Xs and 401 were built, the Mk III used Bristol Hercules engines and 1,519 were built, and the Mk IV used American Pratt & Whitney Twin Wasps, of which 220 were built. The later Mk VI reached only 63 aircraft, and the Coastal Command GR XII was rarer still, with 58 built."
+    },
+    {
+      "code": "Mk X",
+      "desc": "The most-produced version, with about 3,803 built according to Wikipedia, which also gives 3,804. Like the Mk III it was powered by Bristol Hercules engines. After the war, Boulton Paul converted many Mk Xs into trainers, and Wellington trainers remained in RAF service until March 1953, the last of the type in RAF hands."
+    },
+    {
+      "code": "GR VIII to GR XIV",
+      "desc": "Coastal Command versions for anti-submarine and anti-shipping work, fitted with the Leigh Light searchlight for attacking U-boats at night. Production included 307 GR VIIIs, 180 GR XIs, 58 GR XIIs and 844 GR XIIIs. A Coastal Command Wellington sank its first enemy vessel on 6th July 1942, and a GR XIII was priced at £26,000 in 1945-46."
+    },
+    {
+      "code": "DWI and trainers",
+      "desc": "The DWI carried a large electrified hoop for exploding German magnetic mines from the air, and made its first successful detonation on 8th January 1940. Training versions included the T Mk XVIII, of which 80 were built, and the Mk XIX. These trainers were the last Wellingtons in RAF service."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Royal Air Force",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1938",
+      "fleetSize": "Most of the 11,461 built, with Bomber Command, Coastal Command, the Middle East and India; trainers until March 1953",
+      "homeBase": "United Kingdom, Middle East and India"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Wellington's primary users; number not published"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Wellington's primary users; number not published"
+    },
+    {
+      "name": "Fleet Air Arm",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Wellington's users; number not published"
+    },
+    {
+      "name": "South African Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "No. 26 Squadron SAAF at Takoradi",
+      "homeBase": "Takoradi, Gold Coast"
+    },
+    {
+      "name": "Free French Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "No. 344 Squadron at Dakar",
+      "homeBase": "Dakar"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "No Wellington flies today. The two complete survivors are N2980 at Brooklands Museum in Surrey and MF628 with the RAF Museum."
+  },
+  "lastUpdated": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "change": "Added the Vickers Wellington - Barnes Wallis's geodetic structure, Heligoland Bight and the switch to night bombing, the Cologne 1,000-bomber raid, James Ward's VC, the 24-hour Broughton build and the Loch Ness survivor.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Wellington",
+    "Wimpy",
+    "Vickers",
+    "Geodetic",
+    "Barnes Wallis",
+    "Bomber Command",
+    "Medium bomber",
+    "Loch Ness Wellington"
+  ],
+  "article": {
+    "overview": [
+      "The Vickers Wellington is a British twin-engine medium bomber and anti-submarine aircraft of the Second World War, designed at Brooklands by Vickers-Armstrongs. It first flew on 15th June 1936, entered RAF service in October 1938, and 11,461 were built by 1945, more than any other British bomber. {{ref:wiki-wellington}} {{ref:aerocorner-bombers}}",
+      "The Wellington was one of Bomber Command's main bombers in the first half of the war, and later served with Coastal Command against U-boats and in the Middle East and India. Its structure was a geodetic lattice designed by Barnes Wallis, and trainer versions stayed in RAF service until March 1953. {{ref:wiki-wellington}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Geodetic Structure",
+        "paragraphs": [
+          "Vickers was invited in October 1932 to tender for Air Ministry Specification B.9/32. The design team at Brooklands, Weybridge, was led by chief designer Rex Pierson, and Barnes Wallis proposed and principally designed the geodetic fuselage. The prototype, K4049, first flew at Brooklands on 15th June 1936, flown by Joseph Summers. {{ref:wiki-wellington}}",
+          "The geodetic structure was a criss-cross lattice of 1,650 elements, duralumin W-beams with wooden battens, covered in Irish linen treated with dope. RAF personnel nicknamed the aircraft the 'Wimpy' after J. Wellington Wimpy from the Popeye cartoons. Over the war the Wellington was fitted with Bristol Pegasus, Rolls-Royce Merlin, Bristol Hercules and Pratt & Whitney Twin Wasp engines. {{ref:wiki-wellington}}"
+        ]
+      },
+      {
+        "heading": "Heligoland Bight & the Turn to Night",
+        "paragraphs": [
+          "On 18th December 1939, in the Battle of Heligoland Bight, 24 Wellingtons attacked German warships in daylight. Twelve were destroyed and three were badly damaged, and the RAF abandoned unescorted day bombing. Bomber Command converted the Wellington to night operations, and on 25th August 1940 Wellingtons took part in the first night raid on Berlin. {{ref:wiki-wellington}}",
+          "On 30th May 1942 Bomber Command sent 1,046 aircraft against Cologne in the first 1,000-bomber raid, and 599 of them were Wellingtons. Over the war Wellingtons flew 47,409 operations with Bomber Command and dropped 41,823 tons of bombs, and 1,332 were lost. {{ref:wiki-wellington}}"
+        ]
+      },
+      {
+        "heading": "James Ward's Victoria Cross",
+        "paragraphs": [
+          "On 7th July 1941 a No. 75 Squadron Wellington was returning from a raid on Münster when a Bf 110 night fighter attacked it over the Zuider Zee. A ruptured fuel tank set the starboard engine on fire. The second pilot, the New Zealander James Allen Ward, climbed out through the astrodome tied to a rope, tore holes in the fabric for hand and foot holds, and reached the engine, where he tried to smother the fire with an engine cover until the slipstream blew it away. The navigator, Sergeant Joe Lawton, helped pull him back inside. {{ref:wiki-ward}}",
+          "The pilot, Squadron Leader Reuben Widdowson, landed at Newmarket without flaps or brakes, and the aircraft was written off. Ward's Victoria Cross was published in the London Gazette on 5th August 1941. He was killed on 15th September 1941, aged 22, while captaining his own Wellington on a raid on Hamburg. {{ref:wiki-ward}}"
+        ]
+      },
+      {
+        "heading": "Mines, U-boats & Other Theatres",
+        "paragraphs": [
+          "The Wellington DWI carried a large electrified ring to explode German magnetic mines from the air, and made its first successful detonation on 8th January 1940. Coastal Command Wellingtons were fitted with the Leigh Light searchlight for attacking U-boats at night, the Mk IC had an endurance of more than ten hours, and a Coastal Command Wellington sank its first enemy vessel on 6th July 1942. {{ref:wiki-wellington}}",
+          "Wellingtons also served in the Middle East, in India from 1942 with Nos. 99 and 215 Squadrons, with No. 26 Squadron of the South African Air Force at Takoradi, with the Free French No. 344 Squadron at Dakar, and in Greece in 1944. {{ref:wiki-wellington}}"
+        ]
+      },
+      {
+        "heading": "Building 11,461 Wellingtons",
+        "paragraphs": [
+          "The Wellington was built at Weybridge, at Broughton in Flintshire and at Blackpool, with contracts placed with Gloster and Armstrong Whitworth moved to shadow factories. In 1942 the three factories reached monthly rates of 70 at Weybridge, 130 at Broughton and 102 at Blackpool. {{ref:wiki-wellington}}",
+          "In October 1943 workers at Broughton set out to build a Wellington as quickly as possible. They assembled LN514 in 23 hours 50 minutes, and it took off 24 hours 48 minutes after work started. Wikipedia says the previous record was 48 hours, set in California. {{ref:wiki-wellington}}"
+        ]
+      },
+      {
+        "heading": "Trainers & Survivors",
+        "paragraphs": [
+          "After the war Boulton Paul converted Mk X bombers into trainers, and Wellington trainers remained in RAF service until March 1953. Two complete Wellingtons survive in the UK, along with some substantial parts. {{ref:wiki-wellington}}",
+          "N2980, a Mk IA first flown in November 1939, ditched in Loch Ness in 1940 and was raised in September 1985. It is displayed at Brooklands Museum in Surrey. MF628, a T.10 trainer, belongs to the RAF Museum and was taken to Cosford for restoration in autumn 2010. {{ref:wiki-wellington}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-wellington",
+      "name": "Vickers Wellington",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+    },
+    {
+      "id": "aerocorner-bombers",
+      "name": "British Bombers of WW2",
+      "publisher": "AeroCorner",
+      "url": "https://aerocorner.com/blog/british-bombers-of-ww2/"
+    },
+    {
+      "id": "wiki-ward",
+      "name": "James Allen Ward",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/James_Allen_Ward"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Vickers Wellington - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+    },
+    {
+      "name": "James Allen Ward - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/James_Allen_Ward"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1939-12-18",
+      "title": "Battle of Heligoland Bight",
+      "tag": "Shot down",
+      "summary": "24 Wellingtons attacked German warships in daylight. Twelve were destroyed and three badly damaged, and the RAF abandoned unescorted daylight bombing.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+    },
+    {
+      "date": "1940-01-08",
+      "title": "First magnetic mine exploded from the air",
+      "tag": "Record",
+      "summary": "A Wellington DWI, fitted with an electrified ring, made its first successful detonation of a German magnetic mine.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+    },
+    {
+      "date": "1941-07-07",
+      "title": "James Ward's wing walk over the Zuider Zee",
+      "tag": "Engine fire",
+      "summary": "Returning from Münster, a No. 75 Squadron Wellington caught fire after a night fighter attack. Second pilot James Ward climbed out onto the wing to fight the fire and was awarded the Victoria Cross. The aircraft landed at Newmarket and was written off.",
+      "source": "https://en.wikipedia.org/wiki/James_Allen_Ward"
+    },
+    {
+      "date": "1942-05-30",
+      "title": "First 1,000-bomber raid, Cologne",
+      "tag": "Combat record",
+      "summary": "599 of the 1,046 aircraft Bomber Command sent against Cologne were Wellingtons.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+    },
+    {
+      "date": "1942-07-06",
+      "title": "Coastal Command's first Wellington ship kill",
+      "tag": "Combat record",
+      "summary": "A Coastal Command Wellington sank its first enemy vessel.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_Wellington"
+    }
+  ],
+  "survivors": {
+    "intro": "Two complete Wellingtons survive, both in the UK, along with some substantial parts of others.",
+    "airframes": [
+      {
+        "serial": "N2980",
+        "name": null,
+        "location": "Brooklands Museum",
+        "place": "Weybridge, Surrey, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Wellington",
+        "note": "Wellington IA, first flown in November 1939. It ditched in Loch Ness in 1940 and was recovered in September 1985.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "MF628",
+        "name": null,
+        "location": "RAF Museum",
+        "place": "Cosford, Shropshire, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Wellington",
+        "note": "Wellington T.10, taken to Cosford for restoration in autumn 2010.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      }
+    ]
+  }
+}

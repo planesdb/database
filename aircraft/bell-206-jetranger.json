@@ -1,0 +1,286 @@
+{
+  "name": "Bell 206 JetRanger",
+  "fullName": "Bell 206 JetRanger",
+  "manufacturer": "Bell Helicopter",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "helicopters"
+  ],
+  "role": "Light Utility Helicopter",
+  "tagline": "The Bell 206 JetRanger is an American five-seat, single-turbine light helicopter, developed from Bell's losing entry in a US Army observation helicopter competition. About 7,300 of the 206 family were built between 1962 and 2017, and it became the standard helicopter for news crews, police and training.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "The JetRanger began as the YOH-4, which lost the US Army's light observation helicopter competition to the Hughes OH-6 in 1965.",
+    "In 1982 H. Ross Perot Jr. and Jay Coburn flew a Bell 206L LongRanger around the world in 29 days and 3 hours, the first helicopter circumnavigation.",
+    "Australian Dick Smith became the first person to fly a helicopter solo around the world in 1983, taking 260 flying hours.",
+    "Francis Gary Powers, the U-2 pilot shot down over the Soviet Union in 1960, was killed in 1977 when the KNBC news JetRanger he was flying ran out of fuel over Los Angeles.",
+    "The US Army's OH-58 Kiowa and TH-67 Creek and the US Navy's TH-57 Sea Ranger trainer are all military versions of the 206.",
+    "Production of the five-seat 206B-3 ended in 2010, and the seven-seat 206L LongRanger followed in June 2017 after more than 3,800 had been built."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the JetRanger with the 400 hp Allison 250-C20, from Jane's All the World's Aircraft 1976-77. Length includes the rotors; the fuselage is 31 ft 2 in (9.50 m) long. Range has no reserves. First flight is the original Bell 206 of 8th December 1962; the 206A JetRanger flew on 10th January 1966. Number built is about 7,300 for the whole 206 family, including the LongRanger. The cost is the mean asking price of seven Bell 206B-3s listed with a US dollar price on Controller.com and GlobalAir.com in December 2026 (small sample). Listings marked 'call for price' and one priced in euros were left out, and none was described as damaged or a project. Two of the seven were ex-Army TH-67s fitted for crop spraying. These are asking prices, not sale prices.",
+    "maxSpeed": {
+      "mph": 140,
+      "text": "122 kn (140 mph / 226 km/h)"
+    },
+    "cruiseSpeed": "138 mph (222 km/h) at 5,000 ft",
+    "range": {
+      "miles": 388,
+      "text": "388 mi (624 km, 337 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 20000,
+      "text": "20,000 ft (6,096 m)"
+    },
+    "rateOfClimb": "1,350 ft/min",
+    "mainRotorDiameter": {
+      "ft": 33.3,
+      "text": "33 ft 4 in (10.16 m)"
+    },
+    "length": {
+      "ft": 38.8,
+      "text": "38 ft 9.5 in (11.82 m) including rotors"
+    },
+    "height": {
+      "ft": 9.5,
+      "text": "9 ft 6.5 in (2.91 m)"
+    },
+    "weight": "empty: 1,455 lb (660 kg); MTOW: 3,200 lb (1,451 kg)",
+    "discLoading": "4 lb/sq ft (19.5 kg/m²)",
+    "engines": "1 x Allison 250-C20 turboshaft, 400 shp (298 kW)",
+    "crew": "1 pilot",
+    "capacity": "4 passengers",
+    "firstFlight": {
+      "date": "1962-12-08",
+      "year": 1962
+    },
+    "serviceEntryDate": "1967-01-13",
+    "retiredDate": null,
+    "numberBuilt": 7300,
+    "unitCost": {
+      "usd": 490000,
+      "text": "~$490,000 (avg. of 7 listings, Dec 2026)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Bell 206 / YOH-4A",
+      "desc": "The original design, Bell's D-250, entered in the US Army's Light Observation Helicopter competition announced in 1960. Bell and Hiller were named winners in May 1961, and five YOH-4A prototypes were built, the first flying on 8th December 1962. The Army chose the Hughes OH-6 instead in May 1965, and Bell redesigned the aircraft for the civil market."
+    },
+    {
+      "code": "206A JetRanger",
+      "desc": "The first civil production version, redesigned from the YOH-4A with a new five-seat fuselage. It first flew on 10th January 1966, was certified by the FAA on 20th October 1966, and deliveries began on 13th January 1967. Italy's Agusta built the 206A and later versions under licence, and the US Navy bought 40 commercial 206As in 1968 as TH-57 Sea Ranger trainers."
+    },
+    {
+      "code": "206B JetRanger II / III",
+      "desc": "The 206B JetRanger II was introduced in 1971, and the 206B-3 JetRanger III followed in 1977, powered by the 400 hp Allison 250-C20 in Jane's figures. The 206B-3 stayed in production until 2010. The US Army bought 137 of them in 1993 as TH-67 Creek trainers, and in December 2026 used 206B-3s were advertised for about $490,000 on average."
+    },
+    {
+      "code": "206L LongRanger",
+      "desc": "A stretched version with seven seats in a longer cabin. In 1982 a 206L-1 flown by H. Ross Perot Jr. and Jay Coburn made the first helicopter flight around the world, and in 2025 a 206L-4 sightseeing helicopter crashed into the Hudson River. The 206L-4 ended production in June 2017, by which time more than 3,800 LongRangers had been built."
+    },
+    {
+      "code": "OH-58 Kiowa",
+      "desc": "The US Army's light observation helicopter, selected from the 206A after the Army's earlier choice of the Hughes OH-6 in the Light Observation Helicopter competition. It is treated as a separate military type that shares the JetRanger's basic design, alongside the Navy's TH-57 Sea Ranger and the Army's TH-67 Creek trainers."
+    },
+    {
+      "code": "Bell 505 Jet Ranger X",
+      "desc": "The successor to the five-seat 206, introduced from around 2015 after 206B-3 production had ended in 2010, and carrying on the JetRanger name for Bell's light single-engine helicopter. Bell also developed the 206 into the twin-engined Bell 400 TwinRanger, a separate design with two engines in place of the 206's single Allison."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Police air support units",
+      "role": "Police Operators",
+      "status": "In Service",
+      "fleetSize": "Users have included the Los Angeles Police Department, the Memphis Police Department and the Missouri State Highway Patrol",
+      "homeBase": "United States and worldwide"
+    },
+    {
+      "name": "News, charter and private operators worldwide",
+      "role": "Civil Operators",
+      "status": "In Service",
+      "fleetSize": "Part of about 7,300 206-family helicopters built",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "B06",
+    "howToFind": "Filter by B06. JetRangers and LongRangers fly for news stations, police, tour companies and private owners, and are common over US cities, around helipads and on sightseeing routes."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Bell 206 JetRanger and LongRanger - the lost Army competition, the round-the-world records, news and police flying, military trainers, and the crashes that killed Francis Gary Powers and Stevie Ray Vaughan.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "JetRanger",
+    "Jet Ranger",
+    "Bell 206",
+    "206B",
+    "206B-3",
+    "LongRanger",
+    "206L",
+    "TH-57",
+    "TH-67",
+    "News helicopter"
+  ],
+  "article": {
+    "overview": [
+      "The Bell 206 JetRanger is an American light, single-engine turbine helicopter built by Bell Helicopter. It grew out of Bell's entry in a US Army observation helicopter competition, first flew in its original form on 8th December 1962 and entered civil service in January 1967. About 7,300 of the 206 family, including the seven-seat LongRanger, were built until production ended in 2017. {{ref:wiki-206}}",
+      "The JetRanger became one of the most widely used civil helicopters, flown by television news crews, police forces, charter companies and private owners. Military versions include the US Army's OH-58 Kiowa and TH-67 Creek and the US Navy's TH-57 Sea Ranger trainer. {{ref:wiki-206}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & a Lost Competition",
+        "paragraphs": [
+          "In 1960 the US Army announced its Light Observation Helicopter competition. Bell entered its D-250 design, and in May 1961 Bell and Hiller were named winners of the design stage. Bell built five YOH-4A prototypes, the first of which flew on 8th December 1962, but in May 1965 the Army chose the Hughes OH-6. {{ref:wiki-206}}",
+          "Bell reworked the YOH-4A for the civil market as the 206A JetRanger, with a new five-seat fuselage. It first flew on 10th January 1966, the FAA certified it on 20th October 1966, and deliveries began on 13th January 1967. The Army later selected a version of the 206A as its OH-58 Kiowa light observation helicopter. {{ref:wiki-206}}"
+        ]
+      },
+      {
+        "heading": "JetRanger II, III & LongRanger",
+        "paragraphs": [
+          "The 206B JetRanger II arrived in 1971, and the 206B-3 JetRanger III followed in 1977. In Jane's figures the JetRanger has a 400 hp Allison 250-C20 turboshaft, carries a pilot and four passengers, cruises at 120 kn and has a range of 337 nmi without reserves. Agusta in Italy built the 206A, 206A-1 and 206B under licence. {{ref:wiki-206}}",
+          "The 206L LongRanger stretched the cabin to seven seats. Production of the 206 later moved to Mirabel in Quebec. The five-seat 206B-3 ended production in 2010, and the last LongRanger, a 206L-4, came off the line in June 2017, after more than 3,800 LongRangers had been built. Bell's successor, the 505 Jet Ranger X, was introduced from around 2015. {{ref:wiki-206}}"
+        ]
+      },
+      {
+        "heading": "Around the World",
+        "paragraphs": [
+          "In 1982 H. Ross Perot Jr. and Jay Coburn flew a Bell 206L-1 LongRanger around the world in 29 days and 3 hours, the first circumnavigation by helicopter. The next year the Australian businessman Dick Smith became the first pilot to fly a helicopter solo around the world, a journey of 260 flying hours. {{ref:wiki-206}}",
+          "In 1994 Ron Bower set a new record for flying a helicopter around the world in a JetRanger III, completing the trip in 24 days, 4 hours, 36 minutes and 24 seconds. {{ref:wiki-206}}"
+        ]
+      },
+      {
+        "heading": "News Helicopters & Famous Crashes",
+        "paragraphs": [
+          "The JetRanger became the standard helicopter for television traffic and news reporting. On 1st August 1977 Francis Gary Powers, the CIA U-2 pilot who had been shot down over the Soviet Union in 1960, was flying a KNBC news JetRanger back to Burbank after filming brush fires in Santa Barbara County. It ran out of fuel and crashed at the Sepulveda Dam recreation area in Encino, killing Powers and cameraman George Spears. The NTSB blamed pilot error, while Powers' son later said a mechanic had repaired a faulty fuel gauge without telling his father. Powers may have turned away from children playing below at the last moment, which would have spoiled his autorotation. {{ref:wiki-powers}}",
+          "On 27th August 1990 a 206B carrying the blues guitarist Stevie Ray Vaughan, pilot Jeff Brown and three crew members crashed, killing all five. On 25th October 1991 concert promoter Bill Graham, Melissa Gold and pilot Steve Kahn were killed when their JetRanger flew into bad weather and struck a transmission tower near Vallejo, California. {{ref:wiki-206}}"
+        ]
+      },
+      {
+        "heading": "Police, Training & Current Status",
+        "paragraphs": [
+          "Police forces including the LAPD and the Memphis Police Department have flown JetRangers for air support. The US Navy bought 40 commercial 206As in 1968 as TH-57 Sea Ranger trainers, and the US Army bought 137 206B-3s in 1993 as TH-67 Creek trainers. On 15th August 2010 a Missouri State Highway Patrol 206B ran out of fuel, killing Sergeant Joseph Schuengel. {{ref:wiki-206}}",
+          "Thousands of 206s still fly, and they remain involved in serious accidents. On 10th April 2025 a 21-year-old 206L-4 on a sightseeing flight crashed into the Hudson River in New York, killing all six aboard. On 14th June 2026 a 206 collided with an AS350 over Rio de Janeiro, and on 17th August 2026 a 206 crashed on the Greek island of Sifnos, killing a British couple on their honeymoon and their pilot, with a tail rotor failure suspected. In December 2026 used 206B-3s were being advertised for an average of about $490,000. {{ref:wiki-206}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-206",
+      "name": "Bell 206",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "id": "wiki-powers",
+      "name": "Francis Gary Powers",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Francis_Gary_Powers"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Bell 206 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "name": "Francis Gary Powers - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Francis_Gary_Powers"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1977-08-01",
+      "title": "Francis Gary Powers killed in KNBC news helicopter",
+      "tag": "Fuel exhaustion",
+      "summary": "The former U-2 pilot's news JetRanger ran out of fuel returning from filming brush fires and crashed in Encino, Los Angeles. Powers and cameraman George Spears died.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Francis_Gary_Powers"
+    },
+    {
+      "date": "1990-08-27",
+      "title": "Stevie Ray Vaughan crash",
+      "tag": "Crash",
+      "summary": "A 206B carrying blues guitarist Stevie Ray Vaughan crashed, killing him, pilot Jeff Brown and three crew members.",
+      "fatalities": 5,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "1991-10-25",
+      "title": "Bill Graham crash near Vallejo",
+      "tag": "Weather / wire strike",
+      "summary": "After flying into bad weather, the JetRanger struck a transmission tower near Vallejo, California, killing promoter Bill Graham, Melissa Gold and pilot Steve Kahn.",
+      "fatalities": 3,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "1994-01-12",
+      "title": "Israeli Agusta-Bell 206A-1 crash",
+      "tag": "Crash",
+      "summary": "An Agusta-Bell 206A-1 crashed in Israel, killing four people including Major General Nehemiah Tamari.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "2009-03-09",
+      "title": "Bangladesh Army 206L crash",
+      "tag": "Crash",
+      "summary": "A Bangladesh Army 206L crashed, killing Major General Rafiqul Islam and the pilot.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "2010-08-15",
+      "title": "Missouri State Highway Patrol 206B",
+      "tag": "Fuel exhaustion",
+      "summary": "The patrol helicopter ran out of fuel and crashed, killing Sergeant Joseph Schuengel.",
+      "fatalities": 1,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "2019-02-11",
+      "title": "Ricardo Boechat crash, Brazil",
+      "tag": "Crash",
+      "summary": "Journalist Ricardo Boechat and the pilot were killed after an emergency landing on a highway in Brazil.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "2025-04-10",
+      "title": "Hudson River sightseeing crash",
+      "tag": "Crash",
+      "summary": "A 21-year-old 206L-4 on a sightseeing flight crashed into the Hudson River in New York. All six aboard were killed.",
+      "fatalities": 6,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "2026-06-14",
+      "title": "Mid-air collision over Rio de Janeiro",
+      "tag": "Mid-air collision",
+      "summary": "A 206 collided with an AS350 over Rio de Janeiro. The victims included Oliver Tree, Gaspi, Lucas A. Vignale, Lucas Frota and the pilot, Alexandre Souza.",
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    },
+    {
+      "date": "2026-08-17",
+      "title": "Crash on Sifnos, Greece",
+      "tag": "Crash",
+      "summary": "A 206 crashed on the Greek island of Sifnos, killing a British couple and pilot Giorgos Raikos. A tail rotor malfunction is suspected.",
+      "fatalities": 3,
+      "source": "https://en.wikipedia.org/wiki/Bell_206"
+    }
+  ]
+}

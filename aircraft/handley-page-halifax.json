@@ -1,0 +1,314 @@
+{
+  "name": "Halifax",
+  "fullName": "Handley Page Halifax",
+  "manufacturer": "Handley Page",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": [
+    "bombers"
+  ],
+  "role": "Four-Engine Heavy Bomber",
+  "tagline": "The Handley Page Halifax is a British four-engine heavy bomber of the Second World War, flown by RAF Bomber Command alongside the Lancaster. More than 6,000 were built, and Halifaxes flew over 82,000 operations for Bomber Command as well as towing gliders, dropping agents for SOE and hunting U-boats.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "The Halifax was designed as a twin-engine bomber with Rolls-Royce Vulture engines, and was redesigned with four Merlins in 1937 before the prototype flew.",
+    "Halifaxes flew 82,773 operations with Bomber Command and dropped 224,207 tons of bombs, for the loss of 1,833 aircraft missing and 403 more written off.",
+    "Arthur Harris rated it below the Lancaster: over their service lives Halifaxes averaged 100 tons of bombs each, against 154 for the Lancaster.",
+    "Cyril Barton of No. 578 Squadron won the only Victoria Cross awarded to a Halifax pilot, after flying his damaged aircraft home from Nuremberg in March 1944.",
+    "W1048, now at the RAF Museum, made a wheels-up landing on a frozen Norwegian lake after a raid on the Tirpitz in April 1942 and was raised from it in 1973.",
+    "41 civilian Halifax freighters flew 4,653 freight and 3,509 fuel sorties during the Berlin Airlift."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Halifax B.III with Bristol Hercules engines. Range is combat range. Bomb load is 13,000 lb in the specification table; the text elsewhere gives a maximum of 14,500 lb. Number built is 6,178 including two prototypes, as in the Wikipedia infobox; the text and factory table give 6,167. Retirement is the Royal Pakistan Air Force's, the last military user, in 1961. No official unit price has been published. The figure used is £40,000 for a completed Halifax in the 1945-46 price list for RAF aircraft sold to France (National Archives file AVIA 15/2389), as quoted on the ww2aircraft.net forum; the same post gives a June 1941 estimate of £43,752 each for a proposed order of 250. Converted at the 1945 rate of $4.03 to the pound (MeasuringWorth) and adjusted with US CPI-U (1945 annual average 18.0 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 282,
+      "text": "245 kn (282 mph / 454 km/h)"
+    },
+    "range": {
+      "miles": 1860,
+      "text": "1,860 mi (2,993 km)"
+    },
+    "serviceCeiling": {
+      "ft": 24000,
+      "text": "24,000 ft (7,315 m)"
+    },
+    "wingspan": {
+      "ft": 104.2,
+      "text": "104 ft 2 in (31.75 m)"
+    },
+    "length": {
+      "ft": 71.6,
+      "text": "71 ft 7 in (21.82 m)"
+    },
+    "height": {
+      "ft": 20.75,
+      "text": "20 ft 9 in (6.32 m)"
+    },
+    "weight": "empty: 37,870 lb (17,178 kg); MTOW: 65,000 lb (29,484 kg)",
+    "engines": "4 x Bristol Hercules XVI radial engines, 1,615 hp (1,204 kW) each",
+    "armament": "8 x .303 in Browning machine guns (four in a dorsal turret, four in the tail turret) and 1 x Vickers K machine gun in the nose; up to 13,000 lb (5,897 kg) of bombs",
+    "crew": "7",
+    "capacity": "Up to 13,000 lb (5,897 kg) of bombs; the A.IX could carry 16 paratroops",
+    "firstFlight": {
+      "date": "1939-10-25",
+      "year": 1939
+    },
+    "serviceEntryDate": "1940-11-13",
+    "retiredDate": "1961",
+    "numberBuilt": 6178,
+    "unitCost": {
+      "usd": 3000000,
+      "text": "Reported: ~$3.0M (unconfirmed)",
+      "inflationText": "Reported as £40,000 (1945-46 price list)"
+    },
+    "combatLosses": "1,833 aircraft missing on Bomber Command operations, plus 403 written off."
+  },
+  "variants": [
+    {
+      "code": "H.P.57 prototypes",
+      "desc": "Two prototypes built to Specification P.13/36 after Handley Page was told in July 1937 to turn its twin-engine H.P.56 design into a four-engine aircraft. In September 1937 the Air Ministry specified four Rolls-Royce Merlins. L7244 first flew on 25th October 1939 with chief test pilot Jim Cordes, and L7245 followed on 17th August 1940."
+    },
+    {
+      "code": "B.I / B.II",
+      "desc": "The early Merlin-engined bombers. The B.I was built in three series, 50 Series I, 25 Series II and 9 Series III, and the first entered service with No. 35 Squadron at Linton-on-Ouse on 13th November 1940. Six of them flew the first Halifax night raid, against Le Havre, on 10th to 11th March 1941, and the Merlin-powered B.II followed."
+    },
+    {
+      "code": "B.III",
+      "desc": "The most-produced version, introduced in November 1943, with four Bristol Hercules radial engines in place of the Merlins and a wingspan increased to 104 ft 2 in. It performed better than the Merlin versions, and in some periods later Hercules-powered Halifaxes had lower loss rates than Lancasters. 2,091 were built according to the variant list, while the factory figures give 2,054."
+    },
+    {
+      "code": "B.V / B.VI",
+      "desc": "Two later bomber versions built in large numbers alongside the B.III. Wikipedia's variant list gives 904 B.Vs and 643 B.VIs. Together with the 2,091 B.IIIs, they made up most of the later wartime production, which peaked at 218 Halifaxes in March 1944 across the five factories building the type."
+    },
+    {
+      "code": "A.IX and post-war freighters",
+      "desc": "The A.IX was an airborne forces version that could carry 16 paratroops, and Halifaxes were used to tow heavy gliders, with the Mk III able to tow more weight than the Lancaster. After the war, civilian Halifax freighters were used in the Berlin Airlift, where 41 of them flew 4,653 freight and 3,509 fuel sorties and nine were lost."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Royal Air Force",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1940",
+      "fleetSize": "Most of the 6,178 built, with Bomber Command, Coastal Command, special duties and airborne forces squadrons",
+      "homeBase": "United Kingdom"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Halifax's primary users; number not published"
+    },
+    {
+      "name": "Royal Australian Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Listed among the Halifax's primary users; number not published"
+    },
+    {
+      "name": "Free French Air Force",
+      "role": "Operator",
+      "status": "Retired",
+      "fleetSize": "Nos. 346 and 347 Squadrons (GB II/23 Guyenne and GB I/25 Tunisie); the French air force kept Halifaxes until early 1952",
+      "homeBase": "United Kingdom, later France"
+    },
+    {
+      "name": "Egyptian Air Force",
+      "role": "Post-war Operator",
+      "status": "Retired",
+      "fleetSize": "Flown until early 1952",
+      "homeBase": "Egypt"
+    },
+    {
+      "name": "Royal Pakistan Air Force",
+      "role": "Last Military Operator",
+      "status": "Retired",
+      "fleetSize": "Flown until 1961",
+      "homeBase": "Pakistan"
+    },
+    {
+      "name": "Civilian Berlin Airlift operators",
+      "role": "Civil Freight Operators",
+      "status": "Retired",
+      "fleetSize": "41 Halifax freighters, 1948-1949",
+      "homeBase": "United Kingdom and Germany"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "No Halifax flies today. The three survivors are on display at the RAF Museum in London, the Yorkshire Air Museum at Elvington and the National Air Force Museum of Canada at Trenton, Ontario."
+  },
+  "lastUpdated": "2026-12-13",
+  "changelog": [
+    {
+      "date": "2026-12-13",
+      "change": "Added the Handley Page Halifax - the switch from two engines to four, the Bomber Command record, Cyril Barton's VC, the Tirpitz raid, the Berlin Airlift and the three aircraft still on display.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Halifax",
+    "Handley Page",
+    "Bomber Command",
+    "Heavy bomber",
+    "RAF",
+    "WW2",
+    "Friday the 13th"
+  ],
+  "article": {
+    "overview": [
+      "The Handley Page Halifax is a British four-engine heavy bomber of the Second World War, built by Handley Page and four other manufacturers. The prototype first flew on 25th October 1939, the type entered RAF service on 13th November 1940, and 6,178 were built by 1946. {{ref:wiki-halifax}}",
+      "The Halifax flew with Bomber Command throughout the night offensive against Germany, alongside the Lancaster, and also served with Coastal Command, special duties squadrons dropping agents and supplies for SOE, and airborne forces as a glider tug and paratroop carrier. It stayed in military service with Pakistan until 1961. {{ref:wiki-halifax}}"
+    ],
+    "sections": [
+      {
+        "heading": "From Two Engines to Four",
+        "paragraphs": [
+          "The Halifax began as Handley Page's H.P.56, a twin-engine bomber designed to Air Ministry Specification P.13/36 around two Rolls-Royce Vulture engines. In July 1937 the company was told to redesign it with four engines, and in September 1937 the Air Ministry specified four Rolls-Royce Merlins. The result was the H.P.57. {{ref:wiki-halifax}}",
+          "The first prototype, L7244, flew on 25th October 1939 with Handley Page's chief test pilot Jim Cordes, and the second, L7245, followed on 17th August 1940. No. 35 Squadron at Linton-on-Ouse received the first Halifaxes on 13th November 1940. The Hercules-engined B.III, introduced in November 1943 with a longer 104 ft 2 in wing, improved performance and became the most-produced version. {{ref:wiki-halifax}}"
+        ]
+      },
+      {
+        "heading": "Five Factories",
+        "paragraphs": [
+          "The Halifax was built by a group of companies. English Electric at Preston built 2,145, Handley Page at Radlett 1,586, Rootes Securities at Speke 1,070, the London Aircraft Production Group at Leavesden 710 and Fairey Aviation at Stockport 656. Output peaked at 218 aircraft in March 1944. {{ref:wiki-halifax}}",
+          "Wikipedia gives three different totals: 6,178 in its infobox including the two prototypes, 6,167 in its text and factory table, and 6,176 in its survivors section. The individual factory figures add up to 6,169. {{ref:wiki-halifax}}"
+        ]
+      },
+      {
+        "heading": "Bomber Command",
+        "paragraphs": [
+          "The Halifax's first bombing raid was on the night of 10th to 11th March 1941, when six aircraft attacked Le Havre. It had already made a daylight attack on the battleship Scharnhorst at La Pallice, but the type was not officially acknowledged until July 1941. Over the war Halifaxes flew 82,773 operations with Bomber Command and dropped 224,207 tons of bombs. 1,833 aircraft went missing and 403 more were written off. {{ref:wiki-halifax}}",
+          "Arthur Harris, the head of Bomber Command, rated it below the Lancaster for carrying bombs: over their service lives Halifaxes averaged 100 tons each, against 154 tons for the Lancaster. The Hercules-engined Halifaxes that arrived from late 1943 performed better, and in some periods had lower loss rates than Lancasters. {{ref:wiki-halifax}}"
+        ]
+      },
+      {
+        "heading": "Cyril Barton & the Nuremberg Raid",
+        "paragraphs": [
+          "On the night of 30th March 1944, Cyril Barton of No. 578 Squadron was flying Halifax LK797, named Excalibur, to Nuremberg when two night fighters attacked it. A misunderstanding over the intercom led three of his crew to bail out. Barton flew on, released the bombs himself and then flew home for about four and a half hours without navigational help. {{ref:wiki-barton}}",
+          "With the fuel running out and one engine still working, he crash-landed at Ryhope, near Sunderland. Barton was killed, along with a local miner struck by wreckage, and the three crew still aboard survived. He was 22. He was awarded a posthumous Victoria Cross, gazetted in June 1944, the only VC awarded to a Halifax pilot. {{ref:wiki-barton}} {{ref:wiki-halifax}}"
+        ]
+      },
+      {
+        "heading": "Coastal Command, SOE & the Tirpitz",
+        "paragraphs": [
+          "Coastal Command used Halifaxes for anti-submarine patrols, reconnaissance, weather flights and minelaying. Special duties squadrons flew them to parachute agents and weapons to resistance groups in occupied Europe for the Special Operations Executive, and the A.IX could carry 16 paratroops. The French Nos. 346 and 347 Squadrons also flew Halifaxes in Bomber Command. {{ref:wiki-halifax}}",
+          "On 27th April 1942, 31 aircraft from Kinloss attacked the German battleship Tirpitz in Norway. Halifax W1048 was hit by flak and made a wheels-up landing on frozen Lake Hoklingen, where it sank. It was raised on 30th June 1973 and is displayed, unrestored, at the RAF Museum in London. {{ref:wiki-halifax}}"
+        ]
+      },
+      {
+        "heading": "Berlin Airlift & Survivors",
+        "paragraphs": [
+          "After the war the RAF retired the Halifax quickly. Civilian Halifax freighters joined the Berlin Airlift, where 41 aircraft flew 4,653 freight and 3,509 fuel sorties and nine were lost. Egypt and France flew military Halifaxes until early 1952, and the Royal Pakistan Air Force kept them until 1961. {{ref:wiki-halifax}}",
+          "Three Halifaxes survive. NA337 ditched in Lake Mjøsa in Norway on 24th April 1945 after being hit by flak, and all its crew except Thomas Weightman died of hypothermia. It was recovered in 1995 and restored by November 2005, and is at the National Air Force Museum of Canada in Trenton, Ontario. HR792, which crash-landed near Stornoway on 13th January 1945, was rebuilt with parts from LW687 and is displayed at the Yorkshire Air Museum at Elvington, painted as LV907 'Friday the 13th' of No. 158 Squadron. {{ref:wiki-halifax}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-halifax",
+      "name": "Handley Page Halifax",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Handley_Page_Halifax"
+    },
+    {
+      "id": "wiki-barton",
+      "name": "Cyril Barton",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cyril_Barton"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Handley Page Halifax - Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/services/aircraft/handley-page-halifax.html"
+    },
+    {
+      "name": "Handley Page Halifax - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Handley_Page_Halifax"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1941-03-10",
+      "title": "First Halifax bombing raid, Le Havre",
+      "tag": "First combat",
+      "summary": "Six Halifaxes attacked Le Havre on the night of 10th to 11th March 1941, the type's first night bombing raid.",
+      "source": "https://en.wikipedia.org/wiki/Handley_Page_Halifax"
+    },
+    {
+      "date": "1942-04-27",
+      "title": "W1048 lost on the Tirpitz raid",
+      "tag": "Forced landing",
+      "summary": "Hit by flak during an attack on the battleship Tirpitz, Halifax W1048 made a wheels-up landing on frozen Lake Hoklingen in Norway. It was recovered in 1973 and is now at the RAF Museum.",
+      "source": "https://en.wikipedia.org/wiki/Handley_Page_Halifax"
+    },
+    {
+      "date": "1944-03-30",
+      "title": "Cyril Barton's Victoria Cross flight",
+      "tag": "Crash landing",
+      "summary": "Damaged by night fighters on the Nuremberg raid, Halifax LK797 bombed the target and flew home, crash-landing at Ryhope. Pilot Cyril Barton and a miner on the ground were killed.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Cyril_Barton"
+    },
+    {
+      "date": "1945-01-13",
+      "title": "HR792 crash-lands near Stornoway",
+      "tag": "Crash landing",
+      "summary": "Halifax HR792 crash-landed near Stornoway. Its remains were later used to build the display aircraft at the Yorkshire Air Museum.",
+      "source": "https://en.wikipedia.org/wiki/Handley_Page_Halifax"
+    },
+    {
+      "date": "1945-04-24",
+      "title": "NA337 ditches in Lake Mjøsa, Norway",
+      "tag": "Ditching",
+      "summary": "Hit by flak, Halifax NA337 ditched in Lake Mjøsa. All the crew except Thomas Weightman died of hypothermia. It was recovered in 1995.",
+      "source": "https://en.wikipedia.org/wiki/Handley_Page_Halifax"
+    }
+  ],
+  "survivors": {
+    "intro": "Three Halifaxes survive, two of them recovered from Norwegian lakes. None flies.",
+    "airframes": [
+      {
+        "serial": "W1048",
+        "name": null,
+        "location": "RAF Museum London",
+        "place": "Hendon, London, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Handley_Page_Halifax",
+        "note": "Recovered from Lake Hoklingen in Norway on 30th June 1973 and displayed unrestored. It came down there after the Tirpitz raid of 27th April 1942.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "NA337",
+        "name": null,
+        "location": "National Air Force Museum of Canada",
+        "place": "Trenton, Ontario, Canada",
+        "url": "https://en.wikipedia.org/wiki/Handley_Page_Halifax",
+        "note": "Recovered from Lake Mjøsa in Norway in 1995; restoration completed in November 2005.",
+        "featured": true,
+        "countryCode": "ca",
+        "country": "Canada"
+      },
+      {
+        "serial": "HR792",
+        "name": "Friday the 13th",
+        "location": "Yorkshire Air Museum",
+        "place": "Elvington, Yorkshire, United Kingdom",
+        "url": "https://en.wikipedia.org/wiki/Handley_Page_Halifax",
+        "note": "Rebuilt using parts from LW687 and painted as LV907 'Friday the 13th' of No. 158 Squadron.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      }
+    ]
+  }
+}

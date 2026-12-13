@@ -1,0 +1,292 @@
+{
+  "name": "MiG-31 Foxhound",
+  "fullName": "Mikoyan MiG-31 Foxhound",
+  "manufacturer": "Mikoyan",
+  "originCountry": {
+    "name": "Russia",
+    "code": "ru"
+  },
+  "category": "military",
+  "categories": [
+    "fighter-jets"
+  ],
+  "role": "Long-Range Supersonic Interceptor",
+  "tagline": "The Mikoyan MiG-31 is a Soviet two-seat, twin-engine supersonic interceptor developed from the MiG-25 to defend the Soviet Union's vast airspace. It is limited to Mach 2.83 at altitude, and Russia now flies it as a launch platform for the Kinzhal missile as well as an interceptor.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "quickFacts": [
+    "The MiG-31 is limited to Mach 2.83 at altitude because of airframe heating, although its engines produce more thrust than drag above Mach 3.",
+    "A group of four MiG-31s linked by data link can share radar information and watch a front 800 to 900 km wide.",
+    "On 26th April 2017 one MiG-31 shot down another with an R-33 missile during an exercise; both crew ejected.",
+    "On 19th September 2025 three MiG-31s flew into Estonian airspace for 12 minutes with their transponders off, and Estonia called NATO consultations under Article 4.",
+    "Mikoyan's chief test pilot, Aleksandr Fedotov, was killed with his navigator in a MiG-31 test crash on 4th April 1984.",
+    "Only Russia still flies the MiG-31: Kazakhstan, the only other user, retired its fleet in 2023 and put it up for auction."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the basic MiG-31. Range is ferry range with drop tanks; combat radius is 1,450 km at Mach 0.8 and 720 km at Mach 2.35, and range with one aerial refuelling is 5,400 km. Service entry is the date given on Wikipedia, 6th May 1981. No official or reliably sourced unit cost has been published; the figures that circulate online come from sites that give no source.",
+    "maxSpeed": {
+      "mph": 1864,
+      "text": "1,620 kn (1,864 mph / 3,000 km/h)"
+    },
+    "cruiseSpeed": "1,553 mph (2,500 km/h), Mach 2.35",
+    "range": {
+      "miles": 1864,
+      "text": "1,864 mi (3,000 km) ferry"
+    },
+    "serviceCeiling": {
+      "ft": 82000,
+      "text": "82,000 ft (25,000 m)"
+    },
+    "wingspan": {
+      "ft": 44.1,
+      "text": "44 ft 2 in (13.46 m)"
+    },
+    "length": {
+      "ft": 74.2,
+      "text": "74 ft 3 in (22.62 m)"
+    },
+    "height": {
+      "ft": 21.2,
+      "text": "21 ft 2 in (6.46 m)"
+    },
+    "weight": "empty: 48,105 lb (21,820 kg); MTOW: 101,854 lb (46,200 kg)",
+    "engines": "2 x Soloviev D-30F6 afterburning turbofans, 93 kN (20,900 lbf) dry and 152 kN (34,170 lbf) with afterburner each",
+    "armament": "1 x 23 mm GSh-6-23 six-barrel cannon (260 rounds); 4 x R-33 missiles under the fuselage; R-37 missiles on the MiG-31BM; Kh-47M2 Kinzhal on the MiG-31K; up to 9,000 kg (19,840 lb) on four underwing pylons and fuselage stations",
+    "crew": "2 (pilot and weapon systems officer)",
+    "capacity": "Up to 9,000 kg (19,840 lb) of weapons",
+    "rateOfClimb": "56,700 ft/min (288 m/s)",
+    "firstFlight": {
+      "date": "1975-09-16",
+      "year": 1975
+    },
+    "serviceEntryDate": "1981-05-06",
+    "retiredDate": null,
+    "numberBuilt": 519,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - never exported in numbers, and no reliable price has been published",
+      "inflationText": null
+    },
+    "combatLosses": "In the war in Ukraine, three MiG-31BMs had been visually confirmed lost by 8th September 2024: two destroyed in missile strikes on Belbek airbase on 15th May 2024 and one that crashed on take-off there on 1st October 2022. Further aircraft were reported hit on the ground in 2025 and 2026."
+  },
+  "variants": [
+    {
+      "code": "Ye-155MP",
+      "desc": "The prototype, which first flew on 16th September 1975. It kept many of the MiG-25's design elements but lengthened the fuselage for a second cockpit for a radar operator, and used two D-30F6 turbofans. Its radar could look down and shoot down low-flying targets and track several targets at once, the main advance over the MiG-25."
+    },
+    {
+      "code": "MiG-31",
+      "desc": "The first production version, which entered service on 6th May 1981 and replaced the Tu-128 as the Soviet Union's long-range interceptor. Its Zaslon radar could track 10 targets and attack four of them with R-33 missiles, with a range of about 200 km against fighter-sized targets. It had no aerial refuelling probe."
+    },
+    {
+      "code": "MiG-31B / BS / DZ",
+      "desc": "The MiG-31B, the second production batch from 1990, added upgraded avionics and an aerial refuelling probe. The MiG-31DZ was an all-weather interceptor of which 100 were built in total, 45 new and the rest converted, and the MiG-31BS designation covered earlier airframes brought up to the B standard."
+    },
+    {
+      "code": "MiG-31BM / BSM",
+      "desc": "A multirole upgrade with the Zaslon-M radar, which can track 24 targets and engage six at once, and the long-range R-37 missile. A further upgrade to the BSM standard was contracted in 2014 for 60 aircraft, adding a refuelling probe and a rear-view periscope. Three MiG-31BMs had been visually confirmed lost in the war in Ukraine by September 2024."
+    },
+    {
+      "code": "MiG-31K",
+      "desc": "A conversion to carry the Kh-47M2 Kinzhal missile under the fuselage, which Russia claims can reach Mach 10 with a range of about 2,000 km and a conventional or nuclear warhead. Ten had been modified by May 2018. MiG-31Ks have launched Kinzhals against Ukraine, and a Ukrainian strike on Savasleyka airbase in November 2026 was reported to have hit three of them."
+    },
+    {
+      "code": "MiG-31M / MiG-31D",
+      "desc": "Developments that did not enter full production. The MiG-31M was developed from 1984 and first flew in 1985 but was never fully produced. Two MiG-31D prototypes were built to carry anti-satellite missiles, and a later aircraft known as Izdeliye 08 was adapted as a launch platform for the Burevestnik anti-satellite system."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Russian Aerospace Forces",
+      "role": "Sole Current Operator",
+      "status": "In Service",
+      "fleetSize": "Sole operator; no current total published",
+      "homeBase": "Air defence regiments across Russia, including Savasleyka"
+    },
+    {
+      "name": "Soviet Air Defence Forces",
+      "role": "Original Operator",
+      "status": "Retired",
+      "since": "1981",
+      "fleetSize": "Most of the 519 built, until the Soviet Union broke up in 1991",
+      "homeBase": "Soviet Union"
+    },
+    {
+      "name": "Kazakh Air Defence Forces",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "Inherited from the Soviet Union; retired in 2023 and offered at auction",
+      "homeBase": "Kazakhstan"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Russian military MiG-31s almost never appear on Flightradar24. Interceptions of them, such as the September 2025 Estonian airspace incident, are usually reported in the news by the NATO air forces involved."
+  },
+  "lastUpdated": "2026-12-11",
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "change": "Added the Mikoyan MiG-31 - the MiG-25 lineage and Zaslon radar, the speed limit, upgrades from the BM to the Kinzhal-carrying MiG-31K, the 2017 friendly-fire shootdown, losses in Ukraine and the 2025 Estonian airspace violation.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "MiG-31",
+    "Foxhound",
+    "MiG-31BM",
+    "MiG-31K",
+    "Kinzhal",
+    "Zaslon",
+    "Interceptor",
+    "Mikoyan",
+    "Ye-155MP"
+  ],
+  "article": {
+    "overview": [
+      "The Mikoyan MiG-31 is a Soviet two-seat, twin-engine supersonic interceptor, developed from the MiG-25 and known to NATO as the Foxhound. It first flew on 16th September 1975, entered service on 6th May 1981, and 519 were built before production ended in 1994. {{ref:wiki-mig31}}",
+      "The MiG-31 was built as a long-range interceptor able to find and attack low-flying targets, including cruise missiles. Russia is now its only operator. It has been upgraded with new radar and longer-range missiles, and the MiG-31K version carries the Kh-47M2 Kinzhal missile used against Ukraine. {{ref:wiki-mig31}}"
+    ],
+    "sections": [
+      {
+        "heading": "From Foxbat to Foxhound",
+        "paragraphs": [
+          "The MiG-31 was designed to replace the MiG-25 and shares many of its design elements, but the fuselage was lengthened to fit a second cockpit for a radar operator behind the pilot. Its radar was designed to look down and shoot down low-flying aircraft and to track several targets at once, and the new interceptor also replaced the Tu-128 as the Soviet Union's long-range interceptor. {{ref:wiki-mig31}}",
+          "The West learned of it early. In 1976 Viktor Belenko defected to Japan in a MiG-25P, and his debriefing described a two-seat 'Super Foxbat' that could intercept cruise missiles, which fed years of Western speculation. The Ye-155MP prototype flew on 16th September 1975. On 4th April 1984 a test crash killed Mikoyan's chief test pilot Aleksandr Fedotov and navigator V. Zaitsev. {{ref:wiki-mig31}}"
+        ]
+      },
+      {
+        "heading": "Zaslon Radar & the Four-Ship Team",
+        "paragraphs": [
+          "The MiG-31's Zaslon radar can detect fighter-sized targets at about 200 km, track 10 targets and engage four of them with R-33 missiles, whose range is between about 120 and 300 km depending on the version. The upgraded Zaslon-M on the MiG-31BM tracks 24 targets and engages six, and carries the longer-range R-37. {{ref:wiki-mig31}}",
+          "MiG-31s were designed to work as a group. Data links let four aircraft flying up to 200 km apart share their radar pictures, so that a group of four could cover a front 800 to 900 km wide. {{ref:wiki-mig31}}"
+        ]
+      },
+      {
+        "heading": "Speed & the Mach 2.83 Limit",
+        "paragraphs": [
+          "The MiG-31 is powered by two Soloviev D-30F6 turbofans, each producing 93 kN dry and 152 kN with afterburner. Its combat radius is 1,450 km at Mach 0.8 and 720 km at Mach 2.35, its ferry range with drop tanks is 3,000 km, and one aerial refuelling extends that to 5,400 km. {{ref:wiki-mig31}}",
+          "Its top speed is limited to Mach 2.83, or 3,000 km/h at 21,500 m, because of airframe temperatures. The engines produce more thrust than drag above Mach 3, but flying that fast routinely is considered hazardous. At low altitude the limit is Mach 1.23, and the supersonic g-limit is 5. {{ref:wiki-mig31}}"
+        ]
+      },
+      {
+        "heading": "Upgrades, Kinzhal & Anti-Satellite Work",
+        "paragraphs": [
+          "The MiG-31B of 1990 added an aerial refuelling probe and upgraded avionics. The MiG-31BM upgrade added the Zaslon-M radar and multirole weapons, and in 2014 Russia contracted a further upgrade of 60 aircraft to the BSM standard with a refuelling probe and a rear-view periscope. {{ref:wiki-mig31}}",
+          "The MiG-31K carries the Kh-47M2 Kinzhal under its fuselage, a missile Russia claims can reach Mach 10 and about 2,000 km with a conventional or nuclear warhead. Ten MiG-31s had been converted by May 2018. Ukraine said it intercepted a Kinzhal with a Patriot missile for the first time on 4th May 2023, and that all six fired at Kyiv on 16th May 2023 were shot down. Two MiG-31D prototypes were built to carry anti-satellite missiles, and a later aircraft was adapted to launch the Burevestnik anti-satellite system. {{ref:wiki-mig31}}"
+        ]
+      },
+      {
+        "heading": "Friendly Fire, Crashes & Ukraine",
+        "paragraphs": [
+          "On 26th April 2017, during an exercise at the Telemba range, a MiG-31 was shot down by an R-33 fired by another MiG-31. Both crew ejected, and a leaked report blamed pilot error. Several MiG-31s have been lost in training crashes since, including in the Leningrad region on 8th April 2022, in Primorsky Region on 2nd December 2022, near Murmansk on 26th April 2023, where both crew ejected, and over Avacha Bay on 4th July 2023. {{ref:wiki-mig31}}",
+          "In the war in Ukraine, MiG-31s have been reported to shoot down Ukrainian aircraft, mainly with R-37 missiles. By 8th September 2024 three MiG-31BMs had been visually confirmed lost: one crashed on take-off at Belbek in Crimea on 1st October 2022, and two were destroyed there by missile strikes on 15th May 2024. Ukraine reported more MiG-31s hit at Belbek in 2025 and 2026, three MiG-31Ks damaged in a strike on Savasleyka on 25th November 2026, and one destroyed by a drone on 1st December 2026. {{ref:wiki-mig31}}"
+        ]
+      },
+      {
+        "heading": "The Estonian Incursion & Current Status",
+        "paragraphs": [
+          "On 19th September 2025 three Russian MiG-31s flew into Estonian airspace over the Gulf of Finland for 12 minutes without a flight plan and with their transponders switched off. Finnish fighters intercepted them, Italian F-35s escorted them out, and Estonia called for consultations with its NATO allies under Article 4 of the North Atlantic Treaty. {{ref:wiki-mig31}}",
+          "No MiG-31 has been exported apart from those Kazakhstan inherited from the Soviet Union. Syria's 2008/2009 order was suspended in May 2009, Iranian deals in 1990-1992 and 2001 were cancelled under US pressure, and Finland turned down an offer in 1992. Kazakhstan retired its MiG-31s in 2023 and put them up for auction, leaving Russia as the only operator of a type that has been out of production since 1994. {{ref:wiki-mig31}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-mig31",
+      "name": "Mikoyan MiG-31",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Mikoyan MiG-31 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1984-04-04",
+      "title": "Test crash kills Mikoyan's chief test pilot",
+      "tag": "Test flight crash",
+      "summary": "A MiG-31 crashed during testing, killing Mikoyan chief test pilot Aleksandr Fedotov and navigator V. Zaitsev.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2017-04-26",
+      "title": "Shot down by another MiG-31, Telemba",
+      "tag": "Friendly fire",
+      "summary": "During an exercise, a MiG-31 was hit by an R-33 missile fired from another MiG-31. Both crew ejected, and a leaked report blamed pilot error.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2020-04-16",
+      "title": "Kazakh MiG-31 crash, Karaganda region",
+      "tag": "Crash",
+      "summary": "A Kazakh Air Defence Forces MiG-31 crashed in the Karaganda region.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2022-04-08",
+      "title": "Crash in the Leningrad region",
+      "tag": "Crash",
+      "summary": "A Russian MiG-31 crashed in the Leningrad region.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2022-10-01",
+      "title": "Take-off crash at Belbek, Crimea",
+      "tag": "Crash",
+      "summary": "A MiG-31BM crashed on take-off at Belbek airbase, one of three MiG-31 losses in the war visually confirmed by September 2024.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2022-12-02",
+      "title": "Training crash in Primorsky Region",
+      "tag": "Crash",
+      "summary": "A MiG-31 crashed on a training flight in Primorsky Region in Russia's Far East.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2023-04-26",
+      "title": "Training crash near Murmansk",
+      "tag": "Crash",
+      "summary": "A MiG-31 crashed on a training flight near Murmansk. Both pilots ejected and survived.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2023-07-04",
+      "title": "Training crash over Avacha Bay",
+      "tag": "Crash",
+      "summary": "A MiG-31 crashed into Avacha Bay off Kamchatka during a training flight.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2024-05-15",
+      "title": "Two MiG-31BMs destroyed at Belbek",
+      "tag": "Destroyed on ground",
+      "summary": "Ukrainian missile strikes on Belbek airbase in Crimea destroyed two MiG-31BMs.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2025-09-19",
+      "title": "Estonian airspace violation",
+      "tag": "Airspace violation",
+      "summary": "Three MiG-31s entered Estonian airspace for 12 minutes with transponders off. Finnish and Italian fighters intercepted them, and Estonia invoked NATO Article 4.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Strike on Savasleyka airbase",
+      "tag": "Destroyed on ground",
+      "summary": "A Ukrainian strike on Savasleyka airbase was reported to have hit three MiG-31K Kinzhal carriers.",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31"
+    }
+  ]
+}
