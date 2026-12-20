@@ -1,0 +1,277 @@
+{
+  "name": "M2-F1",
+  "fullName": "NASA M2-F1",
+  "manufacturer": "NASA Flight Research Center / Briegleb Glider Company",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Lifting Body Research Glider",
+  "tagline": "The NASA M2-F1 is an American single-seat, unpowered lifting body built by NASA's Flight Research Center to test whether a wingless craft could glide and land like an aeroplane. Nicknamed the 'flying bathtub', it was first towed into the air behind a Pontiac convertible in April 1963 and flew 77 air-towed flights.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "It was the world's first crewed lifting body: it had no wings and got its lift from the shape of its body.",
+    "Its first tow vehicle was a 1963 Pontiac Catalina convertible, hot-rodded to pull it across Rogers Dry Lake at up to 110 mph.",
+    "The whole vehicle was built for about $30,000, with a mahogany plywood shell made by a sailplane company over a steel-tube frame.",
+    "Chuck Yeager flew it five times, starting on 3rd December 1963.",
+    "On tow behind the R4D, forward visibility was so poor that the pilot had to fly about 20 ft above the tug to see it.",
+    "It glided for only about two minutes after release, coming down at well over 3,000 ft per minute."
+  ],
+  "specifications": {
+    "specificationsNote": "The M2-F1 had no engine, so the speeds given are its never-exceed and tow speeds, and it has no published range or service ceiling. Figures are from Wikipedia. Wikipedia gives the last flight and retirement as 16th August 1966 and NASA gives 18th August 1966. NASA puts the cost at about $30,000, while Wikipedia gives that as the budget and about $50,000 as the total excluding government salaries. The cost is CPI-adjusted from the $30,000 figure. The first flight date given is the first air-towed flight; the M2-F1 first lifted off behind the Pontiac on 5th April 1963.",
+    "maxSpeed": {
+      "mph": 150,
+      "text": "130 kn (150 mph / 241 km/h) never-exceed"
+    },
+    "cruiseSpeed": "110-120 mph (177-193 km/h) typical glide; towed at about 100 mph (161 km/h)",
+    "range": {
+      "miles": null,
+      "text": "Not applicable - unpowered glider"
+    },
+    "serviceCeiling": {
+      "ft": 12000,
+      "text": "Released from tow at up to 12,000 ft (3,658 m)"
+    },
+    "wingspan": {
+      "ft": 14,
+      "text": "14 ft 2 in (4.32 m) across the fins - no wings"
+    },
+    "length": {
+      "ft": 20,
+      "text": "20 ft 0 in (6.10 m)"
+    },
+    "height": {
+      "ft": 10,
+      "text": "9 ft 6 in (2.90 m)"
+    },
+    "weight": "empty: 1,000 lb (454 kg); MTOW: 1,250 lb (567 kg)",
+    "engines": "None - unpowered glider, with small 'instant L/D' rockets in the tail to stretch the landing flare by about 5 seconds",
+    "crew": "1 (pilot)",
+    "capacity": "None - single-seat research vehicle",
+    "firstFlight": {
+      "date": "1963-08-16",
+      "year": 1963
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1966-08-16",
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": 329000,
+      "text": "~$329,000 in 2026 dollars (CPI-adjusted, 1963 build cost)",
+      "inflationText": "Originally about $30,000 (1963)"
+    }
+  },
+  "variants": [
+    {
+      "code": "M2-F1 (car-towed)",
+      "desc": "The vehicle as first tested in 1963, towed across Rogers Dry Lake behind a modified 1963 Pontiac Catalina convertible at up to 110 mph. After the first attempt on 1st March 1963 bounced on its main gear, it was wind-tunnel tested at Ames and its controls were reworked. In this form it was flown more than 400 times, climbing about 20 ft for glides of around 20 seconds."
+    },
+    {
+      "code": "M2-F1 (air-towed)",
+      "desc": "The same airframe fitted with an ejection seat and the 'instant L/D' landing rockets, towed to as high as 12,000 ft behind NASA's R4D, the Navy version of the DC-3, and released to glide down to the lakebed. Milt Thompson made the first air tow on 16th August 1963, and seven pilots flew 77 air-towed flights before the last on 16th August 1966."
+    },
+    {
+      "code": "M2-F2 / M2-F3 (follow-on)",
+      "desc": "Not variants but the M2-F1's heavyweight successors, built by Northrop. The M2-F2 was dropped from a B-52 at about 45,000 ft and first glided on 12th July 1966 with Thompson at the controls. After Bruce Peterson's crash on 10th May 1967 it was rebuilt with a third fin as the M2-F3."
+    }
+  ],
+  "operators": [
+    {
+      "name": "NASA Flight Research Center",
+      "role": "Builder & Research Operator",
+      "status": "Retired",
+      "since": "1963",
+      "fleetSize": "1",
+      "homeBase": "Edwards, California"
+    }
+  ],
+  "survivors": {
+    "intro": "The only M2-F1 survives. It sat in outside storage at Dryden after it was grounded, was restored in the mid-1990s and returned to NASA Dryden in August 1997. It belongs to the Smithsonian's National Air and Space Museum.",
+    "airframes": [
+      {
+        "name": "M2-F1 (N86652)",
+        "location": "Air Force Flight Test Museum",
+        "place": "Edwards Air Force Base, California, United States",
+        "url": "https://en.wikipedia.org/wiki/NASA_M2-F1",
+        "note": "The sole example, restored to flight-like condition. On long-term loan from the National Air and Space Museum and recorded on display at the Air Force Flight Test Museum as of January 2015.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The M2-F1 last flew in August 1966, was an unpowered glider with no transponder, and is now a static exhibit at Edwards Air Force Base."
+  },
+  "lastUpdated": "2026-12-20",
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "change": "New entry for the M2-F1 'flying bathtub', covering the Pontiac car tows, the 77 air-towed flights and the pilots who flew them. Sources: NASA and Wikipedia.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "flying bathtub",
+    "M2F1",
+    "lifting body",
+    "Milt Thompson",
+    "Dale Reed",
+    "Pontiac Catalina",
+    "Dryden",
+    "Armstrong Flight Research Center"
+  ],
+  "article": {
+    "overview": [
+      "The NASA M2-F1 is an American single-seat, unpowered research glider built to flight-test the lifting body, a wingless shape that generates lift from its body alone. It was built in 1962 and 1963 by NASA's Flight Research Center at Edwards, California, now the Armstrong Flight Research Center, together with the Briegleb Glider Company. Nicknamed the 'flying bathtub', it was the world's first crewed lifting body. {{ref:nasa-lookma}} {{ref:wiki-m2f1}}",
+      "The M2-F1 was first towed into the air behind a Pontiac convertible on 5th April 1963 and made its first air-towed flight behind a NASA R4D on 16th August 1963. It flew 77 air-towed flights and around 400 car tows before it was retired in August 1966. Its results led to the heavyweight lifting bodies flown at Edwards over the following decade, and their data on low lift-to-drag landings was used in the Space Shuttle programme. {{ref:nasa-lookma}} {{ref:wiki-m2f1}} {{ref:nasa-factsheet}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Homebuilt Budget",
+        "paragraphs": [
+          "The lifting body concept came from NACA's Ames Aeronautical Laboratory in the mid-1950s, as an alternative to the capsules used for bringing crews back from space. By February 1962 R. Dale Reed, an engineer at the Flight Research Center, was working to win support for a piloted research vehicle to test it. {{ref:wiki-m2f1}} {{ref:nasa-lookma}} {{ref:nasa-factsheet}}",
+          "Paul Bikle, the centre's director, approved discretionary funds for what NASA called a 'homebuilt' lifting body. The budget was $30,000. Wikipedia puts the final cost at about $50,000, not counting government salaries, and much of the labour came from volunteers. {{ref:nasa-lookma}} {{ref:wiki-m2f1}}"
+        ]
+      },
+      {
+        "heading": "Design & Construction",
+        "paragraphs": [
+          "NASA described the M2-F1 as looking like a bathtub sitting on a tricycle: it had no wings, two vertical fins and a tricycle undercarriage. NASA built its tubular steel frame and did the final assembly, and Gus Briegleb's sailplane company made the mahogany plywood shell by hand at El Mirage Airport, helped by NASA craftsman Ernie Lowder. It was finished in 1963. It was 20 ft long, 14 ft 2 in across the fins, and weighed about 1,000 lb empty. {{ref:wiki-m2f1}} {{ref:nasa-lookma}}",
+          "The M2-F1 had no ailerons. Control came from elevons and the rudders on the fins, and the first tow tests showed the control system needed reworking. Before the air tows began it was fitted with an ejection seat and small solid rockets in the tail, known as 'instant L/D', which could stretch the landing flare by about five seconds if the pilot misjudged it. {{ref:wiki-m2f1}} {{ref:nasa-movies}}"
+        ]
+      },
+      {
+        "heading": "The Pontiac Tows",
+        "paragraphs": [
+          "Because the M2-F1 had no engine, it needed something to pull it fast enough to fly. Walter 'Whitey' Whiteside, a hot-rod enthusiast at the centre, was sent to buy a new 1963 Pontiac Catalina convertible. After work at two race shops it could reach 110 mph with the M2-F1 on the end of a tow rope. It was fitted with a roll bar, and the front passenger seat was turned to face backwards. {{ref:nasa-lookma}} {{ref:wiki-m2f1}}",
+          "Milt Thompson made the first tow attempt on 1st March 1963 across Rogers Dry Lake. The M2-F1 rocked back and forth on its main wheels and would not lift off. It was tested in a wind tunnel at Ames, and its controls were changed so that the stick moved the elevons instead of the rudder. On 5th April 1963 Thompson lifted the nose at 86 mph and went on to stay airborne for the full four-mile run. At 110 mph the car could get it about 20 ft up for a glide of about 20 seconds, and more than 400 car tows were made in all. {{ref:nasa-lookma}} {{ref:wiki-m2f1}} {{ref:nasa-tow-photo}}"
+        ]
+      },
+      {
+        "heading": "Air Tows & the Pilots",
+        "paragraphs": [
+          "The air tows used NASA's R4D, the Navy version of the DC-3, which pulled the M2-F1 as high as 12,000 ft. Forward visibility on tow was so limited that the pilot had to stay about 20 ft above the tug to keep it in sight. Thompson made the first air tow on 16th August 1963. After release the flight lasted less than two minutes, with the M2-F1 descending at about 4,000 ft per minute, and Thompson found it flew well with good control. Typical flights were about two minutes long at 110 to 120 mph. {{ref:nasa-first-airtow}} {{ref:wiki-m2f1}} {{ref:nasa-movies}}",
+          "Seven pilots flew the 77 air-towed flights. Thompson flew 45 and Bruce Peterson 17. Chuck Yeager flew five, starting with flight 18 on 3rd December 1963, the same day as Peterson's first. Donald Sorlie flew five, Donald Mallick and Jerauld Gentry two each, and Bill Dana one. Peterson broke a landing gear on flight 20. Gentry flew the last flight on 16th August 1966, which included a roll on lift-off but ended in a safe landing. {{ref:wiki-m2f1}}"
+        ]
+      },
+      {
+        "heading": "From Bathtub to Space Shuttle",
+        "paragraphs": [
+          "The success of the M2-F1 led NASA to order two heavyweight lifting bodies from Northrop, the M2-F2 and the HL-10, followed by the Air Force's X-24 programme. The M2-F2 looked much like the M2-F1 and handled in a similar way when gliding. Thompson flew its first glide on 12th July 1966 after a drop from a B-52 at about 45,000 ft, a month before the M2-F1 was retired. {{ref:wiki-m2f2}} {{ref:nasa-factsheet}} {{ref:wiki-m2f1}}",
+          "On 10th May 1967 Bruce Peterson crashed the M2-F2 on the lakebed when the landing gear touched down before it had locked, and the vehicle rolled over six times. He survived but later lost the sight of his right eye to an infection. Film of the crash was used in the opening of the 1973 television series The Six Million Dollar Man. NASA rejected the lifting body shape itself for the Space Shuttle, but it called the programme's data on low lift-to-drag landings and controllability directly applicable to the shuttles. {{ref:wiki-m2f2}} {{ref:nasa-lookma}}"
+        ]
+      },
+      {
+        "heading": "Preservation",
+        "paragraphs": [
+          "After it was grounded in 1966 the M2-F1 was kept in outside storage at Dryden for years. It was restored to flight-like condition in the mid-1990s and returned to NASA Dryden in August 1997. The aircraft belongs to the Smithsonian's National Air and Space Museum and is on long-term loan. {{ref:nasa-lookma}} {{ref:nasa-factsheet}} {{ref:nasa-movies}}",
+          "As of January 2015 the M2-F1, registered N86652, was on display at the Air Force Flight Test Museum at Edwards Air Force Base, a short distance from the lakebed where it was first flown. {{ref:wiki-m2f1}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "nasa-lookma",
+      "name": "The M2-F1: 'Look Ma! No Wings!'",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/aeronautics/nasa-the-m2-f1-look-ma-no-wings"
+    },
+    {
+      "id": "wiki-m2f1",
+      "name": "NASA M2-F1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/NASA_M2-F1"
+    },
+    {
+      "id": "nasa-factsheet",
+      "name": "The Lifting Bodies (Fact Sheet FS-011)",
+      "publisher": "NASA Armstrong Flight Research Center",
+      "url": "https://www.nasa.gov/centers/armstrong/news/FactSheets/FS-011-DFRC.html"
+    },
+    {
+      "id": "nasa-movies",
+      "name": "M2-F1 Lifting Body movie collection",
+      "publisher": "NASA Dryden Flight Research Center (archived)",
+      "url": "https://webarchive.library.unt.edu/eot2008/20080923061545/http:/www.dfrc.nasa.gov/Gallery/Movie/M2-F1/index.html"
+    },
+    {
+      "id": "nasa-tow-photo",
+      "name": "Early Tow Test of the M2-F1 Lifting Body",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/early-tow-test-of-m2-f1-lifting-body-2/"
+    },
+    {
+      "id": "nasa-first-airtow",
+      "name": "First Air-Tow of the M2-F1 Lifting Body",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/first-air-tow-of-m2-f1-lifting-body"
+    },
+    {
+      "id": "wiki-m2f2",
+      "name": "Northrop M2-F2",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Northrop_M2-F2"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "The M2-F1: 'Look Ma! No Wings!' - NASA",
+      "url": "https://www.nasa.gov/aeronautics/nasa-the-m2-f1-look-ma-no-wings"
+    },
+    {
+      "name": "The Lifting Bodies fact sheet - NASA Armstrong",
+      "url": "https://www.nasa.gov/centers/armstrong/news/FactSheets/FS-011-DFRC.html"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1963-03-01",
+      "title": "First car tow fails to lift off",
+      "tag": "Test programme",
+      "summary": "Milt Thompson's first tow behind the Pontiac across Rogers Dry Lake ended with the M2-F1 bouncing on its main gear. It went to the Ames wind tunnel and its controls were reworked.",
+      "source": "https://www.nasa.gov/aeronautics/nasa-the-m2-f1-look-ma-no-wings"
+    },
+    {
+      "date": "1963-04-05",
+      "title": "First lift-off behind the Pontiac",
+      "tag": "First flight",
+      "summary": "Thompson lifted the nose at 86 mph and stayed airborne for the full four-mile run, the first time the M2-F1 flew.",
+      "source": "https://www.nasa.gov/aeronautics/nasa-the-m2-f1-look-ma-no-wings"
+    },
+    {
+      "date": "1963-08-16",
+      "title": "First air-towed flight",
+      "tag": "Milestone",
+      "summary": "Towed aloft by NASA's R4D and released, Thompson glided the M2-F1 to the lakebed in less than two minutes, descending at about 4,000 ft per minute. He reported good control.",
+      "source": "https://www.nasa.gov/image-article/first-air-tow-of-m2-f1-lifting-body"
+    },
+    {
+      "date": "1963-12-03",
+      "title": "Chuck Yeager's first flight",
+      "tag": "Notable flight",
+      "summary": "Yeager flew flight 18, the first of his five M2-F1 flights. Bruce Peterson made his first flight the same day.",
+      "source": "https://en.wikipedia.org/wiki/NASA_M2-F1"
+    },
+    {
+      "date": "1966-08-16",
+      "title": "Last flight",
+      "tag": "Retirement",
+      "summary": "Jerauld Gentry flew the 77th and last air-towed flight, rolling on lift-off but landing safely. NASA gives the retirement date as 18th August 1966.",
+      "source": "https://en.wikipedia.org/wiki/NASA_M2-F1"
+    },
+    {
+      "date": "1997-08-01",
+      "title": "Returned to Dryden after restoration",
+      "tag": "Preservation",
+      "summary": "After years in outside storage, the M2-F1 was restored in the mid-1990s and returned to NASA Dryden in August 1997.",
+      "source": "https://www.nasa.gov/aeronautics/nasa-the-m2-f1-look-ma-no-wings"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "name": "Stipa-Caproni",
+  "fullName": "Stipa-Caproni",
+  "manufacturer": "Caproni",
+  "originCountry": {
+    "name": "Italy",
+    "code": "it"
+  },
+  "category": "military",
+  "categories": [],
+  "role": "Experimental Ducted-Propeller Aircraft",
+  "tagline": "The Stipa-Caproni is an Italian experimental single-engine monoplane designed by Luigi Stipa and built by Caproni in 1932 to test his 'intubed propeller', which ran the propeller and engine inside a hollow, barrel-shaped fuselage. It first flew on 7th October 1932, and only one was built.",
+  "status": "Cancelled",
+  "condition": "Unknown",
+  "inProduction": false,
+  "quickFacts": [
+    "Its whole fuselage was an open-ended tube, with the propeller at the front, the engine inside, and the two cockpits perched in a hump on top.",
+    "It landed at just 68 km/h (42 mph) and climbed faster than conventional aircraft with similar power and wing loading.",
+    "Test pilots found it so stable that it was hard to make it change direction.",
+    "The drag of the barrel fuselage cancelled out the efficiency gains, and its top speed was only about 131-133 km/h (81-83 mph).",
+    "Stipa later claimed the German V-1 used his patented idea, although its pulsejet had little in common with his design.",
+    "A 3/5-scale replica built in Australia made two short hops in October 2001 and is displayed at Toowoomba."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia, which draws on NACA Technical Memorandum No. 753. Aviation History magazine gives slightly different dimensions: 46 ft 10 in span, 19 ft 3 in length, 9 ft 10 in height, 1,764 lb take-off weight and an 81 mph top speed. Wikipedia's own text gives the top speed as 131 km/h against 133 km/h in its specifications. No range, cost or end-of-testing date has been published, and the fate of the original aircraft is not recorded in the sources checked.",
+    "maxSpeed": {
+      "mph": 83,
+      "text": "72 kn (83 mph / 133 km/h)"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": null,
+      "text": "Not published"
+    },
+    "serviceCeiling": {
+      "ft": 12100,
+      "text": "12,100 ft (3,700 m)"
+    },
+    "wingspan": {
+      "ft": 47,
+      "text": "46 ft 11 in (14.30 m)"
+    },
+    "length": {
+      "ft": 20,
+      "text": "19 ft 10 in (6.04 m)"
+    },
+    "height": {
+      "ft": 11,
+      "text": "10 ft 8 in (3.24 m)"
+    },
+    "weight": "empty: 1,257 lb (570 kg); gross: 1,874 lb (850 kg)",
+    "engines": "1 × de Havilland Gipsy III four-cylinder inverted air-cooled inline piston engine, 120 hp (90 kW), mounted inside the fuselage duct",
+    "crew": "1 or 2 (tandem open cockpits)",
+    "capacity": "None - experimental testbed",
+    "firstFlight": {
+      "date": "1932-10-07",
+      "year": 1932
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": null,
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - a single prototype built under an Air Ministry contract, with no published cost",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Stipa-Caproni (original)",
+      "desc": "The only aircraft built, a mostly wooden mid-wing monoplane with elliptical wings and a barrel fuselage open at both ends, powered by a 120 hp Gipsy III inside the duct. It first flew on 7th October 1932 with Domenico Antonini. During testing its rudder and elevators were enlarged to improve handling, before the Regia Aeronautica took it over for trials at Guidonia Montecelio."
+    },
+    {
+      "code": "ANF Les Mureaux BN.4 (French project)",
+      "desc": "A French night bomber designed around Stipa's design 203 and meant to be built by ANF Les Mureaux. It was planned with a crew of four, a 59 ft wingspan, a top speed of 233 mph and a range of 1,242 miles. The project was cancelled in 1936 during the nationalisation and reorganisation of the French aircraft industry, before a prototype was built."
+    },
+    {
+      "code": "3/5-scale replica (Australia)",
+      "desc": "A flying replica built in Australia in 1998 by Lynette Zuccoli and Aerotec Queensland, with an Italian Simonini racing engine and the original's blue and cream paint and markings. In October 2001 Bryce Wolff made two short test flights of about 600 m each at roughly 6 m altitude and reported that it flew as steadily as the original."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Caproni",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1932",
+      "fleetSize": "1",
+      "homeBase": "Milan-Taliedo, Italy"
+    },
+    {
+      "name": "Regia Aeronautica",
+      "role": "Evaluation",
+      "status": "Retired",
+      "since": "1932",
+      "fleetSize": "1",
+      "homeBase": "Guidonia Montecelio, Italy"
+    }
+  ],
+  "survivors": {
+    "intro": "The original aircraft is not known to survive, and none of the sources checked record what happened to it. A 3/5-scale flying replica, built in Australia in 1998, is on static display at Toowoomba City Aerodrome in Queensland.",
+    "airframes": []
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The original flew in the early 1930s and does not survive. A 3/5-scale replica can be seen on static display at Toowoomba City Aerodrome in Queensland, Australia."
+  },
+  "lastUpdated": "2026-12-20",
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "change": "New entry for the Stipa-Caproni 'flying barrel' - Luigi Stipa's intubed propeller, the 1932 test flights, the French bomber it inspired and the Australian replica. Sources: Wikipedia, Aviation History and Vintage Aviation News.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Caproni Stipa",
+    "flying barrel",
+    "Luigi Stipa",
+    "intubed propeller",
+    "ducted fan",
+    "venturi fuselage",
+    "Caproni"
+  ],
+  "article": {
+    "overview": [
+      "The Stipa-Caproni, also known as the Caproni Stipa, is an Italian experimental aircraft designed by the engineer Luigi Stipa and built by Caproni in 1932. It was made to test Stipa's 'intubed propeller', in which the propeller and a 120 hp de Havilland Gipsy III engine sat inside a hollow, tapered fuselage that acted as a duct. It first flew on 7th October 1932. {{ref:wiki-stipa-caproni}} {{ref:historynet}}",
+      "The intubed propeller raised the engine's efficiency and gave the aircraft a very low landing speed, a good climb rate and an unusually quiet engine, but the drag of the barrel fuselage cancelled out most of the gain. The Regia Aeronautica tested it further and then dropped it, and only one was built. Its principles turned up again in the Kort nozzle and the Caproni Campini N.1, and some historians see it as a distant ancestor of the turbofan. {{ref:wiki-stipa-caproni}} {{ref:wiki-luigi-stipa}}"
+    ],
+    "sections": [
+      {
+        "heading": "Luigi Stipa & the Intubed Propeller",
+        "paragraphs": [
+          "Luigi Stipa was born on 30th November 1900 at Appignano del Tronto. He left school to serve with the Bersaglieri in the First World War, and afterwards took degrees in aeronautical, hydraulic and civil engineering. He joined the Italian Ministry of Aeronautics and rose to become general inspector of the Regia Aeronautica's Engineering Division. {{ref:wiki-luigi-stipa}} {{ref:historynet}}",
+          "In the 1920s Stipa applied hydraulic engineering to aircraft. His idea was to run the propeller wash through a Venturi tube, using Bernoulli's principle, and to make the fuselage itself the tube. Working it out mathematically, he found that the inside of the tube should be shaped like an aerofoil, and he calculated the best propeller shape, the spacing between propeller and tube, and the rotation speed. He published the work in Rivista Aeronautica and tested models in a wind tunnel before asking the Air Ministry for a full-size prototype. {{ref:wiki-luigi-stipa}} {{ref:wiki-stipa-caproni}} {{ref:historynet}}"
+        ]
+      },
+      {
+        "heading": "Design & Construction",
+        "paragraphs": [
+          "The Fascist government, which wanted to promote Italian aviation, approved the request, and in 1932 the Air Ministry contracted Caproni to build the aircraft. The result was a mid-wing monoplane of mostly wooden construction with elliptical wings, whose main spars passed through the duct and the engine nacelle. The fuselage was a barrel open at both ends, with the propeller mounted flush with its front edge and the Gipsy III engine inside the duct behind it. {{ref:wiki-stipa-caproni}} {{ref:historynet}}",
+          "There was no room for a crew inside the tube, so two open cockpits sat in tandem in a hump on top. The rudder and elevators were placed at the back of the fuselage in the propeller wash to help control. It had fixed main wheels in spats and a tailwheel, and it was painted blue and cream like the racing aircraft of the period, with the rudder in the colours of the Italian flag. {{ref:wiki-stipa-caproni}}"
+        ]
+      },
+      {
+        "heading": "Test Flights at Taliedo & Guidonia",
+        "paragraphs": [
+          "Caproni test pilot Domenico Antonini flew the aircraft for the first time on 7th October 1932. The early tests showed the intubed propeller did make the engine more efficient, as Stipa had predicted, and the aerofoil-shaped duct added lift. It landed at only 68 km/h (42 mph), climbed faster than conventional aircraft with similar power and wing loading, and was quieter than other aircraft of its time. Its rudder and elevators had to be enlarged, which suggests Stipa had overestimated how effective they would be. {{ref:wiki-stipa-caproni}} {{ref:historynet}}",
+          "After Caproni's tests, the Regia Aeronautica took the aircraft over and moved it to Guidonia Montecelio for a short series of further flights. Its pilots found it extremely stable, to the point that it was hard to turn, and noted its very short landing run. The drag of the fuselage held its top speed to about 131 to 133 km/h, so it offered no clear advantage over conventional designs, and the air force ordered no further development. {{ref:wiki-stipa-caproni}} {{ref:vintage-aviation-news}}"
+        ]
+      },
+      {
+        "heading": "The Ideas It Left Behind",
+        "paragraphs": [
+          "Stipa had never intended the intubed propeller for small single-engine aircraft. He saw the Stipa-Caproni as a testbed for large multi-engine flying wings, none of which were built. Its flights drew academic interest in France, Germany, Italy, Britain and at NACA in the United States, which published a technical memorandum on it, No. 753. In France, a night bomber based on Stipa's design 203 was drawn up for ANF Les Mureaux as the BN.4, but the project ended in 1936 when the French aircraft industry was nationalised. {{ref:wiki-stipa-caproni}} {{ref:historynet}} {{ref:wiki-luigi-stipa}}",
+          "In 1934 the German engineer Ludwig Kort patented a ducted propeller using similar principles, and the Kort nozzle is still in use today. In Italy, experience with the Stipa-Caproni influenced the Caproni Campini N.1, which used a piston engine to drive a ducted fan and burned extra fuel in a tail combustion chamber. The N.1 flew in 1940 and is credited as the first aircraft with an afterburner. On 30th November 1941 its second prototype was flown from Milan's Linate airport to Guidonia with a flypast over Rome. {{ref:historynet}} {{ref:wiki-stipa-caproni}} {{ref:wiki-campini}}"
+        ]
+      },
+      {
+        "heading": "Stipa's Claim & the Australian Replica",
+        "paragraphs": [
+          "Stipa patented the intubed propeller in Germany, Italy and the United States in 1938. He later claimed that German jet and rocket work, the V-1 in particular, had used his patented invention without credit. His design had little in common mechanically with a turbojet and nothing with the V-1's pulsejet, although some historians accept that the modern turbofan descends from the intubed propeller. Stipa died in Ascoli Piceno on 9th January 1992, aged 91, still bitter that he had not been recognised as the inventor of the jet engine. {{ref:wiki-luigi-stipa}} {{ref:wiki-stipa-caproni}} {{ref:historynet}}",
+          "In 1998 Lynette Zuccoli and Aerotec Queensland built a 3/5-scale replica in Australia, with an Italian Simonini racing engine and the original's paint scheme. Bryce Wolff flew it twice in October 2001, covering about 600 m each time at around 6 m altitude, and reported the same steady handling as the original. The replica is now on static display at Toowoomba City Aerodrome. {{ref:wiki-stipa-caproni}} {{ref:historynet}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-stipa-caproni",
+      "name": "Stipa-Caproni",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stipa-Caproni"
+    },
+    {
+      "id": "historynet",
+      "name": "Caproni's 'Flying Barrel'",
+      "publisher": "Aviation History / HistoryNet",
+      "url": "https://www.historynet.com/caproni-flying-barrel.htm"
+    },
+    {
+      "id": "wiki-luigi-stipa",
+      "name": "Luigi Stipa",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Luigi_Stipa"
+    },
+    {
+      "id": "vintage-aviation-news",
+      "name": "Grounded Dreams: Stipa-Caproni - The Flying Barrel Prototype Left Behind",
+      "publisher": "Vintage Aviation News",
+      "url": "https://vintageaviationnews.com/warbird-articles/grounded-dreams/grounded-dreams-stipa-caproni-the-flying-barrel-prototype-left-behind.html"
+    },
+    {
+      "id": "wiki-campini",
+      "name": "Caproni Campini N.1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Caproni_Campini_N.1"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Caproni's 'Flying Barrel' - HistoryNet",
+      "url": "https://www.historynet.com/caproni-flying-barrel.htm"
+    },
+    {
+      "name": "Stipa-Caproni - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stipa-Caproni"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1932-10-07",
+      "title": "First flight",
+      "tag": "First flight",
+      "summary": "Caproni test pilot Domenico Antonini made the first flight. Early tests confirmed that the intubed propeller improved engine efficiency, as Stipa had predicted.",
+      "source": "https://www.historynet.com/caproni-flying-barrel.htm"
+    },
+    {
+      "date": "2001-10-01",
+      "title": "Australian replica flies",
+      "tag": "Replica",
+      "summary": "In October 2001 Bryce Wolff made two short test flights in the 3/5-scale replica built by Aerotec Queensland, each about 600 m long at around 6 m altitude.",
+      "source": "https://en.wikipedia.org/wiki/Stipa-Caproni"
+    }
+  ]
+}

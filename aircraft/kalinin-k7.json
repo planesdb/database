@@ -1,0 +1,239 @@
+{
+  "name": "K-7",
+  "fullName": "Kalinin K-7",
+  "manufacturer": "Kalinin Design Bureau",
+  "originCountry": {
+    "name": "Soviet Union",
+    "code": "ru"
+  },
+  "category": "military",
+  "categories": ["bombers"],
+  "role": "Experimental Heavy Bomber / Transport",
+  "tagline": "The Kalinin K-7 is a Soviet seven-engine heavy bomber and transport prototype designed by Konstantin Kalinin and built in Kharkiv in the early 1930s. One of the largest aircraft of its time, it first flew in August 1933 and crashed on 21st November that year when a tail boom failed, killing 15 people.",
+  "status": "Cancelled",
+  "condition": "Destroyed - Crash",
+  "inProduction": false,
+  "quickFacts": [
+    "Its wing was 2.3 m (7 ft 7 in) thick, deep enough for the passenger version to seat people inside it.",
+    "The airliner version was planned to carry 120 passengers, and the military transport 112 fully equipped paratroopers.",
+    "Pravda called it a 'victory of the utmost political importance' because it was built from Soviet steel instead of imported material.",
+    "It made only seven test flights before one of its tail booms failed on 21st November 1933, killing 14 people aboard and one on the ground.",
+    "Its airframe resonated at the engines' frequency, and the first flight showed serious vibration and instability.",
+    "Its designer, Konstantin Kalinin, was arrested in 1938, sentenced after a 10-minute closed hearing and shot."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia. This Day in Aviation gives a different set: 234 km/h maximum, 204 km/h cruise, 1,000 km range, 5,500 m ceiling and 21,000-40,000 kg weights. The planned armament is given variously as 8 × 20 mm cannon, 8 × 7.62 mm machine guns and up to 9,600 kg of bombs, or at least 3 cannon and up to 19,000 kg of bombs, and This Day in Aviation gives 16,000 kg. Wikipedia gives the first flight as 11th August 1933, while the factory history quoted elsewhere gives 21st August. Wikipedia dates the crash 21st November 1933 and This Day in Aviation 22nd November. No cost was ever published. The last flight date is the crash, as the K-7 never flew again before the programme was cancelled in 1935.",
+    "maxSpeed": {
+      "mph": 140,
+      "text": "121 kn (140 mph / 225 km/h)"
+    },
+    "cruiseSpeed": "110 mph (180 km/h)",
+    "range": {
+      "miles": 990,
+      "text": "990 mi (1,600 km)"
+    },
+    "serviceCeiling": {
+      "ft": 13000,
+      "text": "13,000 ft (4,000 m)"
+    },
+    "wingspan": {
+      "ft": 174,
+      "text": "173 ft 11 in (53.00 m)"
+    },
+    "length": {
+      "ft": 92,
+      "text": "91 ft 10 in (28.00 m)"
+    },
+    "height": {
+      "ft": 41,
+      "text": "40 ft 8 in (12.40 m) estimated, to the top of the engine nacelle"
+    },
+    "weight": "empty: 53,793 lb (24,400 kg); MTOW: 102,515 lb (46,500 kg)",
+    "engines": "7 × Mikulin AM-34F V-12 liquid-cooled piston engines, 750 hp (560 kW) each - six on the leading edge and one pusher on the trailing edge",
+    "crew": "11 (2 pilots, navigator/bombardier, radio operator/gunner, flight engineer, 6 gunners)",
+    "capacity": "120 passengers, 112 paratroopers or 15,432 lb (7,000 kg) of cargo",
+    "armament": "Planned: 8 × 20 mm cannon and 8 × 7.62 mm machine guns, with up to 21,200 lb (9,600 kg) of bombs",
+    "firstFlight": {
+      "date": "1933-08-11",
+      "year": 1933
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1933-11-21",
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - a one-off Soviet prototype with no published cost",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "K-7 (prototype)",
+      "desc": "The only aircraft completed, built in Kharkiv from 1931 with a welded chrome-molybdenum steel airframe, twin tail booms and large underwing pods for the fixed undercarriage and gun turrets. It was designed with six engines on the wing leading edge, and a pusher engine was added on the trailing edge when the weight grew past the estimate. It made seven flights before crashing on 21st November 1933."
+    },
+    {
+      "code": "K-7 (bomber)",
+      "desc": "The planned military version, with a crew of 11 including six gunners in turrets in the wing pods and the tail. Its planned armament was eight 20 mm cannon and eight 7.62 mm machine guns, with up to 9,600 kg of bombs, although sources give bomb loads ranging up to 19,000 kg. As a military transport it was to carry 112 fully equipped paratroopers."
+    },
+    {
+      "code": "K-7 (airliner)",
+      "desc": "The planned civil version, carrying up to 120 passengers in compartments built into the 2.3 m (7 ft 7 in) thick wings, or 7,000 kg of cargo. Two further K-7 prototypes were ordered in 1933, but neither was finished before the programme was cancelled in 1935."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Kalinin Design Bureau / Kharkov State Aircraft Manufacturing Company",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1933",
+      "fleetSize": "1",
+      "homeBase": "Kharkiv, Soviet Union"
+    }
+  ],
+  "survivors": {
+    "intro": "None. The only K-7 was destroyed in the crash on 21st November 1933, and the two further prototypes ordered that year were never completed.",
+    "airframes": []
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The only K-7 was destroyed in 1933 and no example survives anywhere."
+  },
+  "lastUpdated": "2026-12-20",
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "change": "Added the Kalinin K-7, including the November 1933 tail boom failure that killed 15 and what became of Konstantin Kalinin. Sources: Wikipedia, This Day in Aviation and the Bureau of Aircraft Accidents Archives.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Kalinin",
+    "K7",
+    "Konstantin Kalinin",
+    "Soviet giant aircraft",
+    "seven-engine bomber",
+    "Kharkiv",
+    "Kharkov"
+  ],
+  "article": {
+    "overview": [
+      "The Kalinin K-7 is a Soviet experimental heavy aircraft designed by Konstantin Kalinin as both a bomber and a civil transport, and built in Kharkiv, Ukraine, between 1931 and 1933. It had a 53 m (173 ft 11 in) wing, twin tail booms and seven Mikulin AM-34 engines, and was one of the largest aircraft of its time. {{ref:wiki-k7}} {{ref:tdia-k7}}",
+      "Only one was built. It first flew in August 1933 and made seven test flights before one of its tail booms failed on 21st November 1933, killing 14 people aboard and one on the ground. Two more prototypes were ordered but the programme was cancelled in 1935, and Kalinin was executed during the Great Purge in 1938. {{ref:wiki-k7}} {{ref:wiki-kalinin}}"
+    ],
+    "sections": [
+      {
+        "heading": "Kalinin & the Kharkiv Bureau",
+        "paragraphs": [
+          "Konstantin Kalinin was born in Warsaw and trained at the Odessa Military School and the Gatchina Military Aviation School, flying in the First World War. After the Treaty of Brest-Litovsk he served as a pilot and commander in the Ukrainian People's Army, leading the 1st Volhynian Aerial Division of the Ukrainian People's Republic's air fleet. That service was later held against him. {{ref:wiki-kalinin}}",
+          "In 1926 Kalinin set up and led an aircraft design bureau at a repair factory in Kharkiv. His eight-passenger K-5 airliner of 1929 became the backbone of Aeroflot's fleet in the 1930s. The K-7 was his next and largest project, a 'wing only' design that put most of the crew, fuel and payload inside a very deep wing and carried the tail on two booms. {{ref:wiki-kalinin}} {{ref:tdia-k7}}"
+        ]
+      },
+      {
+        "heading": "Design & Construction",
+        "paragraphs": [
+          "The K-7's airframe was welded from KhMA chrome-molybdenum steel. Pravda called it \"a victory of the utmost political importance\" because the steel came from Soviet mills in Dnipropetrovsk, where Soviet aircraft had previously relied on imported material. The wing was 2.3 m (7 ft 7 in) thick, so the passenger version could seat people inside it, and two large pods under the wing held the fixed undercarriage and machine-gun turrets. {{ref:wiki-k7}} {{ref:tdia-k7}}",
+          "Kalinin first designed it with six engines on the wing's leading edge. When the weight went over the estimate, a pusher engine was added on the trailing edge, giving seven Mikulin AM-34F V-12s of 750 hp each driving two-bladed fixed-pitch propellers. Sources disagree over whether one or two pushers were planned. As a civil aircraft it was meant to carry 120 passengers or 7,000 kg of cargo, and as a military transport 112 fully equipped paratroopers. The bomber was to have a crew of 11, with cannon and machine guns in the wing pods and tail, and bomb loads given anywhere from 9,600 kg to 19,000 kg. {{ref:wiki-k7}} {{ref:tdia-k7}}"
+        ]
+      },
+      {
+        "heading": "Flight Testing",
+        "paragraphs": [
+          "Assembly of the prototype began in November 1932 and took about nine months. The test pilot was M. A. Snegirev, with A. N. Giatsinsky as co-pilot. Wikipedia dates the first flight 11th August 1933, while the Kharkiv factory's own history gives 21st August, with seven crew aboard and Kalinin himself in the co-pilot's seat. {{ref:wiki-k7}} {{ref:pilotfriend-k7}} {{ref:ksamc-history}}",
+          "The first flight was very short. The aircraft was unstable and vibrated badly, because the airframe resonated at the frequency of the engines. The tail was redesigned in a few days, with the stabilisers moved closer to the controls and parts of the structure strengthened. The K-7 then completed seven test flights. Flight magazine, reporting at the time, claimed 20 successful trial flights and described it as the largest landplane in the world. {{ref:wiki-k7}} {{ref:ksamc-history}} {{ref:tdia-k7}}"
+        ]
+      },
+      {
+        "heading": "The November 1933 Crash",
+        "paragraphs": [
+          "On 21st November 1933 the K-7 took off from Kharkiv for another test before it was due to go to Moscow, with 20 engineers and pilots aboard. The pilot had been told to measure its maximum speed a second time. During the flight one of the two tail booms failed, the crew lost control and the aircraft crashed into a field and burned. Fifteen people died, 14 aboard and one on the ground, and five were injured. Snegirev was among those killed. This Day in Aviation dates the crash 22nd November. {{ref:wiki-k7}} {{ref:baaa-k7}} {{ref:ksamc-history}} {{ref:tdia-k7}} {{ref:ecured-snegirev}}",
+          "Sabotage was suspected, and the OGPU secret police sat on the commission of experts that investigated the crash. Wikipedia notes that a possible role for Andrei Tupolev's rival design office was raised. The government commission found that the tail-boom structure was strong enough and blamed oscillations caused by aerodynamic flutter. Flight's first report wrongly listed Kalinin among the dead. {{ref:tdia-k7}} {{ref:wiki-k7}}"
+        ]
+      },
+      {
+        "heading": "Cancellation & Kalinin's Fate",
+        "paragraphs": [
+          "Two more K-7 prototypes were ordered in 1933, but the programme was cancelled in 1935 before either was completed. Kalinin was awarded the Order of the Red Banner of Labour in 1935, and his bureau went on to build the K-12 tailless bomber prototype, also called the Zhar-Ptitsa or Firebird, in 1936. {{ref:wiki-k7}} {{ref:tdia-k7}} {{ref:wiki-kalinin}}",
+          "During the Great Purge, Kalinin was arrested in Voronezh on 1st April 1938. On 22nd October 1938 he was sentenced at a closed hearing that lasted 10 minutes, with no defence and no witnesses, and was shot the same day in the basement of the Voronezh NKVD prison. Some sources give 23rd October, and Soviet records gave his death as 1940. He was posthumously rehabilitated on 10th August 1955. {{ref:wiki-kalinin}} {{ref:tdia-k7}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-k7",
+      "name": "Kalinin K-7",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kalinin_K-7"
+    },
+    {
+      "id": "tdia-k7",
+      "name": "22 November 1933",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/22-november-1933/"
+    },
+    {
+      "id": "wiki-kalinin",
+      "name": "Konstantin Kalinin",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Konstantin_Kalinin"
+    },
+    {
+      "id": "pilotfriend-k7",
+      "name": "Kalinin K 7",
+      "publisher": "Pilotfriend",
+      "url": "https://pilotfriend.com/photo_albums/potty/8.htm"
+    },
+    {
+      "id": "ksamc-history",
+      "name": "From KSAMC's history page (quoted)",
+      "publisher": "Bob Is The Oil Guy forums",
+      "url": "https://bobistheoilguy.com/forums/threads/is-this-for-real.109089/"
+    },
+    {
+      "id": "baaa-k7",
+      "name": "Crash of a Kalinin K-7 in Kharkiv: 15 killed",
+      "publisher": "Bureau of Aircraft Accidents Archives",
+      "url": "https://baaa-acro.com/node/474666"
+    },
+    {
+      "id": "ecured-snegirev",
+      "name": "Mijaíl Sniguerov",
+      "publisher": "EcuRed",
+      "url": "https://www.ecured.cu/Mija%C3%ADl_Sniguerov"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "The K-7 Disaster - This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/22-november-1933/"
+    },
+    {
+      "name": "Russia's Kalinin K-7 Didn't Survive (And Neither Did Its Designer) - The National Interest",
+      "url": "https://nationalinterest.org/node/168876"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1933-08-11",
+      "title": "First flight at Kharkiv",
+      "tag": "First flight",
+      "summary": "A very brief first flight showed instability and serious vibration from the airframe resonating at engine frequency, and the tail was redesigned. The factory history dates this flight 21st August 1933.",
+      "source": "https://en.wikipedia.org/wiki/Kalinin_K-7"
+    },
+    {
+      "date": "1933-11-21",
+      "title": "Tail boom failure and crash near Kharkiv",
+      "tag": "Fatal crash",
+      "summary": "During a test flight with 20 aboard, one of the two tail booms failed and the K-7 crashed and burned, killing 14 aboard and one person on the ground. A government commission blamed aerodynamic flutter. This Day in Aviation gives the date as 22nd November.",
+      "source": "https://www.thisdayinaviation.com/22-november-1933/",
+      "fatalities": 15
+    },
+    {
+      "date": "1935-01-01",
+      "title": "Programme cancelled",
+      "tag": "Cancellation",
+      "summary": "The two further prototypes ordered in 1933 were abandoned unfinished when the K-7 programme was cancelled in 1935. No exact date has been published.",
+      "source": "https://en.wikipedia.org/wiki/Kalinin_K-7"
+    }
+  ]
+}

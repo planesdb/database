@@ -1,0 +1,281 @@
+{
+  "name": "SR.A/1",
+  "fullName": "Saunders-Roe SR.A/1",
+  "manufacturer": "Saunders-Roe",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": ["fighter-jets"],
+  "role": "Prototype Flying Boat Fighter",
+  "tagline": "The Saunders-Roe SR.A/1 is a British single-seat, twin-jet flying boat fighter built as a prototype by Saunders-Roe after the Second World War. It first flew from Cowes on 16th July 1947 and was the first jet-powered aircraft in the world designed to take off from and land on water.",
+  "status": "Cancelled",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "It was the first jet-propelled water-based aircraft in the world, and workers at Saunders-Roe called it the 'Squirt'.",
+    "Two of the three prototypes were fitted with the first two production Martin-Baker ejection seats.",
+    "Geoffrey Tyson flew it inverted and through high-speed aerobatics at the 1948 SBAC show at Farnborough.",
+    "In 1954 one of the surviving prototype's Beryl engines went into Donald Campbell's Bluebird K7, which set seven water speed records between 1955 and 1964.",
+    "Two of the three prototypes were lost within five weeks in 1949, and Eric 'Winkle' Brown had to be pulled from one as it sank off Cowes.",
+    "By 1950 it was judged obsolete next to land-based jet fighters, and Metropolitan-Vickers had stopped making the Beryl engine it depended on."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the uprated prototypes with Beryl MVB.2 engines, from Wikipedia. Solent Sky gives the projected figures as a 500 mph top speed and a 43,000 ft ceiling. No range has been published, only an endurance of 1 hr 48 min on internal fuel, and no unit cost was ever published for the three prototypes. Sources disagree over which serial was lost in which 1949 accident: Wikipedia, the Aviation Safety Network and All-Aero give TG271 as the aircraft that sank with Eric Brown and TG267 as the one that crashed off Felixstowe, while Solent Sky gives them the other way round.",
+    "maxSpeed": {
+      "mph": 512,
+      "text": "445 kn (512 mph / 824 km/h)"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": null,
+      "text": "Not published - endurance 1 hr 48 min on internal fuel"
+    },
+    "serviceCeiling": {
+      "ft": 48000,
+      "text": "48,000 ft (14,630 m)"
+    },
+    "wingspan": {
+      "ft": 46,
+      "text": "46 ft 0 in (14.02 m)"
+    },
+    "length": {
+      "ft": 50,
+      "text": "50 ft 0 in (15.24 m)"
+    },
+    "height": {
+      "ft": 17,
+      "text": "16 ft 9 in (5.11 m)"
+    },
+    "weight": "empty: 11,262 lb (5,108 kg); MTOW: 19,033 lb (8,633 kg) with slipper tanks",
+    "engines": "2 × Metropolitan-Vickers Beryl MVB.2 axial-flow turbojets, 3,850 lbf (17.1 kN) each (first prototype originally 3,250 lbf MVB.1)",
+    "crew": "1 (pilot)",
+    "capacity": "None - single-seat fighter",
+    "armament": "4 × 20 mm Hispano Mk 5 cannon, plus rockets or 2 × 1,000 lb (454 kg) bombs under the wings",
+    "firstFlight": {
+      "date": "1947-07-16",
+      "year": 1947
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1951",
+    "numberBuilt": 3,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - three prototypes built under a Ministry contract, and no cost was published",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "SR.A/1 (TG263)",
+      "desc": "The first prototype, flown by Geoffrey Tyson from Cowes on 16th July 1947 with two 3,250 lbf Beryl MVB.1 engines. It was stored in early 1950, revived briefly during the Korean War, and made its last flight in June 1951 when it flew up the Thames for the Festival of Britain in civil markings as G-12-1. It is the only survivor."
+    },
+    {
+      "code": "SR.A/1 (TG267 and TG271)",
+      "desc": "The second and third prototypes, which first flew on 30th April 1948 and 17th August 1948 with uprated Beryl engines and the raised tailplane intended for production aircraft. Both were lost in 1949, one sinking off Cowes after striking a submerged object and the other crashing into the sea off Felixstowe during a display rehearsal, killing its pilot."
+    },
+    {
+      "code": "P.121 (follow-on study)",
+      "desc": "Not a variant but the concept Saunders-Roe studied after the SR.A/1 was dropped: a naval fighter that would take off and land on hydroskis instead of a boat hull. The company carried out several design studies in this direction, and work on the P.121 was stopped on 29th January 1955 without a prototype being built."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Saunders-Roe",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1947",
+      "fleetSize": "3",
+      "homeBase": "Cowes, Isle of Wight"
+    },
+    {
+      "name": "Marine Aircraft Experimental Establishment",
+      "role": "Evaluation",
+      "status": "Retired",
+      "since": "1949",
+      "fleetSize": "1 (TG267, per the Aviation Safety Network)",
+      "homeBase": "Felixstowe, Suffolk"
+    }
+  ],
+  "survivors": {
+    "intro": "One of the three prototypes survives. After its last flight in June 1951 it passed through the College of Aeronautics, the Skyfame Museum and the Imperial War Museum before Solent Sky bought it in 2011.",
+    "airframes": [
+      {
+        "name": "TG263",
+        "location": "Solent Sky",
+        "place": "Southampton, England",
+        "url": "https://solentsky.org/post/our-experimental-jet-flying-boat-the-saunders-roe-sra-1",
+        "note": "The first prototype and the only SR.A/1 left. On loan from the Imperial War Museum from 1991, then bought by Solent Sky in 2011 together with its surviving Beryl engine.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The SR.A/1 last flew in June 1951 and the only survivor is a static exhibit at Solent Sky in Southampton."
+  },
+  "lastUpdated": "2026-12-20",
+  "changelog": [
+    {
+      "date": "2026-12-20",
+      "change": "Added the Saunders-Roe SR.A/1 jet flying boat - its history, specs, the three prototypes and the two 1949 losses, plus where TG263 is now. Sources: Wikipedia, Solent Sky, Aviation Safety Network and All-Aero.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Squirt",
+    "Saro SR.A/1",
+    "SRA1",
+    "SR.A.1",
+    "jet flying boat",
+    "flying boat fighter",
+    "seaplane fighter",
+    "TG263"
+  ],
+  "article": {
+    "overview": [
+      "The Saunders-Roe SR.A/1 is a British single-seat flying boat fighter powered by two turbojets, built as a prototype by the Isle of Wight seaplane maker Saunders-Roe to Air Ministry Specification E.6/44. It first flew on 16th July 1947 and was the first jet-propelled aircraft in the world designed to operate from water. {{ref:wiki-sra1}} {{ref:solent-sky}}",
+      "Three prototypes were built, two of which were lost in accidents in 1949. The type was cancelled as obsolete compared with land-based jet fighters, revived briefly during the Korean War and cancelled again. The first prototype, TG263, made its last flight in June 1951 and is on display at Solent Sky in Southampton. {{ref:wiki-sra1}} {{ref:solent-sky}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & Specification E.6/44",
+        "paragraphs": [
+          "Saunders-Roe began work on a jet flying boat fighter in 1943, with the Pacific war in mind, where there were few airfields and a great deal of sheltered water. The idea came from discussions between Hugh Francis of the Marine Aircraft Experimental Establishment and Henry Knowler, Saunders-Roe's chief designer. The company presented the concept, then called the SR.44, to the Air Ministry in mid-1943. {{ref:solent-sky}} {{ref:all-aero}} {{ref:wiki-sra1}}",
+          "The Air Ministry wrote Specification E.6/44 around the revised design in April 1944, and in May Saunders-Roe received a contract for three prototypes, serialled TG263, TG267 and TG271. The SR.A/1 designation followed the new SBAC drawing system, with A/1 marking the company's first aircraft under it. Design and component manufacture were done at the Beaumaris works on Anglesey, and the parts were taken to Cowes for assembly and flight testing. The war ended in August 1945, well before the first aircraft was ready, and Saunders-Roe turned much of its effort to civil flying boats. {{ref:wiki-sra1}} {{ref:all-aero}} {{ref:solent-sky}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "Jet engines needed no propeller clearance, so the SR.A/1's boat hull could sit lower in the water than a piston-engined flying boat's. Two Metropolitan-Vickers Beryl axial-flow turbojets were mounted inside the hull and fed from a common intake in the nose, and the intake could be extended to keep seawater out on take-off. Testing showed only a small loss of performance from extending it. The stabilising floats under the wings retracted in flight to cut drag. {{ref:wiki-sra1}} {{ref:aircraft-photos-sra1}}",
+          "The cockpit was pressurised, and two of the prototypes were given the first two production Martin-Baker ejection seats. An automatic mooring system let the pilot tie up without leaving the cockpit. The first prototype flew with 3,250 lbf Beryl MVB.1 engines. The later aircraft had uprated engines of 3,850 lbf, and the Beryl eventually settled at 4,000 lbf. Planned armament was four 20 mm Hispano cannon, with rockets or a 1,000 lb bomb under each wing. {{ref:wiki-sra1}} {{ref:aircraft-photos-sra1}} {{ref:graces-beryl}} {{ref:solent-sky}}"
+        ]
+      },
+      {
+        "heading": "Flight Testing & Tyson's Displays",
+        "paragraphs": [
+          "Geoffrey Tyson, who had moved to Saunders-Roe as chief test pilot in 1946, took TG263 off from the Solent at Cowes on 16th July 1947. About two weeks later he flew a demonstration for officials from the RAF, the Royal Aircraft Establishment, Saunders-Roe, Metropolitan-Vickers and at least one foreign government. TG267 joined the programme on 30th April 1948 and TG271 on 17th August 1948. Testing showed the SR.A/1 had relatively good performance and handling, with a top speed of 512 mph. {{ref:wiki-tyson}} {{ref:wiki-sra1}} {{ref:solent-sky}}",
+          "At the 1948 SBAC show at Farnborough, Tyson flew the SR.A/1 through high-speed aerobatics and inverted passes. Flight magazine called his display \"one of the most dramatic pieces of demonstration flying ever witnessed in this country\". Tyson was later responsible for test flying the much larger Saunders-Roe Princess flying boat. {{ref:wiki-sra1}} {{ref:wiki-tyson}}"
+        ]
+      },
+      {
+        "heading": "The 1949 Losses",
+        "paragraphs": [
+          "On 12th August 1949, Lieutenant Commander Eric 'Winkle' Brown flew TG271 from Cowes. Newspapers reporting the accident described him as the first man to land a jet aircraft on a carrier. Landing in the harbour, the aircraft hit a half-submerged object, and Brown could not stop the starboard wing digging in. TG271 cartwheeled onto its back and sank. Geoffrey Tyson, who was watching, dived in and helped Brown out of the sinking aircraft. The wreck was never found despite an extensive search. {{ref:asn-tg271}} {{ref:solent-sky}} {{ref:wiki-tyson}}",
+          "Five weeks later, on 17th September 1949, TG267 was flying from the Marine Aircraft Experimental Establishment at Felixstowe. Squadron Leader Kenneth Major, aged 34, was rehearsing for an air display in poor visibility when he lost control during a low-level roll and the aircraft dived into the sea and broke up, killing him. The accident record suggests he may have blacked out when he pulled hard on the stick to recover from the dive. {{ref:asn-tg267}} {{ref:all-aero}}",
+          "Sources do not agree on which serial was lost in which accident. The Aviation Safety Network and All-Aero give the sinking at Cowes as TG271 and the Felixstowe crash as TG267. Solent Sky's own history gives them the other way round. {{ref:asn-tg267}} {{ref:asn-tg271}} {{ref:solent-sky}}"
+        ]
+      },
+      {
+        "heading": "Cancellation & the Korean War",
+        "paragraphs": [
+          "Losing two of the three aircraft slowed the programme, and Metropolitan-Vickers then withdrew from jet engine development and stopped producing the Beryl, which left very few engines for the SR.A/1. Work was suspended and TG263 was put into storage in early 1950. {{ref:wiki-sra1}} {{ref:solent-sky}}",
+          "Interest returned in November 1950, shortly after the Korean War began, and data on the aircraft was passed to the United States. The SR.A/1 was judged obsolete next to land-based jet fighters, the engine supply problem had not been solved, and the programme was cancelled a second time. In June 1951 TG263 flew up the Thames to London for the Festival of Britain, wearing civil markings as G-12-1 in place of roundels. It was the type's last flight. Saunders-Roe went on studying water-based fighters, including the P.121 hydroski design, which it stopped work on in January 1955. {{ref:wiki-sra1}} {{ref:solent-sky}}"
+        ]
+      },
+      {
+        "heading": "TG263 & Bluebird K7",
+        "paragraphs": [
+          "After the Festival of Britain, TG263 was presented to the College of Aeronautics at Cranfield. In 1954 one of its Beryl engines was taken out and fitted to Donald Campbell's jet hydroplane Bluebird K7, which went on to set seven water speed records between 1955 and 1964. {{ref:solent-sky}}",
+          "TG263 moved to the Skyfame Museum at Staverton, Gloucestershire in 1966 and became part of the Imperial War Museum's collection at Duxford in 1978. The IWM lent it to Solent Sky in Southampton in 1991, and in 2011 the museum bought the aircraft and its remaining Beryl engine outright. It has been on permanent display there since. {{ref:solent-sky}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-sra1",
+      "name": "Saunders-Roe SR.A/1",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saunders-Roe_SR.A/1"
+    },
+    {
+      "id": "solent-sky",
+      "name": "Our experimental jet flying boat - the Saunders-Roe SR.A/1",
+      "publisher": "Solent Sky",
+      "url": "https://solentsky.org/post/our-experimental-jet-flying-boat-the-saunders-roe-sra-1"
+    },
+    {
+      "id": "all-aero",
+      "name": "Saunders-Roe SR A/1",
+      "publisher": "All-Aero",
+      "url": "https://all-aero.com/2025/04/03/saunders-roe-sr-a-1"
+    },
+    {
+      "id": "aircraft-photos-sra1",
+      "name": "Saunders-Roe SR.A/1 (TG263)",
+      "publisher": "1000 Aircraft Photos",
+      "url": "https://mail.1000aircraftphotos.com/APS/2954.htm"
+    },
+    {
+      "id": "graces-beryl",
+      "name": "Saunders-Roe: SR/A1",
+      "publisher": "Grace's Guide to British Industrial History",
+      "url": "https://www.gracesguide.co.uk/Saunders-Roe:_SR/A1"
+    },
+    {
+      "id": "wiki-tyson",
+      "name": "Geoffrey Tyson",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Tyson"
+    },
+    {
+      "id": "asn-tg271",
+      "name": "Accident Saunders-Roe SR.A/1 TG271, 12 August 1949",
+      "publisher": "Aviation Safety Network",
+      "url": "https://cdn.aviation-safety.net/wikibase/234609"
+    },
+    {
+      "id": "asn-tg267",
+      "name": "Accident Saunders-Roe SR.A/1 TG267, 17 September 1949",
+      "publisher": "Aviation Safety Network",
+      "url": "https://aviation-safety.net/wikibase/231129"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Our experimental jet flying boat - Solent Sky",
+      "url": "https://solentsky.org/post/our-experimental-jet-flying-boat-the-saunders-roe-sra-1"
+    },
+    {
+      "name": "Saunders-Roe SR.A/1 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Saunders-Roe_SR.A/1"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1947-07-16",
+      "title": "First flight from Cowes",
+      "tag": "First flight",
+      "summary": "Geoffrey Tyson took the first prototype, TG263, off from the Solent. It was the first flight of a jet-powered water-based aircraft.",
+      "source": "https://solentsky.org/post/our-experimental-jet-flying-boat-the-saunders-roe-sra-1"
+    },
+    {
+      "date": "1949-08-12",
+      "title": "TG271 sinks off Cowes with Eric Brown aboard",
+      "tag": "Hull loss",
+      "summary": "Landing in Cowes harbour, the aircraft struck a half-submerged object, cartwheeled onto its back and sank. Geoffrey Tyson helped Eric 'Winkle' Brown out of the cockpit. The wreck was never found. Solent Sky gives this aircraft as TG267.",
+      "source": "https://cdn.aviation-safety.net/wikibase/234609",
+      "fatalities": 0
+    },
+    {
+      "date": "1949-09-17",
+      "title": "TG267 crashes off Felixstowe",
+      "tag": "Fatal crash",
+      "summary": "Squadron Leader Kenneth Major lost control during a low-level roll while rehearsing for an air display in poor visibility, and the aircraft dived into the sea and broke up. He may have blacked out while pulling out of the dive. Solent Sky gives this aircraft as TG271.",
+      "source": "https://aviation-safety.net/wikibase/231129",
+      "fatalities": 1
+    },
+    {
+      "date": "1951-06-01",
+      "title": "Last flight, to the Festival of Britain",
+      "tag": "Retirement",
+      "summary": "In June 1951 TG263 flew up the Thames to London for the Festival of Britain in civil markings as G-12-1. It never flew again and is now at Solent Sky.",
+      "source": "https://solentsky.org/post/our-experimental-jet-flying-boat-the-saunders-roe-sra-1"
+    }
+  ]
+}
