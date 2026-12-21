@@ -1,0 +1,313 @@
+{
+  "name": "AS350 Écureuil",
+  "fullName": "Eurocopter AS350 Écureuil / Airbus H125",
+  "manufacturer": "Aérospatiale / Eurocopter / Airbus Helicopters",
+  "originCountry": {
+    "name": "France",
+    "code": "fr"
+  },
+  "category": "civilian",
+  "categories": [
+    "helicopters"
+  ],
+  "role": "Light Utility Helicopter",
+  "tagline": "The AS350 Écureuil is a French single-engine light utility helicopter developed by Aérospatiale, built by Eurocopter and now sold by Airbus Helicopters as the H125, and known as the AStar in North America. It first flew on 27th June 1974, and on 14th May 2005 an AS350 B3 became the only helicopter to land on the summit of Everest.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": true,
+  "quickFacts": [
+    "On 14th May 2005 test pilot Didier Delsalle landed an AS350 B3 on the 8,848 m summit of Everest, and he did it again the next day.",
+    "The Everest aircraft was a stripped-down production machine, and the B3 was certified to fly no higher than 23,000 ft.",
+    "In 2013 an AS350 rescued a climber from 7,800 m on Everest.",
+    "It is called the Écureuil (Squirrel) in France and the AStar in North America, and Airbus now sells it as the H125.",
+    "Brazil had more than 300 by 2011, and the US Customs Service was the largest operator by 2007.",
+    "A twin-engine version, the AS355 TwinStar, was developed from it."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the AS350 B3 with an Arriel 2B engine, from Wikipedia. The price is a typical starting price for a new H125 in 2025 from the Fairlifts price guide. Controller listed new and near-new H125s at $3.25 million to $3.57 million in December 2026, and Business Jet Traveler gives $2.9 million. The number built is the Écureuil family total. Production totals are unclear: Wikipedia gives 7,200 for the whole Écureuil family and 3,590 for the AS350 and AS550 by 2009.",
+    "maxSpeed": {
+      "mph": 178,
+      "text": "155 kn (178 mph / 287 km/h) never-exceed"
+    },
+    "cruiseSpeed": "152 mph (245 km/h)",
+    "range": {
+      "miles": 411,
+      "text": "411 mi (662 km)"
+    },
+    "serviceCeiling": {
+      "ft": 15092,
+      "text": "15,092 ft (4,600 m)"
+    },
+    "mainRotorDiameter": {
+      "ft": 35,
+      "text": "35 ft 1 in (10.69 m)"
+    },
+    "length": {
+      "ft": 36,
+      "text": "35 ft 10 in (10.93 m)"
+    },
+    "height": {
+      "ft": 10,
+      "text": "10 ft 4 in (3.15 m)"
+    },
+    "weight": "empty: 2,588 lb (1,174 kg); MTOW: 4,960 lb (2,250 kg)",
+    "engines": "1 × Safran (Turbomeca) Arriel 2B turboshaft, 848 shp (632 kW) on the B3; Arriel 1 or Lycoming LTS101 on earlier models",
+    "rotorBlades": "3",
+    "rateOfClimb": "1,673 ft/min (8.5 m/s)",
+    "crew": "1",
+    "capacity": "5 passengers",
+    "firstFlight": {
+      "date": "1974-06-27",
+      "year": 1974
+    },
+    "serviceEntryDate": "Not published",
+    "retiredDate": null,
+    "numberBuilt": 7200,
+    "unitCost": {
+      "usd": 3300000,
+      "text": "$3.3M (2025 starting price, new H125)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "AS350B family",
+      "desc": "The Turbomeca Arriel-powered models, sold mainly outside North America. The first Arriel-engined prototype flew on 14th February 1975 with an Arriel 1A, and the AS350B was certified in France in October 1977. Later B-series models took more powerful Arriel engines, leading to the high-altitude B3 of 1997."
+    },
+    {
+      "code": "AS350C / D AStar",
+      "desc": "The North American versions with the Lycoming LTS101 turboshaft. The very first prototype, an AS350C, flew from Marignane on 27th June 1974 with this engine, and the AS350C received FAA certification in December 1977. These were sold as the AStar, the name still used for the type in North America."
+    },
+    {
+      "code": "AS350 B3 / B3e (H125)",
+      "desc": "The high-altitude version, with the Arriel 2B engine, first flown on 1st March 1997. A stripped-down B3 landed on Everest in 2005. The B3e is now sold by Airbus as the H125, and from March 2015 some were assembled in Columbus, Mississippi. An Indian assembly line with Tata opened in February 2026."
+    },
+    {
+      "code": "AS355 TwinStar / AS550 Fennec / EC130",
+      "desc": "Related types built from the AS350. The AS355 Écureuil 2, sold as the TwinStar, has two engines. The AS550 is the military version. The EC130 is a wider-cabin derivative with a fenestron tail rotor, an idea first tested on an AS350 prototype that flew on 6th February 1987."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Brazilian civil and government operators",
+      "role": "Police, utility & transport",
+      "status": "Active",
+      "since": "1970s",
+      "fleetSize": "More than 300 by 2011",
+      "homeBase": "Brazil"
+    },
+    {
+      "name": "US Customs Service",
+      "role": "Law enforcement",
+      "status": "Active",
+      "since": "Not published",
+      "fleetSize": "Largest single operator by 2007",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Royal Australian Navy",
+      "role": "Training & utility",
+      "status": "Retired",
+      "since": "1984",
+      "fleetSize": "Flown 1984-2017",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "UK Defence Helicopter Flying School",
+      "role": "Training",
+      "status": "Retired",
+      "since": "Not published",
+      "fleetSize": "Not published",
+      "homeBase": "United Kingdom"
+    },
+    {
+      "name": "Other operators",
+      "role": "Military, police, firefighting, tours & utility",
+      "status": "Active",
+      "since": "1970s",
+      "fleetSize": "Include the Danish Air Force (deployed to Iraq in 2007), Argentina (12 H125s ordered in 2015) and many Canadian firefighting operators",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "AS50",
+    "howToFind": "Search the type code AS50 for single-engine AS350s and H125s. They are common over cities, national parks and mountain areas, and many carry ADS-B."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the AS350 Écureuil / AStar / H125, with Didier Delsalle's Everest landings in 2005, the high-altitude rescues and the main variants and operators. Sources: Wikipedia, FAI, Vertical and This Day in Aviation.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "AStar",
+    "A-Star",
+    "Squirrel",
+    "H125",
+    "Airbus H125",
+    "AS350 B3",
+    "Ecureuil",
+    "Everest helicopter"
+  ],
+  "article": {
+    "overview": [
+      "The AS350 Écureuil is a French light utility helicopter with a single turboshaft engine and a three-bladed main rotor, developed by Aérospatiale in the early 1970s to replace the Alouette II. It was later built by Eurocopter and is now sold by Airbus Helicopters as the H125. It is called the AStar in North America and is also known in English as the Squirrel. {{ref:wiki-as350}}",
+      "The first prototype flew on 27th June 1974. The AS350 is widely used by police, tour, firefighting and utility operators, and a twin-engine version, the AS355, was developed from it. On 14th May 2005 an AS350 B3 flown by Didier Delsalle landed on the summit of Mount Everest, the only time a helicopter has done so. {{ref:wiki-as350}} {{ref:wiki-delsalle}}"
+    ],
+    "sections": [
+      {
+        "heading": "Development at Aérospatiale",
+        "paragraphs": [
+          "Aérospatiale began work on the AS350 in the early 1970s as a replacement for the Alouette II, with chief engineer René Mouille leading the project. The first prototype, an AS350C powered by a Lycoming LTS101 turboshaft, flew at Marignane on 27th June 1974. A second prototype with a Turbomeca Arriel 1A followed on 14th February 1975. {{ref:wiki-as350}}",
+          "The Arriel-engined AS350B was certified in France in October 1977, and the Lycoming-engined AS350C received its FAA certificate in December 1977. The Lycoming versions were sold in North America as the AStar. A prototype fitted with a fenestron tail rotor flew on 6th February 1987, an idea later used on the EC130 derivative. {{ref:wiki-as350}}"
+        ]
+      },
+      {
+        "heading": "The B3 & High-Altitude Work",
+        "paragraphs": [
+          "The AS350 B3, with the more powerful Arriel 2B engine, first flew on 1st March 1997. Vertical magazine credits the B3 with changing how helicopters operate in Nepal. In Canada AS350s fight fires with a Bambi bucket that holds up to 1,500 litres. {{ref:wiki-as350}} {{ref:vertical-everest}}",
+          "B3s have carried out rescues at heights where few helicopters can operate. One took place on Annapurna at 6,900 m in 2010. On 20th May 2013 an AS350 rescued the climber Sudarshan Gautam from 7,800 m on Everest, and on 2nd June 2014 one landed on Pico de Orizaba in Mexico at 5,636 m. {{ref:wiki-as350}}"
+        ]
+      },
+      {
+        "heading": "The Everest Landing",
+        "paragraphs": [
+          "To show what the B3 could do, Eurocopter test pilot Didier Delsalle flew a stripped-down production AS350 B3, c/n 3934, registered F-WQEX, from Lukla to the summit of Everest. The B3 was certified to a maximum operating altitude of 23,000 ft, and the summit is at 29,029 ft (8,848 m). In preparation, on 14th April 2005, Delsalle and the same aircraft set three time-to-climb records over Istres in France. {{ref:vertical-everest}} {{ref:tdia-delsalle}} {{ref:tdia-cn3934}}",
+          "At 07:08 local time on 14th May 2005 Delsalle touched down on the summit. The FAI required the helicopter to stay on the top for at least two minutes for a landing record. Wikipedia says he kept one skid on the snow for 3 minutes 50 seconds, and This Day in Aviation says he stayed about four minutes. He landed on the summit again the next day. Some accounts say this was because the recording equipment had failed on the first attempt, but the FAI says the data from the first landing was recorded. {{ref:wiki-delsalle}} {{ref:tdia-cn3934}} {{ref:sciencing-everest}} {{ref:fai-everest}}",
+          "The flight earned FAI world records for the highest landing and the highest take-off by a helicopter, both at 8,848 m, which Delsalle still held in 2025. During the same deployment he rescued two Japanese climbers at 16,000 ft. {{ref:wiki-delsalle}} {{ref:fai-everest}} {{ref:tdia-1658}}"
+        ]
+      },
+      {
+        "heading": "Operators",
+        "paragraphs": [
+          "By 2011 Brazil had more than 300 AS350s, and by 2007 the US Customs Service was the largest single operator. Military users have included the Royal Australian Navy, which flew them from 1984 to 2017, the UK's Defence Helicopter Flying School, and the Danish Air Force, which deployed them to Iraq in 2007. Argentina ordered 12 H125s in 2015. {{ref:wiki-as350}}",
+          "The type is built in several countries. Some H125s have been assembled in Columbus, Mississippi, the first of which was certified in March 2015. In January 2024 Airbus and Tata announced a partnership to build the H125 in India, and the final assembly line at Vemagal in Karnataka opened on 17th February 2026, with the first helicopter expected in 2027. {{ref:wiki-as350}}"
+        ]
+      },
+      {
+        "heading": "The H125 Today",
+        "paragraphs": [
+          "Airbus Helicopters now sells the AS350 B3e as the H125. In November 2025 Airbus and Østnes Helicopters, its Nordic distributor, announced an order for ten. In 2025 the Fairlifts price guide put a new H125 at around $3.3 million, and Controller listed new and near-new examples at between $3.25 million and $3.57 million in December 2026. {{ref:airbus-nordic}} {{ref:fairlifts-prices}} {{ref:controller-h125}}",
+          "Production figures for the family are not consistent: Wikipedia gives 7,200 for all Écureuil versions and 3,590 for the AS350 and military AS550 by 2009. {{ref:wiki-as350}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-as350",
+      "name": "Eurocopter AS350 Écureuil",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eurocopter_AS350_%C3%89cureuil"
+    },
+    {
+      "id": "wiki-delsalle",
+      "name": "Didier Delsalle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Didier_Delsalle"
+    },
+    {
+      "id": "vertical-everest",
+      "name": "Landing on Everest: Didier Delsalle Recalls his Record Flight",
+      "publisher": "Vertical",
+      "url": "https://verticalmag.com/features/landing-everest-didier-delsalle-recalls-record-flight/"
+    },
+    {
+      "id": "tdia-delsalle",
+      "name": "Didier Delsalle",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/tag/didier-delsalle/"
+    },
+    {
+      "id": "tdia-cn3934",
+      "name": "c/n 3934",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/tag/cn-3934/"
+    },
+    {
+      "id": "tdia-1658",
+      "name": "14 May 2005",
+      "publisher": "This Day in Aviation",
+      "url": "https://thisdayinaviation.com/?p=1658"
+    },
+    {
+      "id": "sciencing-everest",
+      "name": "The Only Time A Helicopter Landed On Top Of Mount Everest",
+      "publisher": "Sciencing",
+      "url": "https://www.sciencing.com/1859494/helicopter-landed-mount-everest"
+    },
+    {
+      "id": "fai-everest",
+      "name": "On top of the world: 20th anniversary of Delsalle's helicopter record",
+      "publisher": "FAI",
+      "url": "https://www-2025.fai.org/node/203754"
+    },
+    {
+      "id": "airbus-nordic",
+      "name": "Airbus H125 continues to meet growing Nordic demand with 10-unit contract",
+      "publisher": "Airbus",
+      "url": "https://www.airbus.com/en/newsroom/press-releases/2025-11-airbus-h125-continues-to-meet-growing-nordic-demand-with-10-unit"
+    },
+    {
+      "id": "fairlifts-prices",
+      "name": "A Guide to 2025 Helicopter Prices",
+      "publisher": "Fairlifts",
+      "url": "https://www.fairlifts.com/helicopters/guide-to-2023-helicopter-prices"
+    },
+    {
+      "id": "controller-h125",
+      "name": "Airbus H125 For Sale",
+      "publisher": "Controller",
+      "url": "https://www.controller.com/listings/for-sale/airbus/h125/aircraft"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Landing on Everest: Didier Delsalle Recalls his Record Flight - Vertical",
+      "url": "https://verticalmag.com/features/landing-everest-didier-delsalle-recalls-record-flight/"
+    },
+    {
+      "name": "20th anniversary of Delsalle's helicopter record - FAI",
+      "url": "https://www-2025.fai.org/node/203754"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1974-06-27",
+      "title": "First flight at Marignane",
+      "tag": "First flight",
+      "summary": "The first prototype, an AS350C with a Lycoming LTS101 engine, flew for the first time.",
+      "source": "https://en.wikipedia.org/wiki/Eurocopter_AS350_%C3%89cureuil"
+    },
+    {
+      "date": "2005-04-14",
+      "title": "Three time-to-climb records over Istres",
+      "tag": "Record",
+      "summary": "During trials for the Everest flight, Didier Delsalle and AS350 B3 F-WQEX set three time-to-climb world records.",
+      "source": "https://www.thisdayinaviation.com/tag/f-wqex/"
+    },
+    {
+      "date": "2005-05-14",
+      "title": "Landing on the summit of Everest",
+      "tag": "Record",
+      "summary": "Delsalle landed F-WQEX on the 8,848 m summit at 07:08 local time, setting FAI records for the highest helicopter landing and take-off. He repeated the landing the next day.",
+      "source": "https://www-2025.fai.org/node/203754"
+    },
+    {
+      "date": "2013-05-20",
+      "title": "Rescue at 7,800 m on Everest",
+      "tag": "Rescue",
+      "summary": "An AS350 rescued the climber Sudarshan Gautam from 7,800 m on Everest.",
+      "source": "https://en.wikipedia.org/wiki/Eurocopter_AS350_%C3%89cureuil"
+    },
+    {
+      "date": "2014-06-02",
+      "title": "Landing on Pico de Orizaba",
+      "tag": "Notable flight",
+      "summary": "An AS350 landed on Pico de Orizaba in Mexico at 5,636 m.",
+      "source": "https://en.wikipedia.org/wiki/Eurocopter_AS350_%C3%89cureuil"
+    }
+  ]
+}

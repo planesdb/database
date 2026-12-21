@@ -1,0 +1,301 @@
+{
+  "name": "S-64 Skycrane",
+  "fullName": "Sikorsky S-64 Skycrane / CH-54 Tarhe / Erickson Air-Crane",
+  "manufacturer": "Sikorsky Aircraft (now Erickson Inc.)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "helicopters",
+    "cargo"
+  ],
+  "role": "Heavy-Lift Flying Crane / Firefighting Helitanker",
+  "tagline": "The Sikorsky S-64 Skycrane is an American twin-turbine heavy-lift helicopter built as a 'flying crane', with a thin fuselage spine and no cabin, so loads hang beneath it. It first flew on 9th May 1962, served the U.S. Army as the CH-54 Tarhe, and is now built and flown by Erickson as the S-64 Air-Crane firefighting helitanker.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": true,
+  "quickFacts": [
+    "In Vietnam, CH-54s reportedly recovered more than 380 downed aircraft.",
+    "On 20th April 1965 a CH-54A carried 90 people in its detachable pod, a record at the time.",
+    "In 1971 a CH-54 set a level-flight altitude record of 36,000 ft that still stood in 2014.",
+    "The Air-Crane's tank holds 2,650 US gallons, and its snorkel can refill it from a lake or the sea in less than a minute.",
+    "In Australia an Air-Crane nicknamed 'Elvis' saved 14 firefighters trapped in the Burragorang Valley.",
+    "It carries everything outside the fuselage, which left it unarmed and vulnerable in Vietnam, where it was pulled back to rear-area work as Chinooks arrived."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the CH-54A, from Wikipedia. No service ceiling was found. The cost is CPI-adjusted from the $13 million the U.S. Army paid in 1963 for six evaluation aircraft, about $2.17 million each, according to the Sikorsky Archives. Wikipedia says the Army procured 105 CH-54s, but its own breakdown (6 YCH-54As, 54 CH-54As and 29 CH-54Bs built) adds up to 89. The number built (100) is the figure in Wikipedia's S-64 article. Sources disagree on the year of Elvis's Burragorang Valley rescue: AIN gives 2001 and Erickson 2002.",
+    "maxSpeed": {
+      "mph": 150,
+      "text": "130 kn (150 mph / 240 km/h)"
+    },
+    "cruiseSpeed": "120 mph (190 km/h)",
+    "range": {
+      "miles": 230,
+      "text": "230 mi (370 km)"
+    },
+    "serviceCeiling": {
+      "ft": null,
+      "text": "Not published - level-flight altitude record of 36,000 ft (1971)"
+    },
+    "mainRotorDiameter": {
+      "ft": 72,
+      "text": "72 ft (21.95 m)"
+    },
+    "length": {
+      "ft": 89,
+      "text": "88 ft 6 in (26.97 m)"
+    },
+    "height": {
+      "ft": 25,
+      "text": "25 ft 5 in (7.75 m)"
+    },
+    "weight": "empty: 19,800 lb (8,981 kg); MTOW: 47,000 lb (21,319 kg)",
+    "engines": "2 × Pratt & Whitney T73-P-700 turboshafts, 4,800 shp each (CH-54A); later S-64Fs use Pratt & Whitney JFTD12-5A engines",
+    "rateOfClimb": "1,330 ft/min (6.8 m/s)",
+    "externalLoad": "25,000 lb (11,340 kg) payload; firefighting tank 2,650 US gal (10,031 L)",
+    "crew": "3",
+    "capacity": "External loads only, or up to 87 troops in the detachable pod",
+    "firstFlight": {
+      "date": "1962-05-09",
+      "year": 1962
+    },
+    "serviceEntryDate": "Not published - first six bought for evaluation in June 1963",
+    "retiredDate": null,
+    "numberBuilt": 100,
+    "unitCost": {
+      "usd": 23800000,
+      "text": "~$23.8M in 2026 dollars (CPI-adjusted, 1963 Army price)",
+      "inflationText": "Army paid $13M for six (1963)"
+    }
+  },
+  "variants": [
+    {
+      "code": "CH-54A Tarhe",
+      "desc": "The U.S. Army's first production version, following six YCH-54A pre-production aircraft bought for evaluation in 1963. Fifty-four CH-54As were ordered. In Vietnam they moved artillery, bulldozers and patrol boats, recovered downed aircraft and dropped 10,000 lb bombs to clear landing zones. Erickson's S-64E is an upgraded CH-54A."
+    },
+    {
+      "code": "CH-54B Tarhe",
+      "desc": "An uprated version of the CH-54A. Thirty-seven were ordered and 29 built. CH-54s set climb and altitude records, including a 36,000 ft level-flight record in 1971. Army National Guard units flew the type until 10th January 1993. Erickson's S-64F is an upgraded CH-54B with Pratt & Whitney JFTD12-5A engines."
+    },
+    {
+      "code": "S-64E / S-64F Air-Crane",
+      "desc": "Erickson's civil versions after it bought the type certificate from Sikorsky in 1992. Erickson has made more than 1,350 changes to the airframe, instruments and payload systems. Seventeen S-64Es (upgraded CH-54As plus one new build) and 13 S-64Fs (upgraded CH-54Bs) are listed, and Erickson has also started building new airframes for the first time since the late 1960s."
+    },
+    {
+      "code": "S-64F+ and S-64B (proposed)",
+      "desc": "Two versions that were not built in numbers. The three-engine S-64B of 1968 was not pursued but led to the CH-53E. The S-64F+, announced at HAI Heli-Expo in 2020, would add a modern engine, new composite main rotor blades, an updated cockpit and flight controls, and an option to fly without a pilot."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Army / Army Reserve / Army National Guard",
+      "role": "Heavy lift (CH-54 Tarhe)",
+      "status": "Retired",
+      "since": "1963",
+      "fleetSize": "Up to 105 procured; flown by the Army until the 1970s-80s and the National Guard until 10th January 1993",
+      "homeBase": "United States, including National Guard units in Alaska, Alabama, Connecticut, Georgia, Kansas, Mississippi, Nevada and Pennsylvania"
+    },
+    {
+      "name": "Erickson Inc. (Erickson Air-Crane)",
+      "role": "Firefighting, heavy lift & manufacturer",
+      "status": "Active",
+      "since": "1992",
+      "fleetSize": "About 20 worldwide (2019), the largest S-64 fleet",
+      "homeBase": "Central Point, Oregon (now Portland)"
+    },
+    {
+      "name": "Korea Forest Service",
+      "role": "Firefighting",
+      "status": "Active",
+      "since": "Not published",
+      "fleetSize": "6",
+      "homeBase": "South Korea"
+    },
+    {
+      "name": "Other civil operators",
+      "role": "Heavy lift & firefighting",
+      "status": "Mixed",
+      "since": "1970s",
+      "fleetSize": "Helicopter Express, Helicopter Transport Services, Evergreen Helicopters (bought by Erickson), Columbia Helicopters (no longer flies them) and the Los Angeles City Fire Department (contract)",
+      "homeBase": "United States"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "S64",
+    "howToFind": "Search the type code S64. Erickson Air-Cranes show up most often over wildfires in the western United States and southern Europe, and over Australia during its fire season."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Sikorsky S-64 Skycrane and CH-54 Tarhe - Vietnam recoveries, the 90-person pod flight and altitude records, and its second life as Erickson's Air-Crane, including Elvis in Australia. Sources: Wikipedia, the Sikorsky Archives, AIN and Erickson.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "CH-54",
+    "CH-54 Tarhe",
+    "Tarhe",
+    "Skycrane",
+    "Air-Crane",
+    "Aircrane",
+    "Erickson",
+    "Elvis",
+    "flying crane",
+    "helitanker"
+  ],
+  "article": {
+    "overview": [
+      "The Sikorsky S-64 Skycrane is an American heavy-lift helicopter with two turboshaft engines, built as a 'flying crane': its fuselage is little more than a spine with a cockpit at the front, and loads hang beneath it or clip into a detachable pod. It was developed from the piston-engined S-60 and first flew on 9th May 1962. The U.S. Army flew it as the CH-54 Tarhe. {{ref:wiki-ch54}} {{ref:wiki-s64}}",
+      "After the Army retired it, Erickson bought the type certificate in 1992. Erickson now builds the S-64 Air-Crane and runs the largest fleet, mostly as firefighting helitankers with a 2,650-gallon water tank, working in the United States, Australia, Europe and South Korea. {{ref:wiki-ch54}} {{ref:erickson-fire}} {{ref:ain-2020}}"
+    ],
+    "sections": [
+      {
+        "heading": "From the S-60 to the CH-54",
+        "paragraphs": [
+          "Sikorsky's piston-engined S-60 flying crane of the late 1950s led to the turbine-powered S-64, which was already in development as a civil helicopter when the Army's CH-54 was conceived. The first of three prototypes flew on 9th May 1962. In June 1963 the Army bought six for evaluation at a cost of $13 million and designated them CH-54A Tarhe, after an 18th-century Wyandot chief nicknamed 'The Crane'. West Germany also bought two for evaluation. {{ref:wiki-ch54}} {{ref:sikorsky-archives}} {{ref:migflug-ch54}}",
+          "Six YCH-54As were followed by orders for 54 CH-54As and 37 of the uprated CH-54B, of which 29 were built. Wikipedia gives the Army's total as 105, although those figures add up to 89. Each Skycrane carried a crew of three and could lift a 25,000 lb payload. {{ref:wiki-ch54}}"
+        ]
+      },
+      {
+        "heading": "Vietnam & the People Pod",
+        "paragraphs": [
+          "Four of the six evaluation aircraft went to Vietnam. There CH-54s moved M101 howitzers, bulldozers and patrol boats, and they reportedly recovered more than 380 downed aircraft. Under the Combat Trap programme they dropped 10,000 lb bombs to clear landing zones. With no armament, the Skycranes were vulnerable, and as more powerful Chinooks arrived they were pulled back to rear-area work. {{ref:sikorsky-archives}} {{ref:wiki-ch54}} {{ref:migflug-ch54}}",
+          "The Skycrane could also carry a detachable 'people pod'. On 20th April 1965 a CH-54A carried 90 people, its 3 crew and 87 troops, a record at the time. {{ref:wiki-ch54}}"
+        ]
+      },
+      {
+        "heading": "Records & Army Retirement",
+        "paragraphs": [
+          "CH-54s set several world records. In 1971 one reached 36,000 ft (11,000 m) in level flight, and the type also held the records for the fastest climbs to 3,000, 6,000 and 9,000 m. All were still standing in 2014. {{ref:wiki-ch54}}",
+          "Chinooks replaced the CH-54 in regular Army units during the 1980s, though the infobox gives the 1970s for its Army retirement. Army Reserve and National Guard units kept flying it in several states, and the National Guard made the last military CH-54 flight on 10th January 1993. A proposed three-engine version, the S-64B of 1968, was not built, but the work led to the CH-53E. {{ref:wiki-ch54}}"
+        ]
+      },
+      {
+        "heading": "Erickson's Air-Crane",
+        "paragraphs": [
+          "Civil operators bought many CH-54s after the military retired them. In 1992 Erickson Air-Crane of Central Point, Oregon, bought the type certificate and manufacturing rights from Sikorsky and renamed the helicopter the S-64 Air-Crane. Most Air-Cranes flying are rebuilt CH-54s: CH-54As become S-64Es and CH-54Bs become S-64Fs. Erickson has made more than 1,350 changes to the design and designed its own computer-controlled water tank. {{ref:wiki-ch54}} {{ref:wiki-s64}} {{ref:ain-2020}} {{ref:aopa-newbuild}}",
+          "The firefighting tank holds 2,650 US gallons (10,031 litres), and a 'sea snorkel' refills it from fresh or salt water in less than 30 seconds by Erickson's figure. Erickson says an Air-Crane can drop more than 25,000 gallons an hour. In 2020 the company announced it would build new Air-Cranes and offer the S-64F+, with a modern engine, composite rotor blades and an option to fly without a pilot, and Aviation Week reported the first new-build S-64 since the late 1960s. {{ref:erickson-fire}} {{ref:aopa-newbuild}} {{ref:avweek-newbuild}}"
+        ]
+      },
+      {
+        "heading": "Elvis & Australia's Bushfires",
+        "paragraphs": [
+          "Erickson first brought Air-Cranes to Australia for the 1997-98 fire season, starting with one called 'Millie'. Erickson names each of its Air-Cranes, and the best known is 'Elvis', N179AC, an S-64F that holds about 9,500 litres of water. In the Burragorang Valley in New South Wales, Elvis saved the lives of 14 trapped firefighters, an event AIN dates to 2001 and Erickson to 2002. {{ref:erickson-australia}} {{ref:wiki-elvis}} {{ref:ain-2020}}",
+          "On 28th January 2019 Erickson lost the 1967-built S-64E 'Christine', N173AC, while fighting fires in Gippsland, Victoria. All three crew survived, and three other Air-Cranes in Australia were grounded for a safety review. In the 2019-20 bushfire season six Air-Cranes worked in Australia with Erickson's partner Kestrel Aviation. {{ref:ain-2019}} {{ref:ain-2020}} {{ref:erickson-australia}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-ch54",
+      "name": "Sikorsky CH-54 Tarhe",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_CH-54_Tarhe"
+    },
+    {
+      "id": "wiki-s64",
+      "name": "Sikorsky S-64 Skycrane",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.com/wiki/S-64"
+    },
+    {
+      "id": "sikorsky-archives",
+      "name": "Sikorsky Product History",
+      "publisher": "Sikorsky Archives",
+      "url": "https://sikorskyarchives.com/?p=5203"
+    },
+    {
+      "id": "migflug-ch54",
+      "name": "Sikorsky CH-54 Tarhe - History, Specs & Stories",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/ch-54-tarhe/"
+    },
+    {
+      "id": "erickson-fire",
+      "name": "Aerial Firefighting",
+      "publisher": "Erickson",
+      "url": "https://ericksoninc.com/services/commercial/fire-fighting"
+    },
+    {
+      "id": "erickson-australia",
+      "name": "Commemorating 25 Years in Australia",
+      "publisher": "Erickson",
+      "url": "https://ericksoninc.com/erickson-edge/history/commemorating-25-years-in-australia/"
+    },
+    {
+      "id": "ain-2020",
+      "name": "Erickson Flying Six Air Cranes on Australian Fires",
+      "publisher": "AIN",
+      "url": "https://backend.ainonline.com/aviation-news/general-aviation/2020-01-04/erickson-flying-six-air-cranes-australian-fires"
+    },
+    {
+      "id": "ain-2019",
+      "name": "Erickson Aircrane Lost in Australia, Crew Safe",
+      "publisher": "AIN",
+      "url": "https://ainonline.com/aviation-news/general-aviation/2019-01-29/erickson-aircrane-lost-australia-crew-safe"
+    },
+    {
+      "id": "aopa-newbuild",
+      "name": "Erickson to build new Air Cranes",
+      "publisher": "AOPA",
+      "url": "https://www.aopa.org/news-and-media/all-news/2020/january/29/erickson-to-build-new-air-cranes"
+    },
+    {
+      "id": "avweek-newbuild",
+      "name": "Erickson Producing First New-Build Aircrane",
+      "publisher": "Aviation Week",
+      "url": "https://aviationweek.com/business-aviation/aircraft-propulsion/erickson-producing-first-new-build-aircrane"
+    },
+    {
+      "id": "wiki-elvis",
+      "name": "Elvis (helicopter)",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elvis_(helicopter)"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Commemorating 25 Years in Australia - Erickson",
+      "url": "https://ericksoninc.com/erickson-edge/history/commemorating-25-years-in-australia/"
+    },
+    {
+      "name": "Sikorsky CH-54 Tarhe - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sikorsky_CH-54_Tarhe"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1962-05-09",
+      "title": "First flight",
+      "tag": "First flight",
+      "summary": "The first of three S-64 prototypes flew.",
+      "source": "https://en.wikipedia.org/wiki/Sikorsky_CH-54_Tarhe"
+    },
+    {
+      "date": "1965-04-20",
+      "title": "90 people carried in one flight",
+      "tag": "Record",
+      "summary": "A CH-54A carried its 3 crew and 87 troops in its pod, a record at the time.",
+      "source": "https://en.wikipedia.org/wiki/Sikorsky_CH-54_Tarhe"
+    },
+    {
+      "date": "1993-01-10",
+      "title": "Last military flight",
+      "tag": "Retirement",
+      "summary": "The Army National Guard made its final CH-54 flight.",
+      "source": "https://en.wikipedia.org/wiki/Sikorsky_CH-54_Tarhe"
+    },
+    {
+      "date": "2019-01-28",
+      "title": "Air-Crane 'Christine' lost in Gippsland",
+      "tag": "Crash",
+      "summary": "Erickson S-64E N173AC crashed while fighting fires in Victoria, Australia. All three crew survived, and three other Air-Cranes in Australia were grounded for a safety review.",
+      "source": "https://ainonline.com/aviation-news/general-aviation/2019-01-29/erickson-aircrane-lost-australia-crew-safe",
+      "fatalities": 0
+    }
+  ]
+}

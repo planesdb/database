@@ -1,0 +1,261 @@
+{
+  "name": "XH-17 Flying Crane",
+  "fullName": "Hughes XH-17 Flying Crane",
+  "manufacturer": "Hughes Aircraft (Hughes Tool Company Aircraft Division)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": ["helicopters", "cargo"],
+  "role": "Experimental Heavy-Lift Helicopter",
+  "tagline": "The Hughes XH-17 Flying Crane is an American experimental heavy-lift helicopter built by Hughes for the U.S. Air Force, with a two-bladed rotor driven by jets at the blade tips. It first flew publicly on 23rd October 1952 at Culver City, and its rotor, about 130 ft across, is still the largest ever flown on a helicopter.",
+  "status": "Retired",
+  "condition": "Scrapped",
+  "inProduction": false,
+  "quickFacts": [
+    "Its main rotor, given as 130 to 134 ft across, is the largest ever flown on a helicopter.",
+    "Each of its two rotor blades weighed about 5,000 lb, and the rotor turned at only 88 rpm.",
+    "Hughes built it partly from other aircraft: B-25 front wheels, C-54 rear wheels, a B-29 bomb-bay fuel tank, a Waco CG-15 glider cockpit and an H-19 tail rotor.",
+    "Its crew nicknamed it 'The Monster', and the press called it a giant Fourth of July pinwheel and a mammoth water spider.",
+    "Its blades had a design life of just 10 flight hours, and it was grounded for good when they reached it in December 1955.",
+    "It was Hughes's first helicopter, and the company's helicopter line led 30 years later to the AH-64 Apache."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia. Its text gives the rotor diameter as 134 ft and its specifications as 130 ft, and the Smithsonian's Air & Space magazine quotes the project engineer describing a 130 ft rotor. Wikipedia also says the XH-17 flew at more than 50,000 lb gross weight in 1953, against a 43,500 lb maximum take-off weight in its specifications. The first flight date given is the official public flight on 23rd October 1952; it had first hovered on 16th September 1952. Sources disagree on when Hughes took over the project: Wikipedia says August 1947, and This Day in Aviation and Air & Space say it was bought for $250,000 after Kellett's bankruptcy in 1948-49. No unit cost was published.",
+    "maxSpeed": {
+      "mph": 90,
+      "text": "78 kn (90 mph / 145 km/h)"
+    },
+    "cruiseSpeed": "85 mph (137 km/h)",
+    "range": {
+      "miles": 30,
+      "text": "30 mi (48 km)"
+    },
+    "serviceCeiling": {
+      "ft": 13100,
+      "text": "13,100 ft (3,993 m)"
+    },
+    "mainRotorDiameter": {
+      "ft": 130,
+      "text": "130 ft (39.6 m) in Wikipedia's specifications, 134 ft (40.8 m) in its text - two blades"
+    },
+    "length": {
+      "ft": 53,
+      "text": "53 ft 3.6 in (16.24 m)"
+    },
+    "height": {
+      "ft": 30,
+      "text": "30 ft 1.2 in (9.17 m)"
+    },
+    "weight": "empty: 28,562 lb (12,955 kg); gross: 31,270 lb (14,184 kg); MTOW: 43,500 lb (19,731 kg)",
+    "engines": "2 × General Electric 7E-TG-180-XR-17A gas generators (derived from the J35 turbojet), supplying air through the hollow blades to tip burners",
+    "rotorBlades": "2, about 5,000 lb each, with pressure-jet burners at the tips",
+    "externalLoad": "10,284 lb (4,665 kg) demonstrated",
+    "crew": "3 (pilot, co-pilot, flight test engineer)",
+    "capacity": "None - research aircraft for external loads",
+    "firstFlight": {
+      "date": "1952-10-23",
+      "year": 1952
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1955",
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - Hughes bought the unfinished project for $250,000, but no total cost was published",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Kellett XR-17 / XH-17",
+      "desc": "The original design by Kellett, a Pennsylvania rotorcraft company, for a large flying crane. Kellett won a contract on 27th August 1947 to build a test rig of the rotor system, and the design was redesignated XH-17 in June 1948. When Kellett ran into financial trouble the unfinished project, its test rig and some of its engineers went to Hughes in Culver City."
+    },
+    {
+      "code": "Hughes XH-17 Flying Crane",
+      "desc": "The only aircraft built, serial 50-1842. Hughes finished it with a two-bladed tip-jet rotor about 130 ft across, using parts taken from other aircraft. It hovered for the first time on 16th September 1952, made its official first flight on 23rd October 1952, and was tested for three years until its rotor blades reached their 10-hour design life in December 1955."
+    },
+    {
+      "code": "Hughes XH-28 (cancelled)",
+      "desc": "A larger derivative planned as a production heavy-lift helicopter, with a maximum weight of 104,000 lb. Hughes built a wooden mock-up, but the programme was cancelled and no XH-28 was ever built. The XH-17 had shown that the tip-jet drive was too inefficient and the aircraft too cumbersome to put into production."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Hughes Aircraft / Hughes Tool Company",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1952",
+      "fleetSize": "1",
+      "homeBase": "Hughes Airport, Culver City, California"
+    },
+    {
+      "name": "United States Air Force",
+      "role": "Sponsor (Air Research and Development Headquarters)",
+      "status": "Retired",
+      "since": "1952",
+      "fleetSize": "1 (serial 50-1842)",
+      "homeBase": "Culver City, California"
+    }
+  ],
+  "survivors": {
+    "intro": "None. The only XH-17 was grounded in December 1955 and later scrapped.",
+    "airframes": []
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The only XH-17 last flew in 1955 and was scrapped."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Hughes XH-17 Flying Crane - the biggest rotor ever flown, the parts borrowed from other aircraft, Gale Moore's first flights in 1952 and why it was grounded in 1955. Sources: Wikipedia, Air & Space/Smithsonian and This Day in Aviation.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "XH-17",
+    "Flying Crane",
+    "Hughes Flying Crane",
+    "Kellett XR-17",
+    "XR-17",
+    "tip jet helicopter",
+    "largest rotor",
+    "The Monster",
+    "Howard Hughes"
+  ],
+  "article": {
+    "overview": [
+      "The Hughes XH-17 Flying Crane is an American experimental heavy-lift helicopter, built by the aircraft division of Howard Hughes's Hughes Tool Company for the U.S. Air Force. It had a single two-bladed main rotor about 130 ft across, driven by burners at the blade tips fed with air from two gas generators. Test pilot Gale Moore made its official first flight at Culver City, California, on 23rd October 1952. {{ref:wiki-xh17}} {{ref:airspace-xh17}} {{ref:tdia-50-1842}}",
+      "The XH-17 still holds the record for the largest rotor system ever flown. In 1953 it flew at a gross weight of more than 50,000 lb, but its drive system was inefficient, and it was too cumbersome to put into production. It was grounded in December 1955 when its blades reached their design life, and later scrapped. {{ref:wiki-xh17}} {{ref:tdia-grounded}}"
+    ],
+    "sections": [
+      {
+        "heading": "Kellett's Sky Crane",
+        "paragraphs": [
+          "The XH-17 began as a design by Kellett, a Pennsylvania rotorcraft company, for a giant flying crane, first known as the XR-17. It had to be easy to take apart and carry on ordinary trailer trucks. On 27th August 1947 Kellett was given a contract to build a test rig of the rotor system, and in June 1948 the design was redesignated XH-17. {{ref:autopian-xh17}} {{ref:tdia-50-1842}}",
+          "Kellett ran into financial trouble, and the unfinished project went to Hughes. Wikipedia dates the sale to August 1947, while This Day in Aviation says Hughes bought the incomplete helicopter for $250,000 after Kellett entered bankruptcy and moved it to Culver City in 1949. Hughes took on many of Kellett's engineers, and work resumed in March 1949. Howard Hughes was then best known for his H-4 Hercules flying boat, which had made its only flight on 2nd November 1947. {{ref:wiki-xh17}} {{ref:tdia-50-1842}} {{ref:teletype-xh17}} {{ref:airspace-xh17}}"
+        ]
+      },
+      {
+        "heading": "Tip Jets & Borrowed Parts",
+        "paragraphs": [
+          "The XH-17's rotor was driven from its tips. Two General Electric gas generators, derived from the J35 turbojet, pumped compressed air through ducts and up the hollow blades. At the tips, fuel was injected through GE 33F pressure-jet burners and ignited to produce thrust, turning the rotor at about 88 rpm. Each fully articulated blade weighed about 5,000 lb. Because the rotor was not driven through a shaft, it produced no torque on the fuselage, so only a small tail rotor was needed for steering. {{ref:tdia-50-1842}} {{ref:shuaero-xh17}} {{ref:tdia-moore}}",
+          "Hughes, like Kellett before it, built much of the aircraft from parts of other types. The front wheels came from a B-25 bomber, the rear wheels from a C-54 transport, the fuel tank from a B-29's bomb bay, the cockpit from a Waco CG-15 glider and the tail rotor from a Sikorsky H-19. The finished helicopter was 53 ft long and stood 30 ft tall. {{ref:wiki-xh17}} {{ref:airspace-xh17}}"
+        ]
+      },
+      {
+        "heading": "Gale Moore & the First Flights",
+        "paragraphs": [
+          "Gale Moore had joined Los Angeles Airways in 1948 to fly Sikorsky S-51s before moving to Hughes, and the Smithsonian's Air & Space magazine describes him as the only pilot to fly the XH-17. On 16th September 1952 he hovered it for the first time, rising only about a foot. The Los Angeles Times reported that it had been airborne frequently in the following weeks, watched by thousands of people from the nearby highways, though Moore called these 'bounce drills' rather than flights. {{ref:airspace-xh17}} {{ref:tdia-moore}}",
+          "The official first flight took place at Hughes Airport in Culver City on 23rd October 1952, in front of newsreel cameras, photographers and reporters, with Howard Hughes there to watch. Moore flew with co-pilot Chalmer Bowen and flight test engineer Wallace Marion. The XH-17 reached 45 mph, flew backwards and turned through 360 degrees. Flames shot from the blade tips when the burners lit, and the Los Angeles Times wrote that the blades sounded like \"hundreds of artillery shells in flight\". Its crew called it 'The Monster'. {{ref:tdia-50-1842}} {{ref:tdia-moore}} {{ref:airspace-xh17}} {{ref:unlv-xh17}}"
+        ]
+      },
+      {
+        "heading": "Heavy Lifting & Grounding",
+        "paragraphs": [
+          "Hughes tested the XH-17 at Culver City for three years. In 1953 it flew at a gross weight of more than 50,000 lb, and it demonstrated a payload of 10,284 lb. Its performance was modest: a top speed of 90 mph, a cruising speed of 85 mph and a range of only 30 miles. {{ref:wiki-xh17}}",
+          "The rotor blades had a design life of just 10 flight hours, and when they reached it in December 1955 the XH-17 was grounded. It never flew again and was later scrapped. Wikipedia sums up the result: the drive system was inefficient and the aircraft too cumbersome to justify production. {{ref:tdia-grounded}} {{ref:shuaero-xh17}} {{ref:wiki-xh17}}"
+        ]
+      },
+      {
+        "heading": "The XH-28 & Hughes Helicopters",
+        "paragraphs": [
+          "Hughes planned a larger derivative, the XH-28, with a maximum weight of 104,000 lb. A wooden mock-up was built, but the programme was cancelled and none were made. {{ref:wiki-xh17}}",
+          "The XH-17 was the first of many helicopters built by Hughes. About 30 years after the Flying Crane its helicopter line produced the AH-64 Apache. {{ref:airspace-xh17}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-xh17",
+      "name": "Hughes XH-17",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hughes_XH-17"
+    },
+    {
+      "id": "airspace-xh17",
+      "name": "The Flying Crane",
+      "publisher": "Air & Space / Smithsonian",
+      "url": "https://www.smithsonianmag.com/military-aviation/the-flying-crane-2794945/"
+    },
+    {
+      "id": "tdia-50-1842",
+      "name": "50-1842",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/tag/50-1842/"
+    },
+    {
+      "id": "tdia-moore",
+      "name": "Gale Joseph Moore",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/tag/gale-joseph-moore/"
+    },
+    {
+      "id": "tdia-grounded",
+      "name": "General Electric 7E-TG-180-XR-17A",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/tag/general-electric-7e-tg-180-xr-17a/"
+    },
+    {
+      "id": "shuaero-xh17",
+      "name": "Hughes XH-17, 50-1842",
+      "publisher": "Shu Aero",
+      "url": "https://shu-aero.com/AeroPhotos_Shu_Aero/Aircraft_F/Hughes/XH_17_01.html"
+    },
+    {
+      "id": "autopian-xh17",
+      "name": "The biggest rotor helicopter in the world could lift over 10,000 pounds",
+      "publisher": "The Autopian",
+      "url": "https://www.theautopian.com/the-biggest-rotor-helicopter-in-the-world-could-lift-over-10000-pounds-and-be-heard-from-eight-miles-away/"
+    },
+    {
+      "id": "teletype-xh17",
+      "name": "Hughes XH-17",
+      "publisher": "Teletype",
+      "url": "https://teletype.in/@valmow/hughes_xh17"
+    },
+    {
+      "id": "unlv-xh17",
+      "name": "Howard Hughes standing under the blade of the XH-17 Flying Crane, 1952",
+      "publisher": "UNLV Special Collections",
+      "url": "https://special.library.unlv.edu/ark%3A/62930/d1s46hc94"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "The Flying Crane - Air & Space / Smithsonian",
+      "url": "https://www.smithsonianmag.com/military-aviation/the-flying-crane-2794945/"
+    },
+    {
+      "name": "Hughes XH-17 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hughes_XH-17"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1952-09-16",
+      "title": "First hover",
+      "tag": "Test programme",
+      "summary": "Gale Moore lifted the XH-17 about a foot off the ground, technically its first flight. Weeks of 'bounce drills' followed before the official first flight.",
+      "source": "https://www.smithsonianmag.com/military-aviation/the-flying-crane-2794945/"
+    },
+    {
+      "date": "1952-10-23",
+      "title": "Official first flight at Culver City",
+      "tag": "First flight",
+      "summary": "In front of the press and Howard Hughes, Moore, Chalmer Bowen and Wallace Marion flew the XH-17 at up to 45 mph, flying backwards and turning through 360 degrees.",
+      "source": "https://www.thisdayinaviation.com/tag/gale-joseph-moore/"
+    },
+    {
+      "date": "1955-12-01",
+      "title": "Grounded at the end of its blade life",
+      "tag": "Retirement",
+      "summary": "Testing stopped in December 1955 when the rotor blades reached their 10-hour design life. The XH-17 was later scrapped.",
+      "source": "https://www.thisdayinaviation.com/tag/general-electric-7e-tg-180-xr-17a/"
+    }
+  ]
+}

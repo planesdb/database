@@ -1,0 +1,346 @@
+{
+  "name": "Bell 47",
+  "fullName": "Bell 47",
+  "manufacturer": "Bell Aircraft (later Bell Helicopter)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "helicopters"
+  ],
+  "role": "Light Utility Helicopter",
+  "tagline": "The Bell 47 is an American single-engine, two-bladed light helicopter designed by Arthur M. Young and built by Bell from 1946 to 1974. On 8th March 1946 it became the first helicopter certified for civil use, and more than 5,600 were built, including the H-13 Sioux flown by the U.S. Army in Korea.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "It was the first helicopter in the world to be certified for civil use, on 8th March 1946.",
+    "In 1952 Elton J. Smith flew one 1,217 miles non-stop from Texas to Buffalo, New York, a distance record for piston helicopters that still stood in 2018.",
+    "KTLA's Telecopter, the first TV news helicopter, was a Bell 47: on its first flight the inventor climbed onto the skid at 1,500 ft to fix a failed vacuum tube.",
+    "NASA trained Apollo astronauts on Bell 47s, and Gene Cernan crashed one into Florida's Indian River in 1971 before flying to the Moon.",
+    "A 47G appears on the cover of ABBA's 1976 album Arrival and is now at the ABBA Museum in Stockholm.",
+    "A new price of around $25,000 in 1946 meant few early buyers, and Bell's sales only took off after the Korean War."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the 280 hp turbocharged Bell 47G-3B, from Wikipedia. No service ceiling was found in the sources checked. Wikipedia gives the civil certification date as 8th March 1946, while Vertical magazine gives 8th April 1946 for the CAA's type certificate H-1. Only one Bell 47 was listed for sale with a price on Controller in December 2026 (a 1957 47G-2 at $165,000), too few for a market average, so the cost is the reported 1946 new price of a 47B, CPI-adjusted. That figure comes from MiGFlug, citing an archive, and the Pima Air & Space Museum gives the price as over $20,000.",
+    "maxSpeed": {
+      "mph": 105,
+      "text": "91 kn (105 mph / 169 km/h)"
+    },
+    "cruiseSpeed": "84 mph (135 km/h)",
+    "range": {
+      "miles": 246,
+      "text": "246 mi (396 km)"
+    },
+    "serviceCeiling": {
+      "ft": null,
+      "text": "Not published"
+    },
+    "mainRotorDiameter": {
+      "ft": 37,
+      "text": "37 ft 2 in (11.33 m)"
+    },
+    "length": {
+      "ft": 32,
+      "text": "31 ft 7 in (9.63 m)"
+    },
+    "height": {
+      "ft": 9,
+      "text": "9 ft 3 in (2.82 m)"
+    },
+    "weight": "empty: 1,893 lb (859 kg); MTOW: 2,950 lb (1,338 kg)",
+    "engines": "1 × Lycoming TVO-435-F1A turbocharged six-cylinder piston engine, 280 hp (209 kW) - models across the production run used Franklin or Lycoming engines of 175 to 305 hp",
+    "rotorBlades": "2, with Arthur Young's stabiliser bar",
+    "rateOfClimb": "860 ft/min (4.4 m/s)",
+    "crew": "1-2",
+    "capacity": "1 passenger or 2 stretchers; payload 1,057 lb (479 kg)",
+    "firstFlight": {
+      "date": "1945-12-08",
+      "year": 1945
+    },
+    "serviceEntryDate": "1946-12-31",
+    "retiredDate": null,
+    "numberBuilt": 5600,
+    "unitCost": {
+      "usd": 431000,
+      "text": "Reported: ~$431,000 (unconfirmed)",
+      "inflationText": "Reported as about $25,000 new (1946)"
+    }
+  },
+  "variants": [
+    {
+      "code": "47 / 47A / 47B",
+      "desc": "The first production models. Ten pre-production Model 47s used a 178 hp Franklin engine, and the 47A a 175 hp Franklin O-335-1. The two-seat 47B was the first certified version and the military YR-13/HTL-1. The 47B-3 was an open agricultural and utility model, and a Postal Service version was called the Bell Airmailer."
+    },
+    {
+      "code": "47D / 47E",
+      "desc": "The 47D introduced the moulded 'soap bubble' canopy that became the Bell 47's best-known feature. The 47D-1 of 1949 added the open tubular tail boom and a third seat, and the 47E used a 200 hp Franklin. A 47D-1 credited to Arthur Young is in the collection of the Museum of Modern Art in New York."
+    },
+    {
+      "code": "47G family",
+      "desc": "The most common version, introduced in 1953 with three seats and twin 'saddlebag' fuel tanks either side of the engine. Sub-variants included the Lycoming-powered 47G-2, the wider-cabin 47G-2A-1 also built by Agusta, the turbocharged 280 hp 47G-3B, and the 47G-4 and 47G-5. Most surviving Bell 47s are 47Gs."
+    },
+    {
+      "code": "47H / 47J Ranger / 47K",
+      "desc": "Enclosed-cabin versions for executive and utility use. The 47H-1 was a three-seat 'luxury' model built in small numbers. The four-seat 47J Ranger had a fully enclosed cabin and a covered tail boom with a Lycoming VO-435, and the 47K was a two-seat military trainer based on it."
+    },
+    {
+      "code": "H-13 Sioux (military)",
+      "desc": "The U.S. military designation for the Bell 47, which entered service in late 1946 and served for about 30 years. In Korea H-13s flew reconnaissance, search and rescue and medical evacuation. Westland built Sioux helicopters for the British Army under licence, and Agusta in Italy and Kawasaki in Japan built their own versions."
+    },
+    {
+      "code": "Kawasaki KH-4 and others",
+      "desc": "Licence-built and modified versions included Kawasaki's four-seat KH-4 with a lengthened cabin, the 1971 Agusta A.115 turboshaft prototype, the 47G-2 Wing Ding experimental compound of 1963, and the El Tomcat Mk.II agricultural conversion first flown in April 1959. A planned turboshaft 47GT-6 from Scott's Helicopter Services had not reached production by 2025."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Army",
+      "role": "Observation, Training & Medevac (H-13 Sioux)",
+      "status": "Retired",
+      "since": "1946",
+      "fleetSize": "Main military user, for about 30 years",
+      "homeBase": "United States"
+    },
+    {
+      "name": "British Army",
+      "role": "Observation & Liaison (Westland Sioux)",
+      "status": "Retired",
+      "since": "Not published",
+      "fleetSize": "Westland-built Sioux",
+      "homeBase": "United Kingdom"
+    },
+    {
+      "name": "Helicopter Air Transport",
+      "role": "First civil customer",
+      "status": "Retired",
+      "since": "1946",
+      "fleetSize": "Took the first civil delivery on 31st December 1946",
+      "homeBase": "Camden, New Jersey"
+    },
+    {
+      "name": "Private owners, flight schools and utility operators",
+      "role": "Training, agriculture, private flying",
+      "status": "Active",
+      "since": "1946",
+      "fleetSize": "1,068 on the US register and 15 in the UK (April 2011)",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "survivors": {
+    "intro": "Hundreds of Bell 47s still fly, and many more are in museums. These are some of the best-known.",
+    "airframes": [
+      {
+        "name": "Bell 47B N116B",
+        "location": "Smithsonian National Air and Space Museum - Steven F. Udvar-Hazy Center",
+        "place": "Chantilly, Virginia, United States",
+        "url": "https://airandspace.si.edu/collection-objects/bell-47b/nasm_A20050066000",
+        "note": "An early 47B from the first certified version, which flew for more than five decades.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "Bell 47D-1",
+        "location": "Museum of Modern Art",
+        "place": "New York, United States",
+        "url": "https://en.wikipedia.org/wiki/Bell_47",
+        "note": "Held as a design object and credited to Arthur Young.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "Bell 47G (Arrival cover)",
+        "location": "ABBA The Museum",
+        "place": "Stockholm, Sweden",
+        "url": "https://en.wikipedia.org/wiki/Bell_47",
+        "note": "The helicopter photographed for the cover of ABBA's 1976 album Arrival.",
+        "featured": false,
+        "countryCode": "se",
+        "country": "Sweden"
+      },
+      {
+        "name": "Bell 47H G-AZYB",
+        "location": "The Helicopter Museum",
+        "place": "Weston-super-Mare, England",
+        "url": "https://www.wikiwand.com/en/Bell_47",
+        "note": "Painted in former SABENA markings as OO-SHW. It supported a scientific expedition in Antarctica.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "B47G",
+    "howToFind": "Search the type code B47G. Most Bell 47s fly low and locally without ADS-B, so few appear. Flying examples include N2490B with the EAA at Oshkosh and OE-XDM with The Flying Bulls in Austria."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "New entry for the Bell 47 - the first certified civil helicopter, its records, the Telecopter, the Apollo training crash and the ABBA album cover, plus variants and survivors. Sources: Wikipedia, the Smithsonian and Vertical.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "H-13 Sioux",
+    "Bell 47G",
+    "Bell 47J Ranger",
+    "Sioux",
+    "MASH helicopter",
+    "bubble helicopter",
+    "Arthur Young",
+    "Westland Sioux"
+  ],
+  "article": {
+    "overview": [
+      "The Bell 47 is an American light helicopter with a single piston engine and a two-bladed main rotor, designed by Arthur M. Young and built by Bell from 1946 to 1974. It was developed from the third prototype of the Bell 30, the company's first helicopter, and first flew on 8th December 1945. On 8th March 1946 it became the first helicopter in the world certified for civil use. {{ref:wiki-bell47}} {{ref:nasm-47b}}",
+      "More than 5,600 were built by Bell and under licence by Agusta, Kawasaki and Westland. The U.S. military flew it as the H-13 Sioux for about 30 years, including in Korea, and in 2011 more than 1,000 were still on the US civil register. It remains a common training helicopter. {{ref:wiki-bell47}}"
+    ],
+    "sections": [
+      {
+        "heading": "Arthur Young & the Model 30",
+        "paragraphs": [
+          "Lawrence Bell wanted to build helicopters but his company had no experience of them, and he was introduced to Arthur Young, who had a workable concept. Young and engineer Bartram Kelly designed the Model 30, Bell's first helicopter. The company put the third Model 30 prototype into production as the Model 47, aiming at both military and commercial buyers. {{ref:nasm-model30}} {{ref:nasm-47b}} {{ref:wiki-bell47}}",
+          "The Model 47 used a two-bladed rotor with a stabiliser bar, an arrangement that gave it the stability the Smithsonian credits for its wide use in mail and passenger work. The early models had piston engines from Franklin and later Lycoming, ranging from 175 to 305 hp across the production run, and two to four seats. {{ref:nasm-manuals}} {{ref:wiki-bell47}} {{ref:migflug-47}}"
+        ]
+      },
+      {
+        "heading": "Certification & First Customers",
+        "paragraphs": [
+          "The Bell 47 received the first civil certification ever given to a helicopter on 8th March 1946. Vertical magazine gives the date of the two-seat 47B's type certificate, numbered H-1, as 8th April 1946. The first civil delivery went to Helicopter Air Transport, a company in Camden, New Jersey, on 31st December 1946, where it was used to carry mail. {{ref:wiki-bell47}} {{ref:vertical-hat}} {{ref:vfs-47b}}",
+          "Early sales were slow. The Pima Air & Space Museum puts the 47B's price at over $20,000, and MiGFlug gives about $25,000, three times the price of a light aeroplane. The military showed interest early, and the Army took its first example in December 1946. The Smithsonian notes that sales only took off once the Bell 47 had proved itself in Korea and in industrial demonstrations. {{ref:pima-htl2}} {{ref:migflug-47}} {{ref:nasm-model30}}"
+        ]
+      },
+      {
+        "heading": "The 47G, 'Soap Bubble' & the H-13 in Korea",
+        "paragraphs": [
+          "The 47D introduced the moulded 'soap bubble' canopy, and the 47D-1 of 1949 added the open lattice tail boom and a third seat. The 47G of 1953, with three seats and twin 'saddlebag' fuel tanks, became the most common version, and later 47Gs had turbocharged Lycoming engines of up to 280 hp. The enclosed-cabin 47J Ranger seated four. {{ref:wiki-bell47}}",
+          "In U.S. military service the Bell 47 was the H-13 Sioux. It entered service in late 1946 and served for about three decades. In the Korean War H-13s flew reconnaissance, search and rescue, and medical evacuation. The British Army flew Westland-built Sioux, and an H-13 painted in the configuration made famous by M*A*S*H is displayed at the American Helicopter Museum. {{ref:wiki-bell47}}"
+        ]
+      },
+      {
+        "heading": "Records & Firsts",
+        "paragraphs": [
+          "A Bell 47 set an altitude record of 18,550 ft on 13th May 1949, and on 21st September 1950 another became the first helicopter to fly over the Alps. On 17th September 1952 Bell pilot Elton J. Smith flew 1,217 miles non-stop from Hurst, Texas to Buffalo, New York, a distance record for piston-engined helicopters that was still standing in 2018. {{ref:wiki-bell47}}",
+          "On 3rd July 1958 a Bell 47 rented by the Los Angeles station KTLA made the first flight of a television news helicopter, the 'Telecopter'. Its inventor, John D. Silva, climbed out onto the skid at about 1,500 ft to replace a failed vacuum tube, and the first successful broadcast flight followed the next day. {{ref:wiki-bell47}}"
+        ]
+      },
+      {
+        "heading": "Apollo, ABBA & Museum Pieces",
+        "paragraphs": [
+          "NASA used several Bell 47s to train Apollo astronauts to fly the lunar lander. In 1971 Apollo 17 commander Gene Cernan crashed one into the Indian River in Florida in what Wikipedia describes as a nearly disastrous crash, before his flight to the Moon. {{ref:wiki-bell47}}",
+          "The Museum of Modern Art in New York holds a 47D-1 credited to Arthur Young. The Smithsonian displays an early 47B, N116B, at the Udvar-Hazy Center, and the 47G that appeared on the cover of ABBA's 1976 album Arrival is at the ABBA Museum in Stockholm. {{ref:wiki-bell47}} {{ref:nasm-47b}}"
+        ]
+      },
+      {
+        "heading": "Production End & Current Status",
+        "paragraphs": [
+          "Bell built the 47 until 1974. The type certificates passed to Scott's Helicopter Services in February 2010, which planned a turboshaft 47GT-6 with a Rolls-Royce RR300 engine and deliveries from 2016, but no production aircraft had appeared by 2025. {{ref:wiki-bell47}}",
+          "In April 2011 there were 1,068 Bell 47s on the US register and 15 in the UK, and the type is still widely used for basic helicopter training. Flying examples include N2490B with the EAA at Oshkosh, N7576 with the Classic Rotors Museum, and OE-XDM with The Flying Bulls in Austria. {{ref:wiki-bell47}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-bell47",
+      "name": "Bell 47",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bell_47"
+    },
+    {
+      "id": "nasm-47b",
+      "name": "Bell Model 47B",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/bell-47b/nasm_A20050066000"
+    },
+    {
+      "id": "nasm-model30",
+      "name": "Bell Model 30 Ship 1A Genevieve",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://www.airandspace.si.edu/es/collection-objects/bell-model-30-ship-1a-genevieve/nasm_A19650240000"
+    },
+    {
+      "id": "nasm-manuals",
+      "name": "Bell Helicopter Model 47 Manuals and Photographs",
+      "publisher": "Smithsonian National Air and Space Museum Archives",
+      "url": "https://www.airandspace.si.edu/collection-archive/bell-helicopter-model-47-manuals-and-photographs/sova-nasm-2005-0025"
+    },
+    {
+      "id": "vertical-hat",
+      "name": "The First Operator: Helicopter Air Transport",
+      "publisher": "Vertical",
+      "url": "https://www.verticalmag.com/features/the-first-operator-helicopter-air-transport/"
+    },
+    {
+      "id": "vfs-47b",
+      "name": "May 2023: Bell Aircraft Corporation Bell 47B",
+      "publisher": "Vertical Flight Society",
+      "url": "https://legacy.vtol.org/qr/may-2023/"
+    },
+    {
+      "id": "pima-htl2",
+      "name": "Bell HTL-2 Sioux",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/museum-aircraft/bell-htl-2/"
+    },
+    {
+      "id": "migflug-47",
+      "name": "Bell 47 / H-13 Sioux - History, Specs & Stories",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/bell-47-h-13-sioux/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Bell Model 47B - National Air and Space Museum",
+      "url": "https://airandspace.si.edu/collection-objects/bell-47b/nasm_A20050066000"
+    },
+    {
+      "name": "The First Operator: Helicopter Air Transport - Vertical",
+      "url": "https://www.verticalmag.com/features/the-first-operator-helicopter-air-transport/"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1946-03-08",
+      "title": "First civil helicopter certification",
+      "tag": "Milestone",
+      "summary": "The Bell 47 became the first helicopter certified for civil use. Vertical magazine gives 8th April 1946 for the 47B's type certificate H-1.",
+      "source": "https://en.wikipedia.org/wiki/Bell_47"
+    },
+    {
+      "date": "1949-05-13",
+      "title": "Altitude record",
+      "tag": "Record",
+      "summary": "A Bell 47 climbed to 18,550 ft (5,650 m).",
+      "source": "https://en.wikipedia.org/wiki/Bell_47"
+    },
+    {
+      "date": "1950-09-21",
+      "title": "First helicopter flight over the Alps",
+      "tag": "Notable flight",
+      "summary": "A Bell 47 became the first helicopter to fly over the Alps.",
+      "source": "https://en.wikipedia.org/wiki/Bell_47"
+    },
+    {
+      "date": "1952-09-17",
+      "title": "1,217-mile distance record",
+      "tag": "Record",
+      "summary": "Elton J. Smith flew non-stop from Hurst, Texas to Buffalo, New York, a piston-helicopter distance record still standing in 2018.",
+      "source": "https://en.wikipedia.org/wiki/Bell_47"
+    },
+    {
+      "date": "1958-07-03",
+      "title": "First TV news helicopter flight",
+      "tag": "Notable flight",
+      "summary": "KTLA's Telecopter flew for the first time. Inventor John D. Silva climbed onto the skid at about 1,500 ft to fix a failed vacuum tube.",
+      "source": "https://en.wikipedia.org/wiki/Bell_47"
+    }
+  ]
+}

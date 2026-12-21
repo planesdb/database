@@ -1,0 +1,261 @@
+{
+  "name": "K-MAX",
+  "fullName": "Kaman K-1200 K-MAX",
+  "manufacturer": "Kaman Aircraft",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": ["helicopters"],
+  "role": "External-Lift Utility Helicopter",
+  "tagline": "The Kaman K-MAX is an American single-seat, single-engine helicopter built only for lifting external loads, using two intermeshing rotors that turn in opposite directions. It first flew on 23rd December 1991, and between 2011 and 2014 two unmanned K-MAXes flew cargo to US Marines in Afghanistan, the first unmanned resupply in a combat zone.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "Its two rotors intermesh above the cabin and turn in opposite directions, so it needs no tail rotor.",
+    "On 17th December 2011 an unmanned K-MAX delivered about 3,500 lb of cargo to a Marine outpost in Afghanistan, the first unmanned cargo delivery in a combat zone.",
+    "It can lift 6,000 lb on its hook, more than the helicopter itself weighs empty.",
+    "It has one seat and no passenger cabin, because it was designed only to carry loads underneath.",
+    "Kaman closed the production line twice: in 2003 after 38 were built, and again in 2023, citing low demand.",
+    "In 2008 a K-MAX was used for demolition work, swinging a 1,400 kg wrecking ball."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia. The top speed is the never-exceed speed without a load; with a load slung underneath it is 80 kn. The range is with maximum load. The cost is CPI-adjusted from Kaman's 2015 estimate of $7.5 million to $8.5 million for new aircraft, reported as about $8 million each by Flying and AIN. The number built is the 38 from the first production run, before the line reopened in 2017; the total from the second run was not found. Wikipedia says the Marines' K-MAXes lifted about 2,250 tons in Afghanistan, while Kaman and Lockheed Martin give 4.5 million lb (2,040 tonnes).",
+    "maxSpeed": {
+      "mph": 115,
+      "text": "100 kn (115 mph / 185 km/h) never-exceed, clean"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": 345,
+      "text": "345 mi (556 km) with maximum load"
+    },
+    "serviceCeiling": {
+      "ft": 15000,
+      "text": "15,000 ft (4,572 m)"
+    },
+    "mainRotorDiameter": {
+      "ft": 48,
+      "text": "48 ft 4 in (14.73 m) each, two intermeshing rotors; 51 ft 5 in (15.67 m) wide with rotors turning"
+    },
+    "length": {
+      "ft": 52,
+      "text": "52 ft (15.85 m) with rotors turning; fuselage 41 ft 9 in (12.73 m)"
+    },
+    "height": {
+      "ft": 14,
+      "text": "13 ft 7 in (4.14 m) to the rotor hub"
+    },
+    "weight": "empty: 5,145 lb (2,334 kg); MTOW: 6,500 lb (2,948 kg) without load, 12,000 lb (5,443 kg) with jettisonable slung load",
+    "engines": "1 × Honeywell T5317A-1 turboshaft, flat-rated at 1,350 shp (1,007 kW)",
+    "hoverCeiling": "26,300 ft (8,016 m) in ground effect at 6,000 lb",
+    "rateOfClimb": "2,500 ft/min (12.7 m/s) at sea level",
+    "externalLoad": "6,000 lb (2,722 kg) at sea level; 4,313 lb (1,956 kg) at 15,000 ft",
+    "crew": "1 (or unmanned)",
+    "capacity": "None - external loads only",
+    "firstFlight": {
+      "date": "1991-12-23",
+      "year": 1991
+    },
+    "serviceEntryDate": "Not published - certified in 1994",
+    "retiredDate": null,
+    "numberBuilt": 38,
+    "unitCost": {
+      "usd": 11300000,
+      "text": "~$11.3M in 2026 dollars (CPI-adjusted, 2015 new price)",
+      "inflationText": "About $8M new (2015 estimate)"
+    }
+  },
+  "variants": [
+    {
+      "code": "K-1200 K-MAX (1991-2003)",
+      "desc": "The original production run. The K-MAX first flew on 23rd December 1991, was certified in 1994 and gained IFR certification in 1999. Kaman built 38 before closing the line in 2003 during a downturn in the aviation industry. Operators used them for logging, firefighting and other lifting work."
+    },
+    {
+      "code": "K-MAX (2017-2023 production)",
+      "desc": "Kaman restarted production after deposits from Rotex Helicopter of Switzerland and Helicopter Express of Georgia, estimating the price at $7.5 million to $8.5 million each. The first new-build K-MAX flew on 12th May 2017 and went to a Chinese firefighting operator that July. In January 2023 Kaman announced the line would close again, taking $54 million in charges."
+    },
+    {
+      "code": "Unmanned K-MAX",
+      "desc": "An unmanned version developed by Kaman and Lockheed Martin, working together as Team K-MAX from March 2007. In December 2010 the Navy awarded a contract reported as $46 million for two aircraft. They flew cargo to Marine outposts in Afghanistan from December 2011 to May 2014, and later trials included autonomous landings controlled from a handheld tablet."
+    },
+    {
+      "code": "K-MAX TITAN",
+      "desc": "An optionally piloted version that can fly with or without a pilot aboard, first flown in April 2021. It builds on the unmanned K-MAX that served in Afghanistan, and on later trials of unmanned firefighting. In a 2015 demonstration an unmanned K-MAX dropped more than 24,000 lb of water in one hour."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Marine Corps",
+      "role": "Unmanned cargo resupply",
+      "status": "Retired",
+      "since": "2011",
+      "fleetSize": "2 unmanned aircraft (Afghanistan, 2011-2014)",
+      "homeBase": "Afghanistan"
+    },
+    {
+      "name": "Rotex Helicopter AG",
+      "role": "Heavy lift",
+      "status": "Active",
+      "since": "Not published",
+      "fleetSize": "Not published - launch customer for the 2017 restart",
+      "homeBase": "Switzerland"
+    },
+    {
+      "name": "Helicopter Express",
+      "role": "Heavy lift",
+      "status": "Active",
+      "since": "Not published",
+      "fleetSize": "Not published - launch customer for the 2017 restart",
+      "homeBase": "Chamblee, Georgia"
+    },
+    {
+      "name": "Other operators",
+      "role": "Logging, firefighting & utility",
+      "status": "Active",
+      "since": "1990s",
+      "fleetSize": "Include Akagi Helicopter Co. (Japan), Skywork Helicopters and Guangdong Juxiang General Aviation (China), which received the first new-build K-MAX in 2017",
+      "homeBase": "Worldwide"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "KMAX",
+    "howToFind": "Search the type code KMAX. K-MAXes mostly fly short lifts and firefighting work in mountain areas, so they appear only occasionally."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "New entry for the Kaman K-MAX - the intermeshing rotors, both production runs, the unmanned Marine Corps aircraft in Afghanistan and the 2013 crash. Sources: Wikipedia, Kaman, AIN, FlightGlobal and Janes.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "K-MAX",
+    "KMAX",
+    "K-1200",
+    "Kaman K-1200",
+    "K-MAX TITAN",
+    "synchropter",
+    "intermeshing rotors",
+    "unmanned helicopter"
+  ],
+  "article": {
+    "overview": [
+      "The Kaman K-1200 K-MAX is an American single-seat helicopter designed only to carry loads hanging from a hook beneath it. It has one turboshaft engine and two intermeshing rotors mounted side by side, which turn in opposite directions so that no tail rotor is needed. It first flew on 23rd December 1991 and was certified in 1994. {{ref:wiki-kmax}}",
+      "Kaman built 38 before stopping production in 2003, restarted the line in 2017 and closed it again in 2023. An unmanned version developed with Lockheed Martin flew cargo to US Marines in Afghanistan from December 2011 to May 2014, making the first unmanned cargo delivery in a combat zone. {{ref:wiki-kmax}} {{ref:ain-2015}}"
+    ],
+    "sections": [
+      {
+        "heading": "Flettner's Rotors & the Design",
+        "paragraphs": [
+          "The K-MAX uses a rotor layout known as a synchropter, in which two rotors on separate shafts mesh with each other as they turn. It builds on the work of the German engineer Anton Flettner, who came to the United States in 1947 and became Kaman's chief designer. Kaman's founder, Charles H. Kaman, led development of the K-MAX. {{ref:wiki-kmax}} {{ref:airframer-2015}}",
+          "Because the rotors turn in opposite directions, their torque cancels out and no tail rotor is needed. The two 48 ft 4 in rotors turn at 250 to 270 rpm, driven by one Honeywell T5317A-1 turboshaft flat-rated at 1,350 shp. The K-MAX weighs 5,145 lb empty and can lift 6,000 lb on its hook at sea level, and 4,313 lb at 15,000 ft. It has no passenger cabin, only a narrow single-seat cockpit. {{ref:wiki-kmax}}"
+        ]
+      },
+      {
+        "heading": "Two Production Runs",
+        "paragraphs": [
+          "Kaman built 38 K-MAXes from 1991 to 2003, then closed the line during a downturn in the aviation industry. Operators used them for logging, firefighting and construction work. In 2008 one was used for demolition work, swinging a 1,400 kg wrecking ball. {{ref:wiki-kmax}} {{ref:ain-2015}}",
+          "In June 2015, after deposits from Rotex Helicopter of Switzerland and Helicopter Express of Georgia, Kaman announced it would build ten more, estimating the price at $7.5 million to $8.5 million each and the revenue at $75 million to $85 million. The first new-build K-MAX flew on 12th May 2017, and in July 2017 the first one was delivered through Kaman's Chinese agent, Lectern Aviation, to Guangdong Juxiang General Aviation for firefighting. In January 2023 Kaman said it would close the line again, citing low demand and uneven annual deliveries, and take $54 million in charges, while continuing to support the existing fleet. {{ref:ain-2015}} {{ref:flightglobal-2015}} {{ref:wiki-kmax}}"
+        ]
+      },
+      {
+        "heading": "Team K-MAX & the Unmanned Version",
+        "paragraphs": [
+          "Kaman started work on an unmanned K-MAX as early as 1998. In March 2007 it signed an agreement with Lockheed Martin to develop it as 'Team K-MAX', and in December 2010 the US Naval Air Systems Command awarded a contract, reported as $46 million, for two aircraft to be tested in Afghanistan. {{ref:wiki-kmax}}",
+          "After Afghanistan the unmanned K-MAX was used for further trials: in March 2015 one carried out a casualty evacuation exercise with an unmanned ground vehicle and a mannequin, and in October 2015 one dropped more than 24,000 lb of water in an hour in a firefighting demonstration. {{ref:wiki-kmax}}"
+        ]
+      },
+      {
+        "heading": "Afghanistan, 2011-2014",
+        "paragraphs": [
+          "On 17th December 2011 an unmanned K-MAX flown for the US Marine Corps delivered about 3,500 lb (1,600 kg) of cargo to Combat Outpost Payne, the first unmanned cargo delivery in a combat zone. By February 2013 the two aircraft had flown about 600 unmanned missions and delivered around 910 tonnes. {{ref:wiki-kmax}}",
+          "On 5th June 2013 one of them crashed during a resupply mission. No one was hurt, and the investigation ruled out pilot error and mechanical failure: unexpected tailwinds had set up an oscillation that the swinging load made worse. Both K-MAXes returned to the United States in May 2014 after almost three years. Kaman and Lockheed Martin say they carried more than 4.5 million lb of cargo over 33 months, while Wikipedia gives about 2,250 tons. {{ref:wiki-kmax}} {{ref:janes-2023}} {{ref:flightglobal-2015}}"
+        ]
+      },
+      {
+        "heading": "TITAN & Current Status",
+        "paragraphs": [
+          "The optionally piloted K-MAX TITAN, which can fly with or without a pilot aboard, first flew in April 2021. In April 2014 the Marines had already shown that an unmanned K-MAX and a Little Bird could be landed autonomously using commands from a handheld tablet. {{ref:wiki-kmax}}",
+          "With production closed again in 2023, Kaman has pledged to keep supporting existing K-MAXes with spare parts, servicing, training and repairs. Operators listed by Wikipedia include Akagi Helicopter Co. in Japan, Rotex Helicopter AG in Switzerland and Skywork Helicopters. {{ref:wiki-kmax}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-kmax",
+      "name": "Kaman K-MAX",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kaman_K-MAX"
+    },
+    {
+      "id": "ain-2015",
+      "name": "Kaman To Restart K-Max Production after 12-year Hiatus",
+      "publisher": "AIN",
+      "url": "https://backend.ainonline.com/aviation-news/aerospace/2015-06-08/kaman-restart-k-max-production-after-12-year-hiatus"
+    },
+    {
+      "id": "airframer-2015",
+      "name": "Kaman resumes commercial K-MAX helicopter production",
+      "publisher": "Airframer",
+      "url": "https://www.airframer.com/news/release/kaman-resumes-commercial-k-max-helicopter-production"
+    },
+    {
+      "id": "flightglobal-2015",
+      "name": "Kaman restarts K-Max production on new commercial orders",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/news/articles/kaman-restarts-k-max-production-on-new-commercial-orders-413164/"
+    },
+    {
+      "id": "janes-2023",
+      "name": "Kaman to close K-MAX production line",
+      "publisher": "Janes",
+      "url": "https://www.janes.com/defence-news/kaman-to-close-k-max-production-line"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Kaman K-MAX - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kaman_K-MAX"
+    },
+    {
+      "name": "Kaman To Restart K-Max Production after 12-year Hiatus - AIN",
+      "url": "https://backend.ainonline.com/aviation-news/aerospace/2015-06-08/kaman-restart-k-max-production-after-12-year-hiatus"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1991-12-23",
+      "title": "First flight",
+      "tag": "First flight",
+      "summary": "The K-MAX flew for the first time. It was certified in 1994.",
+      "source": "https://en.wikipedia.org/wiki/Kaman_K-MAX"
+    },
+    {
+      "date": "2011-12-17",
+      "title": "First unmanned cargo delivery in a combat zone",
+      "tag": "Milestone",
+      "summary": "An unmanned Marine Corps K-MAX delivered about 3,500 lb of cargo to Combat Outpost Payne in Afghanistan.",
+      "source": "https://en.wikipedia.org/wiki/Kaman_K-MAX"
+    },
+    {
+      "date": "2013-06-05",
+      "title": "Unmanned K-MAX crash in Afghanistan",
+      "tag": "Crash",
+      "summary": "One of the two Marine Corps K-MAXes crashed on a resupply mission. Unexpected tailwinds caused an oscillation made worse by the swinging load. No one was hurt.",
+      "source": "https://en.wikipedia.org/wiki/Kaman_K-MAX",
+      "fatalities": 0
+    },
+    {
+      "date": "2017-05-12",
+      "title": "First new-build K-MAX flies",
+      "tag": "Milestone",
+      "summary": "The first K-MAX from the reopened production line flew, and was delivered to a Chinese firefighting operator that July.",
+      "source": "https://en.wikipedia.org/wiki/Kaman_K-MAX"
+    }
+  ]
+}
