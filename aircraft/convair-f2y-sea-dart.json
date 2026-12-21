@@ -1,0 +1,319 @@
+{
+  "name": "F2Y Sea Dart",
+  "fullName": "Convair F2Y Sea Dart",
+  "manufacturer": "Convair",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "fighter-jets"
+  ],
+  "role": "Prototype Seaplane Interceptor",
+  "tagline": "The Convair F2Y Sea Dart is an American delta-winged jet seaplane fighter built as a prototype for the U.S. Navy, taking off and landing on retractable hydro-skis. It first flew from San Diego Bay on 9th April 1953 and is the only seaplane to have exceeded the speed of sound.",
+  "status": "Cancelled",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "On 3rd August 1954 Charles Richbourg took a YF2Y-1 past Mach 1 in a shallow dive, making the Sea Dart the only seaplane ever to go supersonic.",
+    "Its first time in the air was an accident: on 14th January 1953 Sam Shannon lifted off for about 1,000 ft during a fast taxi run.",
+    "Instead of a planing hull it rode on hydro-skis, which extended at about 10 mph during the take-off run.",
+    "Its pre-area-rule shape carried too much drag for it to go supersonic in level flight.",
+    "All four surviving airframes are in American museums, though the prototype is in poor condition after a crane accident.",
+    "The guns, rockets and missiles planned for the production version were never fitted to any Sea Dart."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are those listed on Wikipedia for the J46-powered aircraft. The listed top speed of 825 mph at 36,000 ft was never reached in level flight: in practice the Sea Dart only passed Mach 1 in a dive. No service ceiling or unit cost has been published. Sources give the number built as five (one XF2Y-1 and four YF2Y-1s), but only three ever flew. The NASM describes the supersonic aircraft as the second Sea Dart and other sources as the first YF2Y-1 - these are the same airframe, BuNo 135762. USNI says the Navy first planned 17 production aircraft and dates the end of the project to 1956, while Wikipedia gives 20 ordered and a 1957 retirement.",
+    "maxSpeed": {
+      "mph": 825,
+      "text": "717 kn (825 mph / 1,328 km/h) listed at 36,000 ft"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": 513,
+      "text": "513 mi (826 km)"
+    },
+    "serviceCeiling": {
+      "ft": null,
+      "text": "Not published - climbed to 35,000 ft in 1 min 42 s"
+    },
+    "wingspan": {
+      "ft": 35,
+      "text": "35 ft 4 in (10.77 m)"
+    },
+    "length": {
+      "ft": 51,
+      "text": "51 ft 1.5 in (15.58 m)"
+    },
+    "height": {
+      "ft": 16,
+      "text": "16 ft (4.9 m) on beaching gear"
+    },
+    "weight": "empty: 16,725 lb (7,586 kg); gross: 24,373 lb (11,055 kg)",
+    "engines": "2 × Westinghouse J46-WE-12B afterburning turbojets, 4,500 lbf dry / 6,100 lbf with afterburner each (prototype first flew with 2 × J34-WE-32)",
+    "crew": "1 (pilot)",
+    "capacity": "None - single-seat interceptor",
+    "armament": "Planned but never fitted: 4 × 20 mm Colt Mk 12 cannon, folding-fin rockets and 2 air-to-air missiles",
+    "firstFlight": {
+      "date": "1953-04-09",
+      "year": 1953
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1957",
+    "numberBuilt": 5,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - prototypes and service test aircraft only, with no published cost",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "XF2Y-1",
+      "desc": "The prototype, BuNo 137634, first flown by E. D. 'Sam' Shannon on 9th April 1953 with two Westinghouse J34 engines in place of the J46s, which were not ready. Shannon found it underpowered. It flew with a single experimental ski, which worked better than the twin-ski arrangement tried later. A second prototype was ordered and then cancelled."
+    },
+    {
+      "code": "YF2Y-1",
+      "desc": "Four aircraft from the production order, redesignated as service test vehicles and fitted with J46 engines. BuNo 135762 went supersonic in a dive on 3rd August 1954 and broke up over San Diego Bay that November. The others, BuNos 135763 to 135765, survive. At least one was still in storage in 1962, when it was redesignated YF-7A."
+    },
+    {
+      "code": "F2Y-1 (production)",
+      "desc": "The planned production fighter. Twelve were ordered before the prototype flew and eight more soon after, to be armed with four 20 mm cannon, folding-fin rockets and two air-to-air missiles. The Navy cancelled every production aircraft after the November 1954 crash, by which time it had found that supersonic fighters could operate from its carriers."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy",
+      "role": "Evaluation",
+      "status": "Retired",
+      "since": "1953",
+      "fleetSize": "5 built (1 XF2Y-1, 4 YF2Y-1)",
+      "homeBase": "San Diego, California"
+    },
+    {
+      "name": "Convair",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1952",
+      "fleetSize": "3 flown",
+      "homeBase": "San Diego, California"
+    }
+  ],
+  "survivors": {
+    "intro": "All four Sea Darts that were not destroyed survive, each in an American museum.",
+    "airframes": [
+      {
+        "name": "XF2Y-1 BuNo 137634",
+        "location": "Smithsonian National Air and Space Museum",
+        "place": "Washington, D.C., United States",
+        "url": "https://airandspace.si.edu/es/collection-objects/convair-xf2y-1-sea-dart/nasm_A19730275000",
+        "note": "The prototype, awaiting restoration. It is in poor condition after it was damaged in a crane mistake.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "YF2Y-1 BuNo 135763",
+        "location": "San Diego Air & Space Museum",
+        "place": "Balboa Park, San Diego, California, United States",
+        "url": "https://en.wikipedia.org/wiki/Convair_F2Y_Sea_Dart",
+        "note": "On loan from the National Museum of Naval Aviation in Pensacola.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "YF2Y-1 BuNo 135764",
+        "location": "Wings of Freedom Aviation Museum",
+        "place": "NAS Willow Grove, Pennsylvania, United States",
+        "url": "https://en.wikipedia.org/wiki/Convair_F2Y_Sea_Dart",
+        "note": "On loan from the National Museum of Naval Aviation.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "YF2Y-1 BuNo 135765",
+        "location": "Florida Air Museum",
+        "place": "Lakeland Linder International Airport, Florida, United States",
+        "url": "https://en.wikipedia.org/wiki/Convair_F2Y_Sea_Dart",
+        "note": "Displayed at the Sun 'n Fun campus.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The Sea Dart was retired in 1957. The four survivors are museum exhibits in Washington, D.C., San Diego, Pennsylvania and Florida."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Convair Sea Dart - the hydro-ski fighter, Richbourg's supersonic dive and the 1954 crash, plus the four museum survivors. Sources: Wikipedia, the Smithsonian, HistoryNet and USNI.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Sea Dart",
+    "Seadart",
+    "F2Y",
+    "XF2Y-1",
+    "YF2Y-1",
+    "F-7",
+    "supersonic seaplane",
+    "hydro-ski",
+    "seaplane fighter"
+  ],
+  "article": {
+    "overview": [
+      "The Convair F2Y Sea Dart is an American single-seat, twin-engine seaplane fighter built as a prototype for the U.S. Navy in the early 1950s. It had a delta wing and a watertight hull, and it took off and landed on retractable hydro-skis. It first flew from San Diego Bay on 9th April 1953. {{ref:wiki-f2y}} {{ref:nasm-f2y}}",
+      "On 3rd August 1954 a Sea Dart passed Mach 1 in a shallow dive, and it remains the only seaplane to have flown faster than sound. The same aircraft broke up during a demonstration that November, killing its pilot. The Navy cancelled the production order, and the remaining aircraft were retired in 1957. Four survive in museums. {{ref:rafm-1954}} {{ref:wiki-f2y}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the Hydro-Ski Idea",
+        "paragraphs": [
+          "In 1948 the U.S. Navy held a design contest for a supersonic seaplane interceptor, and Convair entered on 1st October 1948. The Navy doubted that supersonic fighters could be operated from carriers, and a fighter that worked from open water would not need a carrier deck or a runway. Ernest Stout's team at Convair's hydrodynamic research laboratory proposed taking a delta-winged fighter and putting it on water skis. {{ref:vintage-f2y}} {{ref:wiki-f2y}}",
+          "The Navy ordered two XF2Y-1 prototypes in January 1951. Twelve production aircraft were ordered before a prototype had flown, and eight more soon after. Four of the production order were later redesignated as YF2Y-1 service test aircraft. The second prototype was cancelled. {{ref:usni-f2y}} {{ref:wiki-f2y}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "The Sea Dart had a watertight hull. For take-off, two hydro-skis extended from the underside of the fuselage once it reached about 10 mph, lifting the hull clear of the water. The prototype flew with a single experimental ski, which worked better than the twin skis tried on a later aircraft. {{ref:wiki-f2y}} {{ref:nasm-f2y}}",
+          "The design called for two Westinghouse XJ46 afterburning turbojets. They were not ready in time, and the prototype flew with two J34s of just over half the power, which could not push it to supersonic speed in level flight. The J46s fitted later produced 6,100 lbf each with afterburner, but they too fell short of their specification. Because the Sea Dart had been designed before the area rule, its shape also carried too much drag to go supersonic except in a dive. Production aircraft were to carry four 20 mm cannon, rockets and two air-to-air missiles, but no Sea Dart was ever armed. {{ref:wiki-f2y}} {{ref:fiddlersgreen-f2y}}",
+          "Getting the skis right was the hardest part of the design. A single non-retractable ski lacked stability and control on the water, and more than 100 ski configurations were considered. A 1953 Navy publication described the Sea Dart as wrapping up \"more new and untried features than any aeronautical design in many a day\". Tests of four 1,000 lb-thrust rocket boosters caused severe vibration and pounding on both the aircraft and the pilot. {{ref:usni-f2y}}"
+        ]
+      },
+      {
+        "heading": "First Flights in San Diego Bay",
+        "paragraphs": [
+          "E. D. 'Sam' Shannon, Convair's chief of engineering flight test, started taxi tests of the XF2Y-1 in San Diego Bay on 14th December 1952. On 14th January 1953, during a high-speed taxi run, the Sea Dart left the water and flew about 1,000 ft before settling back down. {{ref:nasm-f2y}} {{ref:vintage-f2y}}",
+          "Shannon made the official first flight on 9th April 1953 and found the prototype underpowered. The aircraft was painted dark blue with yellow markings, so that its attitude could be read from the instrumentation photographs taken during take-offs and landings. Flight testing of the YF2Y-1 began in early 1954, with Convair test pilot Charles E. Richbourg flying the first one. {{ref:nasm-f2y}} {{ref:whiteeagle-f2y}}"
+        ]
+      },
+      {
+        "heading": "Through the Sound Barrier",
+        "paragraphs": [
+          "On 3rd August 1954 Richbourg flew YF2Y-1 BuNo 135762 faster than the speed of sound in a shallow dive, passing through about 34,000 ft. It was the first water-based aircraft to exceed Mach 1, and no seaplane has done it since. {{ref:whiteeagle-f2y}} {{ref:rafm-1954}} {{ref:historynet-f2y}}",
+          "The Sea Dart never exceeded Mach 1 in level flight. By the time of the dive, the carrier problems with supersonic fighters that had prompted the seaplane contest had been overcome, and the Navy was losing interest in the programme. {{ref:fiddlersgreen-f2y}} {{ref:wiki-f2y}}"
+        ]
+      },
+      {
+        "heading": "The November 1954 Crash & Cancellation",
+        "paragraphs": [
+          "On 4th November 1954 Convair staged a demonstration over San Diego Bay for Navy officials and the press, with Richbourg flying BuNo 135762, the aircraft he had taken past Mach 1. Flying low at about 575 mph, it disintegrated in mid-air after he inadvertently exceeded the airframe's limits. He was pulled from the water alive but died within a few minutes. {{ref:wiki-f2y}} {{ref:usni-f2y}} {{ref:paperspast-1954}}",
+          "The Navy was already losing interest before the crash, and afterwards it moved the programme to experimental status, stopped the high-performance tests and cancelled every production aircraft. The second YF2Y-1 began flight tests on 4th March 1955, and trials with a dock landing ship looked at how the Sea Dart could be supported at sea. Only three Sea Darts ever flew, and the last two YF2Y-1s never had engines installed. USNI dates the end of the project to 1956 and Wikipedia gives the retirement as 1957. In 1962 the YF2Y-1 was redesignated YF-7A. {{ref:wiki-f2y}} {{ref:usni-f2y}}"
+        ]
+      },
+      {
+        "heading": "Surviving Sea Darts",
+        "paragraphs": [
+          "Four Sea Darts survive. The XF2Y-1 prototype, BuNo 137634, belongs to the Smithsonian's National Air and Space Museum and is awaiting restoration in poor condition after it was damaged in a crane accident. YF2Y-1 BuNo 135763 is on loan from the National Museum of Naval Aviation to the San Diego Air & Space Museum in Balboa Park, close to the bay where it was tested. {{ref:wiki-f2y}} {{ref:nasm-f2y}}",
+          "BuNo 135764 is on loan to the Wings of Freedom Aviation Museum at NAS Willow Grove, Pennsylvania, and BuNo 135765 is at the Florida Air Museum at Lakeland Linder International Airport, home of the Sun 'n Fun fly-in. {{ref:wiki-f2y}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-f2y",
+      "name": "Convair F2Y Sea Dart",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Convair_F2Y_Sea_Dart"
+    },
+    {
+      "id": "nasm-f2y",
+      "name": "Convair XF2Y-1 Sea Dart",
+      "publisher": "Smithsonian National Air and Space Museum",
+      "url": "https://airandspace.si.edu/es/collection-objects/convair-xf2y-1-sea-dart/nasm_A19730275000"
+    },
+    {
+      "id": "rafm-1954",
+      "name": "World Aviation in 1954",
+      "publisher": "RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/research-enquiries/history-of-aviation-timeline/world-aviation/1954-2/"
+    },
+    {
+      "id": "vintage-f2y",
+      "name": "Today in Aviation History: First Flight of the Convair F2Y Sea Dart",
+      "publisher": "Vintage Aviation News",
+      "url": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history/today-in-aviation-history-first-flight-of-the-convair-f2y-sea-dart.html"
+    },
+    {
+      "id": "usni-f2y",
+      "name": "Historic Aircraft - A Dart From The Sea",
+      "publisher": "USNI News",
+      "url": "https://news.usni.org/2012/12/31/historic-aircraft-dart-sea"
+    },
+    {
+      "id": "fiddlersgreen-f2y",
+      "name": "Convair Sea Dart",
+      "publisher": "Fiddlers Green",
+      "url": "https://www.fiddlersgreen.net/models/aircraft/Convair-SeaDart"
+    },
+    {
+      "id": "whiteeagle-f2y",
+      "name": "Sea Dart Exceeds Mach 1",
+      "publisher": "White Eagle Aerospace",
+      "url": "https://www.whiteeagleaerospace.com/sea-dart-exceeds-mach-1/"
+    },
+    {
+      "id": "historynet-f2y",
+      "name": "Convair's Incredible Wet Jet",
+      "publisher": "HistoryNet",
+      "url": "https://historynet.com/convairs-incredible-wet-jet/"
+    },
+    {
+      "id": "paperspast-1954",
+      "name": "Christchurch Press, 6 November 1954",
+      "publisher": "Papers Past",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/CHP19541106.2.84"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Convair XF2Y-1 Sea Dart - National Air and Space Museum",
+      "url": "https://airandspace.si.edu/es/collection-objects/convair-xf2y-1-sea-dart/nasm_A19730275000"
+    },
+    {
+      "name": "Convair's Incredible Wet Jet - HistoryNet",
+      "url": "https://historynet.com/convairs-incredible-wet-jet/"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1953-01-14",
+      "title": "Accidental first hop in San Diego Bay",
+      "tag": "Test programme",
+      "summary": "During a high-speed taxi run Sam Shannon's XF2Y-1 left the water and flew about 1,000 ft before settling back down, nearly three months before the official first flight.",
+      "source": "https://vintageaviationnews.com/warbird-articles/today-in-aviation-history/today-in-aviation-history-first-flight-of-the-convair-f2y-sea-dart.html"
+    },
+    {
+      "date": "1953-04-09",
+      "title": "Official first flight",
+      "tag": "First flight",
+      "summary": "Shannon flew the J34-powered XF2Y-1 from San Diego Bay and found it underpowered.",
+      "source": "https://airandspace.si.edu/es/collection-objects/convair-xf2y-1-sea-dart/nasm_A19730275000"
+    },
+    {
+      "date": "1954-08-03",
+      "title": "First and only supersonic seaplane flight",
+      "tag": "Record",
+      "summary": "Charles Richbourg took YF2Y-1 BuNo 135762 past Mach 1 in a shallow dive through about 34,000 ft, the only time a seaplane has exceeded the speed of sound.",
+      "source": "https://www.whiteeagleaerospace.com/sea-dart-exceeds-mach-1/"
+    },
+    {
+      "date": "1954-11-04",
+      "title": "BuNo 135762 breaks up over San Diego Bay",
+      "tag": "Fatal crash",
+      "summary": "During a demonstration for Navy officials and the press, the aircraft disintegrated in mid-air after Richbourg inadvertently exceeded its limits. He was taken from the water alive but died within minutes.",
+      "source": "https://en.wikipedia.org/wiki/Convair_F2Y_Sea_Dart",
+      "fatalities": 1
+    }
+  ]
+}

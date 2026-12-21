@@ -1,0 +1,250 @@
+{
+  "name": "Rotodyne",
+  "fullName": "Fairey Rotodyne",
+  "manufacturer": "Fairey Aviation",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "civilian",
+  "categories": ["helicopters"],
+  "role": "Compound Gyroplane Airliner",
+  "tagline": "The Fairey Rotodyne is a British compound gyroplane built by Fairey Aviation as a prototype vertical take-off airliner, with tip jets on its rotor and two turboprops for forward flight. It first flew on 6th November 1957, set a world speed record in 1959 and was cancelled in 1962, largely over noise.",
+  "status": "Cancelled",
+  "condition": "Scrapped",
+  "inProduction": false,
+  "quickFacts": [
+    "Its rotor was driven by jets at the blade tips, burning fuel mixed with compressed air piped from the engines.",
+    "On 5th January 1959 it set a world speed record for its class of 190.9 mph over a closed circuit.",
+    "In June 1959 it flew from London to Paris by way of Brussels, picking up Sabena executives for the Paris Air Show.",
+    "The tip jets were loud: Fairey got the noise down from 113 dB to 96 dB at 600 ft, but BEA still would not buy it.",
+    "New York Airways signed a letter of intent for five at $2 million each.",
+    "Harold Macmillan wrote in 1958 that the project 'must not be allowed to die', but government funding ended in 1962."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the prototype, XE521, from Wikipedia. The top speed is its 1959 record speed. Wikipedia gives the Eland engines as 2,800 shp each in its specifications but mentions an uprated 3,500 ehp version for the larger Rotodyne Z, and engine designations vary across the page. The cost is CPI-adjusted from the $2 million a copy in New York Airways' 1959 letter of intent. The original airframe contract in 1953 estimated £710,000 for the prototype airframe.",
+    "maxSpeed": {
+      "mph": 191,
+      "text": "166 kn (191 mph / 307 km/h)"
+    },
+    "cruiseSpeed": "185 mph (298 km/h)",
+    "range": {
+      "miles": 450,
+      "text": "450 mi (720 km)"
+    },
+    "serviceCeiling": {
+      "ft": 13000,
+      "text": "13,000 ft (4,000 m)"
+    },
+    "mainRotorDiameter": {
+      "ft": 90,
+      "text": "90 ft (27.43 m), four blades with tip jets; wingspan 46 ft 6 in (14.17 m)"
+    },
+    "length": {
+      "ft": 59,
+      "text": "58 ft 8 in (17.88 m)"
+    },
+    "height": {
+      "ft": 22,
+      "text": "22 ft 2 in (6.76 m) to the top of the rotor pylon"
+    },
+    "weight": "empty: 22,000 lb (9,979 kg); gross: 33,000 lb (14,969 kg)",
+    "engines": "2 × Napier Eland N.El.7 turboprops, 2,800 shp each, driving four-bladed 13 ft propellers and supplying compressed air to four 1,000 lbf rotor tip jets",
+    "rotorBlades": "4, with a pressure jet at each tip",
+    "crew": "2",
+    "capacity": "40-48 passengers, with clamshell rear doors for freight and vehicles",
+    "firstFlight": {
+      "date": "1957-11-06",
+      "year": 1957
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1962",
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": 23100000,
+      "text": "~$23.1M in 2026 dollars (CPI-adjusted, 1959 quoted price)",
+      "inflationText": "Quoted at $2 million each to New York Airways (1959)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Rotodyne Y (XE521)",
+      "desc": "The only Rotodyne built, ordered in April 1953 at 33,000 lb gross weight and assembled at White Waltham with two Napier Eland turboprops. It first flew on 6th November 1957, made its first full transition between vertical and forward flight on 10th April 1958, and set a class speed record of 190.9 mph in January 1959. By 1960 it had made 350 flights without an accident."
+    },
+    {
+      "code": "Rotodyne Z (planned)",
+      "desc": "The larger production version, with Rolls-Royce Tyne turboprops, room for 57 to 75 passengers, a cruising speed of about 200 knots and a projected gross weight of 58,500 lb. Westland needed another £9 million to bring it to production. The government quoted 18 aircraft, 12 for the RAF and 6 for BEA, then withdrew support in February 1962 and the Z was never built."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Fairey Aviation / Westland Aircraft",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1957",
+      "fleetSize": "1",
+      "homeBase": "White Waltham, Berkshire"
+    }
+  ],
+  "survivors": {
+    "intro": "No complete Rotodyne survives. After the programme was cancelled the prototype was dismantled and largely destroyed. The founder of The Helicopter Museum, Elfan Ap Rees, saved what was left from the scrapyard, and a fuselage section, the rotor head and pylon, a rotor blade, tip jets and a Napier Eland engine are now displayed at the museum in Weston-super-Mare.",
+    "airframes": []
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The only Rotodyne was scrapped after 1962. Its surviving parts are on display at The Helicopter Museum in Weston-super-Mare."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "New entry for the Fairey Rotodyne - the tip-jet rotor, the 1959 speed record and London to Paris flight, the noise problem and why it was cancelled. Sources: Wikipedia, The Helicopter Museum and its Friends.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Rotodyne",
+    "XE521",
+    "compound gyroplane",
+    "tip jet",
+    "gyrodyne",
+    "Fairey",
+    "Westland",
+    "VTOL airliner"
+  ],
+  "article": {
+    "overview": [
+      "The Fairey Rotodyne is a British compound gyroplane built by Fairey Aviation in the 1950s as a vertical take-off airliner for short city-to-city routes. Its rotor was driven by jets at the blade tips for take-off, landing and hovering, and two Napier Eland turboprops on its wings drove propellers for forward flight. The only prototype, XE521, first flew on 6th November 1957. {{ref:wiki-rotodyne}}",
+      "The Rotodyne carried up to 48 passengers and set a class speed record of 190.9 mph in January 1959. Airlines in Britain, the United States and Japan were interested, but the tip jets were very loud and no firm order was placed. Government funding ended on 26th February 1962 and the prototype was scrapped. Parts of it survive at The Helicopter Museum in Weston-super-Mare. {{ref:wiki-rotodyne}} {{ref:helimuseum-rotodyne}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the BEA Requirement",
+        "paragraphs": [
+          "The Rotodyne followed Fairey's earlier rotorcraft, the FB-1 Gyrodyne, which set a world helicopter speed record of 124.3 mph on 28th June 1948, and the Jet Gyrodyne developed from it. British European Airways wanted a multi-engine short-haul 'bus' for at least 30 passengers, and the Ministry of Supply paid for design studies. Fairey made its first submission on 26th January 1949 and received an initial contract in October 1950. {{ref:wiki-rotodyne}}",
+          "Choosing an engine took several attempts. The Rolls-Royce Dart was dropped when Lord Hives objected to the extra work for Rolls-Royce, the Armstrong Siddeley Mamba was considered next, and Fairey settled on the Napier Eland in April 1953, partly because of its poor relations with de Havilland. The prototype contract, for the 33,000 lb Rotodyne Y, was signed that month, with £710,000 estimated for the airframe. The fuselage, wings and rotor were built at Hayes, the tail at Stockport, and final assembly took place at White Waltham. {{ref:wiki-rotodyne}}"
+        ]
+      },
+      {
+        "heading": "Tip Jets & How It Flew",
+        "paragraphs": [
+          "The Rotodyne's four-bladed rotor was 90 ft across. For take-off, landing and hovering, compressed air from the two Eland engines was piped up to the blade tips, mixed with fuel and burned in four tip jets of about 1,000 lbf each, which spun the rotor. In cruise the tip jets were shut down and the rotor autorotated like an autogyro's, while the wings carried up to half the aircraft's weight and two 13 ft propellers pulled it forward. {{ref:wiki-rotodyne}}",
+          "The prototype's rectangular cabin held 40 to 48 passengers, and clamshell doors at the back let freight and vehicles be loaded. It could hover with one engine shut down and its propeller feathered, and it demonstrated landings as an autogyro with the rotor windmilling. {{ref:wiki-rotodyne}}"
+        ]
+      },
+      {
+        "heading": "Test Flying & the 1959 Record",
+        "paragraphs": [
+          "Squadron Leader W. Ron Gellatly flew XE521 for the first time on 6th November 1957, with Lieutenant Commander John G. P. Morton as second pilot. On 10th April 1958 it made its first full transition from vertical to forward flight and back again. On 5th January 1959 Gellatly and Morton flew it round a closed circuit of about 100 km at an average of 190.9 mph, a world speed record in the convertiplane class. {{ref:wiki-rotodyne}} {{ref:migflug-rotodyne}}",
+          "The Rotodyne was shown at the Farnborough and Paris air shows, and on one occasion it lifted a 100 ft girder bridge. In June 1959 it flew from London to the Paris Air Show by way of the heliport at Brussels, where it collected Sabena executives who were interested in operating it. The Friends of The Helicopter Museum say the trip halved the time taken by any other rotorcraft of the day. By 1960 the prototype had carried about 1,000 people, flown 120 hours and 350 flights, and made 230 transitions, without an accident. {{ref:wiki-rotodyne}} {{ref:hmfriends-rotodyne}} {{ref:helis-rotodyne}}"
+        ]
+      },
+      {
+        "heading": "Orders, Interest & the Noise Problem",
+        "paragraphs": [
+          "In January 1959 BEA said it would buy six, possibly up to 20, if the Rotodyne met its noise and other conditions. New York Airways signed a letter of intent for five at $2 million each with an option on 15 more, Japan Air Lines evaluated it for routes around Tokyo and to Osaka, and Kaman Helicopters took a licence to build it in the United States, where there was talk of an Army order for about 200. Wikipedia's account of RAF interest is contradictory: it mentions an order for 12 military transports, but also says the RAF never ordered the minimum of 25 needed. {{ref:wiki-rotodyne}}",
+          "Noise was the main objection. Fairey cut the tip-jet noise from 113 dB to 96 dB at 600 ft, and silencers under development were expected to reach about 95 dB at 200 ft. BEA's chairman, Sholto Douglas, said the airline would not buy an aircraft that could not be operated because of its noise. {{ref:wiki-rotodyne}}"
+        ]
+      },
+      {
+        "heading": "Westland & Cancellation",
+        "paragraphs": [
+          "Government support depended on Fairey and English Electric, the parent company of Napier, sharing the cost, and funding was squeezed by defence cuts. On 6th June 1958 the Prime Minister, Harold Macmillan, wrote that the project \"must not be allowed to die\". In 1959 the Minister of Aviation, Duncan Sandys, pushed the industry to consolidate, and Westland took over Fairey Aviation in May 1960, receiving a £4 million development contract after the merger. {{ref:wiki-rotodyne}}",
+          "Westland needed a further £9 million to bring the larger Rotodyne Z, with Rolls-Royce Tyne engines and 57 to 75 seats, to production. The government quoted 18 production aircraft, 12 for the RAF and 6 for BEA, and then refused further support. Official funding ended on 26th February 1962. BEA declined to order, mainly because of the noise, and Westland's management decided that further development was not worth the investment. {{ref:wiki-rotodyne}}"
+        ]
+      },
+      {
+        "heading": "What Survives",
+        "paragraphs": [
+          "After the cancellation XE521 was dismantled and largely destroyed. Elfan Ap Rees, the founder of The Helicopter Museum, saved the remains from the scrapyard. A fuselage section about 2 m long, the rotor head with its pylon and tip jets, a rotor blade and a Napier Eland engine are on display at the museum in Weston-super-Mare. {{ref:wiki-rotodyne}} {{ref:vfs-rotodyne}} {{ref:hmfriends-rotodyne}}",
+          "On 6th December 2012 the museum added three models of the Rotodyne to the display alongside the surviving sections, and in April 2009 it hosted a gathering of people who had worked on the programme to launch a book about it. {{ref:helimuseum-rotodyne}} {{ref:hmfriends-rotodyne}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-rotodyne",
+      "name": "Fairey Rotodyne",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+    },
+    {
+      "id": "helimuseum-rotodyne",
+      "name": "Fairey Rotodyne",
+      "publisher": "The Helicopter Museum",
+      "url": "https://helimuseum.com/arrivals/rotodyne.html"
+    },
+    {
+      "id": "hmfriends-rotodyne",
+      "name": "Fairey Rotodyne - The Book",
+      "publisher": "Friends of The Helicopter Museum",
+      "url": "https://www.hmfriends.org.uk/faireyrotodyne.htm"
+    },
+    {
+      "id": "helis-rotodyne",
+      "name": "Fairey Rotodyne XE521 aircraft history",
+      "publisher": "Helis.com",
+      "url": "https://www.helis.com/database/cn/38178"
+    },
+    {
+      "id": "migflug-rotodyne",
+      "name": "Fairey Rotodyne - History, Specs & Stories",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/fairey-rotodyne/"
+    },
+    {
+      "id": "vfs-rotodyne",
+      "name": "Elfan Ap Rees with the Fairey Rotodyne remains",
+      "publisher": "Vertical Flight Society",
+      "url": "https://gallery.vtol.org/image/GKZcc"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Fairey Rotodyne - The Helicopter Museum",
+      "url": "https://helimuseum.com/arrivals/rotodyne.html"
+    },
+    {
+      "name": "Fairey Rotodyne - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1957-11-06",
+      "title": "First flight",
+      "tag": "First flight",
+      "summary": "Ron Gellatly and John Morton flew XE521 for the first time.",
+      "source": "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+    },
+    {
+      "date": "1958-04-10",
+      "title": "First full transition",
+      "tag": "Milestone",
+      "summary": "The Rotodyne went from vertical to forward flight and back again for the first time.",
+      "source": "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+    },
+    {
+      "date": "1959-01-05",
+      "title": "World speed record for convertiplanes",
+      "tag": "Record",
+      "summary": "Gellatly and Morton averaged 190.9 mph round a closed circuit of about 100 km from White Waltham.",
+      "source": "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+    },
+    {
+      "date": "1959-06-01",
+      "title": "London to Paris via Brussels",
+      "tag": "Notable flight",
+      "summary": "In June 1959 the Rotodyne flew from London to the Paris Air Show, collecting Sabena executives at the Brussels heliport on the way.",
+      "source": "https://www.helis.com/database/cn/38178"
+    },
+    {
+      "date": "1962-02-26",
+      "title": "Government funding ends",
+      "tag": "Cancellation",
+      "summary": "Official funding ended after BEA declined to order and Westland judged further development not worth the investment. The prototype was later dismantled.",
+      "source": "https://en.wikipedia.org/wiki/Fairey_Rotodyne"
+    }
+  ]
+}

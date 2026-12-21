@@ -1,0 +1,389 @@
+{
+  "name": "VC10",
+  "fullName": "Vickers VC10",
+  "manufacturer": "Vickers-Armstrongs (later British Aircraft Corporation)",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Long-Range Airliner / Tanker-Transport",
+  "tagline": "The Vickers VC10 is a British four-engine, long-range jet airliner built by Vickers-Armstrongs for BOAC, with its engines mounted at the tail and a wing designed for hot-and-high airfields. It first flew on 29th June 1962, and 54 were built. The RAF flew it as a transport and tanker until 2013.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "In March 1979 a Super VC10 flew from New York's JFK to Prestwick in 5 hours 1 minute, a subsonic Atlantic record that stood until 2020.",
+    "It was designed for short, hot and high airfields in Africa and Asia, with a wide-chord wing, slats and low-pressure tyres for rough runways.",
+    "Only 54 were built, against the 80 Vickers once calculated it needed to sell to break even.",
+    "BOAC worked out that a 707 cost £4.10 per passenger-mile to operate, against £4.24 for the VC10.",
+    "A BOAC Super VC10 was hijacked to Dawson's Field in Jordan in September 1970 and blown up there with two other airliners.",
+    "Navigation systems taken from Super VC10s were fitted to the Vulcans that flew the Black Buck raids on the Falklands in 1982."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Standard VC10 (Type 1101), from Wikipedia. The Super VC10 has a fuselage about 13 ft longer and more powerful engines. The cost is CPI-adjusted from the $11.2 million BOAC was to pay for each Super VC10, as reported by Time magazine in 1964. Wikipedia gives the RAF's final VC10 flights as 20th September 2013, and also says ZA147 made the last flight on 25th September 2013.",
+    "maxSpeed": {
+      "mph": 580,
+      "text": "504 kn (580 mph / 933 km/h)"
+    },
+    "cruiseSpeed": "550 mph (885 km/h) at 38,000 ft",
+    "range": {
+      "miles": 5850,
+      "text": "5,850 mi (9,415 km)"
+    },
+    "serviceCeiling": {
+      "ft": 43000,
+      "text": "43,000 ft (13,106 m)"
+    },
+    "wingspan": {
+      "ft": 146,
+      "text": "146 ft 2 in (44.55 m)"
+    },
+    "length": {
+      "ft": 159,
+      "text": "158 ft 8 in (48.36 m)"
+    },
+    "height": {
+      "ft": 40,
+      "text": "39 ft 6 in (12.04 m)"
+    },
+    "weight": "empty: 139,505 lb (63,278 kg); MTOW: 312,000 lb (141,521 kg)",
+    "engines": "4 × Rolls-Royce Conway RCo 42 turbofans, 21,000 lbf (93 kN) each, mounted in pairs on the rear fuselage",
+    "crew": "4 flight crew + 3 cabin crew",
+    "capacity": "Up to 151 passengers",
+    "firstFlight": {
+      "date": "1962-06-29",
+      "year": 1962
+    },
+    "serviceEntryDate": "1964-04-29",
+    "retiredDate": "2013-09-20",
+    "numberBuilt": 54,
+    "unitCost": {
+      "usd": 121000000,
+      "text": "~$121M in 2026 dollars (CPI-adjusted, 1964 Super VC10 price)",
+      "inflationText": "Originally $11.2M per Super VC10 (1964)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Standard VC10 (Types 1100-1109)",
+      "desc": "The original airliner, first flown on 29th June 1962 and introduced by BOAC on 29th April 1964 on the London to Lagos route. BOAC took 12 Type 1101s, Ghana Airways 2 Type 1102s and British United 2 Type 1103 combis with a freight door. The prototype, G-ARTA, was later rebuilt to airline standard as a Type 1109 and leased by Laker Airways to Middle East Airlines."
+    },
+    {
+      "code": "Super VC10 (Types 1150-1154)",
+      "desc": "A stretched version with about 13 ft added to the fuselage and more powerful Conway engines, first flown from Brooklands on 7th May 1964. BOAC took 17 Type 1151s and East African Airways 5 Type 1154s with a freight door. A Super VC10 set the subsonic New York to Prestwick record of 5 hours 1 minute in March 1979."
+    },
+    {
+      "code": "VC10 C.1 / C.1K",
+      "desc": "Fourteen aircraft built new for the RAF and flown by No. 10 Squadron as troop and VIP transports. They flew the airbridge between Brize Norton and Ascension during the 1982 Falklands War. Later they were given refuelling pods and became C.1K tanker-transports. Two were painted with Red Cross markings in 1982 to bring casualties home from Uruguay."
+    },
+    {
+      "code": "VC10 K.2 / K.3 / K.4",
+      "desc": "Former airline VC10s and Super VC10s converted into dedicated air-to-air refuelling tankers for the RAF and flown by No. 101 Squadron. Nine K.2 and K.3 tankers deployed to Bahrain, Saudi Arabia and Oman for the 1991 Gulf War, flying 381 sorties. The K.4 conversions suffered from corrosion in the wing tanks. The last RAF VC10 flights were in September 2013."
+    }
+  ],
+  "operators": [
+    {
+      "name": "BOAC / British Airways",
+      "role": "Launch Airline",
+      "status": "Retired",
+      "since": "1964",
+      "fleetSize": "29 (12 Standard, 17 Super)",
+      "homeBase": "London Heathrow"
+    },
+    {
+      "name": "Royal Air Force",
+      "role": "Transport & Air-to-Air Refuelling",
+      "status": "Retired",
+      "since": "1960s",
+      "fleetSize": "14 C.1s built new, plus ex-airline aircraft converted to K.2, K.3 and K.4 tankers",
+      "homeBase": "RAF Brize Norton (10 and 101 Squadrons)"
+    },
+    {
+      "name": "East African Airways",
+      "role": "Airline",
+      "status": "Retired",
+      "since": "1960s",
+      "fleetSize": "5 Super VC10s",
+      "homeBase": "Nairobi, Kenya"
+    },
+    {
+      "name": "Ghana Airways",
+      "role": "Airline",
+      "status": "Retired",
+      "since": "1960s",
+      "fleetSize": "2",
+      "homeBase": "Accra, Ghana"
+    },
+    {
+      "name": "British United Airways / British Caledonian",
+      "role": "Airline",
+      "status": "Retired",
+      "since": "1960s",
+      "fleetSize": "2 combis (BUA), later with British Caledonian",
+      "homeBase": "London Gatwick"
+    },
+    {
+      "name": "Other operators",
+      "role": "Airlines, government VIP flights & test work",
+      "status": "Retired",
+      "since": "1960s",
+      "fleetSize": "Gulf Air (5 ex-BA Standards, leased until 1977-78), Middle East Airlines, Nigeria Airways (1 leased), Air Malawi, Laker Airways, the Sultan of Oman's Royal Flight, the governments of Qatar and the UAE, Rolls-Royce (RB211 testbed) and the Royal Aircraft Establishment",
+      "homeBase": "Various"
+    }
+  ],
+  "survivors": {
+    "intro": "Five complete VC10s survive, all on display or in storage, along with the fuselage of a sixth and several nose and fuselage sections.",
+    "airframes": [
+      {
+        "name": "Super VC10 G-ASGC",
+        "location": "Duxford Aviation Society, IWM Duxford",
+        "place": "Duxford, Cambridgeshire, England",
+        "url": "https://vc10.net/History/preserved.html",
+        "note": "A BOAC-Cunard Super VC10 retired in April 1980, preserved in BOAC colours and open to visitors. It flew the record JFK to Prestwick crossing in March 1979.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "name": "VC10 C1K XR808",
+        "location": "RAF Museum Cosford",
+        "place": "Cosford, Shropshire, England",
+        "url": "https://www.rafmuseum.org.uk/research/collections/vickers-vc10/",
+        "note": "One of the 14 RAF VC10 C.1s, assembled at Brooklands. Moved from Bruntingthorpe in sections and reassembled next to the museum's Hercules.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "name": "VC10 G-ASIX / A4O-AB",
+        "location": "Brooklands Museum",
+        "place": "Weybridge, Surrey, England",
+        "url": "https://vc10.net/History/preserved.html",
+        "note": "A Type 1103 originally built for British United Airways, later flown by the Sultan of Oman's Royal Flight. Brooklands also has the fuselage of BOAC Type 1101 G-ARVM, the first VC10 preserved.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "name": "VC10 K.3 ZA150 (ex 5H-MOG)",
+        "location": "Dunsfold Aerodrome",
+        "place": "Dunsfold, Surrey, England",
+        "url": "https://vc10.net/History/preserved.html",
+        "note": "A former East African Airways Super VC10 converted to an RAF tanker. Kept as a live airframe until 2019 and stored since.",
+        "featured": false,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "name": "VC10 G-ARVF",
+        "location": "Flugausstellung Hermeskeil",
+        "place": "Hermeskeil, Germany",
+        "url": "https://vc10.net/History/preserved.html",
+        "note": "A Standard VC10 displayed at the Hermeskeil aircraft exhibition.",
+        "featured": false,
+        "countryCode": "de",
+        "country": "Germany"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "VC10",
+    "howToFind": "Not trackable. The last VC10s flew in September 2013. The best ways to see one are at IWM Duxford, RAF Museum Cosford and Brooklands Museum."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Vickers VC10 and Super VC10 - BOAC service, the 1979 Atlantic record, Dawson's Field, the Falklands and Gulf War tankers, the accident record and the five aircraft still around. Sources: Wikipedia, vc10.net, the RAF Museum and Time.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "VC-10",
+    "Super VC10",
+    "BOAC",
+    "VC10 tanker",
+    "Vickers VC10 K3",
+    "101 Squadron",
+    "10 Squadron",
+    "Brooklands"
+  ],
+  "article": {
+    "overview": [
+      "The Vickers VC10 is a British long-range, narrow-body jet airliner designed and built by Vickers-Armstrongs and first flown from Brooklands, Surrey, on 29th June 1962. It has four Rolls-Royce Conway engines mounted in pairs at the rear of the fuselage and a wing designed for short, hot and high runways. BOAC was the main customer, and 54 were built before production ended in February 1970. {{ref:wiki-vc10}}",
+      "The VC10 entered service with BOAC on 29th April 1964. It was expensive to run compared with the Boeing 707, and its airline career ended over fuel consumption and noise. The Royal Air Force flew VC10s as transports and air-to-air refuelling tankers from the 1960s until September 2013, including in the Falklands and Gulf wars. {{ref:wiki-vc10}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & BOAC",
+        "paragraphs": [
+          "In 1951 the Ministry of Supply asked Vickers-Armstrongs to study a troop and freight version of the Valiant bomber, and a prototype of the resulting V-1000 was ordered in October 1952. The RAF order was cancelled in 1955. BOAC ordered 15 Boeing 707s in 1956 but found them too big for its hot-and-high routes in Africa and Asia, and Vickers offered the VC10 as a private venture to fill that gap. BOAC ordered 35 on 14th January 1958. {{ref:wiki-vc10}}",
+          "The economics were always difficult. Vickers calculated that it needed to sell 80 VC10s at about £1.75 million each to break even, and later reworked its plans to break even on 35 sales at £1.5 million. BOAC's own figures put the 707's operating cost at £4.10 per passenger-mile against £4.24 for the VC10. When Vickers offered BOAC ten larger Super 200s at £2.7 million each, the airline doubted it could fill them. {{ref:wiki-vc10}} {{ref:mwiki-vc10}}"
+        ]
+      },
+      {
+        "heading": "Design & Engineering",
+        "paragraphs": [
+          "Mounting the four Conway engines at the tail left the wing clean, and a wide-chord wing with Fowler flaps and leading-edge slats gave the VC10 the low-speed lift it needed for short runways. Low-pressure, wide tyres let it use rough African airstrips, and it performed well in hot-and-high conditions. {{ref:wiki-vc10}}",
+          "Flight testing found serious drag, which was cured with Küchemann wingtips and 'beaver tail' fairings on the engine nacelles. Buffeting of the tailplane led to the inboard thrust reversers being removed, and the autoland system did not work smoothly and was deleted from the Super VC10. Its short-runway advantage also faded as airports lengthened their runways for the 707 and DC-8. {{ref:wiki-vc10}}"
+        ]
+      },
+      {
+        "heading": "First Flight, Super VC10 & Airline Service",
+        "paragraphs": [
+          "The prototype, G-ARTA, first flew on 29th June 1962 from Brooklands to Wisley, flown by G. R. 'Jock' Bryce, with Brian Trubshaw as co-pilot and Bill Cairns as flight engineer. BOAC put the VC10 into service on 29th April 1964 on the London to Lagos route. {{ref:wiki-vc10}}",
+          "The Super VC10, with about 13 ft added to the fuselage and more powerful engines, first flew from Brooklands on 7th May 1964 and entered BOAC service in April 1965. Time magazine reported that BOAC had mixed feelings about it: the Super carried 180 passengers against the 707's 189 and was more expensive to buy, at $11.2 million each, and to run. BOAC eventually took 12 Standard and 17 Super VC10s. Other new aircraft went to Ghana Airways, British United Airways and East African Airways. {{ref:bae-heritage}} {{ref:time-vc10}} {{ref:wiki-vc10}}"
+        ]
+      },
+      {
+        "heading": "The Atlantic Record & Dawson's Field",
+        "paragraphs": [
+          "In March 1979 Super VC10 G-ASGC flew from New York's JFK to Prestwick, Scotland, in 5 hours 1 minute from take-off to touchdown. It was the fastest subsonic crossing of the Atlantic, and only Concorde was quicker. The record stood for 41 years, until a British Airways Boeing 747 crossed in 4 hours 56 minutes in February 2020. {{ref:rafm-vc10}} {{ref:wiki-vc10}}",
+          "On 9th September 1970 BOAC Flight 775, Super VC10 G-ASGN, was hijacked after leaving Bahrain for Beirut on a flight from Bombay to London, in support of the Popular Front for the Liberation of Palestine. After refuelling at Beirut it was flown to Dawson's Field, a desert airstrip near Zarqa in Jordan, where hijacked TWA and Swissair jets were already being held. On 12th September all three aircraft were blown up, after the passengers and crew had been taken off. The crew of G-ASGN spent 16 days in captivity before they were released. {{ref:asn-gasgn}} {{ref:vc10net-hijack}} {{ref:wiki-dawsons}} {{ref:vc10net-gasgo}}"
+        ]
+      },
+      {
+        "heading": "Accidents",
+        "paragraphs": [
+          "Two VC10s were lost in fatal accidents. On 20th November 1969 Nigeria Airways Flight 925, a VC10 leased from BOAC, crashed at Lagos and all 87 people aboard were killed. On 18th April 1972 East African Airways Flight 720 crashed at Addis Ababa, killing 43 of the 107 people aboard. {{ref:wiki-vc10}}",
+          "Others were destroyed on the ground. One VC10 was destroyed in the 1968 raid on Beirut airport, and British Airways Super VC10 G-ASGO was hijacked to Amsterdam's Schiphol airport on 3rd March 1974 and lost there. In 1988 an RAF VC10 was written off after a tyre burst, without loss of life. {{ref:wiki-vc10}} {{ref:vc10net-hijack}}"
+        ]
+      },
+      {
+        "heading": "RAF Service: Falklands, Gulf War & Retirement",
+        "paragraphs": [
+          "The RAF ordered 14 VC10 C.1 transports, which No. 10 Squadron flew from Brize Norton. During the 1982 Falklands War they ran the airbridge between Brize Norton and Ascension Island, two were painted with Red Cross markings to bring casualties home from Uruguay, and Carousel inertial navigation systems taken from Super VC10s were fitted to the Vulcans for the Black Buck raids. Ex-airline VC10s and Super VC10s were later converted into K.2, K.3 and K.4 tankers for No. 101 Squadron, and the C.1s were given refuelling pods as C.1Ks. {{ref:wiki-vc10}}",
+          "In the 1991 Gulf War nine K.2 and K.3 tankers deployed to Bahrain, Saudi Arabia and Oman, and Wikipedia records them flying 5,000 hours over 381 sorties. The final RAF VC10 flights were made in September 2013, when the last aircraft were delivered to Dunsfold and Bruntingthorpe. Five complete VC10s survive, at IWM Duxford, RAF Museum Cosford, Brooklands Museum, Dunsfold Aerodrome and the Hermeskeil aircraft exhibition in Germany. {{ref:wiki-vc10}} {{ref:vc10net-preserved}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-vc10",
+      "name": "Vickers VC10",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vickers_VC10"
+    },
+    {
+      "id": "mwiki-vc10",
+      "name": "Vickers VC10",
+      "publisher": "Military Wiki",
+      "url": "https://military-history.fandom.com/wiki/Vickers_VC10"
+    },
+    {
+      "id": "bae-heritage",
+      "name": "Vickers VC10",
+      "publisher": "BAE Systems Heritage",
+      "url": "https://heritage.baesystems.com/page/vickers-vc10"
+    },
+    {
+      "id": "time-vc10",
+      "name": "Britain: Comfortable but Costly",
+      "publisher": "Time",
+      "url": "https://time.com/archive/6874127/britain-comfortable-but-costly"
+    },
+    {
+      "id": "rafm-vc10",
+      "name": "Vickers VC10",
+      "publisher": "RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/collections/vickers-vc10/"
+    },
+    {
+      "id": "asn-gasgn",
+      "name": "Vickers Super VC10 G-ASGN, 12 September 1970",
+      "publisher": "Aviation Safety Network",
+      "url": "https://cdn.aviation-safety.net/wikibase/331003"
+    },
+    {
+      "id": "vc10net-hijack",
+      "name": "VC10 hijackings",
+      "publisher": "vc10.net",
+      "url": "https://vc10.net/History/Hijackings.html"
+    },
+    {
+      "id": "vc10net-gasgo",
+      "name": "The hijacking of BA771 G-ASGO",
+      "publisher": "vc10.net",
+      "url": "https://vc10.net/Memories/G-ASGO_Hijack.html"
+    },
+    {
+      "id": "wiki-dawsons",
+      "name": "Dawson's Field hijackings",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dawson%27s_Field_hijackings"
+    },
+    {
+      "id": "vc10net-preserved",
+      "name": "Preserved VC10s",
+      "publisher": "vc10.net",
+      "url": "https://vc10.net/History/preserved.html"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "vc10.net - the VC10 history site",
+      "url": "https://vc10.net/History/preserved.html"
+    },
+    {
+      "name": "Vickers VC10 - RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/collections/vickers-vc10/"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1962-06-29",
+      "title": "First flight",
+      "tag": "First flight",
+      "summary": "Jock Bryce, Brian Trubshaw and Bill Cairns flew the prototype G-ARTA from Brooklands to Wisley.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_VC10"
+    },
+    {
+      "date": "1969-11-20",
+      "title": "Nigeria Airways Flight 925, Lagos",
+      "tag": "Fatal crash",
+      "summary": "A VC10 leased from BOAC crashed at Lagos, killing all 87 people aboard.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_VC10",
+      "fatalities": 87
+    },
+    {
+      "date": "1970-09-12",
+      "title": "G-ASGN destroyed at Dawson's Field",
+      "tag": "Hijacking",
+      "summary": "Hijacked as BOAC Flight 775 on 9th September after leaving Bahrain, the Super VC10 was flown via Beirut to Dawson's Field in Jordan and blown up with TWA and Swissair jets after everyone had been taken off.",
+      "source": "https://cdn.aviation-safety.net/wikibase/331003",
+      "fatalities": 0
+    },
+    {
+      "date": "1972-04-18",
+      "title": "East African Airways Flight 720, Addis Ababa",
+      "tag": "Fatal crash",
+      "summary": "The Super VC10 crashed at Addis Ababa, killing 43 of the 107 people aboard.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_VC10",
+      "fatalities": 43
+    },
+    {
+      "date": "1974-03-03",
+      "title": "G-ASGO hijacked to Schiphol",
+      "tag": "Hijacking",
+      "summary": "British Airways Super VC10 G-ASGO was hijacked as flight BA771 and taken to Amsterdam's Schiphol airport, where the aircraft was lost.",
+      "source": "https://vc10.net/History/Hijackings.html"
+    },
+    {
+      "date": "1979-03-01",
+      "title": "Subsonic Atlantic record",
+      "tag": "Record",
+      "summary": "In March 1979 G-ASGC flew from New York's JFK to Prestwick in 5 hours 1 minute, a subsonic record that stood until February 2020.",
+      "source": "https://www.rafmuseum.org.uk/research/collections/vickers-vc10/"
+    },
+    {
+      "date": "2013-09-20",
+      "title": "RAF retirement",
+      "tag": "Retirement",
+      "summary": "The RAF's final VC10 flights. The last aircraft were delivered to Dunsfold and Bruntingthorpe within days.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_VC10"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "name": "Do X",
+  "fullName": "Dornier Do X",
+  "manufacturer": "Dornier",
+  "originCountry": {
+    "name": "Germany",
+    "code": "de"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Flying Boat Airliner",
+  "tagline": "The Dornier Do X is a German twelve-engine flying boat airliner designed by Claude Dornier and first flown on 12th July 1929. It was the largest heavier-than-air aircraft of its time, carried a record 169 people on one flight in October 1929, and flew from Germany to New York and back between 1930 and 1932.",
+  "status": "Retired",
+  "condition": "Scrapped",
+  "inProduction": false,
+  "quickFacts": [
+    "On 21st October 1929 it took off with 169 people aboard, including nine stowaways, a record that stood for 20 years.",
+    "The pilot did not have the throttles: he signalled engine settings to a flight engineer by an engine order telegraph, as on a ship.",
+    "Its tour to New York took ten months, and a fire at Lisbon alone held it up for six weeks.",
+    "About 200,000 people greeted it at the Müggelsee in Berlin when it returned from America on 24th May 1932.",
+    "With its original Jupiter engines it struggled to climb above about 425 m.",
+    "The original was destroyed in an RAF raid on Berlin in November 1943, while on display in a museum."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia and describe the original Do X with Curtiss Conqueror engines. Wikipedia's text gives its weight as 56 tonnes, against 49,000 kg gross in its specifications, and gives the 169-passenger flight as either a 40-minute flight or a 53-minute 42nd flight. No cost has been published.",
+    "maxSpeed": {
+      "mph": 150,
+      "text": "131 kn (150 mph / 242 km/h)"
+    },
+    "cruiseSpeed": "106 mph (170 km/h)",
+    "range": {
+      "miles": 1056,
+      "text": "1,056 mi (1,700 km)"
+    },
+    "serviceCeiling": {
+      "ft": 10500,
+      "text": "10,500 ft (3,200 m)"
+    },
+    "wingspan": {
+      "ft": 157,
+      "text": "156 ft 10 in (47.80 m)"
+    },
+    "length": {
+      "ft": 131,
+      "text": "131 ft 5 in (40.05 m)"
+    },
+    "height": {
+      "ft": 34,
+      "text": "33 ft 8 in (10.25 m)"
+    },
+    "weight": "empty: 61,729 lb (28,000 kg); gross: 108,027 lb (49,000 kg)",
+    "engines": "12 × Curtiss V-1570 Conqueror water-cooled V-12s, 600 hp (450 kW) each, in six push-pull pairs (originally 12 × Siemens-built Bristol Jupiter radials, 524 hp each)",
+    "crew": "10-14",
+    "capacity": "66 passengers on long flights, 100 on short flights",
+    "firstFlight": {
+      "date": "1929-07-12",
+      "year": 1929
+    },
+    "serviceEntryDate": "Never entered scheduled airline service",
+    "retiredDate": "1937",
+    "numberBuilt": 3,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - funded by the German Transport Ministry, with no published cost",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Do X (original)",
+      "desc": "The original, built at Altenrhein and first flown on 12th July 1929 with twelve 524 hp Siemens-built Bristol Jupiter radials. The Jupiters overheated and could barely lift it to 425 m, so in 1930 they were replaced by twelve Curtiss Conquerors. In that form it flew to New York and back, then went to Deutsche Luft Hansa and finally a Berlin museum."
+    },
+    {
+      "code": "Do X2 'Umberto Maddalena'",
+      "desc": "The first of two built for Italy, registered I-REDI and ordered through the state airline SANA. It was slightly larger than the original and used Fiat A-22R V12 engines in streamlined fairings. The Italian Air Force requisitioned it, and it entered service in August 1931, mostly flying prestige and training flights from La Spezia. It lost its tail in a bad landing in 1933."
+    },
+    {
+      "code": "Do X3 'Alessandro Guidoni'",
+      "desc": "The second Italian aircraft, I-ABBN, which joined the X2 at La Spezia in May 1932. A planned first-class service from Genoa to Gibraltar was judged unworkable. The Italians cut back flying in 1934, stored both aircraft at Marina di Pisa in 1935 and scrapped them in 1937. Dornier's proposed diesel successor, the Do 20, never went beyond a design study."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Dornier",
+      "role": "Manufacturer & Tour Operator",
+      "status": "Retired",
+      "since": "1929",
+      "fleetSize": "1",
+      "homeBase": "Altenrhein, Switzerland / Friedrichshafen, Germany"
+    },
+    {
+      "name": "Deutsche Luft Hansa",
+      "role": "Airline (demonstration and tour flights)",
+      "status": "Retired",
+      "since": "1932",
+      "fleetSize": "1",
+      "homeBase": "Germany"
+    },
+    {
+      "name": "Regia Aeronautica",
+      "role": "Prestige, Training & Publicity Flights",
+      "status": "Retired",
+      "since": "1931",
+      "fleetSize": "2 (Do X2 and X3)",
+      "homeBase": "La Spezia, Italy"
+    }
+  ],
+  "survivors": {
+    "intro": "No complete Do X survives. The original was destroyed in a bombing raid in 1943 and the two Italian aircraft were scrapped in 1937. Fragments of the original's tail are on display at the Dornier Museum in Friedrichshafen, and a group led by former Dornier employee Peter Kielhorn is building a full-size, non-flying replica, aiming to finish it by 2029.",
+    "airframes": []
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. All three Do Xs were destroyed or scrapped by 1943. Fragments of the original's tail can be seen at the Dornier Museum in Friedrichshafen."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "New entry for the Dornier Do X, with the 169-passenger flight, the ten-month trip to New York and what happened to all three aircraft. Sources: Wikipedia, Airways and All-Aero.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Dornier DoX",
+    "Do-X",
+    "DoX",
+    "flying boat",
+    "Claude Dornier",
+    "giant flying boat",
+    "Umberto Maddalena",
+    "Alessandro Guidoni"
+  ],
+  "article": {
+    "overview": [
+      "The Dornier Do X is a German flying boat airliner designed by Claude Dornier and built at Altenrhein, on the Swiss side of Lake Constance. Powered by twelve engines in six push-pull pairs above the wing, it first flew on 12th July 1929 and was the largest heavier-than-air aircraft of its time. Three were built: the original for Germany, and two for Italy. {{ref:wiki-dox}}",
+      "The Do X carried 169 people on one flight in October 1929, a passenger record that stood for 20 years, and flew from Germany to New York and back between November 1930 and May 1932. It never entered regular airline service. The Italian aircraft were scrapped in 1937, and the original was destroyed in an RAF raid on Berlin in 1943 while on display in a museum. {{ref:wiki-dox}} {{ref:airways-dox}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & Construction",
+        "paragraphs": [
+          "Claude Dornier conceived the Do X in 1924, and detailed planning began in late 1925. The German Transport Ministry paid for it. It was built at Dornier's plant in Altenrhein, on the Swiss shore of Lake Constance, which allowed Germany to get around the limits the Treaty of Versailles placed on its aircraft industry. Construction took more than 240,000 work-hours and was completed in June 1929. {{ref:wiki-dox}}",
+          "The hull was made entirely of duralumin. The wings had a steel-reinforced duralumin frame covered in linen and aluminium paint, and short stub wings, or sponsons, on the hull kept it stable on the water. Inside were three decks: a passenger deck with a smoking room, dining salon and berths that could be converted for sleeping; an upper deck with the cockpit and radio room; and a lower deck holding fuel tanks and nine watertight compartments. It was designed to seat 66 passengers on long flights or 100 on short ones. {{ref:wiki-dox}}"
+        ]
+      },
+      {
+        "heading": "Engines & Handling",
+        "paragraphs": [
+          "The Do X first flew with twelve Siemens-built Bristol Jupiter radial engines of 524 hp, mounted in pairs facing forwards and backwards on six nacelles above the wing. The air-cooled Jupiters tended to overheat, and with them the aircraft could barely climb to 425 m. After 103 flights in 1930 it was re-engined with twelve water-cooled Curtiss V-1570 Conqueror V-12s, with which it could reach 500 m. {{ref:wiki-dox}}",
+          "The pilot did not control the engines himself. A flight engineer managed all twelve throttles, and the pilot passed instructions to him with an engine order telegraph, like those used on ships. {{ref:wiki-dox}}"
+        ]
+      },
+      {
+        "heading": "The 169-Passenger Flight",
+        "paragraphs": [
+          "On 21st October 1929, on its 70th test flight, the Do X took off with 169 people on board: 150 passengers, 10 crew and 9 stowaways. No aircraft carried more people for the next 20 years. It reached about 170 km/h. Sources disagree on the details: one gives a 40-minute flight, while another describes it as the 42nd flight, lasting 53 minutes. {{ref:wiki-dox}}",
+          "Dornier described the Do X as the largest aircraft in the world. The Soviet Tupolev ANT-20 was physically larger, but lighter. {{ref:wiki-dox}}"
+        ]
+      },
+      {
+        "heading": "The Atlantic Tour, 1930-1932",
+        "paragraphs": [
+          "To find buyers in the United States, the Do X left Friedrichshafen on 3rd November 1930 under the command of Friedrich Christiansen, bound for New York by way of the Netherlands, Britain, France, Spain and Portugal. Part of the cost was to be covered by carrying commemorative postcards and stamps. On 29th November, at Lisbon, a tarpaulin touched a hot exhaust pipe and started a fire that destroyed most of the left wing, and the aircraft spent six weeks there while new parts were made. More mishaps followed along the coast of West Africa. {{ref:wiki-dox}} {{ref:jetrader-dox}} {{ref:allaero-dox}}",
+          "The Do X reached the Cape Verde Islands by 5th June 1931 and crossed the South Atlantic to Natal in Brazil, then flew north by way of San Juan, Puerto Rico. It arrived in New York on 27th August 1931, almost ten months after leaving Germany, and was greeted with a ticker-tape welcome at the Battery. {{ref:wiki-dox}} {{ref:allaero-dox}}",
+          "Its twelve engines needed overhauling, and Dornier could not immediately pay for it, so the Do X stayed in New York for nine months. Thousands of people came to see it at Glenn Curtiss Airport, now LaGuardia. It left on 21st May 1932 and flew home by way of Newfoundland and the Azores, landing on the Müggelsee in Berlin on 24th May, where a crowd of about 200,000 met it. {{ref:wiki-dox}} {{ref:shuaero-dox}} {{ref:airways-dox}}"
+        ]
+      },
+      {
+        "heading": "Luft Hansa, Italy & the Accidents of 1933",
+        "paragraphs": [
+          "Dornier could no longer afford to run the Do X, and it was handed to Deutsche Luft Hansa. After a 1932 tour of German coastal cities, the airline planned a flight to Vienna, Budapest and Istanbul in 1933. Nine days in, the tail section tore off during a steep landing on a reservoir near Passau. On 5th September 1933 Dornier's chief test pilot, Wagner, flew it back to Lake Constance, and it did not return to service for about three years. {{ref:wiki-dox}}",
+          "Italy had ordered two slightly larger Do Xs through the state airline SANA, but the Italian Air Force requisitioned them. The Do X2 'Umberto Maddalena' entered service in August 1931 and the Do X3 'Alessandro Guidoni' in May 1932, both based at La Spezia, and they were used mainly for prestige flights, officer training and publicity. About a month after the Passau accident, the X2 also lost its tail in a bad landing. The Italians cut back flying in 1934, stored the two aircraft at Marina di Pisa in 1935 and scrapped them in 1937. {{ref:wiki-dox}}"
+        ]
+      },
+      {
+        "heading": "Museum, Destruction & Replica",
+        "paragraphs": [
+          "The original Do X became an exhibit at the Deutsche Luftfahrt-Sammlung, the German aviation collection at Berlin's Lehrter Bahnhof. It was destroyed there in a Royal Air Force bombing raid on the night of 23rd to 24th November 1943. Fragments of its tail are on display at the Dornier Museum in Friedrichshafen. Plans for a Berlin to New York service in 1934, and a diesel-powered successor, the Do 20, in 1936, never went beyond paper. {{ref:wiki-dox}}",
+          "A group of enthusiasts led by Peter Kielhorn, a former Dornier employee, is building a full-size replica that will float but not fly. The group aims to complete a digital model by 2026 and the replica by 2029, the 100th anniversary of the first flight. {{ref:wiki-dox}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-dox",
+      "name": "Dornier Do X",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    },
+    {
+      "id": "airways-dox",
+      "name": "First Flight: Dornier Do X",
+      "publisher": "Airways Magazine",
+      "url": "https://airwaysmag.com/new-post/first-flight-dornier-do-x"
+    },
+    {
+      "id": "allaero-dox",
+      "name": "Dornier Do-X",
+      "publisher": "All-Aero",
+      "url": "https://all-aero.com/2024/01/28/dornier-do-x"
+    },
+    {
+      "id": "jetrader-dox",
+      "name": "Jetrader, Spring 2017",
+      "publisher": "ISTAT Jetrader",
+      "url": "https://nxtbook.com/naylor/ISTS/ISTQ0117/index.php?startid=42"
+    },
+    {
+      "id": "shuaero-dox",
+      "name": "Dornier Do-X, D-1029",
+      "publisher": "Shu Aero",
+      "url": "https://shu-aero.com/AeroPhotos_Shu_Aero/Aircraft_C/Dornier/Do_X_01.html"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Dornier Do X - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    },
+    {
+      "name": "First Flight: Dornier Do X - Airways Magazine",
+      "url": "https://airwaysmag.com/new-post/first-flight-dornier-do-x"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1929-10-21",
+      "title": "169 people aboard on one flight",
+      "tag": "Record",
+      "summary": "On its 70th test flight the Do X carried 150 passengers, 10 crew and 9 stowaways, a record for the number of people on one aircraft that stood for 20 years.",
+      "source": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    },
+    {
+      "date": "1930-11-29",
+      "title": "Fire at Lisbon",
+      "tag": "Damage",
+      "summary": "A tarpaulin touching a hot exhaust pipe started a fire that destroyed most of the left wing. Repairs kept the Do X at Lisbon for about six weeks.",
+      "source": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    },
+    {
+      "date": "1931-08-27",
+      "title": "Arrives in New York",
+      "tag": "Notable flight",
+      "summary": "After crossing the South Atlantic from Cape Verde to Brazil, the Do X reached New York almost ten months after leaving Friedrichshafen. It stayed nine months while its engines were overhauled.",
+      "source": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    },
+    {
+      "date": "1932-05-24",
+      "title": "Return to Berlin",
+      "tag": "Notable flight",
+      "summary": "Flying home from New York by way of Newfoundland and the Azores, the Do X landed on the Müggelsee in Berlin in front of a crowd of about 200,000.",
+      "source": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    },
+    {
+      "date": "1943-11-23",
+      "title": "Destroyed in an RAF raid on Berlin",
+      "tag": "Destroyed",
+      "summary": "The original Do X, on display at the German aviation collection at the Lehrter Bahnhof, was destroyed in a Royal Air Force bombing raid on the night of 23rd to 24th November 1943.",
+      "source": "https://en.wikipedia.org/wiki/Dornier_Do_X"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "name": "Brabazon",
+  "fullName": "Bristol Type 167 Brabazon",
+  "manufacturer": "Bristol Aeroplane Company",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Prototype Transatlantic Airliner",
+  "tagline": "The Bristol Type 167 Brabazon is a British eight-engine piston airliner built as a prototype transatlantic airliner. It first flew from Filton on 4th September 1949 and had a 230 ft wingspan, but no airline ordered it and the only example was scrapped in 1953.",
+  "status": "Cancelled",
+  "condition": "Scrapped",
+  "inProduction": false,
+  "quickFacts": [
+    "Its wing spanned 230 ft, yet it was designed to carry only 100 passengers, each given about as much room as the inside of a small car.",
+    "Filton's runway was lengthened for it, and the village of Charlton was demolished and its residents moved to Patchway.",
+    "Its assembly hangar at Filton was the largest in the world when it was built, and was later used to build Concorde.",
+    "About 10,000 people turned out to watch its first flight on a Sunday morning in September 1949.",
+    "BOAC never ordered it, and its chairman found it underpowered and slow to respond on a test flight.",
+    "After 164 flights and 382 flying hours it was broken up in October 1953 and sold as scrap for £10,000."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Brabazon Mk I, from Wikipedia. The cruise speed, top speed and ceiling are estimates published before flight testing was finished, from This Day in Aviation. The cost is the roughly £6 million spent on the programme by the time it was cancelled in 1953, converted at the fixed rate of the time of $2.80 to the pound and then CPI-adjusted. It covers development of the one Mk I and the unfinished Mk II, not a production price. Sources give the first flight as lasting 25, 26 or 27 minutes. This Day in Aviation gives the cancellation as 1952 and the total cost as about £6.5 million, and a range of 5,460 mi with reserves.",
+    "maxSpeed": {
+      "mph": 300,
+      "text": "261 kn (300 mph / 483 km/h)"
+    },
+    "cruiseSpeed": "250 mph (402 km/h) at 25,000 ft (estimated)",
+    "range": {
+      "miles": 5500,
+      "text": "5,500 mi (8,851 km)"
+    },
+    "serviceCeiling": {
+      "ft": 25000,
+      "text": "25,000 ft (7,620 m)"
+    },
+    "wingspan": {
+      "ft": 230,
+      "text": "230 ft 0 in (70.10 m)"
+    },
+    "length": {
+      "ft": 177,
+      "text": "177 ft 0 in (53.95 m)"
+    },
+    "height": {
+      "ft": 50,
+      "text": "50 ft 0 in (15.24 m)"
+    },
+    "weight": "empty: 169,500 lb (76,884 kg); MTOW: 290,000 lb (131,542 kg)",
+    "engines": "8 × Bristol Centaurus 20 18-cylinder radials, 2,500 hp each for take-off, coupled in pairs to drive four sets of 16 ft contra-rotating Rotol propellers",
+    "crew": "6-12",
+    "capacity": "100 passengers planned",
+    "firstFlight": {
+      "date": "1949-09-04",
+      "year": 1949
+    },
+    "serviceEntryDate": "Never entered service",
+    "retiredDate": "1953",
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": 211000000,
+      "text": "~$211M in 2026 dollars (CPI-adjusted, whole programme)",
+      "inflationText": "About £6 million spent by 1953"
+    }
+  },
+  "variants": [
+    {
+      "code": "Brabazon Mk I (G-AGPW)",
+      "desc": "The only Brabazon to fly, powered by eight Bristol Centaurus radials coupled in pairs to drive four sets of contra-rotating propellers. Rolled out in December 1948, it first flew on 4th September 1949 and appeared at Farnborough in 1949 and 1950, at Heathrow in June 1950 and at the 1951 Paris Air Show. It made 164 flights before being scrapped in October 1953."
+    },
+    {
+      "code": "Brabazon Mk II (unfinished)",
+      "desc": "The planned second aircraft, to be powered by Bristol Coupled Proteus turboprops. The Proteus engines ran into weight, power and fatigue problems, and about another £2 million would have been needed to finish the Mk II. It was broken up incomplete alongside the Mk I in October 1953."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Bristol Aeroplane Company",
+      "role": "Manufacturer & Test Operator",
+      "status": "Retired",
+      "since": "1949",
+      "fleetSize": "1",
+      "homeBase": "Filton, Bristol"
+    }
+  ],
+  "survivors": {
+    "intro": "No Brabazon survives. The Mk I and the unfinished Mk II were broken up in October 1953. Parts of the Mk I are held by the M Shed museum in Bristol and the National Museum of Flight in Scotland, and Aerospace Bristol at Filton put Brabazon objects on display for the 75th anniversary of its first flight in 2024.",
+    "airframes": []
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The only Brabazon was scrapped in 1953. Parts survive at M Shed in Bristol and the National Museum of Flight in Scotland."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Bristol Brabazon - the Brabazon Committee, the village cleared for the Filton runway, Bill Pegg's first flight and the 1953 cancellation. Sources: Wikipedia, Aerospace Bristol and This Day in Aviation.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Bristol 167",
+    "Type 167",
+    "Brabazon Committee",
+    "G-AGPW",
+    "Filton",
+    "giant airliner",
+    "Bill Pegg"
+  ],
+  "article": {
+    "overview": [
+      "The Bristol Type 167 Brabazon is a British piston-engined airliner built by the Bristol Aeroplane Company to carry passengers across the Atlantic. Designed to the Type I requirement of the wartime Brabazon Committee, it had a 230 ft wingspan and eight Bristol Centaurus engines. The prototype first flew from Filton on 4th September 1949. {{ref:wiki-brabazon}} {{ref:tdia-brabazon}}",
+      "No airline ordered the Brabazon. The government cancelled it on 17th July 1953 after about £6 million had been spent, and the only example was broken up that October and sold for scrap. The hangar and runway built for it at Filton were later used to develop and build Concorde. {{ref:wiki-brabazon}} {{ref:aerobristol-75}}"
+    ],
+    "sections": [
+      {
+        "heading": "The Brabazon Committee",
+        "paragraphs": [
+          "In 1943 a committee chaired by Lord Brabazon of Tara began meeting to decide what airliners Britain should build after the Second World War. Its Type I was a large airliner for the transatlantic route. Bristol's design grew out of a 1942 study for a heavy bomber, and the aircraft took the committee's name. {{ref:wiki-brabazon}}",
+          "The airframe was enormous by the standards of the time. The fuselage was 25 ft in diameter, with full upper and lower decks, and the wing spanned 230 ft. The design allowed for 100 passengers, each with about as much space as the inside of a small car, and Wikipedia records that a 60-seat layout was chosen. {{ref:wiki-brabazon}}"
+        ]
+      },
+      {
+        "heading": "Filton, Charlton & the Great Hangar",
+        "paragraphs": [
+          "Filton's runway was too short for an aircraft of this size. It was lengthened to 8,000 ft and widened, and the extension meant demolishing the nearby village of Charlton, whose residents were moved to Patchway. Wikipedia describes the compulsory relocation as controversial. {{ref:wiki-brabazon}} {{ref:historic-england}} {{ref:bristol-museums}}",
+          "Bristol also built a new hangar at Filton for final assembly, which at the time was the largest in the world. The prototype, registered G-AGPW, was rolled out in December 1948. Aerospace Bristol notes that the Brabazon hangar and the Filton runway later proved to be the right place to design and build Concorde, whose first British prototype took off from Filton in 1969. {{ref:wiki-brabazon}} {{ref:tdia-brabazon}} {{ref:aerobristol-75}} {{ref:itv-brabazon}}"
+        ]
+      },
+      {
+        "heading": "Engines & Range",
+        "paragraphs": [
+          "The Brabazon's eight Bristol Centaurus 20 engines were 18-cylinder radials of 2,500 hp each for take-off. They were buried in the wing and coupled in pairs, each pair driving a set of three-bladed contra-rotating Rotol propellers 16 ft in diameter. The wing was big enough to hold them: it had an area of 5,317 sq ft and was 6 ft 6 in deep at its thickest point. {{ref:tdia-brabazon}} {{ref:wiki-brabazon}}",
+          "The aircraft carried up to 13,650 gallons of fuel. Bristol's estimates, published before flight testing was finished, gave a cruising speed of 250 mph and a top speed of 300 mph at 25,000 ft, and a range of 5,460 miles, enough to fly from London to New York with reserves. On its first flight it weighed 200,000 lb, against a planned maximum of 290,000 lb. {{ref:tdia-brabazon}}"
+        ]
+      },
+      {
+        "heading": "First Flight",
+        "paragraphs": [
+          "After taxi tests on 3rd September 1949, Bristol's chief test pilot Arthur J. 'Bill' Pegg took the Brabazon off from Filton at 11.30 on the morning of Sunday 4th September, with Walter Gibb as co-pilot and an eight-man flight test crew aboard. Around 10,000 people turned out to watch, with hundreds of cyclists gathered at vantage points and Bristol employees lining the runway. {{ref:tdia-brabazon}} {{ref:aerobristol-75}}",
+          "The Brabazon reached 3,000 ft and 160 mph and landed back at Filton after a flight that Wikipedia puts at 25 minutes, This Day in Aviation at 26 and the Reuters report of the day at 27. Reuters described it as the world's largest civil landplane. Newsreel film shows Pegg being congratulated by Lord Brabazon after landing. {{ref:wiki-brabazon}} {{ref:tdia-brabazon}} {{ref:paperspast-1949}} {{ref:movietone-brabazon}}"
+        ]
+      },
+      {
+        "heading": "Demonstrations & Problems",
+        "paragraphs": [
+          "The Brabazon appeared at the Farnborough show in 1949 and 1950, flew into Heathrow in June 1950 and was shown at the Paris Air Show in 1951. BOAC did not order it. Sir Miles Thomas, the airline's chairman, flew in it and found it underpowered and slow to respond. {{ref:wiki-brabazon}} {{ref:tdia-brabazon}}",
+          "Fatigue problems were found in the inner wing box, and analysis put the airframe's fatigue life at 5,000 flying hours, which Wikipedia calls far too low for certification. A second aircraft, the Mk II, was being built with Bristol Coupled Proteus turboprops, but the Proteus suffered from excess weight, too little power and fatigue problems of its own, and the Mk II was never finished. {{ref:wiki-brabazon}}"
+        ]
+      },
+      {
+        "heading": "Cancellation & Scrapping",
+        "paragraphs": [
+          "About £3.4 million had been spent on the programme by 1952. On 17th July 1953 the Minister of Supply, Duncan Sandys, announced that it was being cancelled, as there were no military or civil orders. By then about £6 million had been spent, and finishing the Mk II would have cost roughly £2 million more. {{ref:wiki-brabazon}}",
+          "The Mk I had made 164 flights totalling 382 hours. In October 1953 it was broken up along with the unfinished Mk II, and the scrap was sold for £10,000. Parts of it are held by the M Shed museum in Bristol and the National Museum of Flight in Scotland. Aerospace Bristol marked the 75th anniversary of the first flight with a display of Brabazon objects in September 2024. {{ref:wiki-brabazon}} {{ref:aerobristol-75}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-brabazon",
+      "name": "Bristol Brabazon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bristol_Brabazon"
+    },
+    {
+      "id": "tdia-brabazon",
+      "name": "4 September 1949",
+      "publisher": "This Day in Aviation",
+      "url": "https://www.thisdayinaviation.com/4-september-1949/"
+    },
+    {
+      "id": "aerobristol-75",
+      "name": "Daughter of BAC Chief Test Pilot, Bill Pegg recalls seeing her father fly over in the Brabazon",
+      "publisher": "Aerospace Bristol",
+      "url": "https://aerospacebristol.org/news/2024/9/26/bristol-brabazon-and-britannia-chief-test-pilot-visits-aerospace-bristol"
+    },
+    {
+      "id": "itv-brabazon",
+      "name": "Bristol Brabazon: The 'ocean liner of the sky' that laid the foundations for Concorde",
+      "publisher": "ITV News West Country",
+      "url": "https://itv.com/news/westcountry/2024-09-04/the-pioneering-plane-that-paved-way-for-concorde-75-years-ago"
+    },
+    {
+      "id": "historic-england",
+      "name": "Public viewing of a Bristol Brabazon aircraft at Filton",
+      "publisher": "Historic England",
+      "url": "https://historicengland.org.uk/images-books/photos/item/JLP01/01/004/02"
+    },
+    {
+      "id": "bristol-museums",
+      "name": "Bristol Brabazon",
+      "publisher": "Bristol Museums",
+      "url": "https://museums.bristol.gov.uk/narratives.php?irn=2978"
+    },
+    {
+      "id": "paperspast-1949",
+      "name": "Flying Guinea-pig Takes Air (Gisborne Herald, 5 September 1949)",
+      "publisher": "Papers Past",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/GISH19490905.2.62"
+    },
+    {
+      "id": "movietone-brabazon",
+      "name": "The Brabazon Takes the Air",
+      "publisher": "Learning on Screen (British Movietone)",
+      "url": "https://learningonscreen.ac.uk/newsonscreen/search/index.php/story/15936"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Brabazon 75 - Aerospace Bristol",
+      "url": "https://aerospacebristol.org/brabazon-75"
+    },
+    {
+      "name": "Bristol Brabazon - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bristol_Brabazon"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1949-09-04",
+      "title": "First flight from Filton",
+      "tag": "First flight",
+      "summary": "Bill Pegg and Walter Gibb flew G-AGPW for about 25 minutes, reaching 3,000 ft and 160 mph, watched by a crowd of around 10,000.",
+      "source": "https://www.thisdayinaviation.com/4-september-1949/"
+    },
+    {
+      "date": "1953-07-17",
+      "title": "Programme cancelled",
+      "tag": "Cancellation",
+      "summary": "Minister of Supply Duncan Sandys announced the cancellation, citing the lack of military or civil orders, after about £6 million had been spent.",
+      "source": "https://en.wikipedia.org/wiki/Bristol_Brabazon"
+    },
+    {
+      "date": "1953-10-01",
+      "title": "Broken up for scrap",
+      "tag": "Retirement",
+      "summary": "In October 1953 the Mk I, after 164 flights and 382 hours, was broken up with the unfinished Mk II and sold for £10,000.",
+      "source": "https://en.wikipedia.org/wiki/Bristol_Brabazon"
+    }
+  ]
+}
