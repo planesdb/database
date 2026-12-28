@@ -1,0 +1,290 @@
+{
+  "name": "Super Guppy",
+  "fullName": "Aero Spacelines Super Guppy",
+  "manufacturer": "Aero Spacelines (later UTA Industries for Airbus)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "cargo"
+  ],
+  "role": "Outsize Cargo Aircraft",
+  "tagline": "The Aero Spacelines Super Guppy is an American outsize cargo aircraft converted from Boeing C-97 and 377 airframes, with a huge bulged fuselage and a hinged nose that swings open for loading. It first flew on 31st August 1965, carried Saturn V rocket stages for Apollo and Airbus parts in Europe, and one still flies for NASA.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "quickFacts": [
+    "It is the only aircraft to have carried a complete S-IVB, the third stage of the Saturn V rocket, which it did several times during Apollo.",
+    "Its cargo bay is 25 ft high, 25 ft wide and 111 ft long, built on top of a Boeing Stratocruiser-derived lower fuselage.",
+    "During dive tests on 25th September 1965 the first Super Guppy's fuselage partly collapsed, and it landed safely on Rogers Dry Lake.",
+    "Airbus used Super Guppies from the early 1970s to fly A300 parts to Toulouse, then bought the rights and had two more built in France.",
+    "NASA's Super Guppy started life in 1953 as a KC-97 tanker and flew 8,090 hours before its conversion."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Super Guppy Turbine, from Wikipedia. The original piston-engined Super Guppy, built from a YC-97J, carried a 54,000 lb load. No price has been published for any of the five aircraft built. Wikipedia marks the claim that F-GDSG is displayed at Hamburg Finkenwerder as needing a citation.",
+    "maxSpeed": {
+      "mph": 288,
+      "text": "250 kn (288 mph / 463 km/h)"
+    },
+    "cruiseSpeed": "253 mph (407 km/h)",
+    "range": {
+      "miles": 1995,
+      "text": "1,995 mi (3,211 km)"
+    },
+    "serviceCeiling": {
+      "ft": 25000,
+      "text": "25,000 ft (7,620 m)"
+    },
+    "wingspan": {
+      "ft": 156,
+      "text": "156 ft 3 in (47.63 m)"
+    },
+    "length": {
+      "ft": 144,
+      "text": "143 ft 10 in (43.84 m)"
+    },
+    "height": {
+      "ft": 49,
+      "text": "48 ft 6 in (14.78 m)"
+    },
+    "weight": "empty: 101,500 lb (46,040 kg); MTOW: 170,000 lb (77,111 kg)",
+    "engines": "4 × Allison 501-D22C turboprops (Super Guppy Turbine); the original Super Guppy used Pratt & Whitney piston engines",
+    "crew": "4",
+    "capacity": "52,500 lb (23,814 kg) in a 111 ft x 25 ft x 25 ft (33.8 x 7.6 x 7.6 m) cargo bay",
+    "firstFlight": {
+      "date": "1965-08-31",
+      "year": 1965
+    },
+    "serviceEntryDate": "Not published",
+    "retiredDate": null,
+    "numberBuilt": 5,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - five conversions, with no published price",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "Super Guppy (SG)",
+      "desc": "The first Super Guppy, built from a retired USAF YC-97J with a lengthened fuselage and a much enlarged upper deck, able to carry 54,000 lb. It first flew on 31st August 1965. On 25th September 1965 its fuselage partly collapsed during dive tests, but it landed safely on Rogers Dry Lake. It carried Saturn V stages for NASA and is now at the Pima Air & Space Museum."
+    },
+    {
+      "code": "Super Guppy Turbine (SGT)",
+      "desc": "An improved version with Allison 501-D22C turboprops and a fuselage built from scratch, with a 13 ft wide floor, a 111 ft 6 in long cargo hold, a 52,500 lb payload and a pressurised cabin. Aero Spacelines built two, which went to Airbus in the early 1970s to carry aircraft parts to the final assembly line in Toulouse."
+    },
+    {
+      "code": "Super Guppy Turbine (UTA-built)",
+      "desc": "Two further SGTs built in 1982 and 1983 by UTA Industries in France, after Airbus bought the rights to produce the aircraft. The fourth and last, which first flew as an SGT on 21st June 1983, was sold to NASA in 1997 as N941NA and is the only Super Guppy still flying. Airbus replaced its Guppies with the Beluga."
+    }
+  ],
+  "operators": [
+    {
+      "name": "NASA",
+      "role": "Outsize cargo for spaceflight programmes",
+      "status": "Active",
+      "since": "1960s",
+      "fleetSize": "2 over its history - the original Super Guppy, then N941NA from 1997",
+      "homeBase": "El Paso International Airport, Texas (previously Ellington Field, Houston)"
+    },
+    {
+      "name": "Airbus",
+      "role": "Moving aircraft parts between factories",
+      "status": "Retired",
+      "since": "1970s",
+      "fleetSize": "4 Super Guppy Turbines",
+      "homeBase": "Toulouse, France"
+    },
+    {
+      "name": "Aero Spacelines",
+      "role": "Manufacturer & operator",
+      "status": "Retired",
+      "since": "1965",
+      "fleetSize": "The original Super Guppy and two Super Guppy Turbines before delivery",
+      "homeBase": "California, United States"
+    }
+  ],
+  "survivors": {
+    "intro": "Four of the five Super Guppies survive: NASA's N941NA still flies, three are on display, and the fifth was broken up in 2020 with its cockpit saved.",
+    "airframes": [
+      {
+        "name": "Super Guppy Turbine N941NA",
+        "location": "NASA, El Paso International Airport",
+        "place": "El Paso, Texas, United States",
+        "url": "https://www.nasa.gov/specials/jsc-aircraft-ops/guppy.html",
+        "note": "Airworthy. Built from KC-97 52-828, it flew for Airbus as F-GEAI before NASA acquired it in 1997.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "Super Guppy N940NS (52-2693)",
+        "location": "Pima Air & Space Museum",
+        "place": "Tucson, Arizona, United States",
+        "url": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy",
+        "note": "The original piston-engined Super Guppy, which carried Saturn V stages for NASA.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "Super Guppy Turbine F-BPPA (0002)",
+        "location": "Aeroscopia",
+        "place": "Toulouse-Blagnac, France",
+        "url": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy",
+        "note": "One of the two original Airbus Super Guppy Turbines.",
+        "featured": false,
+        "countryCode": "fr",
+        "country": "France"
+      },
+      {
+        "name": "Super Guppy Turbine F-GDSG (0003)",
+        "location": "Airbus, Hamburg Finkenwerder",
+        "place": "Hamburg, Germany",
+        "url": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy",
+        "note": "On static display at the Airbus site, according to Wikipedia.",
+        "featured": false,
+        "countryCode": "de",
+        "country": "Germany"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "SGUP",
+    "howToFind": "Search the registration N941NA. It is based at El Paso, Texas, and flies only when NASA has outsize cargo to move."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "New entry for the Super Guppy - Saturn V stages for Apollo, the near-miss in the 1965 dive tests, Airbus parts flights and NASA's N941NA, plus where the other three are now. Sources: Wikipedia, NASA and CNN.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Guppy",
+    "Super Guppy Turbine",
+    "SGT",
+    "B-377SG",
+    "N941NA",
+    "outsize cargo",
+    "Aero Spacelines"
+  ],
+  "article": {
+    "overview": [
+      "The Aero Spacelines Super Guppy is an American outsize cargo aircraft built by converting Boeing C-97 and Stratocruiser airframes. It has a huge upper fuselage, 25 ft high and wide, built over the original lower deck, and the whole nose swings open so that large loads can be loaded straight into the hold. The first Super Guppy flew on 31st August 1965. {{ref:wiki-guppy}}",
+      "Five were built: the original Super Guppy and four Super Guppy Turbines. They carried Saturn V rocket stages for NASA's Apollo programme and Airbus aircraft parts between factories in Europe, and one, N941NA, still flies for NASA, carrying space hardware including parts of the International Space Station and the Orion spacecraft. {{ref:wiki-guppy}} {{ref:cnn-guppy}}"
+    ],
+    "sections": [
+      {
+        "heading": "The Super Guppy & Apollo",
+        "paragraphs": [
+          "The Super Guppy followed Aero Spacelines' first conversion, the Pregnant Guppy. It was built from a retired USAF YC-97J, with a lengthened fuselage and an enormous enlarged upper deck, and could carry 54,000 lb. It first flew on 31st August 1965. On 25th September 1965, during dive tests, part of the fuselage collapsed, but the crew landed it safely on Rogers Dry Lake. {{ref:wiki-guppy}}",
+          "For NASA, the Super Guppy carried rocket stages that were too large to move any other way by air. It is the only aircraft to have carried a complete S-IVB, the third stage of the Saturn V, and it did so several times during the Apollo programme. {{ref:wiki-guppy}}"
+        ]
+      },
+      {
+        "heading": "The Super Guppy Turbine",
+        "paragraphs": [
+          "The Super Guppy Turbine replaced the piston engines with four Allison 501-D22C turboprops; CNN notes the engines came from the Lockheed P-3 Orion and the propellers from the C-130 Hercules. Its fuselage was built from scratch, with a floor 13 ft wide, a cargo hold 111 ft 6 in long and a pressurised cabin, and it could carry 52,500 lb. {{ref:wiki-guppy}} {{ref:cnn-guppy}}",
+          "The finished aircraft is 143 ft 10 in long with a 156 ft 3 in wingspan, weighs 101,500 lb empty and 170,000 lb fully loaded, and cruises at about 220 knots with a range of 1,734 nautical miles. It flies with a crew of four. {{ref:wiki-guppy}}"
+        ]
+      },
+      {
+        "heading": "Airbus & the European Guppies",
+        "paragraphs": [
+          "In the early 1970s Airbus bought the first two Super Guppy Turbines to fly A300 parts from its factories across Europe to the final assembly line in Toulouse. Airbus then bought the rights to build the aircraft, and UTA Industries in France built two more in 1982 and 1983. {{ref:wiki-guppy}} {{ref:cnn-guppy}}",
+          "Airbus later replaced the Super Guppies with its own larger outsize freighter, the Beluga, and the European aircraft were retired. One went to the Aeroscopia museum at Toulouse-Blagnac and another, according to Wikipedia, to the Airbus site at Hamburg Finkenwerder. A third was kept at Bruntingthorpe in England until it was broken up in December 2020; its cockpit went to the South Wales Aviation Museum. {{ref:wiki-guppy}}"
+        ]
+      },
+      {
+        "heading": "N941NA & NASA",
+        "paragraphs": [
+          "NASA's Super Guppy began life in 1953 as a KC-97 tanker, serial 52-828, and flew 8,090 hours as a C-97 before conversion. As a Super Guppy Turbine it first flew on 21st June 1983 and served Airbus as F-GEAI. NASA acquired it on 23rd October 1997, in a barter agreement connected with the International Space Station, to replace the original Super Guppy. {{ref:nasa-guppy}} {{ref:maketecheasier-guppy}}",
+          "Registered N941NA, it was first based at Ellington Field near the Johnson Space Center and is now at El Paso International Airport. It has carried sections of the International Space Station, including the S5 truss segment, and hardware for the Orion spacecraft: in January 2016 it flew an Orion heat shield out of Moffett Federal Airfield. {{ref:wiki-guppy}} {{ref:dfrc-guppy}} {{ref:cnn-guppy}} {{ref:flightaware-guppy}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-guppy",
+      "name": "Aero Spacelines Super Guppy",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy"
+    },
+    {
+      "id": "nasa-guppy",
+      "name": "Super Guppy Oversize Cargo Transport",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/specials/jsc-aircraft-ops/guppy.html"
+    },
+    {
+      "id": "cnn-guppy",
+      "name": "Super Guppy transporter airplane",
+      "publisher": "CNN",
+      "url": "https://amp.cnn.com/cnn/travel/article/super-guppy-transporter-airplane"
+    },
+    {
+      "id": "maketecheasier-guppy",
+      "name": "NASA Super Guppy",
+      "publisher": "Make Tech Easier",
+      "url": "https://maketecheasier.com/?p=863356"
+    },
+    {
+      "id": "dfrc-guppy",
+      "name": "Super Guppy photo collection",
+      "publisher": "NASA Dryden Flight Research Center (archived)",
+      "url": "https://webarchive.library.unt.edu/eot2008/20080916065857/http:/www.dfrc.nasa.gov/gallery/photo/Guppy/index.html"
+    },
+    {
+      "id": "flightaware-guppy",
+      "name": "Aero Spacelines Super Guppy (N941NA) at Moffett Federal Airfield",
+      "publisher": "FlightAware",
+      "url": "https://flightaware.com/photos/view/666332-eaaa541f88f43c8bf2e128bca8a9d687bce877c5/user/rickbaldridge/sort/votes/page/1"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Super Guppy Oversize Cargo Transport - NASA",
+      "url": "https://www.nasa.gov/specials/jsc-aircraft-ops/guppy.html"
+    },
+    {
+      "name": "Aero Spacelines Super Guppy - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1965-08-31",
+      "title": "First flight",
+      "tag": "First flight",
+      "summary": "The original Super Guppy, converted from a YC-97J, flew for the first time.",
+      "source": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy"
+    },
+    {
+      "date": "1965-09-25",
+      "title": "Fuselage collapse in dive tests",
+      "tag": "Incident",
+      "summary": "Part of the fuselage collapsed during dive testing. The crew landed safely on Rogers Dry Lake.",
+      "source": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy",
+      "fatalities": 0
+    },
+    {
+      "date": "1997-10-23",
+      "title": "NASA takes over N941NA",
+      "tag": "Milestone",
+      "summary": "NASA acquired the fourth Super Guppy Turbine from Airbus, under a barter arrangement connected with the International Space Station.",
+      "source": "https://www.nasa.gov/specials/jsc-aircraft-ops/guppy.html"
+    },
+    {
+      "date": "2020-12-01",
+      "title": "F-BTGV broken up at Bruntingthorpe",
+      "tag": "Scrapped",
+      "summary": "The first Airbus Super Guppy Turbine was broken up in December 2020. Its cockpit was saved by the South Wales Aviation Museum.",
+      "source": "https://en.wikipedia.org/wiki/Aero_Spacelines_Super_Guppy"
+    }
+  ]
+}

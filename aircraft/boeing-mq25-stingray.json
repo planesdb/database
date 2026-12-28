@@ -1,0 +1,274 @@
+{
+  "name": "MQ-25 Stingray",
+  "fullName": "Boeing MQ-25 Stingray",
+  "manufacturer": "Boeing",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": ["drones"],
+  "role": "Carrier-Based Unmanned Aerial Refuelling Tanker",
+  "tagline": "The Boeing MQ-25 Stingray is an American uncrewed aerial refuelling tanker being developed for the U.S. Navy to fly from aircraft carriers and refuel the air wing's fighters. Its T1 test aircraft first flew on 19th September 2019, and on 4th June 2021 it became the first uncrewed aircraft to refuel another aircraft in flight.",
+  "status": "In Development",
+  "inProduction": true,
+  "quickFacts": [
+    "On 4th June 2021 it refuelled an F/A-18F Super Hornet, the first time an uncrewed aircraft had refuelled another aircraft in flight.",
+    "During its first carrier trials in December 2021, deck crews directed it with the same hand signals they use for crewed aircraft, while an operator steered it with a handheld controller.",
+    "It is designed to deliver at least 16,000 lb of fuel to aircraft 500 nautical miles from the carrier.",
+    "Its wings fold from 75 ft to 31 ft 4 in so it fits on a carrier's crowded deck and in its hangar.",
+    "The first fuel transfer, in June 2021, passed just 325 lb of fuel during a flight of about four and a half hours.",
+    "Flight testing has slipped, and is now expected to run until the end of the 2029 fiscal year."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia. Boeing and the Navy have not published speed, ceiling or weight figures. Wikipedia gives the planned buy as 76 aircraft in one place and 72 in another, and the date VUQ-10 was established as 1st October 2022 in one place and 1st October 2021 in another. No unit price has been published: the initial development contract was $805 million for four aircraft, and the first low-rate production contract in September 2026 was $562 million for three Lot 1 aircraft plus funding for three Lot 2 aircraft. The number built counts only the T1 test aircraft; seven further test aircraft were in production in 2026.",
+    "maxSpeed": {
+      "mph": null,
+      "text": "Not published"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": 575,
+      "text": "500 nmi (575 mi / 926 km) radius while delivering at least 16,000 lb of fuel"
+    },
+    "serviceCeiling": {
+      "ft": null,
+      "text": "Not published"
+    },
+    "wingspan": {
+      "ft": 75,
+      "text": "75 ft (22.9 m) extended; 31 ft 4 in (9.5 m) folded"
+    },
+    "length": {
+      "ft": 51,
+      "text": "51 ft (15.5 m)"
+    },
+    "height": {
+      "ft": 10,
+      "text": "9 ft 10 in (3.0 m) with wings extended; 15 ft 8 in (4.8 m) folded"
+    },
+    "weight": "Not published - offloads at least 16,000 lb (7,257 kg) of fuel at 500 nmi",
+    "engines": "1 × Rolls-Royce AE 3007N turbofan, more than 10,000 lbf (44 kN)",
+    "crew": "None (controlled by air vehicle pilots in a ship or shore control station)",
+    "capacity": "None - carries fuel for other aircraft",
+    "firstFlight": {
+      "date": "2019-09-19",
+      "year": 2019
+    },
+    "serviceEntryDate": "Not yet in service",
+    "retiredDate": null,
+    "numberBuilt": 1,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - production contracts cover several aircraft with no unit price",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "T1 (Boeing test aircraft)",
+      "desc": "A Boeing-owned prototype, originally built for the earlier UCLASS competition and then used to prove the tanker concept. It first flew on 19th September 2019 after FAA certification, refuelled an F/A-18F Super Hornet, an E-2D Hawkeye and an F-35C in 2021, and became the first MQ-25 to operate on a carrier when it went aboard USS George H.W. Bush in December 2021."
+    },
+    {
+      "code": "MQ-25A (development and test aircraft)",
+      "desc": "The Navy aircraft ordered under the $805 million development contract Boeing won on 30th August 2018, which covered four MQ-25As. Three more were added on 2nd April 2020, for seven in all. These aircraft were still in production in 2026, and the Navy expects flight testing to continue until the end of the 2029 fiscal year."
+    },
+    {
+      "code": "MQ-25A (production)",
+      "desc": "The operational version for carrier air wings. The Navy approved low-rate initial production in May 2026 and awarded the first contract that September, $562 million for three Lot 1 aircraft plus funding for three in Lot 2, with Lot 1 deliveries expected in 2029. The planned total is given as 72 or 76 aircraft."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Navy - VUQ-10",
+      "role": "Fleet replacement squadron",
+      "status": "Active",
+      "since": "2022",
+      "fleetSize": "Not published",
+      "homeBase": "NAS Patuxent River, Maryland"
+    },
+    {
+      "name": "United States Navy - VUQ-11",
+      "role": "Operational squadron",
+      "status": "Active",
+      "since": "2026",
+      "fleetSize": "Not published - established 1st April 2026",
+      "homeBase": "NAS Point Mugu, California (planned)"
+    },
+    {
+      "name": "Boeing",
+      "role": "Manufacturer & test operator (T1)",
+      "status": "Active",
+      "since": "2019",
+      "fleetSize": "1",
+      "homeBase": "Not published"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not normally trackable. The MQ-25 is still in testing, and its flights are rarely visible on public trackers."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the MQ-25 Stingray - the 2021 refuelling firsts with the Super Hornet, E-2D and F-35C, the first carrier trials, the squadrons and the 2026 production go-ahead. Sources: Wikipedia, USNI News, Boeing, The War Zone and Defense News.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "MQ-25",
+    "MQ-25A",
+    "Stingray",
+    "CBARS",
+    "UCLASS",
+    "tanker drone",
+    "carrier drone",
+    "unmanned tanker"
+  ],
+  "article": {
+    "overview": [
+      "The Boeing MQ-25 Stingray is an American uncrewed aerial refuelling aircraft being developed for the U.S. Navy to operate from aircraft carriers. Its job is to refuel the carrier air wing's aircraft in flight. Boeing won the programme, known as the Carrier-Based Aerial-Refueling System (CBARS), on 30th August 2018. {{ref:wiki-mq25}}",
+      "Boeing's T1 test aircraft first flew on 19th September 2019, and on 4th June 2021 it refuelled an F/A-18F Super Hornet, the first time an uncrewed aircraft had refuelled another aircraft in flight. The Navy approved low-rate initial production in May 2026, and the first production aircraft are due in 2029. {{ref:wiki-mq25}} {{ref:avweb-mq25}}"
+    ],
+    "sections": [
+      {
+        "heading": "From UCLASS to CBARS",
+        "paragraphs": [
+          "The MQ-25 grew out of the Navy's Unmanned Carrier-Launched Airborne Surveillance and Strike (UCLASS) programme, which was later refocused on a carrier-based tanker. Boeing had built its T1 prototype for the UCLASS competition. On 30th August 2018 the Navy named Boeing the winner of CBARS, with an $805 million development contract for four MQ-25As to be delivered by August 2024. {{ref:wiki-mq25}} {{ref:usni-dec2021}}",
+          "On 2nd April 2020 the Navy ordered three more test aircraft, bringing the total to seven. Wikipedia notes that the whole programme could be worth up to $13 billion. {{ref:wiki-mq25}}"
+        ]
+      },
+      {
+        "heading": "Design",
+        "paragraphs": [
+          "The MQ-25 is 51 ft long, with a wing that spans 75 ft and folds to 31 ft 4 in for stowage on deck and in the hangar. It is powered by a single Rolls-Royce AE 3007N turbofan of more than 10,000 lbf. {{ref:wiki-mq25}}",
+          "The Navy's target is to deliver at least 16,000 lb of fuel to aircraft 500 nautical miles from the carrier. Boeing's programme director, Dave Bujold, said the Navy had given the programme two key performance requirements: aerial refuelling and integration into the carrier deck. {{ref:wiki-mq25}} {{ref:airframer-mq25}}"
+        ]
+      },
+      {
+        "heading": "The 2021 Refuelling Firsts",
+        "paragraphs": [
+          "The T1 first flew on 19th September 2019 after receiving FAA certification. On 4th June 2021 it refuelled an F/A-18F Super Hornet during a flight of about four and a half hours, transferring 325 lb of fuel. It was the first time an uncrewed aircraft had refuelled another aircraft in flight. {{ref:wiki-mq25}} {{ref:avweb-mq25}}",
+          "Later in 2021 the T1 refuelled an E-2D Advanced Hawkeye and then, in September, an F-35C Lightning II. By the end of its two-year flight test campaign it had refuelled all three of the carrier-based types it was tested with. {{ref:navair-mq25}} {{ref:twz-f35c}} {{ref:boeing-dec2021}}"
+        ]
+      },
+      {
+        "heading": "Aboard USS George H.W. Bush",
+        "paragraphs": [
+          "On 30th November 2021 the T1 was lifted aboard the carrier USS George H.W. Bush for its first at-sea trials. Over the next two weeks it was tested for deck handling, day and night: taxiing, parking, connecting to the launch catapult and clearing the landing area, in winds of more than 25 knots. The Navy had also installed the first Unmanned Air Warfare Center on the carrier, where MQ-25 pilots will control the aircraft. {{ref:usni-dec2021}} {{ref:usni-dec22}} {{ref:maritime-mq25}} {{ref:navair-mq25}}",
+          "The flight deck directors, the 'yellow shirts', used their standard hand signals to direct the T1, while a Boeing operator drove it with a new handheld deck control device. USS George H.W. Bush is the first of four carriers to be fitted with the MQ-25's mission control system. {{ref:boeing-dec2021}} {{ref:avweb-mq25}} {{ref:defensepost-mq25}}"
+        ]
+      },
+      {
+        "heading": "Squadrons, Production & Current Status",
+        "paragraphs": [
+          "The Navy set up VUQ-10, the MQ-25 fleet replacement squadron, at NAS Patuxent River on 1st October 2022, although Wikipedia also gives 2021 for the date. VUQ-11 was established on 1st April 2026 and is intended for NAS Point Mugu in California, and a third squadron, VUQ-12, is planned. {{ref:wiki-mq25}}",
+          "The programme has run late. The Navy approved low-rate initial production in May 2026 and in September awarded a $562 million contract covering three Lot 1 aircraft and funding for three in Lot 2, with Lot 1 deliveries expected in 2029. Seven test aircraft were in production at the time, and flight testing is now expected to continue until the end of the 2029 fiscal year. The planned fleet is given as 72 or 76 aircraft. {{ref:wiki-mq25}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-mq25",
+      "name": "Boeing MQ-25 Stingray",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_MQ-25_Stingray"
+    },
+    {
+      "id": "avweb-mq25",
+      "name": "MQ-25 Completes First Carrier Tests",
+      "publisher": "AVweb",
+      "url": "https://avweb.com/aviation-news/mq-25-completes-first-carrier-tests/"
+    },
+    {
+      "id": "usni-dec2021",
+      "name": "MQ-25A Unmanned Prototype Now on Carrier George H.W. Bush for At-Sea Testing",
+      "publisher": "USNI News",
+      "url": "https://news.usni.org/2021/12/02/mq-25a-unmanned-prototype-now-on-carrier-george-h-w-bush-for-at-sea-testing"
+    },
+    {
+      "id": "usni-dec22",
+      "name": "Navy Wraps Up MQ-25A Deck Handling Tests on Carrier USS George H.W. Bush",
+      "publisher": "USNI News",
+      "url": "https://news.usni.org/2021/12/22/video-navy-wraps-up-mq-25a-deck-handling-tests-on-carrier-uss-george-h-w-bush"
+    },
+    {
+      "id": "boeing-dec2021",
+      "name": "U.S. Navy, Boeing complete first carrier tests for MQ-25",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/news-releases-statements?item=130980"
+    },
+    {
+      "id": "airframer-mq25",
+      "name": "U.S. Navy, Boeing complete first carrier tests for MQ-25",
+      "publisher": "Airframer",
+      "url": "https://www.airframer.com/news/release/u-s-navy-boeing-complete-first-carrier-tests-for-mq-25"
+    },
+    {
+      "id": "navair-mq25",
+      "name": "Unmanned Carrier Aviation (PMA-268)",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/orgterm/PMA-268"
+    },
+    {
+      "id": "twz-f35c",
+      "name": "Navy's MQ-25 Tanker Drone Refuels F-35C Stealth Fighter",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/42370/navys-mq-25-tanker-drone-refuels-f-35c-stealth-fighter"
+    },
+    {
+      "id": "maritime-mq25",
+      "name": "Boeing's Unmanned Tanker Completes Deck Testing on Carrier USS Bush",
+      "publisher": "The Maritime Executive",
+      "url": "https://maritime-executive.com/article/boeing-s-unmanned-tanker-completes-deck-testing-on-carrier-uss-bush"
+    },
+    {
+      "id": "defensepost-mq25",
+      "name": "US Navy carrier tests Stingray",
+      "publisher": "The Defense Post",
+      "url": "https://thedefensepost.com/2021/12/23/us-navy-carrier-tests-stingray/amp/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Boeing MQ-25 Stingray - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Boeing_MQ-25_Stingray"
+    },
+    {
+      "name": "Navy Wraps Up MQ-25A Deck Handling Tests - USNI News",
+      "url": "https://news.usni.org/2021/12/22/video-navy-wraps-up-mq-25a-deck-handling-tests-on-carrier-uss-george-h-w-bush"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2019-09-19",
+      "title": "First flight of the T1",
+      "tag": "First flight",
+      "summary": "Boeing's T1 test aircraft flew for the first time after receiving FAA certification.",
+      "source": "https://en.wikipedia.org/wiki/Boeing_MQ-25_Stingray"
+    },
+    {
+      "date": "2021-06-04",
+      "title": "First air-to-air refuelling by an uncrewed aircraft",
+      "tag": "Record",
+      "summary": "The T1 refuelled an F/A-18F Super Hornet, transferring 325 lb of fuel during a flight of about four and a half hours.",
+      "source": "https://en.wikipedia.org/wiki/Boeing_MQ-25_Stingray"
+    },
+    {
+      "date": "2021-09-14",
+      "title": "Refuels an F-35C",
+      "tag": "Milestone",
+      "summary": "The War Zone reported on this date that the T1 had refuelled an F-35C Lightning II, after refuelling an E-2D Hawkeye earlier in the year. It completed tests with three carrier-based types.",
+      "source": "https://www.twz.com/42370/navys-mq-25-tanker-drone-refuels-f-35c-stealth-fighter"
+    },
+    {
+      "date": "2021-12-13",
+      "title": "First carrier trials",
+      "tag": "Milestone",
+      "summary": "Aboard USS George H.W. Bush, the T1 was tested for deck handling day and night, directed by flight deck crews with standard hand signals.",
+      "source": "https://news.usni.org/2021/12/22/video-navy-wraps-up-mq-25a-deck-handling-tests-on-carrier-uss-george-h-w-bush"
+    }
+  ]
+}

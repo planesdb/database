@@ -1,0 +1,271 @@
+{
+  "name": "XQ-58 Valkyrie",
+  "fullName": "Kratos XQ-58 Valkyrie",
+  "manufacturer": "Kratos Defense & Security Solutions",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": ["drones"],
+  "role": "Low-Cost Uncrewed Combat Aircraft ('Loyal Wingman')",
+  "tagline": "The Kratos XQ-58 Valkyrie is an American low-cost uncrewed combat aircraft designed to fly alongside crewed fighters as a 'loyal wingman', launched by rocket from a rail and recovered by parachute. It first flew on 5th March 2019 at Yuma Proving Ground, and in January 2026 the US Marine Corps chose it for its first operational collaborative combat aircraft programme.",
+  "status": "In Development",
+  "inProduction": true,
+  "quickFacts": [
+    "It needs no runway: it is fired off a rail by a rocket booster and lands under a parachute, with airbags to cushion the touchdown.",
+    "Kratos says it could cost about $4 million each at 50 a year, and possibly under $2 million at more than 100 a year.",
+    "In March 2021 it opened its weapons bay in flight for the first time and released a smaller drone, an Altius-600.",
+    "It was damaged on landing after its third flight in October 2019, when high winds combined with a fault in its recovery system.",
+    "The first Marine Corps test flights took place at Eglin AFB in Florida in October 2023.",
+    "The US Air Force said it was too small for its Collaborative Combat Aircraft programme, but the Marine Corps and Germany's Airbus have taken it up."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Kratos's data sheet as given on Wikipedia, for the XQ-58A. Kratos has not published how many have been built; at least five versions were in development by 2026. The cost is Kratos's own estimate for a production run of 50 a year.",
+    "maxSpeed": {
+      "mph": 651,
+      "text": "566 kn (651 mph / 1,048 km/h)"
+    },
+    "cruiseSpeed": "548 mph (882 km/h)",
+    "range": {
+      "miles": 3452,
+      "text": "About 3,450 mi (5,560 km) - 3,000 nmi"
+    },
+    "serviceCeiling": {
+      "ft": 45000,
+      "text": "45,000 ft (13,716 m)"
+    },
+    "wingspan": {
+      "ft": 27,
+      "text": "27 ft (8.2 m)"
+    },
+    "length": {
+      "ft": 30,
+      "text": "30 ft (9.1 m)"
+    },
+    "height": {
+      "ft": null,
+      "text": "Not published"
+    },
+    "weight": "empty: 2,500 lb (1,134 kg); MTOW: 6,000 lb (2,722 kg)",
+    "engines": "1 × Williams FJ33 turbofan, 2,000 lbf (8.9 kN)",
+    "crew": "None (uncrewed)",
+    "capacity": "600 lb (272 kg) internal plus 600 lb (272 kg) on mid-wing hardpoints",
+    "armament": "Internal bay for weapons such as GBU-39 Small Diameter Bombs, or small drones such as the Altius-600; underwing hardpoints on later versions",
+    "firstFlight": {
+      "date": "2019-03-05",
+      "year": 2019
+    },
+    "serviceEntryDate": "Not yet in service",
+    "retiredDate": null,
+    "numberBuilt": null,
+    "unitCost": {
+      "usd": 4000000,
+      "text": "$4M (Kratos estimate at 50 a year)",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "XQ-58A (demonstrator)",
+      "desc": "The original aircraft built for the Air Force Research Laboratory's Low Cost Attritable Strike Demonstrator, first designated XQ-222. It first flew on 5th March 2019 at Yuma Proving Ground, about two and a half years after the contract was awarded. It is launched by rocket from a rail and lands under a parachute with airbags, and Kratos owned further flyable examples alongside the AFRL aircraft."
+    },
+    {
+      "code": "XQ-58 (Navy and Marine Corps test aircraft)",
+      "desc": "Aircraft bought for test programmes outside the Air Force. The Marine Corps ordered two in December 2022 for its PAACK-P tests, and they flew at Eglin AFB from October 2023. The Navy ordered two more in January 2023. In August 2023 an XQ-58 flew in formation with an F-15E at Eglin."
+    },
+    {
+      "code": "MQ-58B",
+      "desc": "An electronic attack and suppression of enemy air defences version, announced by Kratos in April 2024 for teaming with Marine Corps F-35s, with underwing hardpoints added. In January 2026 the Marine Corps selected Northrop Grumman and Kratos to develop its first operational collaborative combat aircraft."
+    },
+    {
+      "code": "Launch versions and Airbus Valkyrie",
+      "desc": "Kratos offers three launch arrangements: rocket-boosted from a rail, launched from a trolley with parachute landing, or a conventional version with landing gear that carries two GBU-39s instead of four. All can be launched from ships, shipping containers or trucks. Airbus is adapting the Valkyrie with its own mission system for the German Air Force."
+    }
+  ],
+  "operators": [
+    {
+      "name": "US Air Force Research Laboratory",
+      "role": "Technology demonstration (LCASD, Skyborg)",
+      "status": "Active",
+      "since": "2019",
+      "fleetSize": "Not published",
+      "homeBase": "Yuma Proving Ground, Arizona / Eglin AFB, Florida"
+    },
+    {
+      "name": "United States Marine Corps",
+      "role": "Testing and collaborative combat aircraft development",
+      "status": "Active",
+      "since": "2023",
+      "fleetSize": "2 ordered in December 2022",
+      "homeBase": "Eglin AFB, Florida (testing)"
+    },
+    {
+      "name": "United States Navy",
+      "role": "Testing",
+      "status": "Active",
+      "since": "2023",
+      "fleetSize": "2 ordered in January 2023",
+      "homeBase": "Not published"
+    },
+    {
+      "name": "Airbus / German Air Force (planned)",
+      "role": "Uncrewed combat aircraft development",
+      "status": "In development",
+      "since": "2025",
+      "fleetSize": "2 XQ-58A airframes at Manching (April 2026)",
+      "homeBase": "Manching, Germany"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The XQ-58 flies over military test ranges and does not appear on public trackers."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Kratos XQ-58 Valkyrie, covering the 2019 first flight and landing mishap, the Altius-600 drop, the Marine Corps and Navy tests and the German Airbus project. Sources: Wikipedia, AFRL, FlightGlobal, Janes and Airforce Technology.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "XQ-58A",
+    "Valkyrie",
+    "MQ-58B",
+    "XQ-222",
+    "loyal wingman",
+    "CCA",
+    "collaborative combat aircraft",
+    "attritable drone",
+    "Kratos Valkyrie"
+  ],
+  "article": {
+    "overview": [
+      "The Kratos XQ-58 Valkyrie is an American uncrewed combat aircraft designed to be cheap enough to risk losing, flying with crewed fighters such as the F-22 and F-35 to carry weapons or sensors for them. It was built by Kratos for the US Air Force Research Laboratory under its Low Cost Attritable Aircraft Technology portfolio and first flew on 5th March 2019 at Yuma Proving Ground in Arizona. {{ref:wiki-xq58}}",
+      "The Air Force later judged the XQ-58 too small for its Collaborative Combat Aircraft programme, but the US Marine Corps and Navy bought aircraft for testing, and in January 2026 the Marine Corps selected Northrop Grumman and Kratos to develop its first operational collaborative combat aircraft. Airbus is adapting it for the German Air Force. {{ref:wiki-xq58}}"
+    ],
+    "sections": [
+      {
+        "heading": "Low-Cost Attritable Aircraft",
+        "paragraphs": [
+          "The Valkyrie was built for the Air Force Research Laboratory's Low Cost Attritable Strike Demonstrator, part of its Low Cost Attritable Aircraft Technology (LCAAT) portfolio, and was first designated XQ-222. LCAAT aimed to build uncrewed combat aircraft faster and more cheaply by using better design tools and commercial manufacturing methods. {{ref:wiki-xq58}}",
+          "Kratos says the aircraft could cost about $4 million each if 50 a year were built, and possibly less than $2 million at more than 100 a year, and has claimed capacity to build 250 to 500 a year. {{ref:wiki-xq58}}"
+        ]
+      },
+      {
+        "heading": "Design & Launch",
+        "paragraphs": [
+          "The XQ-58A is 30 ft long with a 27 ft wingspan and weighs 2,500 lb empty and 6,000 lb fully loaded. A single Williams FJ33 turbofan of 2,000 lbf gives it a top speed of 566 knots, and it has a range of about 3,000 nautical miles and a ceiling of 45,000 ft. It carries 600 lb in an internal bay and another 600 lb on hardpoints under the wings. {{ref:wiki-xq58}}",
+          "It does not need a runway. It is fired off a rail by a rocket booster, and at the end of a flight its engine shuts down and it lands on its belly under a parachute, with airbags inflating from inside the airframe to cushion the impact. Kratos also offers a trolley-launched version and a version with landing gear, and all can be launched from ships, shipping containers or trucks. {{ref:wiki-xq58}} {{ref:twz-mishap}} {{ref:flightglobal-mishap}}"
+        ]
+      },
+      {
+        "heading": "Test Flights & the 2019 Mishap",
+        "paragraphs": [
+          "The first flight on 5th March 2019 at Yuma came about two and a half years after the contract was awarded, and a second followed in June 2019. On 9th October 2019 the third flight lasted 90 minutes and reached higher speeds and altitudes, but after it ended, high surface winds and a malfunction of the provisional recovery system caused a mishap that damaged the aircraft. Kratos said the parachute had worked as intended. FlightGlobal reported that Kratos owned two other flyable examples. {{ref:wiki-xq58}} {{ref:airforcetech-xq58}} {{ref:afrl-mishap}} {{ref:janes-mishap}} {{ref:flightglobal-mishap}}",
+          "The Valkyrie returned to flight in January 2020, about three months later, for its fourth test, and in December 2020 it flew in formation with an F-22 and an F-35. In March 2021, on its sixth test flight, it opened its weapons bay in flight for the first time and released a 27 lb Altius-600, a small drone made by Area-I. {{ref:newatlas-xq58}} {{ref:airforcetech-xq58}} {{ref:wiki-xq58}}"
+        ]
+      },
+      {
+        "heading": "Skyborg, OBSS & the CCA Decision",
+        "paragraphs": [
+          "On 23rd July 2020 the Air Force awarded contracts for its Skyborg programme to Kratos, Boeing, Northrop Grumman and General Atomics. Northrop Grumman was dropped in December 2020, and the other three delivered entries by May 2021 for flight tests that July. {{ref:wiki-xq58}}",
+          "LCAAT became the Off-Board Sensing Station (OBSS) programme, for which Kratos won a contract in 2021, but General Atomics' XQ-67A was chosen over it in 2023. The Air Force also said the XQ-58 was too small for its Collaborative Combat Aircraft (CCA) programme. {{ref:wiki-xq58}}"
+        ]
+      },
+      {
+        "heading": "Marine Corps, Navy & Germany",
+        "paragraphs": [
+          "The Marine Corps ordered two XQ-58s in December 2022 for its PAACK-P testing, and the Navy ordered two in January 2023. In August 2023 an XQ-58 flew in formation with an F-15E at Eglin AFB in Florida, and the first Marine Corps test flights took place at Eglin in October 2023. In April 2024 Kratos announced the MQ-58B, an electronic attack version for teaming with Marine Corps F-35s, and on 8th January 2026 the Marine Corps chose Northrop Grumman and Kratos to develop its first operational collaborative combat aircraft. {{ref:wiki-xq58}}",
+          "In July 2025 Airbus announced a partnership with Kratos to develop an uncrewed combat aircraft for the German Air Force, to be ready for combat by 2029. In April 2026 Airbus revealed two XQ-58A airframes at Manching, to be fitted with its MARS mission system, and said it was aiming for a first flight in Europe during 2026. Kratos has also hinted at interest from Taiwan. {{ref:wiki-xq58}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-xq58",
+      "name": "Kratos XQ-58 Valkyrie",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kratos_XQ-58_Valkyrie"
+    },
+    {
+      "id": "afrl-mishap",
+      "name": "XQ-58A expands performance envelope during third test flight; aircraft damaged after landing",
+      "publisher": "Air Force Research Laboratory",
+      "url": "https://afresearchlab.com/?p=3453"
+    },
+    {
+      "id": "twz-mishap",
+      "name": "Air Force's XQ-58A Valkyrie Drone Suffers Damage After Third Flight Test",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/30333/air-forces-xq-58a-valkyrie-drone-suffers-damage-after-third-flight-test"
+    },
+    {
+      "id": "flightglobal-mishap",
+      "name": "Kratos XQ-58A Valkyrie damaged during landing",
+      "publisher": "FlightGlobal",
+      "url": "https://flightglobal.com/news/articles/kratos-xq-58a-valkyrie-damaged-during-landing-461416"
+    },
+    {
+      "id": "janes-mishap",
+      "name": "US Air Force XQ-58A Valkyrie suffers damage following third flight",
+      "publisher": "Janes",
+      "url": "https://janes.com/osint-insights/defence-news/us-air-force-xq-58a-valkyrie-suffers-damage-following-third-flight"
+    },
+    {
+      "id": "airforcetech-xq58",
+      "name": "XQ-58A Valkyrie Unmanned Aerial Vehicle",
+      "publisher": "Airforce Technology",
+      "url": "https://www.airforce-technology.com/projects/xq-58a-valkyrie-unmanned-aerial-vehicle/"
+    },
+    {
+      "id": "newatlas-xq58",
+      "name": "XQ-58A Valkyrie combat drone returns to flight after landing mishap",
+      "publisher": "New Atlas",
+      "url": "https://newatlas.com/military/xq-58a-valkyrie-drone-test-flight"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Kratos XQ-58 Valkyrie - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kratos_XQ-58_Valkyrie"
+    },
+    {
+      "name": "XQ-58A Valkyrie damaged after third test flight - The War Zone",
+      "url": "https://www.twz.com/30333/air-forces-xq-58a-valkyrie-drone-suffers-damage-after-third-flight-test"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2019-03-05",
+      "title": "First flight at Yuma",
+      "tag": "First flight",
+      "summary": "The XQ-58A made its first flight at Yuma Proving Ground, Arizona.",
+      "source": "https://en.wikipedia.org/wiki/Kratos_XQ-58_Valkyrie"
+    },
+    {
+      "date": "2019-10-09",
+      "title": "Damaged on landing after third flight",
+      "tag": "Mishap",
+      "summary": "After a 90-minute flight that met its test objectives, high surface winds and a malfunction of the provisional recovery system caused a mishap that damaged the aircraft. It returned to flight in January 2020.",
+      "source": "https://afresearchlab.com/?p=3453",
+      "fatalities": 0
+    },
+    {
+      "date": "2021-03-01",
+      "title": "First weapons bay release",
+      "tag": "Milestone",
+      "summary": "On its sixth test flight in March 2021 the XQ-58 opened its weapons bay for the first time and released a 27 lb Altius-600 small drone.",
+      "source": "https://en.wikipedia.org/wiki/Kratos_XQ-58_Valkyrie"
+    },
+    {
+      "date": "2026-01-08",
+      "title": "Chosen for the Marine Corps' first operational CCA",
+      "tag": "Programme",
+      "summary": "The US Marine Corps selected Northrop Grumman and Kratos to develop its first operational collaborative combat aircraft.",
+      "source": "https://en.wikipedia.org/wiki/Kratos_XQ-58_Valkyrie"
+    }
+  ]
+}

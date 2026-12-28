@@ -1,0 +1,263 @@
+{
+  "name": "Shahed-136",
+  "fullName": "HESA Shahed-136 / Geran-2",
+  "manufacturer": "HESA / Shahed Aviation Industries (Russian production as Geran-2)",
+  "originCountry": {
+    "name": "Iran",
+    "code": "ir"
+  },
+  "category": "military",
+  "categories": [
+    "drones"
+  ],
+  "role": "One-Way Attack Drone (Loitering Munition)",
+  "tagline": "The Shahed-136 is an Iranian one-way attack drone developed by HESA and Shahed Aviation Industries, with a delta wing, a rear-mounted propeller and a warhead in the nose. Russia has used it against Ukraine since September 2022 and builds its own version, the Geran-2, in Tatarstan, where output reached about 170 a day in 2025.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": true,
+  "quickFacts": [
+    "Russia's Geran-2 copy is built at Alabuga in Tatarstan, which was producing about 170 a day by late spring 2025.",
+    "On the night of 8th to 9th July 2025 Ukraine's air force reported 728 Shahed-type drones and decoys in one attack, and the record was broken again that September.",
+    "It is launched from a rack with a rocket booster that drops away after take-off, so it needs no runway.",
+    "Leaked documents put the export price at $193,000, but the projected cost of a Russian-built one was about $48,800, rising to around $80,000 with upgrades by 2024.",
+    "It flies at a little over 185 km/h, and Ukraine uses mobile fire groups and electronic warfare as well as missiles and aircraft against it.",
+    "Iran included Shahed-136s in its attack on Israel on 13th April 2024, and most were intercepted."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are from Wikipedia and are estimates, as neither Iran nor Russia publishes official data. Range estimates run from 970-1,500 km to as much as 2,000-2,500 km, and the warhead from 30-50 kg in early versions to about 90 kg reported in May 2024. No first flight date has been published; the first public footage appeared in December 2021. The number built is the roughly 26,000 Geran-2s reported from the Yelabuga plant by 2025, not counting Iranian production. No official price exists: the cost uses the roughly $80,000 production cost reported for Russian-built drones by April 2024, CPI-adjusted, from leaked documents described on Wikipedia. The same documents gave $193,000 per export unit.",
+    "maxSpeed": {
+      "mph": 115,
+      "text": "100 kn (115 mph / 185 km/h) or more"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": 600,
+      "text": "Estimated 600-1,550 mi (970-2,500 km)"
+    },
+    "serviceCeiling": {
+      "ft": null,
+      "text": "Not published"
+    },
+    "wingspan": {
+      "ft": 8,
+      "text": "8 ft 2 in (2.5 m)"
+    },
+    "length": {
+      "ft": 11,
+      "text": "11 ft 6 in (3.5 m)"
+    },
+    "height": {
+      "ft": null,
+      "text": "Not published"
+    },
+    "weight": "about 440 lb (200 kg) at launch",
+    "engines": "1 × MD-550 four-cylinder piston engine driving a rear-mounted pusher propeller; jettisonable rocket booster for launch",
+    "crew": "None (uncrewed)",
+    "capacity": "None - expendable one-way drone",
+    "armament": "Nose warhead, estimated at 66-110 lb (30-50 kg) in early versions and about 198 lb (90 kg) in later ones; a 115 lb (52 kg) thermobaric warhead has also been reported",
+    "firstFlight": {
+      "date": null,
+      "year": null
+    },
+    "serviceEntryDate": "Not published - first used by Russia in September 2022",
+    "retiredDate": null,
+    "numberBuilt": 26000,
+    "unitCost": {
+      "usd": 86000,
+      "text": "Reported: ~$86,000 (unconfirmed)",
+      "inflationText": "Reported as about $80,000 to build (2024)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Shahed-136",
+      "desc": "The original Iranian drone, built by HESA with Shahed Aviation Industries and first shown publicly in December 2021. It is a tailless delta with a pusher propeller, launched from a rack with a jettisonable rocket booster and navigating by inertial guidance corrected by satellite. Early versions carried a warhead estimated at 30 to 50 kg."
+    },
+    {
+      "code": "Geran-2 (Russia)",
+      "desc": "The Russian-built version, made at the Alabuga plant in Tatarstan and first used against Ukraine in September 2022. Output reached about 170 a day by late spring 2025, with around 26,000 built in total. Later examples were reported to carry a 90 kg warhead and use Starlink, and the Geran-2 MS series adds an infrared camera and onboard processing to find targets itself."
+    },
+    {
+      "code": "Shahed-131 / Shahed-238 / Geran-3",
+      "desc": "Related designs. The Shahed-131 is a smaller Iranian drone of the same layout. The Shahed-238, unveiled in November 2023, replaces the piston engine and propeller with a jet engine for higher speed, and Russia has developed its own jet-powered Geran-3. The design has also been copied abroad, including by the United States as LUCAS and by Ukraine."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Russian Armed Forces",
+      "role": "Long-range strike (as Geran-2)",
+      "status": "Active",
+      "since": "2022",
+      "fleetSize": "Tens of thousands - about 26,000 built at Yelabuga by 2025",
+      "homeBase": "Russia"
+    },
+    {
+      "name": "Iran",
+      "role": "Long-range strike",
+      "status": "Active",
+      "since": "Not published",
+      "fleetSize": "Not published - used in the attack on Israel on 13th April 2024",
+      "homeBase": "Iran"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. The Shahed-136 is a one-way attack drone that carries no transponder."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "New entry for the Shahed-136 and Russia's Geran-2 - how it is built and launched, its use against Ukraine since 2022, production figures, the reported costs and the main variants. Sources: Wikipedia, Ukrainian air force figures reported by the Kyiv Independent, Kyiv Post and NV, and Business Insider.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Shahed 136",
+    "Shahed",
+    "Geran-2",
+    "Geran 2",
+    "Geran-3",
+    "kamikaze drone",
+    "loitering munition",
+    "one-way attack drone",
+    "Iranian drone"
+  ],
+  "article": {
+    "overview": [
+      "The Shahed-136 is an Iranian one-way attack drone, a loitering munition designed to fly to a target and explode on impact. It was developed by HESA (Iran Aircraft Manufacturing Industries) with Shahed Aviation Industries and is a small tailless delta about 3.5 m long, driven by a piston engine and a rear-mounted propeller. Russia builds its own version as the Geran-2. {{ref:wiki-shahed}}",
+      "Russia began using the drone against Ukraine in September 2022 and has since launched it in very large numbers, including against energy infrastructure, often together with decoys and missiles. Iran also used Shahed-136s in its attack on Israel in April 2024. The type has been copied by several other countries. {{ref:wiki-shahed}}"
+    ],
+    "sections": [
+      {
+        "heading": "Design & Launch",
+        "paragraphs": [
+          "The Shahed-136 has a delta wing with a 2.5 m span and weighs about 200 kg. An MD-550 four-cylinder piston engine at the back drives a pusher propeller, giving a speed of a little over 185 km/h. It is launched from a rack with a rocket booster that is dropped after take-off, so it needs no runway. {{ref:wiki-shahed}}",
+          "The drone navigates by inertial guidance corrected by satellite positioning, GNSS or the Russian GLONASS system. Later Geran-2s were reported to use Starlink. The warhead in the nose was estimated at 30 to 50 kg in early examples; a 90 kg warhead was reported in May 2024, and a 52 kg thermobaric version has also been described. Range estimates vary widely, from about 970 to 1,500 km up to 2,000 to 2,500 km. {{ref:wiki-shahed}}"
+        ]
+      },
+      {
+        "heading": "First Use in Ukraine",
+        "paragraphs": [
+          "The first public footage of the Shahed-136 appeared in December 2021, and the first indication of Russian use came on 13th September 2022. On 5th October 2022 drones struck a barracks in Bila Tserkva, south of Kyiv. On 10th and 17th October Russia used them against Ukraine's power grid, and at least eight people were killed on 17th October. {{ref:wiki-shahed}}",
+          "Ukraine has claimed to shoot down between 65 and 85 percent of the drones. A Wall Street Journal analysis of Ukrainian Air Force data found that more than 80 percent of 2,628 drones launched over six months were intercepted, while noting that Ukraine also uses such figures for propaganda. Ukraine's air force describes them being brought down by aircraft, anti-aircraft missile units, electronic warfare and mobile fire groups. {{ref:wiki-shahed}} {{ref:rbc-nov2025}}"
+        ]
+      },
+      {
+        "heading": "Mass Production & Record Attacks",
+        "paragraphs": [
+          "Russia's Geran-2 is built at the Alabuga plant near Yelabuga in Tatarstan. By late spring 2025 the plant was producing about 170 a day and had built around 26,000 in total, and Ukrainian intelligence estimated that 40,000 were planned for 2025. {{ref:wiki-shahed}}",
+          "Larger output meant larger attacks. Ukraine's air force reported 355 Shahed-type drones and decoys on the night of 25th to 26th May 2025, and 728 on the night of 8th to 9th July 2025, when Lutsk was hit hardest. On the night of 6th to 7th September 2025 it reported more than 800 drones together with missiles, and a strike that damaged a government building in central Kyiv for the first time in the full-scale invasion. Business Insider later reported Ukraine's air force detecting 948 Shahed-type and other strike drones in a single day. {{ref:kyivindependent-may2025}} {{ref:kyivpost-july2025}} {{ref:nv-sept2025}} {{ref:mcac-sept2025}} {{ref:insider-948}}"
+        ]
+      },
+      {
+        "heading": "Cost & Variants",
+        "paragraphs": [
+          "No official price has been published. Leaked documents described on Wikipedia give $193,000 for each drone sold for export, and a projected cost of $48,800 for one built in Russia, which upgrades had raised to about $80,000 by April 2024. Earlier estimates ran from $20,000 to $50,000. {{ref:wiki-shahed}}",
+          "The Shahed-131 is a smaller version of the same layout, and the Shahed-238, unveiled in November 2023, has a jet engine. Russia has developed a jet-powered Geran-3 and the Geran-2 MS series, which adds an infrared camera and onboard processing. {{ref:wiki-shahed}}"
+        ]
+      },
+      {
+        "heading": "Israel, Copies & Current Status",
+        "paragraphs": [
+          "Iran launched Shahed-136s at Israel on 13th April 2024, together with other drones and missiles, and most were intercepted. Wikipedia notes that the Samad drones used by the Houthis in Yemen are a different design. {{ref:wiki-shahed}}",
+          "The layout has been copied elsewhere. Ukraine has its own long-range drones of a similar design, Taiwan's Papa Delta was reported in May 2026, and the United States' LUCAS drone was first confirmed in use in February 2026. Russia continues to launch Geran-2s against Ukraine in large numbers. {{ref:wiki-shahed}} {{ref:moscowtimes-aug2026}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-shahed",
+      "name": "HESA Shahed 136",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HESA_Shahed_136"
+    },
+    {
+      "id": "rbc-nov2025",
+      "name": "Massive drone assault: Ukraine's air defense takes down over 200 Russian drones",
+      "publisher": "RBC-Ukraine",
+      "url": "https://newsukraine.rbc.ua/news/massive-drone-assault-ukraine-s-air-defense-1761984388.html"
+    },
+    {
+      "id": "kyivindependent-may2025",
+      "name": "Russia launches record 355 drones at Ukraine",
+      "publisher": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/third-consecutive-day-of-mass-attacks/"
+    },
+    {
+      "id": "kyivpost-july2025",
+      "name": "Ukraine Faces Record Air Assault: 741 Drones and Missiles Launched, Lutsk Hit Hardest",
+      "publisher": "Kyiv Post",
+      "url": "https://www.kyivpost.com/amp/post/55957"
+    },
+    {
+      "id": "nv-sept2025",
+      "name": "Russia fires record 818 drones and missiles at Ukraine overnight",
+      "publisher": "NV",
+      "url": "https://english.nv.ua/amp/russia-launches-record-818-drones-and-missiles-in-massive-strike-on-ukraine-50542943.html"
+    },
+    {
+      "id": "mcac-sept2025",
+      "name": "Russia Unleashes Largest Drone Assault of War, Setting Government Building Ablaze",
+      "publisher": "Maryland Coordination and Analysis Center",
+      "url": "https://mcac.maryland.gov/?p=9404"
+    },
+    {
+      "id": "insider-948",
+      "name": "Russia broke its record and launched nearly 1,000 Shaheds and strike drones in a single day at Ukraine",
+      "publisher": "Business Insider",
+      "url": "https://www.aol.com/articles/russia-broke-record-launched-nearly-040156294.html"
+    },
+    {
+      "id": "moscowtimes-aug2026",
+      "name": "Russia Launches Record Drone Attack on Ukraine, Strikes Critical Infrastructure",
+      "publisher": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/08/06/russia-launches-record-drone-attack-on-ukraine-strikes-critical-infrastructure"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "HESA Shahed 136 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/HESA_Shahed_136"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2022-09-13",
+      "title": "First indication of Russian use",
+      "tag": "Combat",
+      "summary": "The first evidence emerged that Russia was using Shahed-136s against Ukraine.",
+      "source": "https://en.wikipedia.org/wiki/HESA_Shahed_136"
+    },
+    {
+      "date": "2022-10-17",
+      "title": "Strikes on Ukraine's power grid",
+      "tag": "Combat",
+      "summary": "Following an earlier wave on 10th October, Shahed attacks on Ukraine's energy infrastructure killed at least eight people.",
+      "source": "https://en.wikipedia.org/wiki/HESA_Shahed_136",
+      "fatalities": 8
+    },
+    {
+      "date": "2024-04-13",
+      "title": "Iranian attack on Israel",
+      "tag": "Combat",
+      "summary": "Iran included Shahed-136s in a combined drone and missile attack on Israel. Most were intercepted.",
+      "source": "https://en.wikipedia.org/wiki/HESA_Shahed_136"
+    },
+    {
+      "date": "2025-07-09",
+      "title": "728 Shahed-type drones in one night",
+      "tag": "Combat",
+      "summary": "Ukraine's air force reported 728 Shahed-type drones and decoys, plus 13 missiles, in an attack in which Lutsk was hit hardest, the largest at that point.",
+      "source": "https://www.kyivpost.com/amp/post/55957"
+    },
+    {
+      "date": "2025-09-07",
+      "title": "More than 800 drones in one night",
+      "tag": "Combat",
+      "summary": "Ukraine's air force reported more than 800 drones, including Shaheds, plus missiles, in the largest attack of the war to that date. A government building in central Kyiv was damaged.",
+      "source": "https://english.nv.ua/amp/russia-launches-record-818-drones-and-missiles-in-massive-strike-on-ukraine-50542943.html"
+    }
+  ]
+}

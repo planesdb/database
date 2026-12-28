@@ -1,0 +1,294 @@
+{
+  "name": "Model 147 Lightning Bug",
+  "fullName": "Ryan Model 147 Lightning Bug",
+  "manufacturer": "Ryan Aeronautical (later Teledyne Ryan)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": ["drones", "spy-planes"],
+  "role": "Jet-Powered Reconnaissance Drone",
+  "tagline": "The Ryan Model 147 Lightning Bug is an American jet-powered reconnaissance drone developed by Ryan Aeronautical from its Firebee target drone, launched from DC-130 Hercules motherships and recovered by parachute. It first flew in April 1962 and flew 3,435 sorties over China, North Vietnam and North Korea between 1964 and 1975.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "It flew 3,435 reconnaissance sorties over China, North Vietnam and North Korea between 1964 and 1975.",
+    "One Lightning Bug, 'Tom Cat', flew a record 68 missions, against a design goal of about two and a half.",
+    "Helicopters caught returning drones by snagging their parachutes in mid-air, with 2,655 successful recoveries out of 2,745 attempts.",
+    "About 578 were lost, more than half of them shot down, and China put three wrecks on public display in April 1965.",
+    "It was first code-named Fire Fly, and renamed Lightning Bug when that name leaked.",
+    "China reverse-engineered shot-down drones into its own WZ-5."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the low-altitude AQM-34L (Model 147SC), the most-produced version, from the National Museum of the U.S. Air Force and Pima Air & Space Museum. Other versions differed widely: the high-altitude Model 147H (AQM-34N) had a 32 ft wingspan, a 30 ft length, a range of more than 2,400 miles and could fly above 60,000 ft, and the 147T reached nearly 75,000 ft. The retirement date is the last 147S low-altitude flight on 30th April 1975; Israel flew its own version until the mid-1990s. Wikipedia gives a production 147S as costing about $160,000 in contemporary dollars without naming the year, so the cost has been CPI-adjusted from 1968, in the middle of 147S production. Wikipedia says about a thousand 147SCs were built, while MiGFlug gives more than 400.",
+    "maxSpeed": {
+      "mph": 645,
+      "text": "560 kn (645 mph / 1,038 km/h)"
+    },
+    "cruiseSpeed": "Not published",
+    "range": {
+      "miles": 750,
+      "text": "750 mi (1,207 km)"
+    },
+    "serviceCeiling": {
+      "ft": 50000,
+      "text": "50,000 ft (15,240 m)"
+    },
+    "wingspan": {
+      "ft": 13,
+      "text": "13 ft (4.0 m)"
+    },
+    "length": {
+      "ft": 29,
+      "text": "29 ft (8.8 m)"
+    },
+    "height": {
+      "ft": 7,
+      "text": "6 ft 8 in (2.0 m)"
+    },
+    "weight": "3,200 lb (1,451 kg) loaded",
+    "engines": "1 × Teledyne Continental J69 turbojet, 1,920 lbf (8.5 kN)",
+    "crew": "None (pre-programmed or radio-controlled from the launch aircraft)",
+    "capacity": "Cameras, signals intelligence or decoy equipment depending on version",
+    "firstFlight": {
+      "date": null,
+      "year": 1962
+    },
+    "serviceEntryDate": "1964-08-20",
+    "retiredDate": "1975",
+    "numberBuilt": 1000,
+    "unitCost": {
+      "usd": 1550000,
+      "text": "Reported: ~$1.55M (unconfirmed)",
+      "inflationText": "About $160,000 per 147S (late 1960s)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Model 147A / 147B",
+      "desc": "The first versions. The 147A was a modified Firebee target drone, four of which were ordered for $1.1 million on 2nd February 1962 and first flown in April 1962. The 147B was the first high-altitude version, with its wingspan stretched to 27 ft, and the operational ceiling rose from about 55,000 ft on the 147A to about 62,500 ft."
+    },
+    {
+      "code": "Model 147G / 147H / 147T (high altitude)",
+      "desc": "Improved high-altitude reconnaissance drones. The 147G added a new engine and a system to stop it leaving contrails. The 147H, the USAF's AQM-34N, had a 32 ft wingspan, three times that of the original Firebee, a range of more than 2,400 miles and a ceiling of about 65,000 ft. The 147T, with a more powerful engine, reached nearly 75,000 ft."
+    },
+    {
+      "code": "Model 147S series / AQM-34L (Buffalo Hunter)",
+      "desc": "Low-altitude photographic drones flown under the Buffalo Hunter programme over North Vietnam. The 147SC, designated AQM-34L, was the most-produced version, with about a thousand built according to Wikipedia, and the 147SD (AQM-34M) followed with 87 built. A production 147S cost about $160,000, around 60 percent of a high-altitude 147G or 147H."
+    },
+    {
+      "code": "Model 147TE / 147TF / 147N / 147SK",
+      "desc": "Specialist versions. The 147TE and 147TF (AQM-34Q and AQM-34R) were Combat Dawn signals intelligence drones, flown until June 1975. The 147N was an expendable decoy and the 147NX a recoverable decoy with a camera. The 147SK was a Navy version launched from ships with rocket boosters, flown from late 1969 to May 1970."
+    },
+    {
+      "code": "Model 124I Mabat (Israel)",
+      "desc": "Drones supplied to Israel in the early 1970s, known there as Mabat. Israel used them during the 1973 Yom Kippur War and kept them in service until the mid-1990s, long after the United States had stopped flying the Lightning Bug. China, meanwhile, reverse-engineered AQM-34Ns it had shot down to produce the WZ-5."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Air Force (Strategic Air Command)",
+      "role": "Strategic and tactical reconnaissance",
+      "status": "Retired",
+      "since": "1964",
+      "fleetSize": "Hundreds - 3,435 sorties flown 1964-1975",
+      "homeBase": "Okinawa; Bien Hoa, South Vietnam; and Davis-Monthan AFB, Arizona"
+    },
+    {
+      "name": "United States Navy",
+      "role": "Ship-launched reconnaissance (147SK)",
+      "status": "Retired",
+      "since": "1969",
+      "fleetSize": "Not published",
+      "homeBase": "Ships at sea"
+    },
+    {
+      "name": "Israeli Air Force",
+      "role": "Reconnaissance (Model 124I Mabat)",
+      "status": "Retired",
+      "since": "1970s",
+      "fleetSize": "Not published - retired in the mid-1990s",
+      "homeBase": "Israel"
+    }
+  ],
+  "survivors": {
+    "intro": "Several AQM-34 Lightning Bugs survive in American museums. These are some of them.",
+    "airframes": [
+      {
+        "name": "AQM-34L 'M.R. Ling'",
+        "location": "National Museum of the U.S. Air Force",
+        "place": "Dayton, Ohio, United States",
+        "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195747/teledyne-ryan-aqm-34l-firebee/",
+        "note": "Flew more than 30 missions over North Vietnam. Damaged by an SA-2 missile on 6th August 1972, it came down by parachute in the South China Sea and was damaged beyond repair by salt water. Its name is a pun on Lt Col Edwin Emerling.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "AQM-34N (Model 147H)",
+        "location": "National Museum of the U.S. Air Force",
+        "place": "Dayton, Ohio, United States",
+        "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198013/ryan-aqm-34n/",
+        "note": "The long-wing high-altitude version, displayed in the Cold War Gallery.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "AQM-34L 69-0432",
+        "location": "Pima Air & Space Museum",
+        "place": "Tucson, Arizona, United States",
+        "url": "https://pimaair.org/designation/aqm-34l/",
+        "note": "Displayed in the markings of the 432nd Tactical Drone Group at Davis-Monthan AFB, 1978.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "name": "AQM-34L",
+        "location": "Strategic Air Command & Aerospace Museum",
+        "place": "Ashland, Nebraska, United States",
+        "url": "https://en.wikipedia.org/wiki/Ryan_Model_147",
+        "note": "A low-altitude Model 147SC on display.",
+        "featured": false,
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "N/A",
+    "howToFind": "Not trackable. US Lightning Bug operations ended in 1975. Examples can be seen at the National Museum of the U.S. Air Force in Dayton and the Pima Air & Space Museum in Tucson."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Ryan Model 147 Lightning Bug - the Firebee origins, the 3,435 sorties over China and Vietnam, Tom Cat's 68 missions, mid-air helicopter recovery, the main variants and the museum survivors. Sources: Wikipedia, the National Museum of the USAF and Pima Air & Space Museum.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Lightning Bug",
+    "Ryan 147",
+    "AQM-34",
+    "AQM-34L",
+    "AQM-34N",
+    "Firebee",
+    "Buffalo Hunter",
+    "Combat Dawn",
+    "Fire Fly",
+    "reconnaissance drone"
+  ],
+  "article": {
+    "overview": [
+      "The Ryan Model 147 Lightning Bug is an American jet-powered reconnaissance drone developed by Ryan Aeronautical from its Firebee target drone. It was usually launched from under the wing of a DC-130 Hercules and, at the end of a mission, came down under a parachute that a helicopter could catch in mid-air. The first Model 147A flew in April 1962. {{ref:wiki-147}}",
+      "The US Air Force flew Lightning Bugs over China, North Vietnam and North Korea from August 1964, making 3,435 sorties before the last US flights in 1975. About 578 were lost. More than 20 versions were built, from long-winged high-altitude spy drones to low-level photographic and signals intelligence models, and Israel flew its own version until the mid-1990s. {{ref:wiki-147}} {{ref:nmusaf-aqm34n}}"
+    ],
+    "sections": [
+      {
+        "heading": "From Target Drone to Spy",
+        "paragraphs": [
+          "In 1959 Ryan studied how its Firebee target drone could be used for long-range reconnaissance. Its engineers concluded they could stretch the range enough for a drone launched from the Barents Sea to fly south over the Soviet Union and be recovered in Turkey, and noted that the Firebee's low radar cross-section made it hard to detect. The specification called for a range of 1,200 miles and a cruising altitude of 55,000 ft. {{ref:wiki-147}}",
+          "On 2nd February 1962 the Air Force awarded a $1.1 million contract, funded through its 'Big Safari' programme, for four modified Firebees. The first Model 147A flights took place in April 1962, from New Mexico into Utah with a B-57 chase plane. The drone was first code-named Fire Fly; when the name leaked it was renamed Lightning Bug, and the first three Model 147Ds were delivered in December 1962. {{ref:wiki-147}}"
+        ]
+      },
+      {
+        "heading": "Launch & Mid-Air Recovery",
+        "paragraphs": [
+          "Lightning Bugs were normally carried aloft and launched from Lockheed DC-130 Hercules motherships, though they could also be launched from the ground with a solid rocket booster. They had no landing gear, to keep them simple and light. {{ref:wiki-147}} {{ref:pima-aqm34l}}",
+          "At the end of a mission the drone deployed a parachute, and a helicopter fitted with a hook, such as a Sikorsky CH-3E, snagged it in mid-air and carried it home. Wikipedia records 2,655 successful recoveries out of 2,745 attempts, about 97 percent. {{ref:wiki-147}} {{ref:pima-aqm34l}} {{ref:nmusaf-aqm34l}}"
+        ]
+      },
+      {
+        "heading": "Over China & North Vietnam",
+        "paragraphs": [
+          "The first operational mission was flown over China from Okinawa on 20th August 1964. Five missions over China had been flown by early September, two of them successful. In October 1964 operations moved to Bien Hoa in South Vietnam. By mid-April 1965 the Chinese had shot down five drones, and on 20th April 1965 they put three of the wrecks on public display. {{ref:wiki-147}}",
+          "Over the following decade the drones flew 3,435 sorties against China, North Vietnam and North Korea. Low-level Buffalo Hunter drones photographed targets in North Vietnam, and Combat Dawn versions gathered signals intelligence. About 578 were lost in total, more than half to enemy fire. The last 147S low-altitude flight was made on 30th April 1975, the day Saigon fell, and the Combat Dawn flights ended in June 1975. {{ref:wiki-147}}"
+        ]
+      },
+      {
+        "heading": "Tom Cat, M.R. Ling & Other Drones",
+        "paragraphs": [
+          "The drones were designed to survive about two and a half missions each. One, named 'Tom Cat', flew a record 68. {{ref:wiki-147}}",
+          "The AQM-34L at the National Museum of the U.S. Air Force flew more than 30 missions over North Vietnam. On 6th August 1972 it was damaged by an SA-2 surface-to-air missile and came down by parachute in the South China Sea off the North Vietnamese coast. A US Navy ship recovered it, but salt water had damaged it beyond economical repair. Its nickname, 'M.R. Ling', was a pun on the name of Lt Col Edwin Emerling, who had been involved in its early combat missions. {{ref:nmusaf-aqm34l}}"
+        ]
+      },
+      {
+        "heading": "Israel, China & the End of the Line",
+        "paragraphs": [
+          "Israel received Model 124I drones in the early 1970s, which it called Mabat. They were used in the 1973 Yom Kippur War and stayed in service until the mid-1990s. China reverse-engineered AQM-34N drones it had shot down to build the WZ-5, exported as the CH-1. {{ref:wiki-147}}",
+          "After 1975 most of the surviving US drones were put into storage, and the AQM-34V electronic warfare drones followed in 1979. Examples are displayed at the National Museum of the U.S. Air Force in Dayton, the Pima Air & Space Museum in Tucson and the Strategic Air Command & Aerospace Museum in Nebraska. {{ref:wiki-147}} {{ref:nmusaf-aqm34l}} {{ref:pima-aqm34l}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-147",
+      "name": "Ryan Model 147",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Model_147"
+    },
+    {
+      "id": "nmusaf-aqm34l",
+      "name": "Teledyne-Ryan AQM-34L Firebee",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195747/teledyne-ryan-aqm-34l-firebee/"
+    },
+    {
+      "id": "nmusaf-aqm34n",
+      "name": "Ryan AQM-34N",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198013/ryan-aqm-34n/"
+    },
+    {
+      "id": "pima-aqm34l",
+      "name": "Teledyne Ryan AQM-34L Firebee",
+      "publisher": "Pima Air & Space Museum",
+      "url": "https://pimaair.org/?p=811"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Ryan Model 147 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Model_147"
+    },
+    {
+      "name": "Teledyne-Ryan AQM-34L Firebee - National Museum of the USAF",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195747/teledyne-ryan-aqm-34l-firebee/"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1964-08-20",
+      "title": "First operational mission, over China",
+      "tag": "Combat",
+      "summary": "A Lightning Bug flew the type's first operational reconnaissance mission over China, launched from Okinawa.",
+      "source": "https://en.wikipedia.org/wiki/Ryan_Model_147"
+    },
+    {
+      "date": "1965-04-20",
+      "title": "China displays shot-down drones",
+      "tag": "Shootdown",
+      "summary": "Having shot down five Lightning Bugs by mid-April 1965, China put three of the wrecks on public display.",
+      "source": "https://en.wikipedia.org/wiki/Ryan_Model_147"
+    },
+    {
+      "date": "1972-08-06",
+      "title": "M.R. Ling hit by an SA-2",
+      "tag": "Combat damage",
+      "summary": "AQM-34L 'M.R. Ling', a veteran of more than 30 missions, was damaged by an SA-2 missile and came down in the South China Sea. Recovered by a US Navy ship, it is now at the National Museum of the U.S. Air Force.",
+      "source": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195747/teledyne-ryan-aqm-34l-firebee/"
+    },
+    {
+      "date": "1975-04-30",
+      "title": "Last low-altitude flight",
+      "tag": "Retirement",
+      "summary": "The last 147S low-altitude mission was flown on the day Saigon fell. Combat Dawn signals intelligence flights ended in June 1975.",
+      "source": "https://en.wikipedia.org/wiki/Ryan_Model_147"
+    }
+  ]
+}

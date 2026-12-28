@@ -1,0 +1,268 @@
+{
+  "name": "Belfast",
+  "fullName": "Short SC.5 Belfast",
+  "manufacturer": "Short Brothers",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "military",
+  "categories": ["cargo"],
+  "role": "Strategic Heavy Freighter",
+  "tagline": "The Short Belfast is a British four-engine turboprop heavy freighter built by Short Brothers for the Royal Air Force. Ten were built, all flown by No. 53 Squadron from 1966 to 1976, and it was the first aircraft designed from the outset with full autoland. Several later flew commercially with HeavyLift.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "It was the first aircraft designed from the start to land itself in bad weather with a full autoland system.",
+    "Only ten were built, out of an original order for thirty, and every one went to No. 53 Squadron RAF.",
+    "Each Belfast was named after a giant from mythology - the one at Cosford, XR371, is Enceladus.",
+    "Its hold could take 150 fully equipped troops, a Chieftain tank or two Wessex helicopters.",
+    "After the RAF sold them, HeavyLift's Belfasts were chartered back for the Falklands War and the Gulf War.",
+    "In 1967 XR371 helped bring British troops out of Aden, and it later flew the wings of a Supermarine Stranraer from Canada to the UK for the RAF Museum."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Belfast C.1, from Wikipedia. No unit price for the ten RAF aircraft has been published. Range is with maximum payload; ferry range was about 6,100 mi (9,800 km).",
+    "maxSpeed": {
+      "mph": 352,
+      "text": "306 kn (352 mph / 566 km/h)"
+    },
+    "cruiseSpeed": "336 mph (541 km/h) at 24,000 ft",
+    "range": {
+      "miles": 1000,
+      "text": "1,000 mi (1,609 km) with max payload"
+    },
+    "serviceCeiling": {
+      "ft": 30000,
+      "text": "30,000 ft (9,144 m)"
+    },
+    "wingspan": {
+      "ft": 159,
+      "text": "158 ft 9.5 in (48.4 m)"
+    },
+    "length": {
+      "ft": 136,
+      "text": "136 ft 5 in (41.58 m)"
+    },
+    "height": {
+      "ft": 47,
+      "text": "47 ft (14.33 m)"
+    },
+    "weight": "empty: 127,000 lb (57,606 kg); MTOW: 230,000 lb (104,326 kg)",
+    "engines": "4 × Rolls-Royce Tyne Mk.101 turboprops, 5,730 shp (4,273 kW) each",
+    "crew": "5",
+    "capacity": "150 troops (250 with an upper deck fitted) or 78,000 lb (35,380 kg) of cargo",
+    "rateOfClimb": "1,060 ft/min (5.4 m/s)",
+    "firstFlight": {
+      "date": "1964-01-05",
+      "year": 1964
+    },
+    "serviceEntryDate": "1966-01-20",
+    "retiredDate": "1976",
+    "numberBuilt": 10,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - no price published for the ten RAF aircraft",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "SC.5/10 Belfast C.1",
+      "desc": "The only production version, built to Air Staff Requirement ASR.371, which asked for 30,000 lb to be carried over 3,600 nautical miles. Ten were ordered on 21st December 1960, serials XR362 to XR371, and all went to No. 53 Squadron RAF. Power came from four Rolls-Royce Tyne turboprops, and the aircraft were later returned to Shorts for drag-reduction changes and autoland fitting."
+    },
+    {
+      "code": "HeavyLift Belfast (civil conversions)",
+      "desc": "Ex-RAF aircraft sold after the type was withdrawn in 1976. TAC HeavyLift bought five in 1977, and three were in commercial service from 1980, carrying outsize loads on charter. They were hired back by the British government during the Falklands War and the Gulf War. One was later flown to Australia in 2003 to fly for HeavyLift Cargo Airlines."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Royal Air Force (No. 53 Squadron)",
+      "role": "Strategic heavy airlift",
+      "status": "Retired",
+      "since": "1966",
+      "fleetSize": "10 delivered",
+      "homeBase": "RAF Brize Norton, Oxfordshire"
+    },
+    {
+      "name": "TAC HeavyLift / HeavyLift Cargo Airlines",
+      "role": "Commercial outsize cargo charter",
+      "status": "Retired",
+      "since": "1980",
+      "fleetSize": "5 bought in 1977, 3 put into service",
+      "homeBase": "United Kingdom"
+    },
+    {
+      "name": "HeavyLift Cargo Airlines (Australia)",
+      "role": "Commercial outsize cargo charter",
+      "status": "Retired",
+      "since": "2003",
+      "fleetSize": "1",
+      "homeBase": "Australia"
+    }
+  ],
+  "survivors": {
+    "intro": "XR371 at the RAF Museum is the best-known survivor. A former HeavyLift aircraft also remains at Cairns in Australia, while G-BEPS was scrapped in October 2008.",
+    "airframes": [
+      {
+        "name": "Belfast C.1 XR371 'Enceladus'",
+        "location": "RAF Museum Midlands (National Cold War Exhibition)",
+        "place": "Cosford, Shropshire, United Kingdom",
+        "url": "https://www.rafmuseum.org.uk/research/collections/short-brothers-belfast/",
+        "note": "The last Belfast built. On display indoors at Cosford, where it has been an exhibit since 1978.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "name": "Belfast RP-C8020 (N1819S)",
+        "location": "Cairns Airport",
+        "place": "Cairns, Queensland, Australia",
+        "url": "https://en.wikipedia.org/wiki/Short_Belfast",
+        "note": "Former HeavyLift aircraft, flooded by Cyclone Jasper in December 2023. Wikipedia reports it is being restored.",
+        "featured": false,
+        "countryCode": "au",
+        "country": "Australia"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "BELF",
+    "howToFind": "No Belfast is airworthy, so none will appear on Flightradar24. XR371 can be seen at the RAF Museum at Cosford."
+  },
+  "lastUpdated": "2026-12-21",
+  "changelog": [
+    {
+      "date": "2026-12-21",
+      "change": "Added the Short Belfast - the autoland story, ten years with 53 Squadron, the HeavyLift years and Enceladus at Cosford. Sources: Wikipedia, the RAF Museum and MiGFlug.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Short Belfast",
+    "SC.5",
+    "Belfast C.1",
+    "53 Squadron",
+    "HeavyLift",
+    "Enceladus",
+    "XR371",
+    "Shorts"
+  ],
+  "article": {
+    "overview": [
+      "The Short SC.5 Belfast is a British four-engine turboprop heavy freighter built by Short Brothers for the Royal Air Force. It first flew on 5th January 1964 and served with No. 53 Squadron from 1966 until 1976. It was the first aircraft designed from the start with a full autoland system. {{ref:wiki-belfast}}",
+      "Only ten were built, out of an original order for thirty, and each was named after a giant. After the RAF withdrew the type, HeavyLift flew several on commercial charters, and the last RAF Belfast, XR371 Enceladus, is preserved at the RAF Museum at Cosford. {{ref:rafm-collections}} {{ref:rafm-belfast}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the ASR.371 Requirement",
+        "paragraphs": [
+          "The Belfast grew out of a 1957 Shorts proposal, the PD.18 \"Britannic\", which used the wings and engines of the Bristol Britannia airliner with a new, much larger fuselage. The RAF then issued Air Staff Requirement ASR.371 for a freighter able to carry 30,000 lb over 3,600 nautical miles. {{ref:wiki-belfast}}",
+          "Work on the project, known as SC.5/10, began in February 1959. A contract for ten aircraft, serials XR362 to XR371, was signed on 21st December 1960 under contract KD/2S/02. The original plan had been for thirty. {{ref:wiki-belfast}} {{ref:rafm-xr371}} {{ref:rafm-collections}}"
+        ]
+      },
+      {
+        "heading": "Design & Autoland",
+        "paragraphs": [
+          "The Belfast is a high-wing transport with four Rolls-Royce Tyne turboprops of 5,730 shp each and a rear loading ramp. It is 136 ft 5 in long with a span of 158 ft 9.5 in, and weighs 127,000 lb empty and up to 230,000 lb loaded. The hold could take 150 fully equipped troops, 250 with an upper deck fitted, or 78,000 lb of cargo. The RAF Museum lists a Chieftain tank or two Wessex helicopters as typical single loads. {{ref:wiki-belfast}} {{ref:rafm-collections}}",
+          "It was the first aircraft designed with full autoland from the outset, so that it could land automatically in poor visibility. The first Belfast flew from Sydenham on 5th January 1964, with Denis Taylor in command and a crew of six, and the flight lasted 55 minutes. {{ref:wiki-belfast}}"
+        ]
+      },
+      {
+        "heading": "RAF Service with 53 Squadron",
+        "paragraphs": [
+          "The Belfast entered service on 20th January 1966, when XR367 was delivered to No. 53 Squadron at RAF Brize Norton. In November 1967 XR371 and XR369 were among the aircraft that flew British troops out of Aden to Bahrain during the withdrawal from Aden. {{ref:wiki-belfast}} {{ref:rafm-xr371}}",
+          "The aircraft were returned to Shorts for modifications. XR371 went back to the factory on 21st January 1969 for drag reduction work and for its autoland system to be fitted, followed by trials at the Blind Landing Experimental Unit at Bedford. {{ref:rafm-xr371}} {{ref:migflug-belfast}}",
+          "The RAF began running the Belfast force down in June 1976. The aircraft were flown to RAF Kemble for storage, and No. 53 Squadron disbanded that September. {{ref:migflug-belfast}} {{ref:wiki-belfast}}"
+        ]
+      },
+      {
+        "heading": "HeavyLift & a Second Career",
+        "paragraphs": [
+          "In 1977 TAC HeavyLift bought five of the stored aircraft, and three entered commercial service from 1980 carrying outsize loads. The British government chartered them back during the Falklands War in 1982 and again during the Gulf War. {{ref:wiki-belfast}} {{ref:migflug-belfast}}",
+          "One Belfast went to Australia in 2003 to fly for HeavyLift Cargo Airlines. It was later parked at Cairns, registered RP-C8020 and then N1819S, and was flooded when Cyclone Jasper hit in December 2023. Wikipedia reports that it is being restored. Another civil aircraft, G-BEPS, was scrapped in October 2008. {{ref:wiki-belfast}}"
+        ]
+      },
+      {
+        "heading": "Enceladus at Cosford",
+        "paragraphs": [
+          "Each Belfast was named after a giant from mythology, and XR371, the last one built, was named Enceladus. It was one of the aircraft that brought troops home from Aden in 1967. In August of a later year it carried the wings and other parts of the Supermarine Stranraer CF-BXO from Abbotsford, British Columbia, to Brize Norton by way of Montreal and Gander, leaving on 18th August and arriving on 20th August, so that the flying boat could be preserved by the RAF Museum. {{ref:rafm-belfast}} {{ref:rafm-xr371}}",
+          "XR371 has been on display at Cosford since 1978 and now sits in the National Cold War Exhibition at the RAF Museum Midlands. MiGFlug puts its total flying time at about 9,229 hours. {{ref:rafm-collections}} {{ref:migflug-belfast}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-belfast",
+      "name": "Short Belfast",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Short_Belfast"
+    },
+    {
+      "id": "rafm-collections",
+      "name": "Short Belfast C.1",
+      "publisher": "RAF Museum Collections",
+      "url": "https://collections.rafmuseum.org.uk/collection/object/object-18646"
+    },
+    {
+      "id": "rafm-belfast",
+      "name": "Short Brothers Belfast",
+      "publisher": "RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/collections/short-brothers-belfast/"
+    },
+    {
+      "id": "rafm-xr371",
+      "name": "Individual History - Short Belfast C Mk.1 XR371",
+      "publisher": "RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/78-A-1122_Belfast_C.1_XR371.pdf"
+    },
+    {
+      "id": "migflug-belfast",
+      "name": "Short Belfast: The Giant RAF Freighter Britain Retired Too Soon",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/afterburner/short-belfast-sc5-raf-strategic-freighter-53-squadron-heavylift/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Short Brothers Belfast - RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/collections/short-brothers-belfast/"
+    },
+    {
+      "name": "XR371 individual history (PDF) - RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/documents/collections/78-A-1122_Belfast_C.1_XR371.pdf"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1964-01-05",
+      "title": "First flight from Sydenham",
+      "tag": "First flight",
+      "summary": "The first Belfast flew for 55 minutes from Sydenham, Belfast, with Denis Taylor in command and a crew of six.",
+      "source": "https://en.wikipedia.org/wiki/Short_Belfast"
+    },
+    {
+      "date": "1966-01-20",
+      "title": "Enters RAF service",
+      "tag": "Milestone",
+      "summary": "XR367 was delivered to No. 53 Squadron at RAF Brize Norton.",
+      "source": "https://en.wikipedia.org/wiki/Short_Belfast"
+    },
+    {
+      "date": "1967-11-01",
+      "title": "Withdrawal from Aden",
+      "tag": "Operation",
+      "summary": "XR371 and XR369 took part in flying British troops out of Aden to Bahrain in November 1967.",
+      "source": "https://www.rafmuseum.org.uk/documents/collections/78-A-1122_Belfast_C.1_XR371.pdf"
+    },
+    {
+      "date": "2023-12-01",
+      "title": "Cairns airframe flooded by Cyclone Jasper",
+      "tag": "Incident",
+      "summary": "The ex-HeavyLift Belfast parked at Cairns was flooded when Cyclone Jasper hit in December 2023.",
+      "source": "https://en.wikipedia.org/wiki/Short_Belfast"
+    }
+  ]
+}
