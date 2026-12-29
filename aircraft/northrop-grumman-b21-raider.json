@@ -11,8 +11,9 @@
     "bombers"
   ],
   "role": "Stealth Strategic Bomber",
-  "tagline": "The Northrop Grumman B-21 Raider is a stealth strategic bomber in development for the United States Air Force, intended to replace the B-1 and B-2 and to carry both conventional and nuclear weapons. It first flew on 10 November 2023 and is planned to reach Ellsworth Air Force Base in 2027, but almost every specification remains classified - the Air Force has published a cost and a fleet size, and essentially nothing else.",
+  "tagline": "The Northrop Grumman B-21 Raider is a stealth strategic bomber in development for the United States Air Force, intended to replace the B-1 and B-2 and to carry both conventional and nuclear weapons. It first flew on 10th November 2023 and is planned to reach Ellsworth Air Force Base in 2027, but almost every specification remains classified - the Air Force has published a cost and a fleet size, and essentially nothing else.",
   "status": "In Development",
+  "condition": "Flight Testing",
   "inProduction": true,
   "quickFacts": [
     "The Air Force has published no dimensions, weight, speed, range, engine or crew figures for the B-21. Numbers that circulate widely are analysts' estimates, not official data.",
@@ -70,7 +71,7 @@
   "variants": [
     {
       "code": "B-21 Raider",
-      "desc": "The only version announced. Northrop Grumman received the engineering and manufacturing development contract on 27 October 2015 and the aircraft has been developed under a single designation since, with no sub-variants disclosed. The Air Force describes it as a dual-capable penetrating strike bomber carrying both conventional and nuclear weapons, built around an open systems architecture intended to let subsystems be replaced competitively rather than locking the fleet to one supplier for decades."
+      "desc": "The only version announced. Northrop Grumman received the engineering and manufacturing development contract on 27th October 2015 and the aircraft has been developed under a single designation since, with no sub-variants disclosed. The Air Force describes it as a dual-capable penetrating strike bomber carrying both conventional and nuclear weapons, built around an open systems architecture intended to let subsystems be replaced competitively rather than locking the fleet to one supplier for decades."
     }
   ],
   "operators": [
@@ -88,11 +89,21 @@
     "icaoTypeCode": "B21 (not in general use - the type does not squawk publicly)",
     "howToFind": "You will not track a B-21. The test fleet flies from Edwards AFB in restricted airspace with transponders off, and no B-21 has ever appeared on a public flight-tracking network. Photographs of the aircraft in flight come from spotters on public land near Edwards and Palmdale rather than from ADS-B."
   },
-  "lastUpdated": "2026-09-09",
+  "lastUpdated": "2026-12-29",
   "changelog": [
     {
       "date": "2026-09-09",
       "change": "Added the B-21 Raider while it is still in development - article, variants, operators and programme milestones. Sources: US Air Force and Global Strike Command fact sheets, Ellsworth AFB and aviation press. Specs not yet published are shown as \"??\".",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Set the condition to Flight Testing, as test aircraft are flying from Edwards Air Force Base ahead of the first delivery planned for 2027.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Added the first weapon release in November 2026, the first aerial refuelling and the new B-21 units at Ellsworth. Sources: The Aviationist and Aerospace Testing International.",
       "author": "planesdb"
     }
   ],
@@ -112,7 +123,7 @@
   ],
   "article": {
     "overview": [
-      "The Northrop Grumman B-21 Raider is a stealth strategic bomber being developed for the United States Air Force, designed to penetrate defended airspace and deliver conventional or nuclear weapons. It was rolled out at Palmdale, California on 2 December 2022 and first flew on 10 November 2023.{{ref:wiki-b21}}{{ref:af-b21}}",
+      "The Northrop Grumman B-21 Raider is a stealth strategic bomber being developed for the United States Air Force, designed to penetrate defended airspace and deliver conventional or nuclear weapons. It was rolled out at Palmdale, California on 2nd December 2022 and first flew on 10th November 2023.{{ref:wiki-b21}}{{ref:af-b21}}",
       "It is the first American bomber programme since the B-2, and it is being run with markedly more secrecy: the Air Force publishes an average unit cost and a minimum fleet size of 100 aircraft, and no dimensions, weights, performance or propulsion figures at all. The first operational aircraft are planned for Ellsworth Air Force Base in 2027.{{ref:af-b21}}{{ref:ellsworth-prod}}"
     ],
     "sections": [
@@ -140,15 +151,16 @@
       {
         "heading": "Flight Test",
         "paragraphs": [
-          "The aircraft under test are not prototypes. Northrop states that the B-21 test article carries mission systems and was built by the same technicians using the same processes and tooling as production aircraft{{ref:ng-b21}} - a deliberate departure from the usual pattern of hand-built prototypes that must be re-engineered for manufacture, and the reason testing and low-rate production have been able to overlap. The first aircraft was unveiled at Palmdale on 2 December 2022 and flew on 10 November 2023, moving to Edwards Air Force Base for testing with the 412th Test Wing and the Raider Combined Test Force. A second aircraft made its first flight on 11 September 2025, and by mid-2026 two were flying at Edwards, which allowed the programme to expand from airworthiness work into mission-systems and weapons-integration testing. The Air Force confirmed aerial refuelling with KC-135 tankers in April 2026.{{ref:wiki-b21}}{{ref:ar-ot}}",
-          "The programme has also inverted the usual test sequence. On 11 June 2026 an operational test pilot flew the aircraft alongside a developmental test pilot - normally operational crews only get an aircraft once developmental testing has validated the design. Colonel Matt Guasco noted the Air Force 'had not done this so early in a modern test program', the intent being to surface crew-interface, maintenance and weapons-employment problems before production rates climb rather than after.{{ref:ar-ot}}"
+          "The aircraft under test are not prototypes. Northrop states that the B-21 test article carries mission systems and was built by the same technicians using the same processes and tooling as production aircraft{{ref:ng-b21}} - a deliberate departure from the usual pattern of hand-built prototypes that must be re-engineered for manufacture, and the reason testing and low-rate production have been able to overlap. The first aircraft was unveiled at Palmdale on 2nd December 2022 and flew on 10th November 2023, moving to Edwards Air Force Base for testing with the 412th Test Wing and the Raider Combined Test Force. A second aircraft made its first flight on 11th September 2025, and by mid-2026 two were flying at Edwards, which allowed the programme to expand from airworthiness work into mission-systems and weapons-integration testing. Its first aerial refuelling came on 10th March 2026, on a flight of 5 hours 33 minutes, and the Air Force confirmed the work with KC-135 tankers that April.{{ref:wiki-b21}}{{ref:ar-ot}}{{ref:avst-weapon}}",
+          "The programme has also inverted the usual test sequence. On 11th June 2026 an operational test pilot flew the aircraft alongside a developmental test pilot - normally operational crews only get an aircraft once developmental testing has validated the design. Colonel Matt Guasco noted the Air Force 'had not done this so early in a modern test program', the intent being to surface crew-interface, maintenance and weapons-employment problems before production rates climb rather than after.{{ref:ar-ot}}",
+          "A B-21 released a weapon in flight for the first time in early November 2026, on a test mission from Edwards. The Air Force announced it on 13th November and said only that it was a conventional weapon, without naming the type or giving the date of the drop. The test followed extensive modelling in the aircraft's digital twin, which was used to predict how the weapon would behave before the real release.{{ref:avst-weapon}}{{ref:ati-weapon}}"
         ]
       },
       {
         "heading": "Production and Fielding",
         "paragraphs": [
-          "Low-rate initial production was authorised on 23 January 2024, and on 23 February 2026 the Department of the Air Force announced a 25 percent increase in annual production capacity, funded by $4.5 billion from fiscal 2025 reconciliation legislation. Secretary of the Air Force Troy Meink framed it as 'disciplined execution at the speed the security environment demands', and General Dale White said the decision reflected 'confidence in the program's performance and the stability of the industrial base'.{{ref:ellsworth-prod}}",
-          "Ellsworth Air Force Base in South Dakota was named the first main operating base and formal training unit in 2021, with Dyess in Texas and Whiteman in Missouri to follow, and Tinker in Oklahoma handling depot maintenance. Fielding at Ellsworth is projected for 2027.{{ref:af-b21}}{{ref:ellsworth-prod}} The minimum inventory objective remains 100 aircraft, though studies have suggested numbers between 145 and 200 and the fleet size is still argued over.{{ref:wiki-b21}}"
+          "Low-rate initial production was authorised on 23rd January 2024, and on 23rd February 2026 the Department of the Air Force announced a 25 percent increase in annual production capacity, funded by $4.5 billion from fiscal 2025 reconciliation legislation. Secretary of the Air Force Troy Meink framed it as 'disciplined execution at the speed the security environment demands', and General Dale White said the decision reflected 'confidence in the program's performance and the stability of the industrial base'.{{ref:ellsworth-prod}}",
+          "Ellsworth Air Force Base in South Dakota was named the first main operating base and formal training unit in 2021, with Dyess in Texas and Whiteman in Missouri to follow, and Tinker in Oklahoma handling depot maintenance. Fielding at Ellsworth is projected for 2027.{{ref:af-b21}}{{ref:ellsworth-prod}} The base began setting up B-21 units in 2026: Integration Detachment 1 was activated on 9th September, and the 394th Bomb Squadron was reactivated in December to train crews and maintainers.{{ref:avst-weapon}}{{ref:avst-394}} The minimum inventory objective remains 100 aircraft, though studies have suggested numbers between 145 and 200 and the fleet size is still argued over.{{ref:wiki-b21}}"
         ]
       },
       {
@@ -196,6 +208,24 @@
       "name": "What You Need to Know About Northrop Grumman's B-21 Raider",
       "publisher": "Northrop Grumman",
       "url": "https://news.northropgrumman.com/b-21/what-you-need-to-know-about-northrop-grummans-b-21-raider"
+    },
+    {
+      "id": "avst-weapon",
+      "name": "USAF and Northrop Grumman Confirm B-21 Raider's First Weapon Release",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/11/13/b-21-raider-first-weapon-release/"
+    },
+    {
+      "id": "ati-weapon",
+      "name": "Northrop Grumman B-21 Raider completes first weapons release test",
+      "publisher": "Aerospace Testing International",
+      "url": "https://www.aerospacetestinginternational.com/news/northrop-grumman-b-21-raider-completes-first-weapons-release-test.html"
+    },
+    {
+      "id": "avst-394",
+      "name": "USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2026/12/27/394th-bomb-squadron-b-21-training/"
     }
   ],
   "furtherReading": [
@@ -261,6 +291,13 @@
       "tag": "Programme milestone",
       "summary": "An operational test pilot flew the B-21 alongside a developmental test pilot at Edwards, unusually early in a modern bomber programme. The aim was to expose crew-interface, maintenance and weapons-employment issues before production rates increased.",
       "source": "https://www.armyrecognition.com/news/aerospace-news/2026/u-s-air-force-begins-combat-focused-testing-of-b-21-raider-with-first-operational-test-pilot-flight"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "First weapon release announced",
+      "tag": "Programme milestone",
+      "summary": "The Air Force announced on this date that a B-21 flying from Edwards had released a conventional weapon in early November, the type's first. It did not name the weapon or give the exact date.",
+      "source": "https://theaviationist.com/2026/11/13/b-21-raider-first-weapon-release/"
     }
   ]
 }

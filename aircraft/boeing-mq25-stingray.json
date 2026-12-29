@@ -11,17 +11,18 @@
   "role": "Carrier-Based Unmanned Aerial Refuelling Tanker",
   "tagline": "The Boeing MQ-25 Stingray is an American uncrewed aerial refuelling tanker being developed for the U.S. Navy to fly from aircraft carriers and refuel the air wing's fighters. Its T1 test aircraft first flew on 19th September 2019, and on 4th June 2021 it became the first uncrewed aircraft to refuel another aircraft in flight.",
   "status": "In Development",
+  "condition": "Flight Testing",
   "inProduction": true,
   "quickFacts": [
     "On 4th June 2021 it refuelled an F/A-18F Super Hornet, the first time an uncrewed aircraft had refuelled another aircraft in flight.",
     "During its first carrier trials in December 2021, deck crews directed it with the same hand signals they use for crewed aircraft, while an operator steered it with a handheld controller.",
     "It is designed to deliver at least 16,000 lb of fuel to aircraft 500 nautical miles from the carrier.",
     "Its wings fold from 75 ft to 31 ft 4 in so it fits on a carrier's crowded deck and in its hangar.",
-    "The first fuel transfer, in June 2021, passed just 325 lb of fuel during a flight of about four and a half hours.",
+    "In October 2026 the carrier USS Ronald Reagan, under way in the Pacific, took control of an MQ-25A parked more than 2,100 miles away in Illinois.",
     "Flight testing has slipped, and is now expected to run until the end of the 2029 fiscal year."
   ],
   "specifications": {
-    "specificationsNote": "Figures are from Wikipedia. Boeing and the Navy have not published speed, ceiling or weight figures. Wikipedia gives the planned buy as 76 aircraft in one place and 72 in another, and the date VUQ-10 was established as 1st October 2022 in one place and 1st October 2021 in another. No unit price has been published: the initial development contract was $805 million for four aircraft, and the first low-rate production contract in September 2026 was $562 million for three Lot 1 aircraft plus funding for three Lot 2 aircraft. The number built counts only the T1 test aircraft; seven further test aircraft were in production in 2026.",
+    "specificationsNote": "Figures are from Wikipedia. Boeing and the Navy have not published speed, ceiling or weight figures. Wikipedia gives the planned buy as 76 aircraft in one place and 72 in another, and the date VUQ-10 was established as 1st October 2022 in one place and 1st October 2021 in another. No unit price has been published: the initial development contract was $805 million for four aircraft, and the first low-rate production contract in September 2026 was $562 million for three Lot 1 aircraft plus funding for three Lot 2 aircraft. The number built counts the T1 and the first Navy MQ-25A, the two confirmed to have flown; Wikipedia says seven Navy test aircraft were in production in 2026.",
     "maxSpeed": {
       "mph": null,
       "text": "Not published"
@@ -57,7 +58,7 @@
     },
     "serviceEntryDate": "Not yet in service",
     "retiredDate": null,
-    "numberBuilt": 1,
+    "numberBuilt": 2,
     "unitCost": {
       "usd": null,
       "text": "Not publicly disclosed - production contracts cover several aircraft with no unit price",
@@ -71,7 +72,7 @@
     },
     {
       "code": "MQ-25A (development and test aircraft)",
-      "desc": "The Navy aircraft ordered under the $805 million development contract Boeing won on 30th August 2018, which covered four MQ-25As. Three more were added on 2nd April 2020, for seven in all. These aircraft were still in production in 2026, and the Navy expects flight testing to continue until the end of the 2029 fiscal year."
+      "desc": "The Navy aircraft ordered under the $805 million development contract Boeing won on 30th August 2018, which covered four MQ-25As. Three more were added on 2nd April 2020, for seven in all. The first flew on 25th April 2026 and moved to NAS Patuxent River on 20th December, and the Navy expects flight testing to continue until the end of the 2029 fiscal year."
     },
     {
       "code": "MQ-25A (production)",
@@ -108,11 +109,21 @@
     "icaoTypeCode": "N/A",
     "howToFind": "Not normally trackable. The MQ-25 is still in testing, and its flights are rarely visible on public trackers."
   },
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-29",
   "changelog": [
     {
       "date": "2026-12-21",
       "change": "Added the MQ-25 Stingray - the 2021 refuelling firsts with the Super Hornet, E-2D and F-35C, the first carrier trials, the squadrons and the 2026 production go-ahead. Sources: Wikipedia, USNI News, Boeing, The War Zone and Defense News.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Set the condition to Flight Testing, as the US Navy and Boeing are still testing it ahead of its first deployment.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Added the first Navy MQ-25A - its first flight in April 2026, the test controlling it from USS Ronald Reagan and its December ferry flight to Patuxent River. Sources: NAVAIR, Boeing and Air Data News.",
       "author": "planesdb"
     }
   ],
@@ -129,7 +140,7 @@
   "article": {
     "overview": [
       "The Boeing MQ-25 Stingray is an American uncrewed aerial refuelling aircraft being developed for the U.S. Navy to operate from aircraft carriers. Its job is to refuel the carrier air wing's aircraft in flight. Boeing won the programme, known as the Carrier-Based Aerial-Refueling System (CBARS), on 30th August 2018. {{ref:wiki-mq25}}",
-      "Boeing's T1 test aircraft first flew on 19th September 2019, and on 4th June 2021 it refuelled an F/A-18F Super Hornet, the first time an uncrewed aircraft had refuelled another aircraft in flight. The Navy approved low-rate initial production in May 2026, and the first production aircraft are due in 2029. {{ref:wiki-mq25}} {{ref:avweb-mq25}}"
+      "Boeing's T1 test aircraft first flew on 19th September 2019, and on 4th June 2021 it refuelled an F/A-18F Super Hornet, the first time an uncrewed aircraft had refuelled another aircraft in flight. The first Navy MQ-25A flew on 25th April 2026. Low-rate initial production was approved the following month, and the first production aircraft are due in 2029. {{ref:wiki-mq25}} {{ref:avweb-mq25}} {{ref:navair-first}}"
     ],
     "sections": [
       {
@@ -161,10 +172,18 @@
         ]
       },
       {
+        "heading": "The First Navy MQ-25A",
+        "paragraphs": [
+          "The first MQ-25A built for the Navy took off from MidAmerica Airport in Mascoutah, Illinois, at 10:49 a.m. on 25th April 2026 and flew for about two hours. Navy and Boeing air vehicle pilots controlled it from an MD-5 ground control station while it ran through checks of its flight controls, engine and handling. It is the first of the four aircraft ordered under the 2018 development contract. {{ref:navair-first}} {{ref:boeing-first}}",
+          "On 19th October 2026 the Navy announced that USS Ronald Reagan, under way in the Pacific, had connected to and controlled an MQ-25A more than 2,100 miles away. The aircraft stayed at Boeing's site in Mascoutah for the test, which used a satellite link to the carrier's Unmanned Air Warfare Center. The Navy said no carrier at sea had made that connection with an MQ-25A before. {{ref:adn-reagan}}",
+          "The aircraft made its first ferry flight on 20th December 2026, covering 875 miles nonstop from Mascoutah to NAS Patuxent River in 3 hours 10 minutes. It flew at 19,000 ft with a ground speed of 358 mph, and control passed from the team in Illinois to the one in Maryland along the way. Testing there will cover the landing system it needs to come aboard a carrier, with the first trials at sea planned for spring 2027. {{ref:adn-ferry}}"
+        ]
+      },
+      {
         "heading": "Squadrons, Production & Current Status",
         "paragraphs": [
           "The Navy set up VUQ-10, the MQ-25 fleet replacement squadron, at NAS Patuxent River on 1st October 2022, although Wikipedia also gives 2021 for the date. VUQ-11 was established on 1st April 2026 and is intended for NAS Point Mugu in California, and a third squadron, VUQ-12, is planned. {{ref:wiki-mq25}}",
-          "The programme has run late. The Navy approved low-rate initial production in May 2026 and in September awarded a $562 million contract covering three Lot 1 aircraft and funding for three in Lot 2, with Lot 1 deliveries expected in 2029. Seven test aircraft were in production at the time, and flight testing is now expected to continue until the end of the 2029 fiscal year. The planned fleet is given as 72 or 76 aircraft. {{ref:wiki-mq25}}"
+          "The programme has run late. The Navy approved low-rate initial production in May 2026 and in September awarded a $562 million contract covering three Lot 1 aircraft and funding for three in Lot 2, with Lot 1 deliveries expected in 2029. Flight testing is now expected to continue until the end of the 2029 fiscal year. The planned fleet is given as 72 or 76 aircraft. {{ref:wiki-mq25}}"
         ]
       }
     ]
@@ -229,6 +248,30 @@
       "name": "US Navy carrier tests Stingray",
       "publisher": "The Defense Post",
       "url": "https://thedefensepost.com/2021/12/23/us-navy-carrier-tests-stingray/amp/"
+    },
+    {
+      "id": "navair-first",
+      "name": "MQ-25A Stingray achieves successful first flight, advancing future of naval aviation",
+      "publisher": "NAVAIR",
+      "url": "https://www.navair.navy.mil/news/MQ-25A-Stingray-achieves-successful-first-flight-advancing-future-naval-aviation/Sun-04262026"
+    },
+    {
+      "id": "boeing-first",
+      "name": "Boeing, U.S. Navy Achieve Successful MQ-25A Test Flight",
+      "publisher": "Boeing",
+      "url": "https://boeing.mediaroom.com/2026-04-27-Boeing,-U-S-Navy-Achieve-Successful-MQ-25A-Test-Flight"
+    },
+    {
+      "id": "adn-reagan",
+      "name": "US Navy controls MQ-25A from aircraft carrier more than 2,100 miles away",
+      "publisher": "Air Data News",
+      "url": "https://www.airdatanews.com/us-navy-controls-mq-25-a-from-aircraft-carrier-more-than-2-100-miles-away/"
+    },
+    {
+      "id": "adn-ferry",
+      "name": "Boeing MQ-25A Stingray flies 875 miles to US Navy test base",
+      "publisher": "Air Data News",
+      "url": "https://www.airdatanews.com/boeing-mq-25-a-stingray-flies-875-miles-to-us-navy-test-base/"
     }
   ],
   "furtherReading": [
@@ -269,6 +312,27 @@
       "tag": "Milestone",
       "summary": "Aboard USS George H.W. Bush, the T1 was tested for deck handling day and night, directed by flight deck crews with standard hand signals.",
       "source": "https://news.usni.org/2021/12/22/video-navy-wraps-up-mq-25a-deck-handling-tests-on-carrier-uss-george-h-w-bush"
+    },
+    {
+      "date": "2026-04-25",
+      "title": "First flight of a Navy MQ-25A",
+      "tag": "First flight",
+      "summary": "The first MQ-25A built for the Navy flew for about two hours from MidAmerica Airport in Mascoutah, Illinois, controlled by Navy and Boeing pilots on the ground.",
+      "source": "https://www.navair.navy.mil/news/MQ-25A-Stingray-achieves-successful-first-flight-advancing-future-naval-aviation/Sun-04262026"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "Controlled from a carrier 2,100 miles away",
+      "tag": "Milestone",
+      "summary": "The Navy announced on this date that USS Ronald Reagan, under way in the Pacific, had connected to and controlled an MQ-25A at Boeing's site in Illinois. The aircraft did not leave the site for the test.",
+      "source": "https://www.airdatanews.com/us-navy-controls-mq-25-a-from-aircraft-carrier-more-than-2-100-miles-away/"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "First ferry flight",
+      "tag": "Milestone",
+      "summary": "The first Navy MQ-25A flew 875 miles nonstop from Mascoutah, Illinois, to NAS Patuxent River in Maryland in 3 hours 10 minutes, ahead of carrier trials planned for spring 2027.",
+      "source": "https://www.airdatanews.com/boeing-mq-25-a-stingray-flies-875-miles-to-us-navy-test-base/"
     }
   ]
 }

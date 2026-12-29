@@ -11,6 +11,7 @@
   "role": "Crewed Flight-Control Research Aircraft",
   "tagline": "A crewed experimental aircraft that NASA announced on 4 November 2026 as its next X-plane, built around reconfigurable flight controls and swappable payloads. NASA expects it to fly within two years, and has published a takeoff weight, cruise speed, ceiling and range but no pictures of the real aircraft.",
   "status": "In Development",
+  "condition": "Early Stages",
   "inProduction": false,
   "quickFacts": [
     "NASA unveiled it on 4 November 2026 at the UP.Summit at Kennedy Space Center, and the only image released so far is a generated illustration",
@@ -87,6 +88,11 @@
     {
       "date": "2026-11-06",
       "change": "New entry for the X-70 Fractal, based on NASA's 4 November 2026 announcement. Kept short because NASA has released very little so far.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Set the condition to Early Stages, as NASA has announced it but it has not flown for them yet.",
       "author": "planesdb"
     }
   ],

@@ -13,6 +13,7 @@
   "role": "Sixth-Generation Combat Aircraft (In Testing)",
   "tagline": "The large tailless trijet that appeared over Chengdu on 26 December 2024, the first sixth-generation combat aircraft of any nation to be seen flying. China has confirmed almost nothing about it, including its name: 'J-36' is an analyst's label taken from the serial number on its nose.",
   "status": "In Development",
+  "condition": "Flight Testing",
   "inProduction": false,
   "quickFacts": [
     "'J-36' is not an official designation. Analysts derived it from the serial 36011 painted on the first aircraft; Chinese state media has referred to it only as the 'ginkgo leaf jet'.",
@@ -104,6 +105,11 @@
     {
       "date": "2026-09-21",
       "change": "Added the J-36 - article, prototype history and operators. Sources: Wikipedia, The War Zone's coverage and satellite imagery, 19FortyFive and the South China Morning Post. Specs show \"??\" where nothing has been published yet.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Set the condition to Flight Testing, as several prototypes are flying in China but none are known to be in service.",
       "author": "planesdb"
     }
   ],

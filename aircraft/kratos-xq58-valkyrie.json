@@ -11,6 +11,7 @@
   "role": "Low-Cost Uncrewed Combat Aircraft ('Loyal Wingman')",
   "tagline": "The Kratos XQ-58 Valkyrie is an American low-cost uncrewed combat aircraft designed to fly alongside crewed fighters as a 'loyal wingman', launched by rocket from a rail and recovered by parachute. It first flew on 5th March 2019 at Yuma Proving Ground, and in January 2026 the US Marine Corps chose it for its first operational collaborative combat aircraft programme.",
   "status": "In Development",
+  "condition": "Flight Testing",
   "inProduction": true,
   "quickFacts": [
     "It needs no runway: it is fired off a rail by a rocket booster and lands under a parachute, with airbags to cushion the touchdown.",
@@ -126,6 +127,11 @@
     {
       "date": "2026-12-21",
       "change": "Added the Kratos XQ-58 Valkyrie, covering the 2019 first flight and landing mishap, the Altius-600 drop, the Marine Corps and Navy tests and the German Airbus project. Sources: Wikipedia, AFRL, FlightGlobal, Janes and Airforce Technology.",
+      "author": "planesdb"
+    },
+    {
+      "date": "2026-12-29",
+      "change": "Set the condition to Flight Testing, as it is still being flown in tests ahead of entering service with the US Marine Corps.",
       "author": "planesdb"
     }
   ],

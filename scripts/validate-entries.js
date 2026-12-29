@@ -42,6 +42,8 @@ const VALID_CONDITIONS = [
   "Destroyed - Crash",
   "Destroyed - Combat",
   "Destroyed - Fire",
+  "Flight Testing",
+  "Early Stages",
   "Unknown"
 ];
 
@@ -49,7 +51,8 @@ const VALID_CONDITIONS = [
      In Service      -> an Operational condition only
      Retired         -> anything EXCEPT Operational
      Cancelled       -> anything EXCEPT Operational
-     In Development  -> no condition at all (leave the field out)
+     In Development  -> "Flight Testing" or "Early Stages" only, and those
+                        two are for this status only
    A retired type that a few residual operators still fly is "Retired"
    by the status rule in the templates, and its condition then describes
    the survivors outside mainstream service. Returns an error message, or
@@ -57,8 +60,9 @@ const VALID_CONDITIONS = [
 function conditionStatusClash(status, condition) {
   if (!condition) return "";
   const operational = condition.indexOf("Operational") === 0;
-  if (status === "In Development") {
-    return 'status is "In Development", so "condition" should be left out - a type still in development has no settled fleet condition yet.';
+  const development = condition === "Flight Testing" || condition === "Early Stages";
+  if ((status === "In Development") !== development) {
+    return 'status is "' + status + '" but "condition" is "' + condition + '". "Flight Testing" and "Early Stages" go with the status "In Development", and nothing else does.';
   }
   if (status === "In Service" && !operational) {
     return 'status is "In Service" but "condition" is "' + condition + '". An in-service type must have one of the Operational conditions - if none are still in service, the status should be "Retired".';
