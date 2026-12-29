@@ -17,15 +17,15 @@
   "condition": "Preserved - Static Display",
   "inProduction": false,
   "quickFacts": [
-    "The name Aardvark was used unofficially from 1969 and only made official when the Air Force retired the F-111F on 27 July 1996.",
+    "The name Aardvark was used unofficially from 1969 and only made official when the Air Force retired the F-111F on 27th July 1996.",
     "The two crew sat side by side in a cockpit that separated from the aircraft as an escape capsule.",
-    "The F-111 family's only air-to-air victory went to an unarmed EF-111A, whose crew manoeuvred an Iraqi Mirage F1 into the ground on 17 January 1991.",
+    "The F-111 family's only air-to-air victory went to an unarmed EF-111A, whose crew manoeuvred an Iraqi Mirage F1 into the ground on 17th January 1991.",
     "Only four of the 18 F-111Fs that pressed on to Libya in Operation El Dorado Canyon dropped their bombs on target.",
     "The F-111 made up 9 percent of Tactical Air Command's fleet but used 25 percent of its maintenance budget.",
-    "On 17 September 1992 Capt. Jerry Lindh and Maj. Michael McGuire stayed with their crippled F-111E to steer it away from villages near RAF Upper Heyford, and both were killed."
+    "On 17th September 1992 Capt. Jerry Lindh and Maj. Michael McGuire stayed with their crippled F-111E to steer it away from villages near RAF Upper Heyford, and both were killed."
   ],
   "specifications": {
-    "specificationsNote": "Figures are for the F-111A, from the National Museum of the U.S. Air Force, with empty weight from Wikipedia. Later versions differ: the F-111F had 25,100 lbf TF30-P-100 engines and a 2,971-mile range, and the RAAF's F-111C had a 70 ft wingspan and a 110,002 lb maximum takeoff weight. Totals built are given as 562, 563 or 566; 563 is Wikipedia's figure. Wikipedia gives the service entry date as 18 July 1967 and the first delivery as 17 July. The unit cost is the 1965 estimate of about $6M reported by Wikipedia, CPI-adjusted from 1965; RAAF F-111Cs were priced at US$5.21M each in 1963. The retirement date is the RAAF's final flight; the USAF retired its last F-111F in 1996 and its last EF-111A in 1998.",
+    "specificationsNote": "Figures are for the F-111A, from the National Museum of the U.S. Air Force, with empty weight from Wikipedia. Later versions differ: the F-111F had 25,100 lbf TF30-P-100 engines and a 2,971-mile range, and the RAAF's F-111C had a 70 ft wingspan and a 110,002 lb maximum takeoff weight. Totals built are given as 562, 563 or 566; 563 is Wikipedia's figure. Wikipedia gives the service entry date as 18th July 1967 and the first delivery as 17th July. The unit cost is the 1965 estimate of about $6M reported by Wikipedia, CPI-adjusted from 1965; RAAF F-111Cs were priced at US$5.21M each in 1963. The retirement date is the RAAF's final flight; the USAF retired its last F-111F in 1996 and its last EF-111A in 1998.",
     "maxSpeed": {
       "mph": 1452,
       "text": "1,262 kn (1,452 mph / 2,337 km/h)"
@@ -68,7 +68,7 @@
       "text": "$63.8M in 2026 dollars (CPI-adjusted, 1965 estimate)",
       "inflationText": "Originally ~$6M (1965 estimate)"
     },
-    "combatLosses": "Six combat losses in more than 4,000 Vietnam missions, plus three F-111As lost during the 1968 Combat Lancer deployment; F-111F 70-2389 lost over Libya on 15 April 1986; EF-111A 66-0023 crashed while evading a threat over Iraq on 13 February 1991."
+    "combatLosses": "Six combat losses in more than 4,000 Vietnam missions, plus three F-111As lost during the 1968 Combat Lancer deployment; F-111F 70-2389 lost over Libya on 15th April 1986; EF-111A 66-0023 crashed while evading a threat over Iraq on 13th February 1991."
   },
   "variants": [
     {
@@ -77,7 +77,7 @@
     },
     {
       "code": "F-111B",
-      "desc": "The Navy fleet-defence fighter, built with Grumman for carrier operations and first flown on 18 May 1965. Seven were built, but the aircraft was badly overweight, and Congress refused production funding in May 1968; work stopped that July. Its AWG-9 radar, AIM-54 Phoenix missiles and TF30 engines were carried over into the Grumman F-14 Tomcat."
+      "desc": "The Navy fleet-defence fighter, built with Grumman for carrier operations and first flown on 18th May 1965. Seven were built, but the aircraft was badly overweight, and Congress refused production funding in May 1968; work stopped that July. Its AWG-9 radar, AIM-54 Phoenix missiles and TF30 engines were carried over into the Grumman F-14 Tomcat."
     },
     {
       "code": "F-111C / RF-111C",
@@ -97,7 +97,7 @@
     },
     {
       "code": "EF-111A Raven",
-      "desc": "An unarmed electronic warfare conversion of the F-111A, known to crews as the Spark-Vark, built by General Dynamics and Grumman. 42 were converted, the first flying on 10 March 1977, and they were delivered from 1981 to 1985. EF-111As escorted the 1986 Libya raid and scored the family's only air-to-air victory in 1991. The last retired in 1998."
+      "desc": "An unarmed electronic warfare conversion of the F-111A, known to crews as the Spark-Vark, built by General Dynamics and Grumman. 42 were converted, the first flying on 10th March 1977, and they were delivered from 1981 to 1985. EF-111As escorted the 1986 Libya raid and scored the family's only air-to-air victory in 1991. The last retired in 1998."
     },
     {
       "code": "F-111K (cancelled)",
@@ -150,7 +150,7 @@
       "role": "EF-111A Electronic Warfare",
       "status": "Retired",
       "since": "1981",
-      "fleetSize": "42 EF-111A Ravens; last unit inactivated 19 June 1998",
+      "fleetSize": "42 EF-111A Ravens; last unit inactivated 19th June 1998",
       "homeBase": "388th and 390th ECS, Mountain Home AFB, Idaho; later 429th ECS, Cannon AFB, New Mexico"
     },
     {
@@ -158,7 +158,7 @@
       "role": "Strike & Reconnaissance",
       "status": "Retired",
       "since": "1973",
-      "fleetSize": "43 in total: 24 F-111C (4 converted to RF-111C), 4 ex-USAF F-111A and 15 F-111G; retired 3 December 2010",
+      "fleetSize": "43 in total: 24 F-111C (4 converted to RF-111C), 4 ex-USAF F-111A and 15 F-111G; retired 3rd December 2010",
       "homeBase": "RAAF Base Amberley, Queensland (No. 1 and No. 6 Squadrons, No. 82 Wing)"
     },
     {
@@ -179,7 +179,7 @@
         "location": "Australian War Memorial - Treloar Technology Centre",
         "place": "Mitchell, Canberra, Australia",
         "url": "https://www.awm.gov.au/collection/C2668232",
-        "note": "First flew on 18 November 1968 and was delivered on 8 June 1973. The only surviving RF-111C to have flown reconnaissance missions over East Timor in 1999.",
+        "note": "First flew on 18th November 1968 and was delivered on 8th June 1973. The only surviving RF-111C to have flown reconnaissance missions over East Timor in 1999.",
         "featured": true,
         "countryCode": "au",
         "country": "Australia"
@@ -200,7 +200,7 @@
         "location": "Air Force Flight Test Museum",
         "place": "Edwards AFB, California, United States",
         "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-111_Aardvark",
-        "note": "The first F-111 built, which made the type's first flight on 21 December 1964.",
+        "note": "The first F-111 built, which made the type's first flight on 21st December 1964.",
         "countryCode": "us",
         "country": "United States"
       },
@@ -290,14 +290,14 @@
   "article": {
     "overview": [
       "The General Dynamics F-111 Aardvark is a retired American two-seat, twin-engine strike aircraft built by General Dynamics at Fort Worth, Texas. It was the first production aircraft with variable-sweep wings, afterburning turbofans and automatic terrain-following radar, which could fly it hands-off as low as 200 ft. The U.S. Air Force flew attack, strategic bomber and electronic warfare versions, and the Royal Australian Air Force flew it until 2010. {{ref:wiki-f111}} {{ref:nmusaf-f111a}}",
-      "The F-111 first flew on 21 December 1964, and 563 were built before production ended in 1976. It began as the TFX, Defense Secretary Robert McNamara's plan for one aircraft to serve both the Air Force and the Navy, and its development brought cost growth, a cancelled Navy version and a 1969 wing failure that grounded the fleet. It later flew in Vietnam, struck Libya in 1986 and was credited with destroying more than 1,500 Iraqi tanks and armoured vehicles in 1991. The name Aardvark, long used unofficially, became official when the Air Force retired the F-111F on 27 July 1996. {{ref:wiki-f111}} {{ref:afit}} {{ref:gs-pgw}}"
+      "The F-111 first flew on 21st December 1964, and 563 were built before production ended in 1976. It began as the TFX, Defense Secretary Robert McNamara's plan for one aircraft to serve both the Air Force and the Navy, and its development brought cost growth, a cancelled Navy version and a 1969 wing failure that grounded the fleet. It later flew in Vietnam, struck Libya in 1986 and was credited with destroying more than 1,500 Iraqi tanks and armoured vehicles in 1991. The name Aardvark, long used unofficially, became official when the Air Force retired the F-111F on 27th July 1996. {{ref:wiki-f111}} {{ref:afit}} {{ref:gs-pgw}}"
     ],
     "sections": [
       {
         "heading": "The TFX Programme",
         "paragraphs": [
-          "Robert McNamara became Secretary of Defense in January 1961, began studies on 14 February and in June ordered the TFX programme, which was to produce a single design for both the Air Force and the Navy. The evaluation boards preferred Boeing's design from January 1962, but in November McNamara chose General Dynamics because its two versions shared more parts; Boeing's shared less than half their major structure. Congress investigated the award, but the contract was signed on 21 December 1962. Grumman became General Dynamics' partner in November 1963. {{ref:wiki-f111}} {{ref:afit}}",
-          "The first F-111A rolled out on 15 October 1964 and flew from Carswell AFB on 21 December, a 22-minute flight cut short by a flap fault. Compressor stalls in the TF30 engines took two intake redesigns, Triple Plow I in 1967 and Triple Plow II in 1968, to cure. Costs rose: the unit cost estimate went from $4.5 million to $6 million in 1965, and the 1,726 aircraft planned in 1962 shrank to fewer than 600. The first production aircraft was delivered to Nellis AFB on 17 July 1967, and the 428th Tactical Fighter Squadron reached initial operational capability on 28 April 1968. {{ref:wiki-f111}} {{ref:afit}}"
+          "Robert McNamara became Secretary of Defense in January 1961, began studies on 14th February and in June ordered the TFX programme, which was to produce a single design for both the Air Force and the Navy. The evaluation boards preferred Boeing's design from January 1962, but in November McNamara chose General Dynamics because its two versions shared more parts; Boeing's shared less than half their major structure. Congress investigated the award, but the contract was signed on 21st December 1962. Grumman became General Dynamics' partner in November 1963. {{ref:wiki-f111}} {{ref:afit}}",
+          "The first F-111A rolled out on 15th October 1964 and flew from Carswell AFB on 21st December, a 22-minute flight cut short by a flap fault. Compressor stalls in the TF30 engines took two intake redesigns, Triple Plow I in 1967 and Triple Plow II in 1968, to cure. Costs rose: the unit cost estimate went from $4.5 million to $6 million in 1965, and the 1,726 aircraft planned in 1962 shrank to fewer than 600. The first production aircraft was delivered to Nellis AFB on 17th July 1967, and the 428th Tactical Fighter Squadron reached initial operational capability on 28th April 1968. {{ref:wiki-f111}} {{ref:afit}}"
         ]
       },
       {
@@ -310,29 +310,29 @@
       {
         "heading": "Combat Lancer, the Wing Box & the F-111B",
         "paragraphs": [
-          "Six F-111As of the 428th Tactical Fighter Squadron deployed to Takhli, Thailand, on 25 March 1968 under Combat Lancer. They flew 55 night missions by November but lost three aircraft. 66-0022 crashed in the Phu Phan mountains on 28 March, killing Maj. Henry MacCann and Capt. Dennis Graham, and 66-0024 disappeared on 22 April. The cause of one loss, a failed control-valve rod in the horizontal stabiliser, was found on 42 other aircraft. {{ref:tdia-lancer}} {{ref:wiki-f111}} {{ref:asn-660022}}",
-          "A wing carry-through box failed in fatigue testing in August 1968 after fewer than 600 hours, and on 22 December 1969 F-111A 67-0049 lost a wing over the Nellis ranges, killing Maj. Thomas Mack and Maj. James Anthony. The fleet was grounded the same day until 31 July 1970, and every F-111 then went through a cold-proof test at -40 degrees F, loading the wing to +7.33 g and -2.4 g, which found 11 major flaws. The Navy's F-111B, first flown on 18 May 1965, was badly overweight; Congress refused production funds in May 1968, and work stopped that July. Its AWG-9 radar, AIM-54 Phoenix missiles and TF30 engines went into the F-14 Tomcat. {{ref:afit}} {{ref:asn-670049}} {{ref:wiki-f111}} {{ref:wiki-f111b}}"
+          "Six F-111As of the 428th Tactical Fighter Squadron deployed to Takhli, Thailand, on 25th March 1968 under Combat Lancer. They flew 55 night missions by November but lost three aircraft. 66-0022 crashed in the Phu Phan mountains on 28th March, killing Maj. Henry MacCann and Capt. Dennis Graham, and 66-0024 disappeared on 22nd April. The cause of one loss, a failed control-valve rod in the horizontal stabiliser, was found on 42 other aircraft. {{ref:tdia-lancer}} {{ref:wiki-f111}} {{ref:asn-660022}}",
+          "A wing carry-through box failed in fatigue testing in August 1968 after fewer than 600 hours, and on 22nd December 1969 F-111A 67-0049 lost a wing over the Nellis ranges, killing Maj. Thomas Mack and Maj. James Anthony. The fleet was grounded the same day until 31st July 1970, and every F-111 then went through a cold-proof test at -40 degrees F, loading the wing to +7.33 g and -2.4 g, which found 11 major flaws. The Navy's F-111B, first flown on 18th May 1965, was badly overweight; Congress refused production funds in May 1968, and work stopped that July. Its AWG-9 radar, AIM-54 Phoenix missiles and TF30 engines went into the F-14 Tomcat. {{ref:afit}} {{ref:asn-670049}} {{ref:wiki-f111}} {{ref:wiki-f111b}}"
         ]
       },
       {
         "heading": "Vietnam, Strategic Air Command & Libya",
         "paragraphs": [
           "F-111As returned to Takhli in September 1972 and flew 154 low-level missions during Linebacker II, and North Vietnam called them 'Whispering Death'. In all, F-111s flew more than 4,000 combat missions in Vietnam with six combat losses. Strategic Air Command received 76 FB-111A bombers, cut from 263 planned, from 1969, and flew them with the 509th Bomb Wing at Pease AFB and the 340th Bomb Group at Carswell AFB until 1991. {{ref:wiki-f111}} {{ref:nmusaf-f111a}}",
-          "In England, F-111Es of the 20th Tactical Fighter Wing flew from RAF Upper Heyford and F-111Fs of the 48th from RAF Lakenheath. On 14 April 1986, in Operation El Dorado Canyon, 24 F-111Fs left Lakenheath for Libya, and 18 continued after the first refuelling on a 6,400-mile round trip of 13 hours with EF-111As in support. Only four of the 18 dropped their bombs on target, and F-111F 70-2389, call sign Karma 52, was lost with Capt. Fernando Ribas-Dominicci and Capt. Paul Lorence. Ribas-Dominicci's remains were returned in 1989; Lorence was never found. {{ref:wiki-f111}} {{ref:afm-edc}} {{ref:wiki-ribas}}"
+          "In England, F-111Es of the 20th Tactical Fighter Wing flew from RAF Upper Heyford and F-111Fs of the 48th from RAF Lakenheath. On 14th April 1986, in Operation El Dorado Canyon, 24 F-111Fs left Lakenheath for Libya, and 18 continued after the first refuelling on a 6,400-mile round trip of 13 hours with EF-111As in support. Only four of the 18 dropped their bombs on target, and F-111F 70-2389, call sign Karma 52, was lost with Capt. Fernando Ribas-Dominicci and Capt. Paul Lorence. Ribas-Dominicci's remains were returned in 1989; Lorence was never found. {{ref:wiki-f111}} {{ref:afm-edc}} {{ref:wiki-ribas}}"
         ]
       },
       {
         "heading": "Desert Storm & the EF-111A Raven",
         "paragraphs": [
-          "The Air Force sent 66 F-111Fs and 18 F-111Es to the 1991 Gulf War. The F-111Fs flew more than 2,400 sorties, dropped about 80 percent of the war's laser-guided bombs and were credited with more than 1,500 tanks and armoured vehicles. In 'tank plinking' sorties each carried four GBU-12s, and on the night of 9 February 40 F-111Fs destroyed more than 100 armoured vehicles. The F-111F was the only aircraft to drop the GBU-15 and GBU-28 in the war. {{ref:wiki-f111}} {{ref:gs-pgw}} {{ref:afm-tp}}",
-          "Forty-two F-111As were converted into EF-111A Raven jamming aircraft, the first flying on 10 March 1977. On 17 January 1991 Capt. James Denton and Capt. Brent Brandon manoeuvred their unarmed EF-111A so that an Iraqi Mirage F1 flew into the ground, the only air-to-air victory by any F-111. On 13 February EF-111A 66-0023 crashed while evading a threat, killing Capt. Douglas Bradt and Capt. Paul Eichenlaub. The Air Force retired the F-111F on 27 July 1996 and the EF-111A in 1998, handing the jamming role to the Navy's EA-6B. {{ref:wiki-ef111}} {{ref:pigz}} {{ref:gs-f111}} {{ref:fas-ef111}}"
+          "The Air Force sent 66 F-111Fs and 18 F-111Es to the 1991 Gulf War. The F-111Fs flew more than 2,400 sorties, dropped about 80 percent of the war's laser-guided bombs and were credited with more than 1,500 tanks and armoured vehicles. In 'tank plinking' sorties each carried four GBU-12s, and on the night of 9th February 40 F-111Fs destroyed more than 100 armoured vehicles. The F-111F was the only aircraft to drop the GBU-15 and GBU-28 in the war. {{ref:wiki-f111}} {{ref:gs-pgw}} {{ref:afm-tp}}",
+          "Forty-two F-111As were converted into EF-111A Raven jamming aircraft, the first flying on 10th March 1977. On 17th January 1991 Capt. James Denton and Capt. Brent Brandon manoeuvred their unarmed EF-111A so that an Iraqi Mirage F1 flew into the ground, the only air-to-air victory by any F-111. On 13th February EF-111A 66-0023 crashed while evading a threat, killing Capt. Douglas Bradt and Capt. Paul Eichenlaub. The Air Force retired the F-111F on 27th July 1996 and the EF-111A in 1998, handing the jamming role to the Navy's EA-6B. {{ref:wiki-ef111}} {{ref:pigz}} {{ref:gs-f111}} {{ref:fas-ef111}}"
         ]
       },
       {
         "heading": "Australian Service & Retirement",
         "paragraphs": [
-          "Australia ordered 24 F-111Cs on 24 October 1963 for US$125 million, but delivery was delayed until 1973, when the aircraft reached RAAF Amberley for No. 1 and No. 6 Squadrons. The RAAF added four ex-USAF F-111As in 1982 and 15 F-111Gs in the 1990s, for 43 aircraft in all, and converted four F-111Cs into RF-111C reconnaissance aircraft. Australian F-111s flew reconnaissance over East Timor in 1999 and sank the ship Pong Su with two GBU-10 bombs on 23 March 2006. They also became known at air shows for their 'dump and burn' displays. Australian crews called the aircraft the 'Pig'. {{ref:wiki-f111c}} {{ref:aa-2010}}",
-          "By the end of RAAF service the F-111 needed 187 maintenance man-hours per flight hour. RAAF workers repairing its fuel tanks in deseal/reseal programmes between 1973 and 2000 suffered health problems, and about 400 had reported them by 1999; the government made ex gratia payments in 2005 and committed $55 million over four years in 2010. The final RAAF flight was on 3 December 2010, and A8-125, the first aircraft delivered, was the last to land. In November 2011, 23 retired airframes were buried at Swanbank, Queensland. Eight RAAF F-111s were lost in accidents, killing ten crew. {{ref:c1a}} {{ref:dva}} {{ref:aa-2010}} {{ref:wiki-f111c}}"
+          "Australia ordered 24 F-111Cs on 24th October 1963 for US$125 million, but delivery was delayed until 1973, when the aircraft reached RAAF Amberley for No. 1 and No. 6 Squadrons. The RAAF added four ex-USAF F-111As in 1982 and 15 F-111Gs in the 1990s, for 43 aircraft in all, and converted four F-111Cs into RF-111C reconnaissance aircraft. Australian F-111s flew reconnaissance over East Timor in 1999 and sank the ship Pong Su with two GBU-10 bombs on 23rd March 2006. They also became known at air shows for their 'dump and burn' displays. Australian crews called the aircraft the 'Pig'. {{ref:wiki-f111c}} {{ref:aa-2010}}",
+          "By the end of RAAF service the F-111 needed 187 maintenance man-hours per flight hour. RAAF workers repairing its fuel tanks in deseal/reseal programmes between 1973 and 2000 suffered health problems, and about 400 had reported them by 1999; the government made ex gratia payments in 2005 and committed $55 million over four years in 2010. The final RAAF flight was on 3rd December 2010, and A8-125, the first aircraft delivered, was the last to land. In November 2011, 23 retired airframes were buried at Swanbank, Queensland. Eight RAAF F-111s were lost in accidents, killing ten crew. {{ref:c1a}} {{ref:dva}} {{ref:aa-2010}} {{ref:wiki-f111c}}"
         ]
       }
     ]
@@ -489,7 +489,7 @@
       "date": "1969-12-22",
       "title": "Wing failure at Nellis grounds the fleet",
       "tag": "Structural failure",
-      "summary": "F-111A 67-0049 lost a wing over the Nellis ranges, killing Maj. Thomas Mack and Maj. James Anthony. The fleet was grounded until 31 July 1970.",
+      "summary": "F-111A 67-0049 lost a wing over the Nellis ranges, killing Maj. Thomas Mack and Maj. James Anthony. The fleet was grounded until 31st July 1970.",
       "fatalities": 2,
       "source": "https://aviation-safety.net/wikibase/60449"
     },
@@ -550,7 +550,7 @@
       "date": "1998-03-30",
       "title": "Last EF-111A combat mission",
       "tag": "Retirement",
-      "summary": "EF-111As flew their last combat mission over Southwest Asia and handed the jamming role to the EA-6B the next day. The 429th Electronic Combat Squadron was inactivated on 19 June 1998.",
+      "summary": "EF-111As flew their last combat mission over Southwest Asia and handed the jamming role to the EA-6B the next day. The 429th Electronic Combat Squadron was inactivated on 19th June 1998.",
       "source": "https://man.fas.org/dod-101/sys/ac/docs/n19980410_980482.html"
     },
     {

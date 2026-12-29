@@ -16,15 +16,15 @@
   "condition": "Operational - Military / Government",
   "inProduction": false,
   "quickFacts": [
-    "On 11 August 1986 a modified Lynx, G-LYNX, flown by Trevor Egginton set the FAI absolute helicopter speed record at 400.87 km/h (249.09 mph). The record was still unbroken as of January 2022.",
-    "On 3 May 1982 a Lynx made the first combat firing of a Sea Skua missile, against the Argentine patrol boat ARA Alferez Sobral.",
-    "By 2 February 1991, Royal Navy Lynxes had launched 25 Sea Skuas in the Gulf War, and 18 of them were confirmed hits.",
+    "On 11th August 1986 a modified Lynx, G-LYNX, flown by Trevor Egginton set the FAI absolute helicopter speed record at 400.87 km/h (249.09 mph). The record was still unbroken as of January 2022.",
+    "On 3rd May 1982 a Lynx made the first combat firing of a Sea Skua missile, against the Argentine patrol boat ARA Alferez Sobral.",
+    "By 2nd February 1991, Royal Navy Lynxes had launched 25 Sea Skuas in the Gulf War, and 18 of them were confirmed hits.",
     "The Lynx is fully aerobatic and can perform loops and rolls, helped by its rigid titanium monobloc rotor head.",
     "Its BERP (British Experimental Rotor Programme) blades improved the main rotor's efficiency and top speed.",
     "Its successor, the AW159 Wildcat, keeps only about 5 percent of the Lynx's components."
   ],
   "specifications": {
-    "specificationsNote": "Specifications are for the Army variants as listed in the source. Early Lynx used Rolls-Royce Gem engines (about 1,000 shp), and later Super Lynx 200/300 versions used LHTEC CTS800-4N engines of 1,362 shp each. Service ceiling, cruise speed and rate of climb have not been published in the sources checked, so they are left out. Service entry is shown as 1979, when the AH.1 entered Army Air Corps service; the first production aircraft flew on 11 February 1977.",
+    "specificationsNote": "Specifications are for the Army variants as listed in the source. Early Lynx used Rolls-Royce Gem engines (about 1,000 shp), and later Super Lynx 200/300 versions used LHTEC CTS800-4N engines of 1,362 shp each. Service ceiling, cruise speed and rate of climb have not been published in the sources checked, so they are left out. Service entry is shown as 1979, when the AH.1 entered Army Air Corps service; the first production aircraft flew on 11th February 1977.",
     "maxSpeed": {
       "mph": 201,
       "text": "175 kn (201 mph / 324 km/h)"
@@ -63,16 +63,16 @@
       "text": "Not publicly disclosed - no per-aircraft price was found in the sources checked",
       "inflationText": null
     },
-    "combatLosses": "Three Lynx were lost in the Falklands War, aboard HMS Coventry, HMS Ardent and SS Atlantic Conveyor. Later losses include a British Army AH.7 shot down by a MANPADS missile over Basra on 6 May 2006, killing five."
+    "combatLosses": "Three Lynx were lost in the Falklands War, aboard HMS Coventry, HMS Ardent and SS Atlantic Conveyor. Later losses include a British Army AH.7 shot down by a MANPADS missile over Basra on 6th May 2006, killing five."
   },
   "variants": [
     {
       "code": "Army Lynx AH.1 / AH.5 / AH.7 / AH.9 / AH.9A",
-      "desc": "The British Army versions. 113 AH.1s were built, and the first production example flew on 11 February 1977. The AH.1 entered Army Air Corps service in 1979, and the AH.9A was the final Army version. The Army retired the type in 2018 with the disbandment of 657 Squadron AAC."
+      "desc": "The British Army versions. 113 AH.1s were built, and the first production example flew on 11th February 1977. The AH.1 entered Army Air Corps service in 1979, and the AH.9A was the final Army version. The Army retired the type in 2018 with the disbandment of 657 Squadron AAC."
     },
     {
       "code": "Navy Lynx HAS.2 / HAS.3 / HMA.8",
-      "desc": "The Royal Navy versions. 60 HAS.2s were built, entering service in 1981, followed by the HAS.3, of which 30 were new and 53 were converted. The HMA.8 was based on the Super Lynx. The Navy decommissioned the type on 23 March 2017."
+      "desc": "The Royal Navy versions. 60 HAS.2s were built, entering service in 1981, followed by the HAS.3, of which 30 were new and 53 were converted. The HMA.8 was based on the Super Lynx. The Navy decommissioned the type on 23rd March 2017."
     },
     {
       "code": "Super Lynx Mk.88 / Mk.88A / Mk.99 / Mk.99A",
@@ -80,7 +80,7 @@
     },
     {
       "code": "French Navy Mk.2(FN) / Mk.4(FN)",
-      "desc": "French naval versions: 26 Mk.2(FN) and 14 Mk.4(FN). The French Navy began operating the Lynx in 1979 and formally retired it on 4 September 2020."
+      "desc": "French naval versions: 26 Mk.2(FN) and 14 Mk.4(FN). The French Navy began operating the Lynx in 1979 and formally retired it on 4th September 2020."
     },
     {
       "code": "Lynx-3 and AW159 Wildcat",
@@ -101,7 +101,7 @@
       "role": "Primary Operator",
       "status": "Retired",
       "since": "1981",
-      "fleetSize": "60 HAS.2s built, 30 new HAS.3s plus 53 conversions, and HMA.8s; decommissioned on 23 March 2017",
+      "fleetSize": "60 HAS.2s built, 30 new HAS.3s plus 53 conversions, and HMA.8s; decommissioned on 23rd March 2017",
       "homeBase": "Royal Naval Air Station Yeovilton"
     },
     {
@@ -109,7 +109,7 @@
       "role": "Operator",
       "status": "Retired",
       "since": "1979",
-      "fleetSize": "26 Mk.2(FN) and 14 Mk.4(FN); formally retired on 4 September 2020",
+      "fleetSize": "26 Mk.2(FN) and 14 Mk.4(FN); formally retired on 4th September 2020",
       "homeBase": "France"
     },
     {
@@ -133,7 +133,7 @@
       "role": "Former Operator",
       "status": "Retired",
       "since": "1976",
-      "fleetSize": "24 aircraft; the final flight was on 19 September 2012",
+      "fleetSize": "24 aircraft; the final flight was on 19th September 2012",
       "homeBase": "Netherlands"
     },
     {
@@ -193,8 +193,8 @@
       {
         "heading": "Origins & Concept",
         "paragraphs": [
-          "Westland designed the WG.13 as a replacement for the Scout and Wasp. Under the Anglo-French helicopter agreement of February 1967, Sud Aviation took 30 percent of production, though the French Army cancelled its requirement in October 1969. The first flight was on 21 March 1971. {{ref:wiki-lynx}}",
-          "The first production British Army Lynx flew on 11 February 1977, and the AH.1 entered Army Air Corps service in 1979. The Royal Navy HAS.2 followed in 1981, and the Brazilian Navy took the type into service in 1978 and the French Navy in 1979. {{ref:wiki-lynx}}"
+          "Westland designed the WG.13 as a replacement for the Scout and Wasp. Under the Anglo-French helicopter agreement of February 1967, Sud Aviation took 30 percent of production, though the French Army cancelled its requirement in October 1969. The first flight was on 21st March 1971. {{ref:wiki-lynx}}",
+          "The first production British Army Lynx flew on 11th February 1977, and the AH.1 entered Army Air Corps service in 1979. The Royal Navy HAS.2 followed in 1981, and the Brazilian Navy took the type into service in 1978 and the French Navy in 1979. {{ref:wiki-lynx}}"
         ]
       },
       {
@@ -207,22 +207,22 @@
       {
         "heading": "Falklands, Gulf War & Records",
         "paragraphs": [
-          "In the Falklands War in 1982, HAS.2s maintained anti-submarine patrols. On 3 May a Lynx made the first combat firing of a Sea Skua, against the Argentine patrol boat ARA Alferez Sobral. Three Lynx were lost aboard HMS Coventry, HMS Ardent and SS Atlantic Conveyor. {{ref:wiki-lynx}}",
-          "In the Gulf War in 1991, Royal Navy Lynx were central to the Battle of Bubiyan. By 2 February, 25 Sea Skuas had been launched and 18 hits confirmed, and twenty-four TOW-armed Army Lynx supported the ground advance. On 26 February, one destroyed two MTLB armoured personnel carriers and four T-55 tanks. {{ref:wiki-lynx}}"
+          "In the Falklands War in 1982, HAS.2s maintained anti-submarine patrols. On 3rd May a Lynx made the first combat firing of a Sea Skua, against the Argentine patrol boat ARA Alferez Sobral. Three Lynx were lost aboard HMS Coventry, HMS Ardent and SS Atlantic Conveyor. {{ref:wiki-lynx}}",
+          "In the Gulf War in 1991, Royal Navy Lynx were central to the Battle of Bubiyan. By 2nd February, 25 Sea Skuas had been launched and 18 hits confirmed, and twenty-four TOW-armed Army Lynx supported the ground advance. On 26th February, one destroyed two MTLB armoured personnel carriers and four T-55 tanks. {{ref:wiki-lynx}}"
         ]
       },
       {
         "heading": "Speed Record",
         "paragraphs": [
-          "On 11 August 1986 a modified Lynx, G-LYNX, flown by Trevor Egginton, set the FAI absolute helicopter speed record at 400.87 km/h (249.09 mph). It broke the record held by the Soviet A-10, a modified Mi-24, and it was still unbroken in January 2022. {{ref:wiki-lynx}} {{ref:wiki-mi24}}",
+          "On 11th August 1986 a modified Lynx, G-LYNX, flown by Trevor Egginton, set the FAI absolute helicopter speed record at 400.87 km/h (249.09 mph). It broke the record held by the Soviet A-10, a modified Mi-24, and it was still unbroken in January 2022. {{ref:wiki-lynx}} {{ref:wiki-mi24}}",
           "G-LYNX is preserved at The Helicopter Museum in Weston-super-Mare, alongside the Lynx-3 prototype ZE477. Westland's claim that the BERP blades gave about 35 percent more thrust before blade stall is disputed. {{ref:wiki-lynx}}"
         ]
       },
       {
         "heading": "Retirement & Legacy",
         "paragraphs": [
-          "The Royal Danish Navy retired its Lynx in 2011, the Royal Netherlands Navy in 2012 and the Royal Norwegian Air Force in December 2014. The Royal Navy decommissioned the type on 23 March 2017, the British Army retired it in 2018 and the French Navy followed on 4 September 2020. {{ref:wiki-lynx}}",
-          "The AW159 Wildcat replaced the Lynx in British service but keeps only about 5 percent of its components. The deadliest Lynx crash was HAS.3GM XZ244, which broke apart near Mombasa on 14 May 1989 after a door detached, killing all nine aboard. An AH.9A crashed near Kandahar on 26 April 2014, killing five. {{ref:wiki-lynx}}"
+          "The Royal Danish Navy retired its Lynx in 2011, the Royal Netherlands Navy in 2012 and the Royal Norwegian Air Force in December 2014. The Royal Navy decommissioned the type on 23rd March 2017, the British Army retired it in 2018 and the French Navy followed on 4th September 2020. {{ref:wiki-lynx}}",
+          "The AW159 Wildcat replaced the Lynx in British service but keeps only about 5 percent of its components. The deadliest Lynx crash was HAS.3GM XZ244, which broke apart near Mombasa on 14th May 1989 after a door detached, killing all nine aboard. An AH.9A crashed near Kandahar on 26th April 2014, killing five. {{ref:wiki-lynx}}"
         ]
       }
     ]
@@ -311,7 +311,7 @@
         "name": "Record-breaking Lynx",
         "location": "The Helicopter Museum",
         "place": "Weston-super-Mare, United Kingdom",
-        "note": "The modified Lynx that set the absolute helicopter speed record on 11 August 1986.",
+        "note": "The modified Lynx that set the absolute helicopter speed record on 11th August 1986.",
         "featured": true,
         "countryCode": "gb",
         "country": "United Kingdom"

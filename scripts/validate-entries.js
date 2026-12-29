@@ -8,9 +8,11 @@
    that would otherwise break the build AFTER a merge, and say clearly
    what to do about each one.
 
-   Every rule here mirrors one in the site's build.js. If a rule changes
+   Most rules here mirror one in the site's build.js. If a rule changes
    there, change it here too, or a contributor gets a green tick on
-   something that then fails to build.
+   something that then fails to build. A few are stricter than the build and
+   exist to keep entries consistent: the date style, "condition" being
+   required, and the warning about entries with a single source.
 
    Usage:
      node scripts/validate-entries.js
@@ -94,6 +96,49 @@ let warnings = [];
 
 function err(file, msg) { errors.push({ file, msg }); }
 function warn(file, msg) { warnings.push({ file, msg }); }
+
+/* Dates in text are written "4th November 2026". Catches the other ways
+   people write them: "4 November", "November 4, 2026" and "4 Nov 2026".
+   Left alone: titles of sources, which should match the original, changelog
+   lines, and the machine-read date fields. */
+const MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December";
+const DAY = "(?:3[01]|[12]\\d|[1-9])";
+const WRONG_DATES = [
+  new RegExp("(?<![\\w,.$/:£€-])" + DAY + "(?:\\s?[-–]\\s?" + DAY + "| and " + DAY + ")? (?:" + MONTHS + ")\\b", "g"),
+  new RegExp("\\b(?:" + MONTHS + ") " + DAY + ", \\d{4}\\b", "g"),
+  new RegExp("(?<![\\w,.$/:£€-])" + DAY + " (?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\\b\\.? \\d{4}\\b", "g")
+];
+const DATE_SKIP_TOP = ["references", "furtherReading", "changelog", "seedNews", "lastUpdated"];
+const DATE_SKIP_KEYS = ["url", "source", "id", "date", "logo", "publisher", "serviceEntryDate"];
+
+function findWrongDates(node, trail, top) {
+  if (typeof node === "string") {
+    return WRONG_DATES.reduce((all, re) => all.concat(node.match(re) || []), [])
+      .map((d) => trail + ' ("' + d + '")');
+  }
+  if (!node || typeof node !== "object") return [];
+  let found = [];
+  for (const k of Object.keys(node)) {
+    if (k.startsWith("_") || (top && DATE_SKIP_TOP.indexOf(k) !== -1) || DATE_SKIP_KEYS.indexOf(k) !== -1) continue;
+    found = found.concat(findWrongDates(node[k], Array.isArray(node) ? trail + "[" + k + "]" : (trail ? trail + "." + k : k), false));
+  }
+  return found;
+}
+
+function checkDates(rel, entry) {
+  const wrong = findWrongDates(entry, "", true);
+  if (!wrong.length) return;
+  err(rel, 'Dates in text need the "4th November 2026" style - the day first, with st, nd, rd or th. Found: ' +
+    wrong.slice(0, 5).join(", ") + (wrong.length > 5 ? " (and " + (wrong.length - 5) + " more)" : "") + ".");
+}
+
+/* Different pages cited, across references and further reading. */
+function countSources(plane) {
+  const urls = [].concat(plane.references || [], plane.furtherReading || [])
+    .map((r) => String((r && r.url) || "").trim().toLowerCase().replace(/[#?].*$/, "").replace(/\/+$/, ""))
+    .filter(Boolean);
+  return new Set(urls).size;
+}
 
 function validCategorySlugs() {
   const f = path.join(ROOT, "categories.json");
@@ -188,9 +233,31 @@ function checkAircraft(filename, validSlugs) {
       VALID_CONDITIONS.join(", ") + ' - spaced hyphen and capitalisation included.');
   }
 
+  if (!plane.condition) {
+    err(rel, 'Missing "condition". Every aircraft needs one, and it must be exactly one of: ' +
+      VALID_CONDITIONS.join(", ") + ". The _condition note in the templates explains how to choose.");
+  }
+
   {
     const clash = conditionStatusClash(plane.status, plane.condition);
     if (clash) err(rel, clash);
+  }
+
+  // build.js stops the whole site build on either of these
+  {
+    const retired = plane.specifications && plane.specifications.retiredDate;
+    if (plane.status === "Retired" && !retired) {
+      err(rel, 'Status is "Retired" but specifications.retiredDate is empty. Add the date or year it left service.');
+    }
+    if ((plane.status === "In Service" || plane.status === "In Development") && retired) {
+      err(rel, 'Status is "' + plane.status + '" but specifications.retiredDate is "' + retired + '". Set it to null, or change the status.');
+    }
+  }
+
+  checkDates(rel, plane);
+
+  if (countSources(plane) < 2) {
+    warn(rel, "Relies on a single source. Please add at least one more, ideally not Wikipedia.");
   }
 
   // variants are { code, desc } and nothing else
@@ -286,6 +353,7 @@ function checkOperator(filename) {
       stray.slice(0, 6).join(", "));
   }
   if (!op.name) err(rel, 'Missing "name".');
+  checkDates(rel, op);
 }
 
 /* ---- run ---- */

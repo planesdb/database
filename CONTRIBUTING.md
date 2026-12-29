@@ -108,7 +108,11 @@ within a minute or so. The check covers:
 - the JSON parsing at all - a stray comma or bracket is far and away the most common
   problem
 - no leftover `_fieldName` or `_INSTRUCTIONS` documentation lines
-- required fields being present, and dates looking like dates
+- required fields being present, including `condition`
+- dates in text being written like "4th November 2026"
+
+It will also give a gentle warning, without failing, if an entry relies on a single
+source.
 
 If it comes back red, click through to the log and it will name the file and the line.
 Please feel free to push a fix to the same branch and it will re-run by itself.
@@ -125,6 +129,8 @@ Please feel free to push a fix to the same branch and it will re-run by itself.
   useful than general claims.
 - Please try to match the tone of the entries already here, which is factual and
   detail-rich rather than promotional.
+- Please write dates as "4th November 2026" - day first, with the st, nd, rd or th.
+  Titles of sources are the exception, and should stay as they were published.
 - Where published figures genuinely disagree, say so in the entry rather than quietly
   picking one.
 
