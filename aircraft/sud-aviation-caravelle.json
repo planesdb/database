@@ -1,0 +1,414 @@
+{
+  "name": "Caravelle",
+  "fullName": "Sud Aviation SE 210 Caravelle",
+  "manufacturer": "Sud Aviation (originally SNCASE)",
+  "originCountry": {
+    "name": "France",
+    "code": "fr"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Twin-Engine Short-Haul Airliner",
+  "tagline": "The Sud Aviation Caravelle is a French twin-engine airliner that first flew on 27th May 1955. It was the first jet airliner with its engines on the rear of the fuselage, a layout that many later aircraft copied, and 282 were built.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "In April 1959 an Air France Caravelle glided about 265 km from Paris to Dijon in 46 minutes with its engines at idle.",
+    "The nose and cockpit were taken from the de Havilland Comet.",
+    "Its windows are rounded triangles, smaller than normal ones but with the same view downwards.",
+    "United Airlines bought 20, which made the Caravelle the first European jet ordered by a US airline.",
+    "Yvonne de Gaulle, the wife of the French president, christened an Air France Caravelle in March 1959.",
+    "More than 120 operators flew it, and Airbus supported it until 2004."
+  ],
+  "specifications": {
+    "specificationsNote": "The published table covers the Caravelle I, III and VI together, so ranges are given where they differ. Maximum speed is the highest cruising speed in that table. Number built is 282, including two prototypes. The unit cost is $5.5M in 1972 for the Caravelle 12, adjusted with US CPI-U (1972 annual average 41.8 to October 2026, 337.511). Sources give the end of flying as 2004 or 2005.",
+    "maxSpeed": {
+      "mph": 525,
+      "text": "456 kn (525 mph / 845 km/h)"
+    },
+    "cruiseSpeed": "464-525 mph (746-845 km/h), depending on the model",
+    "range": {
+      "miles": 1553,
+      "text": "1,025-1,553 mi (1,650-2,500 km, 890-1,350 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 39370,
+      "text": "36,090-39,370 ft (11,000-12,000 m)"
+    },
+    "wingspan": {
+      "ft": 112.5,
+      "text": "112 ft 6 in (34.3 m)"
+    },
+    "length": {
+      "ft": 105,
+      "text": "105 ft 0 in (32.0 m)"
+    },
+    "height": {
+      "ft": 28.42,
+      "text": "28 ft 5 in (8.65 m)"
+    },
+    "weight": "empty: 51,350-57,940 lb (23,290-26,280 kg); MTOW: 95,900-112,440 lb (43,500-51,000 kg)",
+    "engines": "2 x Rolls-Royce Avon turbojets, 10,510-12,600 lbf each",
+    "crew": "2 or 3",
+    "capacity": "80 passengers typical, up to 99",
+    "firstFlight": {
+      "date": "1955-05-27",
+      "year": 1955
+    },
+    "serviceEntryDate": "1959-04-26",
+    "retiredDate": "2005",
+    "numberBuilt": 282,
+    "unitCost": {
+      "usd": 44400000,
+      "text": "$44.4M in 2026 dollars (CPI-adjusted, 1972 Caravelle 12)",
+      "inflationText": "Originally $5.5M (1972)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Caravelle I / IA",
+      "desc": "The first production version, about 1.4 m longer than the prototypes, with Rolls-Royce Avon engines. The first one flew on 18th May 1958 and French certification came on 2nd April 1959. Air France, SAS and Brazil's VARIG were among the first customers. Most of the early aircraft were later upgraded to the standard of the Caravelle III."
+    },
+    {
+      "code": "Caravelle III",
+      "desc": "An improved version with more powerful Avon engines, which raised the take-off weight and the cruising speed. It was the most numerous model, with 78 built new. Swissair, Alitalia, Finnair and Air France all flew it. Swissair's HB-ICV, lost at Dürrenäsch in September 1963, was a Caravelle III."
+    },
+    {
+      "code": "Caravelle VI-N / VI-R",
+      "desc": "Heavier versions with uprated Avons. Sud built 53 of the VI-N and 56 of the VI-R, which added thrust reversers and larger cockpit windows to meet American requirements. United Airlines bought 20 VI-Rs and started flying them on 14th July 1961. The United aircraft flew mainly on routes in the eastern half of the United States."
+    },
+    {
+      "code": "Caravelle 10B / 10R",
+      "desc": "Versions with quieter and more economical Pratt & Whitney JT8D turbofans in place of the Avons. The 10B, also called the Super Caravelle, had a longer fuselage and improved wing, and 22 were built. The 10R kept the VI-R's fuselage, and 20 were built. An earlier plan to sell 20 Caravelles with General Electric engines to TWA was cancelled after one prototype had flown."
+    },
+    {
+      "code": "Caravelle 11R / 12",
+      "desc": "The last versions, both with JT8D engines. The 11R had a cargo door in the forward fuselage so that it could carry freight and passengers together, and only six were built. The 12 was the longest Caravelle and was aimed at charter airlines. Twelve were built for Sterling Airways of Denmark and Air Inter of France, and production ended in 1972."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Air France",
+      "role": "Largest Operator",
+      "status": "Retired",
+      "since": "1959",
+      "fleetSize": "47 ordered",
+      "homeBase": "Paris Orly"
+    },
+    {
+      "name": "Scandinavian Airlines (SAS)",
+      "role": "First Airline to Fly It",
+      "status": "Retired",
+      "since": "1959",
+      "fleetSize": "First service on 26th April 1959",
+      "homeBase": "Copenhagen, Oslo and Stockholm"
+    },
+    {
+      "name": "United Airlines",
+      "role": "Only Major US Customer",
+      "status": "Retired",
+      "since": "1961",
+      "fleetSize": "20 VI-R",
+      "homeBase": "Chicago, United States"
+    },
+    {
+      "name": "Air Inter",
+      "role": "French Domestic Operator",
+      "status": "Retired",
+      "fleetSize": "Flew the Caravelle III and 12",
+      "homeBase": "Paris Orly"
+    },
+    {
+      "name": "Sterling Airways",
+      "role": "Charter Operator",
+      "status": "Retired",
+      "fleetSize": "Launch customer for the Caravelle 12",
+      "homeBase": "Copenhagen, Denmark"
+    },
+    {
+      "name": "Swissair",
+      "role": "Caravelle III Operator",
+      "status": "Retired",
+      "fleetSize": "Lost HB-ICV at Dürrenäsch in 1963",
+      "homeBase": "Zurich, Switzerland"
+    },
+    {
+      "name": "Sabena",
+      "role": "Caravelle VI-N Operator",
+      "status": "Retired",
+      "fleetSize": "OO-SRA is preserved in Brussels",
+      "homeBase": "Brussels, Belgium"
+    },
+    {
+      "name": "Finnair, Alitalia, Iberia and VARIG",
+      "role": "Early Customers",
+      "status": "Retired",
+      "fleetSize": "Among the first airlines outside France and Scandinavia to order it"
+    },
+    {
+      "name": "Waltair",
+      "role": "Last Operator",
+      "status": "Retired",
+      "fleetSize": "Last reported Caravelle flights in 2005",
+      "homeBase": "DR Congo"
+    },
+    {
+      "name": "More than 100 other operators",
+      "role": "Airlines, Governments and Air Forces",
+      "status": "Retired",
+      "fleetSize": "Over 120 operators in total between 1959 and 2004"
+    }
+  ],
+  "survivors": {
+    "intro": "Caravelles are preserved in several countries, mostly in Europe. One in Sweden can still taxi under its own power.",
+    "airframes": [
+      {
+        "serial": "SE-DAI",
+        "location": "Le Caravelle Club, Stockholm Arlanda Airport",
+        "place": "Stockholm, Sweden",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "An SAS aircraft kept in running order and able to taxi, though it does not fly.",
+        "featured": true,
+        "countryCode": "se",
+        "country": "Sweden"
+      },
+      {
+        "serial": "LN-KLH",
+        "name": "Finn Viking",
+        "location": "Norwegian Museum of Science and Technology",
+        "place": "Oslo, Norway",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "Flown by SAS.",
+        "countryCode": "no",
+        "country": "Norway"
+      },
+      {
+        "serial": "OY-KRD",
+        "name": "Ulf Viking",
+        "location": "Danish Museum of Science & Technology",
+        "place": "Helsingør, Denmark",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "A complete SAS aircraft.",
+        "countryCode": "dk",
+        "country": "Denmark"
+      },
+      {
+        "serial": "OO-SRA",
+        "location": "Royal Museum of the Armed Forces",
+        "place": "Brussels, Belgium",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "A complete aircraft in Sabena colours.",
+        "countryCode": "be",
+        "country": "Belgium"
+      },
+      {
+        "serial": "F-BHRA",
+        "name": "Alsace",
+        "location": "Baarlo",
+        "place": "Limburg, Netherlands",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "Air France's first Caravelle.",
+        "countryCode": "nl",
+        "country": "Netherlands"
+      },
+      {
+        "serial": "F-BHHI",
+        "location": "Musée de l'Air et de l'Espace",
+        "place": "Le Bourget, Paris, France",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "The forward fuselage of the second prototype.",
+        "countryCode": "fr",
+        "country": "France"
+      },
+      {
+        "serial": "N901MW",
+        "location": "Airport firefighting training",
+        "place": "Columbus, Ohio, United States",
+        "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle",
+        "note": "Used for training airport firefighters.",
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "S210",
+    "howToFind": "No Caravelle has flown since 2005, so it will not appear on a tracker. SE-DAI at Stockholm Arlanda is sometimes started up and taxied by volunteers."
+  },
+  "lastUpdated": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "change": "Added the Sud Aviation Caravelle, with the 1959 glide to Dijon, the United Airlines order, the Humlikon tragedy and seven surviving aircraft.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Caravelle",
+    "SE 210",
+    "Sud Aviation",
+    "SNCASE",
+    "Air France",
+    "Caravelle III",
+    "Caravelle VI-R",
+    "Caravelle 12",
+    "rear-engined"
+  ],
+  "article": {
+    "overview": [
+      "The Sud Aviation SE 210 Caravelle is a French short- and medium-range airliner with two jet engines mounted on either side of the rear fuselage. It first flew on 27th May 1955 and carried its first paying passengers for Scandinavian Airlines on 26th April 1959. {{ref:wiki-caravelle}}",
+      "It was France's first jet airliner and the first anywhere with rear-mounted engines. The factory at Toulouse built 282 before production ended in 1972, and more than 120 operators flew it. {{ref:migflug-caravelle}} {{ref:wiki-caravelle}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: From Three Engines to Two",
+        "paragraphs": [
+          "The French government asked its aircraft makers in October 1951 for a jet airliner that could carry 55 to 65 passengers over medium distances. SNCASE, based in Toulouse, offered the X-210 with three engines at the back. Rolls-Royce then offered a more powerful version of the Avon, so two were enough, and the company was asked to drop the third. The revised design was submitted in July 1952 and accepted about two months later. {{ref:wiki-caravelle}}",
+          "To save time, SNCASE used the nose and cockpit of the de Havilland Comet and designed the rest itself. Two prototypes were ordered on 6th July 1953. Pierre Nadot flew the first on 27th May 1955, for 41 minutes, with Roger Béteille among his crew. SNCASE became part of Sud Aviation before the Caravelle entered service. {{ref:wiki-caravelle}}"
+        ]
+      },
+      {
+        "heading": "Design: Engines at the Back",
+        "paragraphs": [
+          "Putting the engines beside the tail left the wing clean and made the cabin much quieter than in other jets of the time. Flight magazine called it 'a startling break' with the usual ideas when the Caravelle appeared at the 1955 Paris Air Show. {{ref:wiki-caravelle}} {{ref:flightglobal-caravelle}}",
+          "The windows are shaped like rounded triangles. They are smaller than ordinary windows but give passengers the same view of the ground. An automatic landing system was offered from September 1963. {{ref:wiki-caravelle}}"
+        ]
+      },
+      {
+        "heading": "The Glide from Paris to Dijon",
+        "paragraphs": [
+          "On 15th April 1959, just before airline services began, Air France used a Caravelle to show how well it flew without power. Captains Marcel Guibert and René Duguet climbed to about 13,200 m (43,300 ft) over Paris and pulled the engines back to idle. They glided for 46 minutes and arrived over Dijon, about 265 km (165 miles) away, with more than 1,000 m of height still in hand. They then used the engines again to land. {{ref:airjournal-dijon}} {{ref:hushkit-caravelle}}",
+          "Accounts differ on which aircraft it was. Some name F-BHRA 'Alsace', and others name 'Lorraine', which Yvonne de Gaulle had christened at Orly three weeks earlier. The glide ratio worked out at more than 20 to 1. {{ref:airjournal-dijon}} {{ref:hushkit-caravelle}}"
+        ]
+      },
+      {
+        "heading": "Into Service & Across the Atlantic",
+        "paragraphs": [
+          "SAS flew the first passengers on 26th April 1959, and Air France followed on 6th May with a flight from Orly to Rome, Athens and Istanbul. Airlines across Europe, Africa and South America bought it over the next few years. {{ref:wiki-caravelle}} {{ref:migflug-caravelle}}",
+          "United Airlines ordered 20, which was the first time a US airline had bought a European jet. Sud added thrust reversers for the American market, and United's first service was on 14th July 1961. TWA also ordered 20 of a version with General Electric engines but cancelled them. Sud needed to sell about 200 Caravelles to cover its costs, and passed that total comfortably. {{ref:wiki-caravelle}} {{ref:migflug-caravelle}}"
+        ]
+      },
+      {
+        "heading": "Swissair 306 & the Village of Humlikon",
+        "paragraphs": [
+          "On the morning of 4th September 1963 Zurich airport was covered in thick fog. The crew of Swissair Flight 306, a Caravelle III, taxied down the runway and back with the engines at high power to try to clear some of it, holding the speed down with the brakes. They took off at 06:13. The brakes had overheated, and the magnesium wheels burst. When the wheels were raised, hydraulic lines were damaged and the leaking fluid caught fire. {{ref:wiki-sr306}}",
+          "People on the ground saw flames from the left wing four minutes after take-off. The Caravelle crashed at Dürrenäsch at 06:22 and all 80 people aboard were killed. Among them were 43 of the 217 people who lived in the village of Humlikon, who were on their way to visit a farm near Geneva. The village lost its whole council and school board. Volunteers brought in the harvest, and a new council was elected a month later by the 52 voters who were left. {{ref:wiki-sr306}}",
+          "All Caravelles were changed to use hydraulic fluid that does not burn. {{ref:wiki-sr306}}"
+        ]
+      },
+      {
+        "heading": "Retirement & Preserved Aircraft",
+        "paragraphs": [
+          "Later Caravelles used Pratt & Whitney turbofans, but by then the Boeing 727, 737 and Douglas DC-9 were selling in far larger numbers. Production ended in 1972. In all, 67 Caravelles were written off and more than 1,300 people were killed in accidents, though none was blamed on a fault in the design. {{ref:wiki-caravelle}}",
+          "Airbus, which had inherited responsibility for the type, stopped supporting it in 2004, and the last flights were reported in Africa in 2005. SE-DAI at Stockholm Arlanda can still taxi. Air France's first Caravelle, F-BHRA 'Alsace', survives at Baarlo in the Netherlands. {{ref:migflug-caravelle}} {{ref:wiki-caravelle}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-caravelle",
+      "name": "Sud Aviation Caravelle",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle"
+    },
+    {
+      "id": "migflug-caravelle",
+      "name": "Sud Aviation Caravelle",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/sud-aviation-caravelle/"
+    },
+    {
+      "id": "flightglobal-caravelle",
+      "name": "How Sud's Caravelle powered Europe's airliner charge",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/analysis/analysis-how-suds-caravelle-powered-europes-airliner-charge/122418.article"
+    },
+    {
+      "id": "airjournal-dijon",
+      "name": "15th April 1959: the Caravelle's glide to Dijon (in French)",
+      "publisher": "Air Journal",
+      "url": "https://www.air-journal.fr/?p=219527"
+    },
+    {
+      "id": "hushkit-caravelle",
+      "name": "10 Reasons the Sud Aviation Caravelle Jetliner is Fantastic",
+      "publisher": "Hush-Kit",
+      "url": "https://hushkit.net/2022/05/26/10-reasons-the-sud-aviation-caravelle-jetliner-is-fantastic/"
+    },
+    {
+      "id": "wiki-sr306",
+      "name": "Swissair Flight 306",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Swissair_Flight_306"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Sud Aviation Caravelle - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle"
+    },
+    {
+      "name": "Sud Aviation Caravelle - MiGFlug",
+      "url": "https://migflug.com/aircraft/sud-aviation-caravelle/"
+    },
+    {
+      "name": "How Sud's Caravelle powered Europe's airliner charge - FlightGlobal",
+      "url": "https://www.flightglobal.com/analysis/analysis-how-suds-caravelle-powered-europes-airliner-charge/122418.article"
+    },
+    {
+      "name": "15th April 1959: the Caravelle's glide to Dijon (in French) - Air Journal",
+      "url": "https://www.air-journal.fr/?p=219527"
+    },
+    {
+      "name": "10 Reasons the Sud Aviation Caravelle Jetliner is Fantastic - Hush-Kit",
+      "url": "https://hushkit.net/2022/05/26/10-reasons-the-sud-aviation-caravelle-jetliner-is-fantastic/"
+    },
+    {
+      "name": "Swissair Flight 306 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Swissair_Flight_306"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1959-04-15",
+      "title": "Paris to Dijon glide",
+      "tag": "Demonstration",
+      "summary": "An Air France Caravelle glided about 265 km from Paris to Dijon in 46 minutes with its engines at idle.",
+      "source": "https://hushkit.net/2022/05/26/10-reasons-the-sud-aviation-caravelle-jetliner-is-fantastic/"
+    },
+    {
+      "date": "1960-01-19",
+      "title": "SAS Flight 871, Ankara",
+      "tag": "Crash on approach",
+      "summary": "The Caravelle crashed while approaching Esenboğa airport in Turkey, killing all 42 people aboard. It was the first fatal Caravelle accident.",
+      "fatalities": 42,
+      "source": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle"
+    },
+    {
+      "date": "1961-09-12",
+      "title": "Air France Flight 2005, Rabat",
+      "tag": "Crash on approach",
+      "summary": "The crew misread their instruments while approaching Rabat, Morocco, and the Caravelle crashed. All 77 people aboard died.",
+      "fatalities": 77,
+      "source": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle"
+    },
+    {
+      "date": "1963-09-04",
+      "title": "Swissair Flight 306, Dürrenäsch",
+      "tag": "In-flight fire",
+      "summary": "Overheated brakes started a fire after take-off from Zurich and the Caravelle III crashed. All 80 people aboard died, 43 of them from the village of Humlikon.",
+      "fatalities": 80,
+      "source": "https://en.wikipedia.org/wiki/Swissair_Flight_306"
+    },
+    {
+      "date": "1972-03-14",
+      "title": "Sterling Airways Flight 296, Kalba",
+      "tag": "Controlled flight into terrain",
+      "summary": "The Caravelle flew into high ground near Kalba in the United Arab Emirates while approaching Dubai. All 112 people aboard died, more than in any other Caravelle accident.",
+      "fatalities": 112,
+      "source": "https://en.wikipedia.org/wiki/Sud_Aviation_Caravelle"
+    }
+  ]
+}

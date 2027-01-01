@@ -1,0 +1,418 @@
+{
+  "name": "B-57 Canberra",
+  "fullName": "Martin B-57 Canberra",
+  "manufacturer": "Glenn L. Martin Company",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "military",
+  "categories": [
+    "bombers",
+    "spy-planes"
+  ],
+  "role": "Tactical Bomber & Reconnaissance Aircraft",
+  "tagline": "The Martin B-57 Canberra is a twin-engine jet bomber and reconnaissance aircraft, built in the United States under licence from the British English Electric Canberra. Martin produced 403 between 1953 and 1957, and NASA still uses the high-altitude WB-57F for research.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "quickFacts": [
+    "A British Canberra on its way to be demonstrated to the US Air Force in February 1951 made the first non-stop, unrefuelled Atlantic crossing by a jet, in 4 hours 37 minutes.",
+    "The bomb bay door turns over in flight, with the bombs attached to its inside face.",
+    "On 16th May 1965 one B-57B exploded at Bien Hoa in South Vietnam and the chain reaction destroyed ten of them and killed 27 people.",
+    "Two NASA WB-57Fs chased the total solar eclipse of 8th April 2024 across North America.",
+    "The RB-57F's wings were stretched to about 122 ft, nearly double the span of the bomber.",
+    "The early RB-57A had such a high accident rate that it spent much of 1955 grounded."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the B-57B. The range is for a combat mission with 5,250 lb of bombs. Sources disagree on the end of production, with 1957 in most and 1959 in the US Air Force museum's account. No reliable unit cost was found. The USAF retired the B-57 in 1983, and NASA's WB-57Fs are the only ones still flying.",
+    "maxSpeed": {
+      "mph": 598,
+      "text": "520 kn (598 mph / 962 km/h)"
+    },
+    "cruiseSpeed": "476 mph (766 km/h)",
+    "range": {
+      "miles": 950,
+      "text": "950 mi (1,530 km, 826 nmi) combat; 2,720 mi (4,380 km) ferry"
+    },
+    "serviceCeiling": {
+      "ft": 45100,
+      "text": "45,100 ft (13,700 m)"
+    },
+    "wingspan": {
+      "ft": 64,
+      "text": "64 ft 0 in (19.5 m)"
+    },
+    "length": {
+      "ft": 65.5,
+      "text": "65 ft 6 in (20.0 m)"
+    },
+    "height": {
+      "ft": 14.83,
+      "text": "14 ft 10 in (4.5 m)"
+    },
+    "weight": "empty: 27,090 lb (12,290 kg); max takeoff: 53,720 lb (24,370 kg)",
+    "engines": "2 x Wright J65-W-5 turbojets, 7,220 lbf each",
+    "crew": "2 (pilot and navigator)",
+    "armament": "4 x 20 mm M39 cannon (8 x .50 in machine guns on early aircraft); 4,500 lb (2,040 kg) of bombs internally and 2,800 lb (1,270 kg) on four wing hardpoints",
+    "combatLosses": "Of 94 B-57Bs sent to Southeast Asia, 51 were lost in combat and seven to other causes. Pakistan and Taiwan also lost aircraft in action.",
+    "firstFlight": {
+      "date": "1953-07-20",
+      "year": 1953
+    },
+    "serviceEntryDate": "1953",
+    "retiredDate": null,
+    "numberBuilt": 403,
+    "unitCost": {
+      "usd": null,
+      "text": "Not publicly disclosed - no reliable figure found",
+      "inflationText": null
+    }
+  },
+  "variants": [
+    {
+      "code": "B-57A / RB-57A",
+      "desc": "The first version, close to the British Canberra B.2 with its round canopy but using Wright J65 engines. The first flew on 20th July 1953. Only eight were finished as bombers. The other 67 became RB-57A photo-reconnaissance aircraft, which had a poor safety record and were grounded for much of 1955. The Air National Guard flew RB-57As on photo surveys until 1971."
+    },
+    {
+      "code": "B-57B",
+      "desc": "The main bomber, first flown on 18th June 1954, with 202 built. Martin put the pilot and navigator one behind the other under a long canopy, where the British aircraft had them in a cramped cabin. It also added the rotating bomb door, guns in the wings and four hardpoints for bombs and rockets. This is the version that fought in Vietnam and with the Pakistan Air Force."
+    },
+    {
+      "code": "B-57C / B-57E",
+      "desc": "The B-57C is a B-57B with a second set of controls for training, and 38 were built, two of which were later reclassified as B-57Es. The B-57E was built to tow targets for gunnery practice and first flew on 16th May 1956, with about 70 built. Twelve were converted into bombers in 1965 to replace aircraft lost in Vietnam."
+    },
+    {
+      "code": "RB-57D",
+      "desc": "A high-altitude reconnaissance aircraft with a much longer wing than the bomber, which let it climb well above the height that ordinary B-57s could reach. Twenty were built, and Strategic Air Command flew them from 1956 to 1964. Taiwan received two in 1959 for flights over China. The fleet was retired early after one crashed on 3rd January 1964."
+    },
+    {
+      "code": "RB-57F / WB-57F",
+      "desc": "A rebuild by General Dynamics of 21 older aircraft, with a wingspan of about 122 ft and two large TF33 turbofans. Two small J60 jets in pods under the wings could be added for more height. They collected air samples and reconnaissance at very high altitude. NASA has flown the type for research since the early 1970s, and has three at Johnson Space Center in Houston."
+    },
+    {
+      "code": "B-57G / EB-57",
+      "desc": "The B-57G was a night attack version, 16 of which were converted under the Tropic Moon III programme with infrared, laser and low-light television sensors for finding trucks in the dark. They flew from Thailand from late 1970 to May 1972. The EB-57s carried jammers to test American air defences, and the last were retired by the Air National Guard in 1983."
+    }
+  ],
+  "operators": [
+    {
+      "name": "United States Air Force",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1953",
+      "fleetSize": "403 accepted; retired in 1983",
+      "homeBase": "Worldwide"
+    },
+    {
+      "name": "NASA",
+      "role": "High-Altitude Research (WB-57F)",
+      "status": "In Service",
+      "since": "1972",
+      "fleetSize": "3 assigned; one badly damaged in January 2026",
+      "homeBase": "Ellington Field, Houston, Texas"
+    },
+    {
+      "name": "Pakistan Air Force",
+      "role": "Export Operator",
+      "status": "Retired",
+      "since": "1959",
+      "fleetSize": "24 B-57B, 2 B-57C, 2 RB-57B and 2 RB-57F; retired in 1985",
+      "homeBase": "Pakistan"
+    },
+    {
+      "name": "Republic of China Air Force (Taiwan)",
+      "role": "Reconnaissance over China",
+      "status": "Retired",
+      "fleetSize": "2 RB-57A-1 and 2 RB-57D",
+      "homeBase": "Taiwan"
+    },
+    {
+      "name": "Republic of Vietnam Air Force",
+      "role": "Brief Operator",
+      "status": "Retired",
+      "fleetSize": "4 B-57B, until April 1966",
+      "homeBase": "South Vietnam"
+    },
+    {
+      "name": "Air National Guard",
+      "role": "Reconnaissance and Jamming",
+      "status": "Retired",
+      "fleetSize": "RB-57As until 1971; EB-57s until 1983",
+      "homeBase": "United States"
+    },
+    {
+      "name": "NOAA and NCAR",
+      "role": "Weather Research",
+      "status": "Retired",
+      "fleetSize": "Small number of converted aircraft",
+      "homeBase": "United States"
+    }
+  ],
+  "survivors": {
+    "intro": "More than 20 B-57s are on display, almost all of them in the United States. NASA's three WB-57Fs are the last in use.",
+    "airframes": [
+      {
+        "serial": "52-1499",
+        "location": "National Museum of the United States Air Force",
+        "place": "Wright-Patterson AFB, Dayton, Ohio, United States",
+        "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196067",
+        "note": "A B-57B flown to the museum in August 1981 and restored in 2010 to the way it looked as a bomber in Southeast Asia.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "53-3982",
+        "location": "National Museum of the United States Air Force",
+        "place": "Wright-Patterson AFB, Dayton, Ohio, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "An RB-57D, one of the 20 long-winged reconnaissance aircraft.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "52-1576",
+        "location": "Air Force Flight Test Museum",
+        "place": "Edwards AFB, California, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "B-57B.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "52-1584",
+        "location": "Air Zoo",
+        "place": "Kalamazoo, Michigan, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "B-57B.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "52-1446",
+        "location": "Glenn L. Martin Maryland Aviation Museum",
+        "place": "Baltimore, Maryland, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "An RB-57A, kept close to where Martin built it.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "55-4244",
+        "location": "Strategic Air Command & Aerospace Museum",
+        "place": "Ashland, Nebraska, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "B-57E.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "55-4274",
+        "location": "Pima Air & Space Museum",
+        "place": "Tucson, Arizona, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "B-57E.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "55-4253",
+        "location": "Castle Air Museum",
+        "place": "Atwater, California, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "EB-57E.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "52-1488",
+        "location": "New England Air Museum",
+        "place": "Windsor Locks, Connecticut, United States",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "RB-57A.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "53-3957",
+        "location": "Pakistan Air Force Museum",
+        "place": "Karachi, Pakistan",
+        "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra",
+        "note": "A Pakistan Air Force B-57.",
+        "countryCode": "pk",
+        "country": "Pakistan"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "WB57",
+    "howToFind": "Search for the registrations N926NA, N927NA and N928NA. NASA's WB-57Fs fly from Ellington Field in Houston and often stay at high altitude for hours, and they appear over Florida or Texas when they are filming rocket launches."
+  },
+  "lastUpdated": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "change": "Added the Martin B-57 Canberra - Vietnam, the Pakistan wars, the spy versions and the NASA aircraft still flying today, with ten survivors.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "B-57",
+    "B57",
+    "Canberra",
+    "WB-57",
+    "WB-57F",
+    "RB-57",
+    "RB-57D",
+    "RB-57F",
+    "B-57G",
+    "Night Intruder",
+    "NASA 927"
+  ],
+  "article": {
+    "overview": [
+      "The Martin B-57 Canberra is an American twin-engine jet bomber and reconnaissance aircraft, based on the British English Electric Canberra. The first one flew on 20th July 1953, and Martin built 403 in Baltimore for the US Air Force. {{ref:wiki-b57}}",
+      "It fought in Vietnam from 1965, and with the Pakistan Air Force in the wars of 1965 and 1971. Long-winged versions spied on China and sampled fallout from nuclear tests. The US Air Force retired its last in 1983, but NASA still flies the WB-57F on research at high altitude. {{ref:wiki-b57}} {{ref:wiki-b57units}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: the Atlantic Crossing & the Fly-Off",
+        "paragraphs": [
+          "The Korean War began in June 1950, and the US Air Force had only the piston-engined Douglas B-26 Invader to attack targets at night and in bad weather. The Canberra was shown to American officers at RAF Burtonwood on 17th August 1950, and a formal request for it followed a month later. On 21st February 1951 test pilot Roland Beamont's Canberra B.2, WD932, flew from Warton to Gander in Newfoundland in 4 hours 37 minutes. It was the first jet to cross the Atlantic without stopping or refuelling. {{ref:wiki-b57}}",
+          "Five days later the Canberra was flown against its competitors at Andrews Field, near Washington. The Air Force chose it, and on 23rd March 1951 ordered 250 from Martin, whose own XB-51 was one of the losers. English Electric could not build enough for the RAF and the Americans, so the licence was signed on 3rd April. WD932 itself broke up and crashed that December, after its fuel had been used in the wrong order and left it tail-heavy. {{ref:wiki-b57}}"
+        ]
+      },
+      {
+        "heading": "How Martin Changed the Canberra",
+        "paragraphs": [
+          "Martin fitted Wright J65 engines, an American-built version of the Armstrong Siddeley Sapphire, and kept the first eight bombers close to the British design. The B-57B of 1954 was much more different. The pilot and navigator sat one behind the other under a long canopy that gave the pilot a much better view for low-level attacks. {{ref:wiki-b57}}",
+          "Martin also brought over the rotating bomb door from its XB-51. The bombs were fixed to the inside of the door, which turned through 180 degrees to drop them, so the aircraft was not slowed by open doors. Early B-57Bs carried eight .50 in machine guns in the wings, and later ones had four 20 mm cannon. A faulty tailplane actuator caused several losses at low level before it was replaced. {{ref:wiki-b57}}"
+        ]
+      },
+      {
+        "heading": "Bien Hoa & Vietnam",
+        "paragraphs": [
+          "B-57Bs moved to Bien Hoa in South Vietnam in August 1964, and two were lost in a collision as they arrived. A Viet Cong mortar attack on 1st November destroyed five and damaged 15 more. Their first combat mission was on 19th February 1965, and they joined the Rolling Thunder campaign against North Vietnam on 2nd March. {{ref:wiki-b57}}",
+          "At about 08:15 on 16th May 1965 a loaded B-57B exploded on the flight line at Bien Hoa while it was being prepared for a strike. Burning debris set off the bombs on the aircraft around it. Ten B-57Bs, a Navy F-8E Crusader and three Skyraiders were destroyed, and 27 people were killed. {{ref:asn-bienhoa}}",
+          "The survivors went on to bomb trucks at night on the Ho Chi Minh Trail. Under a separate programme called Patricia Lynn, RB-57Es with infrared cameras flew reconnaissance from May 1963 until mid-1971. Of 94 B-57Bs sent to Southeast Asia, 58 were lost. {{ref:wiki-b57}}"
+        ]
+      },
+      {
+        "heading": "Pakistan's Two Wars",
+        "paragraphs": [
+          "Pakistan received its B-57s from 1959. In the 1965 war with India they flew 167 sorties and dropped more than 600 tons of bombs. Three were lost, one of them to enemy action, and an RB-57F was lost as well. {{ref:wiki-b57}}",
+          "On the first night of the December 1971 war they attacked 12 Indian airfields with 183 bombs. At least five had been lost by the end of the fighting. Pakistan retired the last of them in 1985, and one is on display at the air force museum in Karachi. {{ref:wiki-b57}}"
+        ]
+      },
+      {
+        "heading": "Spying & Sampling at High Altitude",
+        "paragraphs": [
+          "The RB-57D had a much longer wing than the bomber so that it could fly above most defences. Taiwanese pilots flew B-57s over mainland China on reconnaissance missions. An RB-57A was shot down by a MiG-17 on 18th February 1958 and its pilot was killed. One of the two RB-57Ds delivered in 1959 was later brought down over China by an SA-2 missile. {{ref:wiki-b57}}",
+          "Other B-57s flew through the clouds from American nuclear tests to collect samples. General Dynamics then rebuilt 21 older aircraft as the RB-57F, which had a span of about 122 ft and new turbofan engines. {{ref:wiki-b57}} {{ref:migflug-b57}}"
+        ]
+      },
+      {
+        "heading": "NASA's WB-57Fs & Current Status",
+        "paragraphs": [
+          "NASA took over its first WB-57F in 1972, when the Air Force decided that it cost too much to keep. That aircraft flew until 1982 and is now at the Pima Air & Space Museum. Two others, NASA 926 and 928, have carried instruments for weather, astronomy and earth science since the 1970s, and both were also sent to Afghanistan to relay battlefield communications. NASA 927 was brought out of storage and flew again in August 2013. {{ref:nasa-wb57}} {{ref:wiki-b57}}",
+          "Two of them followed the Moon's shadow across North America during the eclipse of 8th April 2024. On 27th January 2026 NASA 927 landed with its wheels up at Ellington Field in Houston and was badly damaged, although nobody was hurt. {{ref:wiki-b57}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-b57",
+      "name": "Martin B-57 Canberra",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra"
+    },
+    {
+      "id": "wiki-b57units",
+      "name": "List of B-57 units of the United States Air Force",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_B-57_units_of_the_United_States_Air_Force"
+    },
+    {
+      "id": "asn-bienhoa",
+      "name": "Accident Martin B-57B Canberra 53-3871, 16th May 1965",
+      "publisher": "Aviation Safety Network",
+      "url": "https://cdn.aviation-safety.net/wikibase/69745"
+    },
+    {
+      "id": "migflug-b57",
+      "name": "Martin B-57 Canberra",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/b-57-canberra/"
+    },
+    {
+      "id": "nasa-wb57",
+      "name": "A Brief History of the B-57 Canberra",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/specials/jsc-aircraft-ops/wb57-history.html"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Martin B-57 Canberra - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra"
+    },
+    {
+      "name": "List of B-57 units of the United States Air Force - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_B-57_units_of_the_United_States_Air_Force"
+    },
+    {
+      "name": "Accident Martin B-57B Canberra 53-3871, 16th May 1965 - Aviation Safety Network",
+      "url": "https://cdn.aviation-safety.net/wikibase/69745"
+    },
+    {
+      "name": "Martin B-57 Canberra - MiGFlug",
+      "url": "https://migflug.com/aircraft/b-57-canberra/"
+    },
+    {
+      "name": "A Brief History of the B-57 Canberra - NASA",
+      "url": "https://www.nasa.gov/specials/jsc-aircraft-ops/wb57-history.html"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1951-02-21",
+      "title": "First non-stop jet crossing of the Atlantic",
+      "tag": "Record",
+      "summary": "Canberra B.2 WD932, flown by Roland Beamont's crew for the US competition, went from Warton to Gander in 4 hours 37 minutes without refuelling.",
+      "source": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra"
+    },
+    {
+      "date": "1958-02-18",
+      "title": "Taiwanese RB-57A shot down over China",
+      "tag": "Combat loss",
+      "summary": "A MiG-17 shot down the RB-57A on a reconnaissance flight over mainland China, killing the pilot.",
+      "fatalities": 1,
+      "source": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra"
+    },
+    {
+      "date": "1964-11-01",
+      "title": "Mortar attack on Bien Hoa",
+      "tag": "Ground attack",
+      "summary": "Viet Cong mortars destroyed five B-57Bs and damaged 15 at Bien Hoa Air Base in South Vietnam.",
+      "source": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra"
+    },
+    {
+      "date": "1965-05-16",
+      "title": "Explosion at Bien Hoa Air Base",
+      "tag": "Ground explosion",
+      "summary": "A loaded B-57B blew up before a mission and set off the aircraft around it. Ten B-57Bs, an F-8E and three Skyraiders were destroyed.",
+      "fatalities": 27,
+      "source": "https://cdn.aviation-safety.net/wikibase/69745"
+    },
+    {
+      "date": "2026-01-27",
+      "title": "NASA 927 wheels-up landing, Houston",
+      "tag": "Gear-up landing",
+      "summary": "The WB-57F slid along the runway at Ellington Field with its landing gear up and was badly damaged. Nobody was hurt.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Martin_B-57_Canberra"
+    }
+  ]
+}

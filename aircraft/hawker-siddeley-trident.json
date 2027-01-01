@@ -1,0 +1,423 @@
+{
+  "name": "HS 121 Trident",
+  "fullName": "Hawker Siddeley HS 121 Trident",
+  "manufacturer": "Hawker Siddeley (designed by de Havilland)",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Three-Engine Short-Haul Airliner",
+  "tagline": "The Hawker Siddeley Trident is a British three-engine airliner designed by de Havilland for British European Airways. In June 1965 it made the first automatic landing by an airliner carrying passengers on a scheduled service, but only 117 were built against more than 1,000 Boeing 727s.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "On 10th June 1965 a Trident made the first automatic landing by a civil airliner on a scheduled passenger flight.",
+    "The nosewheel is offset 2 ft to the left and folds sideways, which left space under the cockpit for the landing equipment.",
+    "Tridents could use reverse thrust in the air, just before touching down, to shorten the landing.",
+    "BEA made the designers shrink the Trident by about a third, which left a gap in the market for the Boeing 727.",
+    "The crash of Flight 548 at Staines in June 1972 led to cockpit voice recorders becoming compulsory on larger British airliners.",
+    "Lin Biao, Mao Zedong's chosen successor, died when his Trident crashed in Mongolia in September 1971."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Trident 2E. The speed and ceiling are published for the Trident 1C only, as a Mach 0.86 cruise and 35,000 ft, and the knots and mph assume a standard atmosphere at that height. No length or height for the 2E was found in the sources checked. Number built is 117, made up of 24 Trident 1C, 15 1E, 50 2E, 26 3B and 2 Super 3B. The unit cost is $7.8M in 1972, adjusted with US CPI-U (1972 annual average 41.8 to October 2026, 337.511). British Airways flew its last Tridents on 31st December 1985, and China stopped in 1995.",
+    "maxSpeed": {
+      "mph": 571,
+      "text": "~496 kn (~571 mph / 918 km/h)"
+    },
+    "range": {
+      "miles": 2700,
+      "text": "2,700 mi (4,350 km, 2,350 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 35000,
+      "text": "35,000 ft (10,700 m)"
+    },
+    "wingspan": {
+      "ft": 98,
+      "text": "98 ft 0 in (29.9 m)"
+    },
+    "weight": "empty: 73,200 lb (33,200 kg); MTOW: 142,500 lb (64,600 kg)",
+    "engines": "3 x Rolls-Royce Spey Mk 512 turbofans, 11,960 lbf each",
+    "crew": "3 (captain, first officer and flight engineer)",
+    "capacity": "115 passengers typical",
+    "firstFlight": {
+      "date": "1962-01-09",
+      "year": 1962
+    },
+    "serviceEntryDate": "1964-04-01",
+    "retiredDate": "1995",
+    "numberBuilt": 117,
+    "unitCost": {
+      "usd": 63000000,
+      "text": "$63M in 2026 dollars (CPI-adjusted, 1972 price)",
+      "inflationText": "Originally $7.8M (1972)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Trident 1C",
+      "desc": "The original model for British European Airways, first flown from Hatfield on 9th January 1962 and in service from 1st April 1964. It had three Spey engines of 9,850 lbf each. BEA ordered 24 and received 23, because one crashed on a test flight at Felthorpe in June 1966 and killed its four crew. British Airways retired the first of them in the 1970s."
+    },
+    {
+      "code": "Trident 1E",
+      "desc": "An export version of the 1C with more powerful engines and more seats, of which 15 were built. Kuwait Airways, Iraqi Airways and Pakistan International bought it new, and Channel Airways, Northeast Airlines and Air Ceylon also flew it. Pakistan's aircraft later went to China, where the air force used one for Lin Biao's last flight in September 1971."
+    },
+    {
+      "code": "Trident 2E",
+      "desc": "The long-range model, with more fuel, a wider wing of 98 ft and Spey engines of 11,960 lbf. It could carry 115 passengers 2,700 miles. Fifty were built, more than any other version. BEA took 15 between 1968 and 1970, Cyprus Airways flew a few, and China's CAAC bought about 33 between 1972 and 1978, which kept the production line open."
+    },
+    {
+      "code": "Trident 3B",
+      "desc": "A stretched high-capacity version for BEA's busiest short routes, first flown on 11th December 1969 and in service from 1st April 1971. The longer fuselage needed extra power on hot days, so Hawker Siddeley added a fourth, much smaller engine in the tail for take-off. BEA received all 26 between 1971 and 1973, and they flew until the end of 1985."
+    },
+    {
+      "code": "Super Trident 3B",
+      "desc": "A 3B with extra fuel and a higher weight limit for longer routes. Only two were built, both for China's CAAC, which received them in 1975. They were the last new version of the Trident. China kept flying its Tridents for another 20 years, a decade after British Airways had retired its own, and ended services in 1995."
+    }
+  ],
+  "operators": [
+    {
+      "name": "British European Airways",
+      "role": "Launch Customer",
+      "status": "Retired",
+      "since": "1964",
+      "fleetSize": "65 ordered: 24 Trident 1C, 15 2E and 26 3B",
+      "homeBase": "London Heathrow"
+    },
+    {
+      "name": "British Airways",
+      "role": "Took Over BEA's Fleet",
+      "status": "Retired",
+      "since": "1974",
+      "fleetSize": "Last flights on 31st December 1985",
+      "homeBase": "London Heathrow"
+    },
+    {
+      "name": "CAAC",
+      "role": "Largest Export Customer",
+      "status": "Retired",
+      "since": "1972",
+      "fleetSize": "About 33 Trident 2E and 2 Super 3B; services ended in 1995",
+      "homeBase": "Beijing, China"
+    },
+    {
+      "name": "People's Liberation Army Air Force",
+      "role": "Military and Government Transport",
+      "status": "Retired",
+      "fleetSize": "Flew Trident 1Es bought second-hand, and later 2Es",
+      "homeBase": "China"
+    },
+    {
+      "name": "Pakistan International Airlines",
+      "role": "Trident 1E Customer",
+      "status": "Retired",
+      "fleetSize": "Part of the 15 Trident 1Es built; sold to China",
+      "homeBase": "Karachi, Pakistan"
+    },
+    {
+      "name": "Kuwait Airways and Iraqi Airways",
+      "role": "Trident 1E Customers",
+      "status": "Retired",
+      "fleetSize": "Part of the 15 Trident 1Es built"
+    },
+    {
+      "name": "Channel Airways and Northeast Airlines",
+      "role": "UK Trident 1E Operators",
+      "status": "Retired",
+      "fleetSize": "Part of the 15 Trident 1Es built"
+    },
+    {
+      "name": "Air Ceylon",
+      "role": "Trident 1E Operator",
+      "status": "Retired",
+      "fleetSize": "Part of the 15 Trident 1Es built",
+      "homeBase": "Colombo, Sri Lanka"
+    },
+    {
+      "name": "Cyprus Airways",
+      "role": "Trident Operator",
+      "status": "Retired",
+      "fleetSize": "One has been stranded at Nicosia since 1974",
+      "homeBase": "Nicosia, Cyprus"
+    }
+  ],
+  "survivors": {
+    "intro": "A handful of complete Tridents survive in Britain, China and Cyprus, along with several nose and fuselage sections.",
+    "airframes": [
+      {
+        "serial": "G-AWZK",
+        "location": "Runway Visitor Park, Manchester Airport",
+        "place": "Manchester, England",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 3B kept complete at the airport.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "G-AVFB",
+        "location": "Duxford Aviation Society, IWM Duxford",
+        "place": "Duxford, Cambridgeshire, England",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 2E, flown by both BEA and Cyprus Airways.",
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "G-ARPO",
+        "location": "North East Land, Sea and Air Museums",
+        "place": "Sunderland, England",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "The last complete Trident 1C.",
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "G-AWZM",
+        "location": "Science Museum store",
+        "place": "Wroughton, Wiltshire, England",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 3B in the museum's large-object store.",
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "B-2207",
+        "location": "Civil Aviation Museum",
+        "place": "Beijing, China",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 1E.",
+        "countryCode": "cn",
+        "country": "China"
+      },
+      {
+        "serial": "50051",
+        "location": "Beijing Air and Space Museum",
+        "place": "Beijing, China",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 1E in air force markings.",
+        "countryCode": "cn",
+        "country": "China"
+      },
+      {
+        "serial": "50055",
+        "location": "Military Museum of the Chinese People's Revolution",
+        "place": "Beijing, China",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 2E.",
+        "countryCode": "cn",
+        "country": "China"
+      },
+      {
+        "serial": "5B-DAB",
+        "location": "Nicosia International Airport",
+        "place": "UN buffer zone, Nicosia, Cyprus",
+        "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident",
+        "note": "A Trident 2E abandoned at the closed airport since the fighting of 1974.",
+        "countryCode": "cy",
+        "country": "Cyprus"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "TRID",
+    "howToFind": "No Trident has flown since the 1990s, so it will not appear on a tracker. G-AWZK at Manchester Airport's Runway Visitor Park and G-AVFB at Duxford are the easiest to visit."
+  },
+  "lastUpdated": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "change": "Added the Hawker Siddeley Trident - the first automatic landings, how it lost out to the 727, Staines, the Zagreb collision and the ones still on display.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Trident",
+    "HS 121",
+    "DH.121",
+    "BEA",
+    "autoland",
+    "Trident 3B",
+    "Trident 2E",
+    "trijet",
+    "Hawker Siddeley",
+    "Staines"
+  ],
+  "article": {
+    "overview": [
+      "The Hawker Siddeley Trident is a British short-haul airliner with three engines at the rear and a T-tail. De Havilland designed it as the DH.121, and it became a Hawker Siddeley aircraft when the two companies merged. It first flew on 9th January 1962 and entered service with British European Airways on 1st April 1964. {{ref:wiki-trident}}",
+      "It was the first airliner to land itself automatically with fare-paying passengers on board. Only 117 were built, most of them for BEA and for China. British Airways flew its last on 31st December 1985, and Chinese services ended in 1995. {{ref:wiki-trident}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: How BEA Shrank the Trident",
+        "paragraphs": [
+          "British European Airways asked for a short-haul jet in July 1956, with about 70 seats, a cruising speed of 610 to 620 mph and more than two engines. De Havilland offered the three-engine DH.121 the following year. BEA then saw a drop in passenger numbers and decided the aircraft was too big. {{ref:wiki-trident}}",
+          "De Havilland cut the weight by about a third to 105,000 lb and the range by more than half to 930 miles, shortened the fuselage by 13 ft and the wing by 17 ft, and replaced the planned Rolls-Royce Medway engines with smaller Speys. BEA ordered 24 on 24th August 1959. Boeing was designing a three-engine airliner of its own, close in size to the original DH.121. By 1975 it had sold more than 1,000 727s, against 117 Tridents. {{ref:wiki-trident}}"
+        ]
+      },
+      {
+        "heading": "Landing in Fog: Autoland",
+        "paragraphs": [
+          "Winter fog regularly closed London's airports, and the Trident was designed to land without the pilot seeing the runway. The equipment took up so much space under the cockpit that the nosewheel was moved 2 ft to the left and made to fold sideways. {{ref:wiki-trident}}",
+          "On 10th June 1965 a BEA Trident made the first automatic landing by an airliner on a scheduled passenger flight. The first landing with passengers in fog too thick for a normal approach was on 4th November 1966. The system was later developed for landings in zero visibility. The Trident 1C could also use reverse thrust in the last moments before touchdown to shorten its landing. {{ref:wiki-trident}}"
+        ]
+      },
+      {
+        "heading": "Staines, 18th June 1972",
+        "paragraphs": [
+          "BEA Flight 548 left Heathrow for Brussels at 16:08 on 18th June 1972 with 118 people aboard. BEA's pilots were divided over a planned strike, and captain Stanley Key had been in a heated argument about it in the crew room 90 minutes earlier. His co-pilot, Jeremy Keighley, was 22 and had been flying the line for about six weeks. {{ref:wiki-be548}}",
+          "Less than two minutes into the flight someone retracted the droops, the high-lift sections on the front of the wing, at 162 knots. That was 63 knots too slow. The stall warnings sounded, and the automatic system pushed the nose down several times until the crew switched it off. The Trident stalled and fell into a field near Staines, 150 seconds after starting its take-off. Everyone aboard was killed. A post-mortem found that Key had been suffering from a heart condition that had flared up before or during the take-off. {{ref:wiki-be548}}",
+          "The public inquiry, led by Sir Geoffrey Lane, blamed the crew's failure to keep up speed and to notice what had happened to the droops. It also pointed to the captain's heart, the co-pilot's lack of experience and the lack of anything to stop the droops being moved too early. The aircraft had no cockpit voice recorder, and the inquiry asked for them urgently. They became compulsory on larger British airliners in 1973. {{ref:wiki-be548}}"
+        ]
+      },
+      {
+        "heading": "The Zagreb Collision",
+        "paragraphs": [
+          "On 10th September 1976 British Airways Flight 476, a Trident 3B flying from Heathrow to Istanbul with 63 people aboard, was over Yugoslavia at 33,000 ft. An Inex-Adria DC-9 with 113 aboard was climbing through the same airspace. The two collided over Vrbovec, near Zagreb, and all 176 people were killed. It was the deadliest mid-air collision up to that time. {{ref:wiki-zagreb}}",
+          "The control centre was short of staff and equipment. Gradimir Tasić was handling the upper airspace on his own, because a colleague had gone to look for the controller who was due to relieve him. When he saw the danger he told the DC-9 to stop climbing, speaking in Serbo-Croatian, which the British crew could not understand. The DC-9 levelled off at the Trident's height. {{ref:wiki-zagreb}}",
+          "All the controllers on duty were put on trial in 1977, but only Tasić was convicted. He was sentenced to seven years. Controllers petitioned for his release, and he was freed on 29th November 1978. {{ref:wiki-zagreb}}"
+        ]
+      },
+      {
+        "heading": "Lin Biao & the Chinese Tridents",
+        "paragraphs": [
+          "On 13th September 1971 a Chinese air force Trident 1E crashed in Mongolia. Lin Biao, China's vice chairman and Mao Zedong's chosen successor, was aboard and was trying to leave the country. The official explanation is that it ran out of fuel, and other accounts suggest that it was flown into the ground by mistake. {{ref:wiki-trident}}",
+          "China became the Trident's best export customer soon after. CAAC bought about 33 Trident 2Es between 1972 and 1978 and the only two Super 3Bs in 1975. Several were lost in accidents. On 26th April 1982 one flew into a mountain near Yangshuo and killed all 112 people aboard, and on 31st August 1988 another hit approach lights and a sea wall at Hong Kong's Kai Tak airport, killing seven. {{ref:wiki-trident}}"
+        ]
+      },
+      {
+        "heading": "Retirement & Preserved Aircraft",
+        "paragraphs": [
+          "British Airways took over the fleet when it was formed in 1974. New noise rules were due to come in at the start of 1986, and the airline flew its last Tridents on 31st December 1985. China stopped using the type in 1995. {{ref:wiki-trident}}",
+          "G-AWZK is complete at Manchester Airport, G-AVFB is at Duxford and G-ARPO is in Sunderland. Cyprus Airways' 5B-DAB has been parked at Nicosia airport since the fighting of 1974, when the airport became part of the United Nations buffer zone. {{ref:wiki-trident}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-trident",
+      "name": "Hawker Siddeley Trident",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "id": "wiki-be548",
+      "name": "British European Airways Flight 548",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_European_Airways_Flight_548"
+    },
+    {
+      "id": "wiki-zagreb",
+      "name": "1976 Zagreb mid-air collision",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1976_Zagreb_mid-air_collision"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Hawker Siddeley Trident - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "name": "British European Airways Flight 548 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_European_Airways_Flight_548"
+    },
+    {
+      "name": "1976 Zagreb mid-air collision - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/1976_Zagreb_mid-air_collision"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1965-06-10",
+      "title": "First automatic landing with passengers",
+      "tag": "First",
+      "summary": "A BEA Trident made the first automatic landing by a civil airliner on a scheduled passenger service.",
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1966-06-03",
+      "title": "Trident G-ARPY test flight, Felthorpe",
+      "tag": "Deep stall",
+      "summary": "The new Trident 1C entered a deep stall during a test flight and crashed at Felthorpe, Norfolk. All four crew died.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1966-06-30",
+      "title": "Kuwait Airways 9K-ACG, Kuwait",
+      "tag": "Crash on approach",
+      "summary": "The Trident 1E landed short of the runway at Kuwait and was written off. Nobody was killed.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1971-09-13",
+      "title": "Lin Biao crash, Mongolia",
+      "tag": "Crash",
+      "summary": "A Chinese air force Trident 1E carrying Lin Biao crashed in Mongolia as he tried to leave China. The cause is still disputed.",
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1972-06-18",
+      "title": "BEA Flight 548, Staines",
+      "tag": "Deep stall",
+      "summary": "The Trident 1C stalled shortly after take-off from Heathrow when its droops were retracted at too low a speed. All 118 people aboard died.",
+      "fatalities": 118,
+      "source": "https://en.wikipedia.org/wiki/British_European_Airways_Flight_548"
+    },
+    {
+      "date": "1975-09-15",
+      "title": "British Airways G-AVYD, Bilbao",
+      "tag": "Rejected take-off",
+      "summary": "The Trident 1E ran off a wet runway at Bilbao after the crew abandoned the take-off. All 117 people aboard got out.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1976-09-10",
+      "title": "Zagreb mid-air collision",
+      "tag": "Mid-air collision",
+      "summary": "British Airways Flight 476 collided with an Inex-Adria DC-9 at 33,000 ft over Vrbovec because of an air traffic control error. All 176 people on the two aircraft died.",
+      "fatalities": 176,
+      "source": "https://en.wikipedia.org/wiki/1976_Zagreb_mid-air_collision"
+    },
+    {
+      "date": "1979-03-14",
+      "title": "Stolen CAAC Trident, Beijing",
+      "tag": "Unauthorised flight",
+      "summary": "An unqualified pilot took off in a Trident 2E and crashed near Beijing. Twelve people aboard and 32 on the ground died.",
+      "fatalities": 44,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1982-04-26",
+      "title": "CAAC Flight 3303, Yangshuo",
+      "tag": "Controlled flight into terrain",
+      "summary": "The Trident 2E flew into a mountain on the way to Guilin, killing all 112 people aboard.",
+      "fatalities": 112,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1983-09-14",
+      "title": "CAAC Trident, Guilin",
+      "tag": "Ground collision",
+      "summary": "A military aircraft struck the Trident on the ground at Guilin. Eleven passengers died.",
+      "fatalities": 11,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    },
+    {
+      "date": "1988-08-31",
+      "title": "CAAC Flight 301, Hong Kong",
+      "tag": "Crash on landing",
+      "summary": "The Trident 2E hit approach lights and a sea wall while landing at Kai Tak in rain and fog. Seven people died.",
+      "fatalities": 7,
+      "source": "https://en.wikipedia.org/wiki/Hawker_Siddeley_Trident"
+    }
+  ]
+}

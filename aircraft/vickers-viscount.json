@@ -1,0 +1,453 @@
+{
+  "name": "Vickers Viscount",
+  "fullName": "Vickers Viscount",
+  "manufacturer": "Vickers-Armstrongs",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Four-Engine Turboprop Airliner",
+  "tagline": "The Vickers Viscount is a British four-engine airliner and the first turboprop to carry paying passengers on a scheduled service, on 29th July 1950. Vickers built 445, and more than 60 operators in 40 countries bought it.",
+  "status": "Retired",
+  "condition": "Preserved - Static Display",
+  "inProduction": false,
+  "quickFacts": [
+    "On 29th July 1950 a Viscount flew 14 paying passengers from Northolt to Paris, the first scheduled airline service by any turbine-powered aircraft.",
+    "Capital Airlines' order for 60 was Britain's largest export order at the time.",
+    "A Viscount flew from London to Christchurch, New Zealand, in 40 hours 41 minutes of flying time during the 1953 air race.",
+    "Howard Hughes bought 15 Viscounts in 1957.",
+    "The second prototype was fitted with two jet engines in place of its four turboprops.",
+    "Air Rhodesia lost two Viscounts to shoulder-launched missiles, in September 1978 and February 1979."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Type 810. The date of entry into service is the start of regular BEA flights, after a month of trial services in 1950. Number built is 445, although the Viscount Network counts 444. The unit cost is the basic 1953 price of £235,000, converted at the fixed rate of $2.80 to the pound and adjusted with US CPI-U (1953 annual average 26.7 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 352,
+      "text": "306 kn (352 mph / 566 km/h)"
+    },
+    "range": {
+      "miles": 1380,
+      "text": "1,380 mi (2,220 km, 1,200 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 25000,
+      "text": "25,000 ft (7,620 m)"
+    },
+    "wingspan": {
+      "ft": 93.67,
+      "text": "93 ft 8 in (28.6 m)"
+    },
+    "length": {
+      "ft": 85.67,
+      "text": "85 ft 8 in (26.1 m)"
+    },
+    "height": {
+      "ft": 26.75,
+      "text": "26 ft 9 in (8.2 m)"
+    },
+    "weight": "empty: 41,276 lb (18,722 kg); MTOW: 67,500 lb (30,617 kg)",
+    "engines": "4 x Rolls-Royce Dart Mk 525 turboprops, 1,990 hp each",
+    "crew": "2 pilots plus cabin crew",
+    "capacity": "75 passengers",
+    "firstFlight": {
+      "date": "1948-07-16",
+      "year": 1948
+    },
+    "serviceEntryDate": "1953-04-18",
+    "retiredDate": "2009",
+    "numberBuilt": 445,
+    "unitCost": {
+      "usd": 8300000,
+      "text": "$8.3M in 2026 dollars (CPI-adjusted, 1953 price)",
+      "inflationText": "Originally £235,000, about $658,000 (1953)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Type 630 and 663 prototypes",
+      "desc": "The Type 630 was the 32-seat prototype, G-AHRF, first flown on 16th July 1948 and used for the first turboprop passenger service two years later. It was written off in an accident on 27th August 1952. The second prototype was finished as the Type 663, with two Rolls-Royce Tay jet engines, and flew on 15th March 1950 as a research aircraft."
+    },
+    {
+      "code": "Type 700",
+      "desc": "The first production series, longer than the original prototype and with more powerful Dart engines. The prototype, G-AMAV, flew from Brooklands on 28th August 1950, and regular BEA service started on 18th April 1953. A total of 287 were built, far more than any other series. Capital Airlines and Trans-Canada Air Lines both bought large fleets, and each customer's aircraft had its own type number."
+    },
+    {
+      "code": "Type 800",
+      "desc": "A stretched version made mainly for BEA, which wanted more seats for its busiest short routes. The cabin was lengthened but the range was shorter than the 700's. Vickers built 67. Many went to British independent airlines when BEA had finished with them, and several are preserved, including G-APIM at Brooklands Museum, close to where it was built."
+    },
+    {
+      "code": "Type 810",
+      "desc": "The final and heaviest series, with the stretched fuselage of the Type 800, a stronger structure and Dart 525 engines of 1,990 hp each. It was sold to airlines that needed more range and speed, including Lufthansa, All Nippon Airways, Pakistan International, Cubana and VASP of Brazil. Vickers built 84, and China's CAAC was among the last customers before production ended in the early 1960s."
+    }
+  ],
+  "operators": [
+    {
+      "name": "British European Airways",
+      "role": "Launch Operator",
+      "status": "Retired",
+      "since": "1950",
+      "fleetSize": "77 at peak",
+      "homeBase": "London"
+    },
+    {
+      "name": "Capital Airlines",
+      "role": "Largest US Operator",
+      "status": "Retired",
+      "fleetSize": "60 ordered",
+      "homeBase": "Washington, D.C., United States"
+    },
+    {
+      "name": "Trans-Canada Air Lines / Air Canada",
+      "role": "First Turboprop Operator in North America",
+      "status": "Retired",
+      "since": "1955",
+      "fleetSize": "51; retired by 1974",
+      "homeBase": "Montreal, Canada"
+    },
+    {
+      "name": "Trans Australia Airlines",
+      "role": "Early Export Customer",
+      "status": "Retired",
+      "since": "1954",
+      "fleetSize": "Type 720 aircraft from 1954",
+      "homeBase": "Melbourne, Australia"
+    },
+    {
+      "name": "Air France and Aer Lingus",
+      "role": "First Export Customers",
+      "status": "Retired",
+      "fleetSize": "Ordered after BEA's first results in the early 1950s",
+      "homeBase": "Paris and Dublin"
+    },
+    {
+      "name": "Air Rhodesia",
+      "role": "Operator in Southern Africa",
+      "status": "Retired",
+      "fleetSize": "Lost two to missiles in 1978 and 1979",
+      "homeBase": "Salisbury, Rhodesia"
+    },
+    {
+      "name": "Lufthansa, All Nippon Airways, Pakistan International, Cubana, Ghana Airways and VASP",
+      "role": "Type 800 and 810 Customers",
+      "status": "Retired",
+      "fleetSize": "Part of the 84 Type 810s built"
+    },
+    {
+      "name": "CAAC",
+      "role": "Type 810 Customer",
+      "status": "Retired",
+      "fleetSize": "One is preserved in Beijing",
+      "homeBase": "Beijing, China"
+    },
+    {
+      "name": "British World Airlines",
+      "role": "Last UK Passenger Operator",
+      "status": "Retired",
+      "fleetSize": "Last passenger flight on 18th April 1996",
+      "homeBase": "Southend, UK"
+    },
+    {
+      "name": "Global Airways",
+      "role": "Last Operator",
+      "status": "Retired",
+      "fleetSize": "9Q-COD, thought to have flown last in January 2009",
+      "homeBase": "Kinshasa, DR Congo"
+    },
+    {
+      "name": "More than 50 other operators",
+      "role": "Airlines, Governments and Air Forces",
+      "status": "Retired",
+      "fleetSize": "Over 60 operators in 40 countries in total"
+    }
+  ],
+  "survivors": {
+    "intro": "More than 20 Viscounts are preserved around the world, and none of them is airworthy.",
+    "airframes": [
+      {
+        "serial": "G-ALWF",
+        "location": "Duxford Aviation Society, IWM Duxford",
+        "place": "Duxford, Cambridgeshire, England",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A BEA Type 701.",
+        "featured": true,
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "G-APIM",
+        "location": "Brooklands Museum",
+        "place": "Weybridge, Surrey, England",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Type 806, displayed at the home of Vickers.",
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "G-AMOG",
+        "location": "National Museum of Flight",
+        "place": "East Fortune, Scotland",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A BEA Type 701.",
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "F-BGNR",
+        "location": "Midland Air Museum",
+        "place": "Coventry, England",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Type 708, first flown by Air France.",
+        "countryCode": "gb",
+        "country": "United Kingdom"
+      },
+      {
+        "serial": "CF-THI",
+        "location": "Canada Aviation and Space Museum",
+        "place": "Ottawa, Ontario, Canada",
+        "url": "https://ingeniumcanada.org/artifact/vickers-757-viscount",
+        "note": "A Type 757 flown by Trans-Canada Air Lines.",
+        "countryCode": "ca",
+        "country": "Canada"
+      },
+      {
+        "serial": "CF-THS",
+        "location": "Royal Aviation Museum of Western Canada",
+        "place": "Winnipeg, Manitoba, Canada",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Trans-Canada Air Lines Type 757.",
+        "countryCode": "ca",
+        "country": "Canada"
+      },
+      {
+        "serial": "N22SN",
+        "location": "Pima Air & Space Museum",
+        "place": "Tucson, Arizona, United States",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Viscount that ended its career in private use.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "VH-TVR",
+        "location": "Moorabbin Air Museum",
+        "place": "Melbourne, Australia",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Type 818.",
+        "countryCode": "au",
+        "country": "Australia"
+      },
+      {
+        "serial": "ZK-BRF",
+        "location": "Ferrymead Heritage Park",
+        "place": "Christchurch, New Zealand",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Type 807 flown by New Zealand's National Airways Corporation.",
+        "countryCode": "nz",
+        "country": "New Zealand"
+      },
+      {
+        "serial": "50258",
+        "location": "Beijing Air and Space Museum",
+        "place": "Beijing, China",
+        "url": "https://en.wikipedia.org/wiki/Vickers_Viscount",
+        "note": "A Type 843 from the Chinese fleet.",
+        "countryCode": "cn",
+        "country": "China"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "VISC",
+    "howToFind": "The Viscount no longer flies, so it will not appear on a tracker. The easiest ones to visit in the UK are G-ALWF at Duxford and G-APIM at Brooklands."
+  },
+  "lastUpdated": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "change": "New entry for the Vickers Viscount, the first turboprop airliner - the 1950 Paris flight, the race to New Zealand, the big North American orders and where to see one.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Viscount",
+    "Vickers",
+    "turboprop",
+    "Rolls-Royce Dart",
+    "BEA",
+    "Type 700",
+    "Type 800",
+    "Type 810",
+    "G-AHRF",
+    "Capital Airlines"
+  ],
+  "article": {
+    "overview": [
+      "The Vickers Viscount is a British four-engine, medium-range airliner powered by Rolls-Royce Dart turboprops. It first flew on 16th July 1948 and was the first turbine-powered aircraft of any kind to carry paying passengers on a scheduled service. {{ref:wiki-viscount}}",
+      "Vickers built 445 and sold them to over 60 operators in 40 countries. British European Airways had 77 at its peak. The last one is thought to have flown in the Democratic Republic of the Congo in January 2009. {{ref:wiki-viscount}} {{ref:bae-viscount}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins in the Brabazon Committee",
+        "paragraphs": [
+          "In 1943 the Brabazon Committee set out the airliners that Britain would need after the war. One was a small pressurised aircraft for European routes. Vickers argued for the new turboprop engine, in which a gas turbine drives a propeller, and the committee split the requirement so that one design could use it. Vickers was chosen to build that one in April 1945. {{ref:wiki-viscount}}",
+          "The first drawings showed 24 seats, and British European Airways asked for 32. The prototype, G-AHRF, took off from Wisley on 16th July 1948 with Vickers' chief test pilot, Joseph 'Mutt' Summers, at the controls. BEA thought the 32-seat aircraft was too small to make money. Rolls-Royce found more power from the Dart, which let Vickers stretch the design into the Type 700, and BEA ordered 20 in August 1950. {{ref:wiki-viscount}}"
+        ]
+      },
+      {
+        "heading": "29th July 1950: the First Turboprop Service",
+        "paragraphs": [
+          "G-AHRF received its full Certificate of Airworthiness on 27th July 1950. Two days later BEA used it to fly 14 paying passengers from Northolt, in west London, to Le Bourget in Paris. BEA ran the prototype on trial services for a short time and then waited for the larger production aircraft. Regular Viscount flights began on 18th April 1953, on a route from London to Rome, Athens and Nicosia. {{ref:wiki-viscount}} {{ref:migflug-viscount}}",
+          "The Dart ran more smoothly than a piston engine, and the cabin was pressurised so that the Viscount could cruise above much of the bad weather. The oval windows were unusually large, at 19 by 26 inches. {{ref:wiki-viscount}}"
+        ]
+      },
+      {
+        "heading": "The 1953 Race to New Zealand",
+        "paragraphs": [
+          "In October 1953 BEA and Vickers entered the Type 700 prototype, G-AMAV, in the London to Christchurch air race. It covered the distance in 40 hours 41 minutes of flying time at an average of about 320 mph, the fastest time of any transport aircraft in the race. {{ref:wiki-viscount}}",
+          "It reached Christchurch nine hours before its main rival, a KLM Douglas DC-6A. The transport section was decided on handicap, though, and KLM was given the prize. {{ref:wiki-viscount}}"
+        ]
+      },
+      {
+        "heading": "Selling to North America",
+        "paragraphs": [
+          "Trans-Canada Air Lines asked for changes to suit cold weather and North American airports, then bought 51. Its first was delivered on 6th December 1954, and the airline started the first turboprop service in North America in 1955. {{ref:wiki-viscount}} {{ref:ingenium-viscount}}",
+          "Capital Airlines of Washington, D.C. ordered 60, which was Britain's largest export order at the time. Its Viscounts had flown more than 350,000 hours by 1958. Howard Hughes tried the aircraft himself and bought 15 in 1957. In all, 147 of the 445 Viscounts built went to North America. {{ref:wiki-viscount}} {{ref:bae-viscount}} {{ref:migflug-viscount}}"
+        ]
+      },
+      {
+        "heading": "The Air Rhodesia Shootdowns",
+        "paragraphs": [
+          "On 3rd September 1978, during the Rhodesian Bush War, Air Rhodesia Flight 825 left Kariba for Salisbury with 52 passengers and four crew, most of them going home from holiday. About five minutes after take-off a Strela-2 missile fired by ZIPRA guerrillas hit the right wing. Captain John Hood tried to land in a cotton field, but the Viscount struck a ditch and broke up. The crash killed 38 people, including both pilots. {{ref:wiki-rh825}}",
+          "Guerrillas reached the wreck soon afterwards and killed 10 of the 18 survivors. Eight people lived, five of whom had gone to look for water and three who hid in the bush. Joshua Nkomo, the ZIPRA leader, claimed responsibility for the shootdown in a BBC interview but denied that his men had killed survivors. Peace talks were suspended, and Rhodesian forces attacked guerrilla camps in Mozambique and Zambia in the following weeks. {{ref:wiki-rh825}}",
+          "On 12th February 1979 ZIPRA shot down a second Viscount, Flight 827, and nobody survived. Air Rhodesia then shielded the engine exhausts and coated the undersides of its remaining aircraft to hide them from heat-seeking missiles, and lost no more. {{ref:wiki-rh825}}"
+        ]
+      },
+      {
+        "heading": "Retirement & Preserved Aircraft",
+        "paragraphs": [
+          "Jets replaced the Viscount on the main routes in the 1960s, and it moved to smaller airlines, charter work and freight. Air Canada had stopped using it by 1974. British World Airlines flew the last passenger service in the UK on 18th April 1996, 43 years to the day after BEA's first regular service. {{ref:wiki-viscount}}",
+          "A few carried on in Africa. The last airworthy example, 9Q-COD of Global Airways, is thought to have made its final flight in January 2009. More than 20 are preserved, including BEA's G-ALWF at Duxford and G-APIM at Brooklands. {{ref:wiki-viscount}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-viscount",
+      "name": "Vickers Viscount",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vickers_Viscount"
+    },
+    {
+      "id": "bae-viscount",
+      "name": "Vickers Viscount",
+      "publisher": "BAE Systems Heritage",
+      "url": "https://www.baesystems.com/heritage/page/vickers-viscount"
+    },
+    {
+      "id": "migflug-viscount",
+      "name": "Vickers Viscount",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/vickers-viscount/"
+    },
+    {
+      "id": "ingenium-viscount",
+      "name": "Vickers 757 Viscount",
+      "publisher": "Ingenium Canada",
+      "url": "https://ingeniumcanada.org/artifact/vickers-757-viscount"
+    },
+    {
+      "id": "wiki-rh825",
+      "name": "Air Rhodesia Flight 825",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Air_Rhodesia_Flight_825"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Vickers Viscount - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vickers_Viscount"
+    },
+    {
+      "name": "Vickers Viscount - BAE Systems Heritage",
+      "url": "https://www.baesystems.com/heritage/page/vickers-viscount"
+    },
+    {
+      "name": "Vickers Viscount - MiGFlug",
+      "url": "https://migflug.com/aircraft/vickers-viscount/"
+    },
+    {
+      "name": "Vickers 757 Viscount - Ingenium Canada",
+      "url": "https://ingeniumcanada.org/artifact/vickers-757-viscount"
+    },
+    {
+      "name": "Air Rhodesia Flight 825 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Air_Rhodesia_Flight_825"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1950-07-29",
+      "title": "First scheduled turboprop service",
+      "tag": "First",
+      "summary": "BEA flew 14 paying passengers from Northolt to Paris Le Bourget in the prototype G-AHRF.",
+      "source": "https://en.wikipedia.org/wiki/Vickers_Viscount"
+    },
+    {
+      "date": "1954-10-31",
+      "title": "Trans Australia Airlines training flight, Mangalore",
+      "tag": "Crash on take-off",
+      "summary": "VH-TVA crashed after an engine failure on take-off during training at Mangalore, Victoria. Three of the eight crew died.",
+      "fatalities": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_accidents_and_incidents_involving_the_Vickers_Viscount"
+    },
+    {
+      "date": "1956-07-09",
+      "title": "Trans-Canada Air Lines, Flat Rock, Michigan",
+      "tag": "Propeller failure",
+      "summary": "A propeller came loose in flight and struck the cabin, killing one passenger. The crew landed safely.",
+      "fatalities": 1,
+      "source": "https://aviation-safety.net/asndb/type/VISC"
+    },
+    {
+      "date": "1958-11-01",
+      "title": "Cubana Viscount hijacking",
+      "tag": "Hijacking",
+      "summary": "Armed supporters of the 26th of July Movement hijacked the Viscount and it crash-landed in the sea off Cuba. Reports say that 17 of the 20 people aboard died.",
+      "fatalities": 17,
+      "source": "https://en.wikipedia.org/wiki/Vickers_Viscount"
+    },
+    {
+      "date": "1959-05-12",
+      "title": "Capital Airlines, Chase, Maryland",
+      "tag": "In-flight break-up",
+      "summary": "The Viscount crashed at Chase, near Baltimore, killing all 31 people aboard.",
+      "fatalities": 31,
+      "source": "https://aviation-safety.net/asndb/type/VISC"
+    },
+    {
+      "date": "1960-01-18",
+      "title": "Capital Airlines Flight 20, Virginia",
+      "tag": "Engine failure",
+      "summary": "The Viscount crashed at Charles City, Virginia, and everyone aboard was killed. The FAA still uses the accident as a case study.",
+      "source": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N7462"
+    },
+    {
+      "date": "1978-09-03",
+      "title": "Air Rhodesia Flight 825",
+      "tag": "Missile strike",
+      "summary": "A Strela-2 missile hit the Viscount after take-off from Kariba. The crash killed 38 people, and guerrillas killed 10 of the survivors.",
+      "fatalities": 48,
+      "source": "https://en.wikipedia.org/wiki/Air_Rhodesia_Flight_825"
+    },
+    {
+      "date": "1979-02-12",
+      "title": "Air Rhodesia Flight 827",
+      "tag": "Missile strike",
+      "summary": "ZIPRA guerrillas shot down a second Air Rhodesia Viscount on the way from Kariba to Salisbury. There were no survivors.",
+      "source": "https://en.wikipedia.org/wiki/Air_Rhodesia_Flight_825"
+    }
+  ]
+}

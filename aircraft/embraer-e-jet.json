@@ -1,0 +1,395 @@
+{
+  "name": "Embraer E-Jet",
+  "fullName": "Embraer E-Jet Family (E170 / E175 / E190 / E195)",
+  "manufacturer": "Embraer",
+  "originCountry": {
+    "name": "Brazil",
+    "code": "br"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Regional Jet Airliner",
+  "tagline": "The Embraer E-Jet is a family of twin-engine regional airliners built in Brazil in four sizes, the E170, E175, E190 and E195. It first flew on 19th February 2002, seats between 66 and 124 passengers, and the E175 is still in production for US regional airlines.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": true,
+  "quickFacts": [
+    "On 11th November 2018 an Air Astana E190 took off from Portugal with its aileron cables fitted the wrong way round, and the crew landed it after about 90 minutes with two F-16s alongside.",
+    "An Airlink E190 flew the first scheduled airline service to the island of Saint Helena on 14th October 2017.",
+    "The longest E190 flight was 2,694 nmi (3,100 mi), flown by JetBlue from Anchorage to Buffalo on 6th November 2008.",
+    "The cabin has two seats either side of the aisle, so there are no middle seats.",
+    "US airlines still buy the first-generation E175 because the newer E175-E2 is too heavy for the limits in their pilots' contracts.",
+    "The fleet passed 25 million flight hours in December 2018."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the E175 with the extended wingtips fitted from 2014. Embraer quotes the maximum speed as Mach 0.82, and the knots and mph figures assume a standard atmosphere at 35,000 ft, so they are approximate. Number built is first-generation E-Jet deliveries to the third quarter of 2026 (191 E170, 840 E175, 568 E190 and 172 E195) and does not include the E2. The unit cost comes from Republic Airways' December 2018 order for 100 E175s, worth $4.69 billion at list prices, adjusted with US CPI-U (2018 annual average 251.107 to October 2026, 337.511). Airlines normally pay well below list price.",
+    "maxSpeed": {
+      "mph": 544,
+      "text": "~473 kn (~544 mph / 876 km/h)"
+    },
+    "range": {
+      "miles": 2532,
+      "text": "2,532 mi (4,074 km, 2,200 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 41000,
+      "text": "41,000 ft (12,500 m)"
+    },
+    "wingspan": {
+      "ft": 94,
+      "text": "94 ft 0 in (28.65 m)"
+    },
+    "length": {
+      "ft": 103.92,
+      "text": "103 ft 11 in (31.67 m)"
+    },
+    "height": {
+      "ft": 32.33,
+      "text": "32 ft 4 in (9.86 m)"
+    },
+    "weight": "empty: 48,259 lb (21,890 kg); MTOW: 89,000 lb (40,370 kg)",
+    "engines": "2 x General Electric CF34-8E turbofans, 14,200 lbf each",
+    "crew": "2 pilots",
+    "capacity": "76 passengers in two classes, 88 maximum",
+    "firstFlight": {
+      "date": "2002-02-19",
+      "year": 2002
+    },
+    "serviceEntryDate": "2004-03-17",
+    "retiredDate": null,
+    "numberBuilt": 1771,
+    "unitCost": {
+      "usd": 63000000,
+      "text": "$63M in 2026 dollars (CPI-adjusted, 2018 E175 list price)",
+      "inflationText": "Listed at $46.9M (2018)"
+    }
+  },
+  "variants": [
+    {
+      "code": "E170",
+      "desc": "The original and smallest E-Jet, first flown on 19th February 2002 and certified in Brazil, Europe and the US in February 2004. It typically seats 66 passengers, with a maximum of 78, and uses two General Electric CF34-8E engines. LOT Polish Airlines flew the first commercial service on 17th March 2004. Embraer delivered 191 and left this size out of the later E2 range."
+    },
+    {
+      "code": "E175",
+      "desc": "A stretched E170 that first flew in June 2003 and entered service with Air Canada in July 2005. It typically seats 76, with a maximum of 88. Extended wingtips introduced in 2014 took the span from 26 m to 28.65 m. It is the best-selling E-Jet, with 1,003 ordered and 840 delivered by the third quarter of 2026, most of them flying for US regional airlines."
+    },
+    {
+      "code": "E190",
+      "desc": "A larger E-Jet with a longer fuselage and more powerful General Electric CF34-10E engines of about 20,000 lbf each. It first flew on 12th March 2004, and JetBlue took its first aircraft in 2005. It typically seats 96, with a maximum of 114. All 568 ordered have been delivered. A converted freighter, the E190F, entered service with Bridges Air Cargo in March 2026."
+    },
+    {
+      "code": "E195",
+      "desc": "The longest first-generation E-Jet, first flown on 7th December 2004. It typically seats 100 passengers, with a maximum of 124, and shares its CF34-10E engines with the E190. The British airline Flybe put it into service on 22nd September 2006. Embraer delivered 172, and Brazil's Azul became the largest operator. Plans for a freighter conversion were dropped in July 2026."
+    },
+    {
+      "code": "Lineage 1000",
+      "desc": "A business jet based on the E190, announced on 2nd May 2006 and certified by the FAA on 7th January 2009. It has a range of up to 4,200 nmi, almost double that of the E175 airliner, and the cabin can be laid out for up to 19 passengers. Embraer handed over the first two aircraft in December 2008."
+    },
+    {
+      "code": "E-Jet E2",
+      "desc": "The second generation, announced in November 2011, with Pratt & Whitney PW1000G geared turbofans. The E190-E2 was certified on 28th February 2018, and the larger E195-E2 seats between 120 and 146. The E175-E2 programme has been paused because it is too heavy for US regional contracts. The 2,000th E-Jet of either generation was an E195-E2 delivered to Azul in September 2026."
+    }
+  ],
+  "operators": [
+    {
+      "name": "SkyWest Airlines",
+      "role": "Largest Operator (E175)",
+      "status": "In Service",
+      "fleetSize": "263 (June 2025)"
+    },
+    {
+      "name": "Republic Airways",
+      "role": "E170 and E175 Operator",
+      "status": "In Service",
+      "fleetSize": "208 (June 2025)"
+    },
+    {
+      "name": "Envoy Air",
+      "role": "E170 and E175 Operator, for American Airlines",
+      "status": "In Service",
+      "fleetSize": "152 (June 2025)"
+    },
+    {
+      "name": "Alliance Airlines",
+      "role": "Largest E190 Operator",
+      "status": "In Service",
+      "fleetSize": "64 E190 (June 2025)"
+    },
+    {
+      "name": "Azul Brazilian Airlines",
+      "role": "Largest E195 Operator",
+      "status": "In Service",
+      "fleetSize": "45 E195 (June 2025)"
+    },
+    {
+      "name": "Aeroméxico Connect",
+      "role": "E190 Operator",
+      "status": "In Service",
+      "fleetSize": "37 E190 (June 2025)"
+    },
+    {
+      "name": "Tianjin Airlines",
+      "role": "E190 and E195 Operator",
+      "status": "In Service",
+      "fleetSize": "52 (35 E190 and 17 E195, June 2025)"
+    },
+    {
+      "name": "Airlink",
+      "role": "E190 Operator",
+      "status": "In Service",
+      "fleetSize": "29 E190 (June 2025)"
+    },
+    {
+      "name": "KLM Cityhopper",
+      "role": "E190 Operator",
+      "status": "In Service",
+      "fleetSize": "28 E190 (June 2025)"
+    },
+    {
+      "name": "BA CityFlyer",
+      "role": "E190 Operator",
+      "status": "In Service",
+      "fleetSize": "21 E190 (June 2025)"
+    },
+    {
+      "name": "LOT Polish Airlines",
+      "role": "Launch Operator",
+      "status": "In Service",
+      "since": "2004",
+      "fleetSize": "First E-Jet service on 17th March 2004; 16 E195 (June 2025)"
+    },
+    {
+      "name": "Austrian Airlines and Air Dolomiti",
+      "role": "E195 Operators",
+      "status": "In Service",
+      "fleetSize": "34 E195 (17 each, June 2025)"
+    },
+    {
+      "name": "Air Canada",
+      "role": "First E175 Operator",
+      "status": "Retired",
+      "since": "2005",
+      "fleetSize": "45 E190; retired in May 2020"
+    },
+    {
+      "name": "American Airlines",
+      "role": "Former E190 Operator",
+      "status": "Retired",
+      "fleetSize": "Retired its E190s in 2020; E175s still fly for it with regional partners"
+    },
+    {
+      "name": "Flybe",
+      "role": "First E195 Operator",
+      "status": "Retired",
+      "since": "2006",
+      "fleetSize": "First E195 service on 22nd September 2006"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "E170 (E170); E75S / E75L (E175); E190 (E190); E195 (E195)",
+    "howToFind": "Filter by E75L to see hundreds of E175s flying US domestic routes for SkyWest, Republic and Envoy. In Europe, E190s are easy to find with BA CityFlyer from London City and with KLM Cityhopper from Amsterdam."
+  },
+  "lastUpdated": "2026-12-30",
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "change": "Added the Embraer E-Jet family - specs, all four sizes plus the E2, the big operators, and the stories of Air Astana 1388 and Azerbaijan Airlines 8243.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "E-Jet",
+    "E170",
+    "E175",
+    "E190",
+    "E195",
+    "ERJ-170",
+    "ERJ-190",
+    "E75L",
+    "Lineage 1000",
+    "E2"
+  ],
+  "article": {
+    "overview": [
+      "The Embraer E-Jet is a family of four-abreast, twin-engine regional airliners built by the Brazilian manufacturer Embraer. The four models, the E170, E175, E190 and E195, seat between 66 and 124 passengers. The first prototype flew on 19th February 2002, and LOT Polish Airlines flew the first passengers on 17th March 2004. {{ref:wiki-ejet}}",
+      "Embraer had delivered 1,771 first-generation aircraft by the third quarter of 2026. The E175 is the only one with orders still to fill, nearly all of them for airlines in the United States, while the E190 and E195 have been replaced in production by the E2 versions. {{ref:wiki-ejet}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & Launch",
+        "paragraphs": [
+          "Embraer's first jet airliner, the ERJ family, sold well enough in the 1990s that the company decided it could not depend on one product line. It revealed plans for a larger aircraft in early 1997 and launched it at the Paris Air Show on 14th June 1999. The launch customers were the French airline Régional, with 10 firm orders for the E170, and the Swiss airline Crossair, with 30 E170s and 30 E190s. {{ref:wiki-ejet}}",
+          "The prototype, PP-XJE, flew on 19th February 2002. Brazilian, European and American certification for the E170 followed together in February 2004, and LOT put it into service the next month. The E175 started with Air Canada in July 2005, JetBlue took its first E190 the same year, and Flybe introduced the E195 on 22nd September 2006. Embraer delivered the 1,000th E-Jet on 13th September 2013. {{ref:wiki-ejet}}"
+        ]
+      },
+      {
+        "heading": "Design & the Double-Bubble Cabin",
+        "paragraphs": [
+          "The fuselage cross-section is made from two overlapping circles, known as a double bubble, which gives the cabin enough height to stand up in. Seats are arranged two either side of the aisle, so nobody has a middle seat. {{ref:wiki-ejet}}",
+          "All four models have fly-by-wire controls, the same Honeywell Primus Epic cockpit and a common pilot type rating. The E170 and E175 use General Electric CF34-8E engines, and the longer E190 and E195 use the more powerful CF34-10E. JetBlue flew an E190 2,694 nmi from Anchorage to Buffalo on 6th November 2008, the longest flight recorded for the model. {{ref:wiki-ejet}}"
+        ]
+      },
+      {
+        "heading": "Scope Clauses & the E175",
+        "paragraphs": [
+          "The E175 owes its long production run to American labour contracts. Pilots at the large US airlines have agreements, called scope clauses, that limit the seats and weight of aircraft flown for them by regional partners. The usual ceiling is 76 seats, which is how most US E175s are fitted out. {{ref:wiki-ejet}}",
+          "Embraer's replacement, the E175-E2, has bigger geared engines and weighs too much for those limits, so US airlines could not order it for their regional partners and Embraer paused the programme. They kept buying the older aircraft instead. Republic Airways ordered 100 in December 2018, a deal worth $4.69 billion at list prices. In June 2025 SkyWest, Republic and Envoy had 623 E-Jets between them. {{ref:wiki-ejet}} {{ref:defensedaily-republic}}"
+        ]
+      },
+      {
+        "heading": "Air Astana 1388: Crossed Controls",
+        "paragraphs": [
+          "On 11th November 2018 an Air Astana E190 left Alverca, near Lisbon, for its flight home after heavy maintenance. Captain Vyacheslav Aushev, first officers Bauyrzhan Karasholakov and Sergey Sokolov and three technicians were aboard. They took off at 13:31 into cloud and poor visibility, and found that the aircraft would not respond properly to roll commands. It rolled and dived several times, and the crew asked for a heading to the sea in case they had to ditch. {{ref:wiki-astana}}",
+          "They switched the flight controls to direct mode, which made pitch and yaw easier to manage. Two Portuguese F-16s from Monte Real, led by Lieutenant Colonel Nuno Monteiro da Silva, guided them to the air base at Beja. After two failed approaches the first officers swapped seats, and on the third attempt the aircraft came down on the left-hand runway instead of the right-hand one they had been aiming for. Everyone survived, with one person injured. {{ref:wiki-astana}}",
+          "Investigators found that the aileron cables had been installed incorrectly during the maintenance, which reversed the ailerons. A flight control warning had appeared twice in October, before the aircraft was released. The report criticised the manufacturer's maintenance instructions, the authorities overseeing the work and the crew's pre-flight control check, which had not caught the fault. The airframe was bent beyond repair and was scrapped. {{ref:wiki-astana}}"
+        ]
+      },
+      {
+        "heading": "Azerbaijan Airlines 8243",
+        "paragraphs": [
+          "On 25th December 2024 an Azerbaijan Airlines E190 flying from Baku to Grozny was hit by fragments from an air defence missile over Russia. The crew had already lost GPS navigation as they neared Grozny. They reported a control failure at 09:16 and the loss of the hydraulics six minutes later, then crossed the Caspian Sea to Aktau in Kazakhstan with very little control. The E190 crashed about 3 km from the airport at 10:30. Of the 67 people aboard, 38 died, including captain Igor Kshnyakin and first officer Aleksandr Kalyaninov, and 29 survived. {{ref:wiki-azal}}",
+          "Kazakhstan's preliminary report in February 2025 said that outside objects had pierced the fuselage and tail and that all hydraulic power was lost. President Putin apologised three days after the crash without accepting responsibility, and on 9th October 2025 said a Russian missile had brought the aircraft down by accident. On 15th April 2026 the two governments announced a settlement with compensation, and their joint statement described an unintentional air defence strike. {{ref:wiki-azal}}"
+        ]
+      },
+      {
+        "heading": "Current Status & Outlook",
+        "paragraphs": [
+          "The first-generation order book had 163 aircraft left to deliver in the third quarter of 2026, all of them E175s. Outside the US, Australia's Alliance Airlines had built up a fleet of 64 by June 2025, and South Africa's Airlink had 29. Airlink used one to open the first scheduled air service to Saint Helena, in the South Atlantic, on 14th October 2017. {{ref:wiki-ejet}}",
+          "Some large airlines have already moved on. Air Canada retired its 45 E190s in May 2020, and American Airlines retired its own the same year. The first converted freighter, an E190F, entered service with Bridges Air Cargo in March 2026, but the matching E195 conversion was dropped that July. {{ref:wiki-ejet}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-ejet",
+      "name": "Embraer E-Jet family",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "id": "defensedaily-republic",
+      "name": "Embraer and Republic Airways Firm Up Order for 100 E175s",
+      "publisher": "Defense Daily",
+      "url": "https://www.defensedaily.com/press-releases/embraer-and-republic-airways-firm-up-order-for-100-e175s/"
+    },
+    {
+      "id": "wiki-astana",
+      "name": "Air Astana Flight 1388",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Air_Astana_Flight_1388"
+    },
+    {
+      "id": "wiki-azal",
+      "name": "Azerbaijan Airlines Flight 8243",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Embraer E-Jet family - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "name": "Embraer and Republic Airways Firm Up Order for 100 E175s - Defense Daily",
+      "url": "https://www.defensedaily.com/press-releases/embraer-and-republic-airways-firm-up-order-for-100-e175s/"
+    },
+    {
+      "name": "Air Astana Flight 1388 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Air_Astana_Flight_1388"
+    },
+    {
+      "name": "Azerbaijan Airlines Flight 8243 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "2007-07-17",
+      "title": "Aero República Flight 7330, Santa Marta",
+      "tag": "Runway overrun",
+      "summary": "The E190 ran off the runway while landing at Santa Marta, Colombia. All 60 people aboard got out, but the aircraft was written off.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2010-08-24",
+      "title": "Henan Airlines Flight 8387, Yichun",
+      "tag": "Crash on approach",
+      "summary": "The E190 crash-landed about 1 km short of the runway in low visibility at Yichun, China, killing 44 people. The crew had not followed low-visibility procedures.",
+      "fatalities": 44,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2011-09-16",
+      "title": "TAME E190, Quito",
+      "tag": "Runway overrun",
+      "summary": "After a flap malfunction the E190 overran the runway at Quito, Ecuador. Eleven of the 103 people aboard had minor injuries and the aircraft was written off.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2012-06-29",
+      "title": "Tianjin Airlines Flight 7554, Hotan",
+      "tag": "Attempted hijacking",
+      "summary": "Hijackers carrying explosives tried to take over the E190 after it left Hotan, China, and were overpowered. Two of the hijackers later died. No passengers were killed.",
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2013-11-29",
+      "title": "LAM Mozambique Flight 470, Namibia",
+      "tag": "Deliberate act",
+      "summary": "The E190 crashed in Namibia, killing all 33 people aboard. It was found to have been a deliberate act by the pilot.",
+      "fatalities": 33,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2018-07-31",
+      "title": "Aeroméxico Connect Flight 2431, Durango",
+      "tag": "Windshear",
+      "summary": "The E190 lost speed and lift in low-level windshear just after take-off from Durango, Mexico, and was destroyed by fire. Everyone aboard survived.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2018-11-11",
+      "title": "Air Astana Flight 1388, Portugal",
+      "tag": "Maintenance error",
+      "summary": "Incorrectly fitted aileron cables left the E190 barely controllable after it took off from Alverca. The crew landed at Beja after about 90 minutes with an escort of F-16s. One of the six people aboard was injured and the aircraft was scrapped.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Air_Astana_Flight_1388"
+    },
+    {
+      "date": "2023-10-22",
+      "title": "Horizon Air Flight 2059, Portland",
+      "tag": "In-flight interference",
+      "summary": "An off-duty pilot in the cockpit jump seat tried to cut the fuel to both engines of the E175. The crew overpowered him and landed at Portland, Oregon.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2024-02-18",
+      "title": "Air Serbia Flight 324, Belgrade",
+      "tag": "Runway overrun on take-off",
+      "summary": "The E195, leased from Marathon Airlines, ran off the end of the runway on take-off and hit an antenna. There were no casualties, but the aircraft was written off.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    },
+    {
+      "date": "2024-12-25",
+      "title": "Azerbaijan Airlines Flight 8243, Aktau",
+      "tag": "Missile strike",
+      "summary": "The E190 was hit by fragments of a Russian air defence missile near Grozny, lost its hydraulics and crashed near Aktau, Kazakhstan. Of the 67 people aboard, 38 died.",
+      "fatalities": 38,
+      "source": "https://en.wikipedia.org/wiki/Azerbaijan_Airlines_Flight_8243"
+    },
+    {
+      "date": "2025-11-26",
+      "title": "LOT Flight 771, Vilnius",
+      "tag": "Taxiway excursion",
+      "summary": "The aircraft slid off the taxiway after landing at Vilnius, Lithuania, and the airport was closed while it was recovered.",
+      "source": "https://en.wikipedia.org/wiki/Embraer_E-Jet_family"
+    }
+  ]
+}

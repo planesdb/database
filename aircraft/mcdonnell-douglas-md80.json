@@ -1,0 +1,397 @@
+{
+  "name": "MD-80",
+  "fullName": "McDonnell Douglas MD-80",
+  "manufacturer": "McDonnell Douglas (later Boeing)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "cargo"
+  ],
+  "role": "Narrow-Body Jet Airliner",
+  "tagline": "The McDonnell Douglas MD-80 is an American twin-engine airliner, a stretched and re-engined development of the DC-9 that entered service with Swissair in October 1980. McDonnell Douglas and later Boeing delivered 1,191 up to 1999, and a small number still fly, many of them as freighters.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "All 129 people aboard an SAS MD-81 survived in December 1991 when both engines failed after take-off and the crew put it down in a field at Gottröra, Sweden.",
+    "An MD-80 with an experimental propfan engine crossed the Atlantic in 1988 and flew every day of the Farnborough Air Show.",
+    "Pilots and enthusiasts nicknamed it the 'Mad Dog', while American Airlines called it the Super 80.",
+    "MD-82s were also assembled under licence in Shanghai from 1986.",
+    "The last MD-80 built was an MD-83 for TWA, delivered in December 1999.",
+    "The loss of Alaska Airlines Flight 261 in 2000 was traced to a single worn nut on the tail's trim jackscrew, which had no backup."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the MD-83. Maximum speed is the maximum cruise speed. The empty weight is the published range across the MD-81, MD-82, MD-83 and MD-88. Number built is 132 MD-81, 569 MD-82 (including 30 MD-82T), 265 MD-83, 75 MD-87 and 150 MD-88. No price from the manufacturer was found. The unit cost is the $48.5M (1990) quoted by AeroCorner, and Aerospaceweb gives an undated $41.5M to $48.5M. It has been adjusted with US CPI-U (1990 annual average 130.7 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 543,
+      "text": "472 kn (543 mph / 874 km/h)"
+    },
+    "cruiseSpeed": "504 mph (811 km/h), Mach 0.76 long-range",
+    "range": {
+      "miles": 2934,
+      "text": "2,934 mi (4,723 km, 2,550 nmi) with 155 passengers"
+    },
+    "serviceCeiling": {
+      "ft": 37000,
+      "text": "37,000 ft (11,300 m)"
+    },
+    "wingspan": {
+      "ft": 107.67,
+      "text": "107 ft 8 in (32.8 m)"
+    },
+    "length": {
+      "ft": 147.83,
+      "text": "147 ft 10 in (45.1 m)"
+    },
+    "height": {
+      "ft": 29.58,
+      "text": "29 ft 7 in (9.0 m)"
+    },
+    "weight": "MTOW: 160,000 lb (72,575 kg); empty: 77,900-79,700 lb (35,335-36,150 kg)",
+    "engines": "2 x Pratt & Whitney JT8D-219 turbofans, 21,000 lbf each",
+    "crew": "2 pilots",
+    "capacity": "143 passengers in two classes, 155 in one class, 172 maximum",
+    "firstFlight": {
+      "date": "1979-10-18",
+      "year": 1979
+    },
+    "serviceEntryDate": "1980-10-10",
+    "retiredDate": null,
+    "numberBuilt": 1191,
+    "unitCost": {
+      "usd": 125000000,
+      "text": "Reported: ~$125M in 2026 dollars (unconfirmed)",
+      "inflationText": "Reported as $48.5M (1990, MD-83)"
+    }
+  },
+  "variants": [
+    {
+      "code": "MD-81",
+      "desc": "The first production model, launched in October 1977 as the DC-9 Super 80 and first flown on 18th October 1979. Its fuselage was 14 ft 3 in longer than the DC-9-50's and its wing was 28 percent larger. Swissair took the first delivery on 13th September 1980 and began services on 10th October. The factory at Long Beach built 132 before airlines moved on to the heavier versions."
+    },
+    {
+      "code": "MD-82",
+      "desc": "A version with more powerful JT8D engines for hot and high airports, launched on 16th April 1979 and first flown on 8th January 1981. Its maximum take-off weight of 149,500 lb gave a range of about 2,050 nmi with 155 passengers. It was the most numerous MD-80, with 569 built including 30 of the MD-82T, and was also assembled in Shanghai from November 1986."
+    },
+    {
+      "code": "MD-83",
+      "desc": "The long-range model, launched on 31st January 1983 and first flown on 17th December 1984. Extra fuel and JT8D-219 engines of 21,000 lbf raised the maximum take-off weight to 160,000 lb and the range to about 2,550 nmi with 155 passengers. A total of 265 were built. One of them, delivered to TWA in December 1999, was the last MD-80 of all."
+    },
+    {
+      "code": "MD-87",
+      "desc": "The short-fuselage model, 17 ft 4 in shorter than the rest of the family, launched in January 1985 and first flown on 4th December 1986. The shorter body gave the rudder less leverage, so the fin was extended to compensate. The FAA certified it on 21st October 1987, and 75 were built, making it the least common of the five main models."
+    },
+    {
+      "code": "MD-88",
+      "desc": "An updated MD-80 with electronic flight displays in place of most of the older cockpit instruments, launched on 23rd January 1986. It first flew on 15th August 1987 and was certified on 8th December that year. A total of 150 were built. Delta Air Lines was one of the last big passenger operators and flew it until 2nd June 2020."
+    },
+    {
+      "code": "Freighter conversions",
+      "desc": "Second-hand passenger aircraft rebuilt with a cargo door in the forward fuselage for carrying freight on the main deck. By August 2022 cargo airlines made up much of the active fleet, with Mexico's Aeronaves TSM operating 15 MD-80s and the US carriers Everts Air and USA Jet operating five each. The total in service with all operators had fallen to 116."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Aeronaves TSM",
+      "role": "Largest Remaining Operator, Cargo",
+      "status": "In Service",
+      "fleetSize": "15 (August 2022)",
+      "homeBase": "Saltillo, Mexico"
+    },
+    {
+      "name": "World Atlantic Airlines",
+      "role": "Charter Operator",
+      "status": "In Service",
+      "fleetSize": "9 (August 2022)",
+      "homeBase": "Miami, Florida"
+    },
+    {
+      "name": "LASER Airlines",
+      "role": "Passenger Operator",
+      "status": "In Service",
+      "fleetSize": "9 (August 2022)",
+      "homeBase": "Caracas, Venezuela"
+    },
+    {
+      "name": "Everts Air Cargo",
+      "role": "Cargo Operator",
+      "status": "In Service",
+      "fleetSize": "5 (August 2022)",
+      "homeBase": "Fairbanks, Alaska"
+    },
+    {
+      "name": "USA Jet Airlines",
+      "role": "Cargo Operator",
+      "status": "In Service",
+      "fleetSize": "5 (August 2022)",
+      "homeBase": "Detroit, Michigan"
+    },
+    {
+      "name": "American Airlines",
+      "role": "Former Operator (the 'Super 80')",
+      "status": "Retired",
+      "fleetSize": "Last flight on 4th September 2019",
+      "homeBase": "Dallas/Fort Worth International Airport"
+    },
+    {
+      "name": "Delta Air Lines",
+      "role": "Former MD-88 Operator",
+      "status": "Retired",
+      "fleetSize": "Last flight on 2nd June 2020",
+      "homeBase": "Hartsfield-Jackson Atlanta International Airport"
+    },
+    {
+      "name": "Alitalia",
+      "role": "Former MD-82 Operator",
+      "status": "Retired",
+      "since": "1983",
+      "fleetSize": "90 MD-82; retired in 2012"
+    },
+    {
+      "name": "Swissair",
+      "role": "Launch Customer",
+      "status": "Retired",
+      "since": "1980",
+      "fleetSize": "Launch order for 15 firm plus 5 options in October 1977",
+      "homeBase": "Zurich Airport"
+    },
+    {
+      "name": "Scandinavian Airlines (SAS)",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "Flew the MD-81, MD-82, MD-83 and MD-87"
+    },
+    {
+      "name": "Alaska Airlines",
+      "role": "Former MD-80 Operator",
+      "status": "Retired",
+      "fleetSize": "Last flight on 25th August 2008",
+      "homeBase": "Seattle-Tacoma International Airport"
+    },
+    {
+      "name": "Allegiant Air",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "Retired in 2018",
+      "homeBase": "Las Vegas"
+    },
+    {
+      "name": "Continental Airlines",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "Retired in 2005"
+    },
+    {
+      "name": "TWA",
+      "role": "Took the Last MD-80 Built",
+      "status": "Retired",
+      "fleetSize": "Final delivery, an MD-83, in December 1999"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "MD81; MD82; MD83; MD87; MD88",
+    "howToFind": "Filter by MD82 or MD83. There are not many left, but cargo flights by Aeronaves TSM between Mexico and the US, USA Jet flights around Detroit and Everts Air Cargo in Alaska are good places to look, along with LASER Airlines out of Caracas."
+  },
+  "lastUpdated": "2026-12-30",
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "change": "New entry for the MD-80 - from the DC-9 Super 80 through to the last freighters, with the propfan at Farnborough, the Gottröra landing and Alaska 261.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "MD-80",
+    "MD80",
+    "MD-81",
+    "MD-82",
+    "MD-83",
+    "MD-87",
+    "MD-88",
+    "Mad Dog",
+    "Super 80",
+    "DC-9 Super 80"
+  ],
+  "article": {
+    "overview": [
+      "The McDonnell Douglas MD-80 is an American twin-engine, single-aisle airliner with rear-mounted engines and a T-tail. It is a stretched development of the DC-9, first flew on 18th October 1979 and entered service with Swissair on 10th October 1980. McDonnell Douglas, and Boeing after the two companies merged in 1997, delivered 1,191 by the end of 1999. {{ref:wiki-md80}}",
+      "It was sold first as the DC-9 Super 80 and became the MD-80 in 1983. Large fleets flew in the United States and Europe for four decades. American Airlines retired its last examples in 2019 and Delta in 2020, and 116 were in service worldwide in August 2022. {{ref:wiki-md80}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & the DC-9 Super 80",
+        "paragraphs": [
+          "McDonnell Douglas launched the aircraft in October 1977 as the DC-9 Series 80, with Swissair ordering 15 and taking options on five. The company stretched the DC-9-50 fuselage by 14 ft 3 in, enlarged the wing by 28 percent and fitted Pratt & Whitney's quieter JT8D-200 series engines. {{ref:wiki-md80}}",
+          "Three aircraft shared the flight test programme, which took 795 flights and 1,085 hours. Two of them were badly damaged in test accidents. The FAA certified the type on 25th August 1980, and Swissair's first passenger service ran from Zurich to London Heathrow on 10th October. The change of name to MD-80 came in 1983, but the certificate kept the DC-9 prefix to save the cost of certifying a new type. {{ref:wiki-md80}}"
+        ]
+      },
+      {
+        "heading": "Design & Production",
+        "paragraphs": [
+          "The MD-80 kept the DC-9's five-abreast cabin, with three seats on one side of the aisle and two on the other. Later aircraft had improvements to cut drag, including a flat 'beaver' tail cone that replaced the pointed one from mid-1987. The MD-88 brought electronic flight displays to the cockpit. The service ceiling is 37,000 ft. {{ref:wiki-md80}} {{ref:aerospaceweb-md80}}",
+          "Most were built at Long Beach, California. The Shanghai Aviation Industrial Corporation also assembled MD-82s under licence from November 1986. The last aircraft, an MD-83, went to TWA in December 1999. Boeing kept only one member of the wider family in production, the smaller MD-95, which it renamed the 717. {{ref:wiki-md80}}"
+        ]
+      },
+      {
+        "heading": "The Propfan & Farnborough 1988",
+        "paragraphs": [
+          "McDonnell Douglas turned the first Super 80 airframe into a test aircraft for the General Electric GE36, an engine with two rows of curved propeller blades spinning in opposite directions on the outside. It replaced one of the normal JT8Ds and first flew on the MD-80 on 18th May 1987. The aircraft reached Mach 0.865 and 37,000 ft in the first test programme. {{ref:wiki-ge36}}",
+          "In January and February 1988 the company flew 22 demonstration flights from Long Beach for airline executives, journalists and Finland's prime minister. That August the test aircraft crossed the Atlantic by way of Minneapolis, Gander and Keflavik, and it flew every day of the Farnborough Air Show from 4th to 11th September. {{ref:wiki-ge36}}",
+          "McDonnell Douglas wanted about 100 commitments by mid-1989 to launch two propfan airliners, the 114-seat MD-91 and the 165-seat MD-92. The airlines did not place them, and development of the engine ended in 1989 after the MD-80 had made 137 flights with it. The company used a conventional turbofan, the IAE V2500, for the MD-90 instead. {{ref:wiki-ge36}} {{ref:wiki-md80}}"
+        ]
+      },
+      {
+        "heading": "The Gottröra Landing",
+        "paragraphs": [
+          "On the morning of 27th December 1991 SAS Flight 751, an MD-81 with 129 people aboard, left Stockholm Arlanda for Copenhagen. It had stood outside overnight with cold fuel in its wings, and a layer of clear ice had formed on top of them. The ground crew de-iced the aircraft but nobody checked that all the ice had gone. Shortly after take-off at 08:47 the ice broke away and went into both rear-mounted engines. {{ref:wiki-gottrora}}",
+          "The right engine began to surge after 25 seconds. Captain Stefan Rasmussen and first officer Ulf Cedermark reduced power, but an automatic system that SAS had not told its pilots about pushed it back up, and both engines failed less than 80 seconds after take-off at around 3,200 ft. Per Holmberg, an SAS captain travelling as a passenger, came forward to help. They broke out of cloud at about 900 ft and chose a field near the village of Gottröra. {{ref:wiki-gottrora}}",
+          "The aircraft hit trees, lost much of its right wing and slid for about 110 m before stopping in three pieces. Everyone survived. The Swedish investigators blamed SAS's procedures for not making sure the ice was gone, and found that crews had not been trained to deal with engine surges. Rasmussen was widely praised, but later gave up airline flying. {{ref:wiki-gottrora}}"
+        ]
+      },
+      {
+        "heading": "Alaska Airlines 261 & the Jackscrew",
+        "paragraphs": [
+          "On 31st January 2000 the horizontal stabiliser of an Alaska Airlines MD-83 jammed on the way from Puerto Vallarta to San Francisco. When captain Ted Thompson and first officer William Tansky freed it, the aircraft dived from about 31,000 ft to 24,000 ft before they stopped it, pulling back with more than 130 lb of force. Ten minutes later the mechanism failed completely. The crew tried to keep control with the aircraft upside down, but it hit the Pacific off Port Hueneme, California, killing all 88 people aboard. {{ref:wiki-alaska261}}",
+          "The stabiliser is moved by a threaded jackscrew turning inside a nut. Investigators found that the nut's threads had worn away because the screw had not been properly greased, and that the design had no backup if they failed. Alaska had stretched the time between inspections and lubrication with FAA approval. One of its mechanics, John Liotine, had recommended replacing the part in 1997 and was overruled, and he had been helping federal investigators since 1998. The NTSB made 24 safety recommendations, and the two pilots were awarded the Air Line Pilots Association's Gold Medal for Heroism after their deaths. {{ref:wiki-alaska261}}"
+        ]
+      },
+      {
+        "heading": "Retirement & Current Status",
+        "paragraphs": [
+          "Fuel prices and maintenance costs pushed the MD-80 out of the large fleets. Continental retired it in 2005 and Alaska in 2008. Alitalia, which had flown 90 MD-82s since 1983, stopped in 2012. American Airlines flew its last on 4th September 2019 and Delta retired its MD-88s on 2nd June 2020, early in the pandemic. {{ref:wiki-md80}}",
+          "Much of the remaining flying is freight. In August 2022 the largest operator was Mexico's Aeronaves TSM, with 15. Preserved aircraft include American's N259AA at the Tulsa Air and Space Museum and the Alitalia MD-82 I-SMEL at Volandia, next to Milan Malpensa airport. {{ref:wiki-md80}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-md80",
+      "name": "McDonnell Douglas MD-80",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "id": "aerospaceweb-md80",
+      "name": "MD-80 Specifications",
+      "publisher": "Aerospaceweb",
+      "url": "https://aerospaceweb.org/aircraft/jetliner/md80"
+    },
+    {
+      "id": "wiki-ge36",
+      "name": "General Electric GE36",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Electric_GE36"
+    },
+    {
+      "id": "wiki-gottrora",
+      "name": "Scandinavian Airlines System Flight 751",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scandinavian_Airlines_System_Flight_751"
+    },
+    {
+      "id": "wiki-alaska261",
+      "name": "Alaska Airlines Flight 261",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alaska_Airlines_Flight_261"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "McDonnell Douglas MD-80 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "name": "MD-80 Specifications - Aerospaceweb",
+      "url": "https://aerospaceweb.org/aircraft/jetliner/md80"
+    },
+    {
+      "name": "General Electric GE36 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Electric_GE36"
+    },
+    {
+      "name": "Scandinavian Airlines System Flight 751 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Scandinavian_Airlines_System_Flight_751"
+    },
+    {
+      "name": "Alaska Airlines Flight 261 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alaska_Airlines_Flight_261"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1981-12-01",
+      "title": "Inex-Adria Aviopromet Flight 1308, Corsica",
+      "tag": "Controlled flight into terrain",
+      "summary": "The MD-81 flew into a mountain while approaching Ajaccio, Corsica, killing all 180 people aboard. It is the deadliest MD-80 accident.",
+      "fatalities": 180,
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "date": "1987-08-16",
+      "title": "Northwest Airlines Flight 255, Detroit",
+      "tag": "Take-off configuration error",
+      "summary": "The MD-82 crashed just after take-off because the crew had not set the flaps and slats. One child was the only survivor aboard, and two people died on the ground.",
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "date": "1991-12-27",
+      "title": "SAS Flight 751, Gottröra",
+      "tag": "Ice ingestion",
+      "summary": "Ice from the wings damaged both engines of the MD-81 after take-off from Stockholm. The crew landed in a field, the aircraft broke into three pieces and all 129 people aboard survived.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Scandinavian_Airlines_System_Flight_751"
+    },
+    {
+      "date": "2000-01-31",
+      "title": "Alaska Airlines Flight 261, California",
+      "tag": "Mechanical failure",
+      "summary": "The worn jackscrew that controlled the stabiliser failed and the MD-83 crashed into the Pacific off Port Hueneme, killing all 88 people aboard.",
+      "fatalities": 88,
+      "source": "https://en.wikipedia.org/wiki/Alaska_Airlines_Flight_261"
+    },
+    {
+      "date": "2001-10-08",
+      "title": "Linate Airport disaster, Milan",
+      "tag": "Ground collision",
+      "summary": "An SAS MD-87 taking off in fog hit a Cessna Citation that had taxied onto the runway by mistake. It then struck a baggage building, and 118 people died in all.",
+      "fatalities": 118,
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "date": "2008-08-20",
+      "title": "Spanair Flight 5022, Madrid",
+      "tag": "Take-off configuration error",
+      "summary": "The MD-82 took off from Madrid Barajas with its flaps and slats retracted and crashed beside the runway. 154 people died.",
+      "fatalities": 154,
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "date": "2012-06-03",
+      "title": "Dana Air Flight 0992, Lagos",
+      "tag": "Engine failure",
+      "summary": "The MD-83 lost power in both engines on approach to Lagos and crashed into a built-up area. All 153 people aboard and six on the ground were killed.",
+      "fatalities": 159,
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "date": "2014-07-24",
+      "title": "Air Algérie Flight 5017, Mali",
+      "tag": "Loss of control",
+      "summary": "The MD-83 crashed in Mali on a flight from Ouagadougou to Algiers, killing all 116 people aboard.",
+      "fatalities": 116,
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    },
+    {
+      "date": "2021-10-19",
+      "title": "MD-87 rejected take-off, Houston",
+      "tag": "Jammed controls",
+      "summary": "The privately operated MD-87 ran off the runway and burned after its elevators jammed on take-off. All 21 people aboard got out.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_MD-80"
+    }
+  ]
+}

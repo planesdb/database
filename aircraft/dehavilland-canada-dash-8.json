@@ -1,0 +1,409 @@
+{
+  "name": "Dash 8",
+  "fullName": "De Havilland Canada DHC-8 Dash 8",
+  "manufacturer": "De Havilland Canada (also Boeing and Bombardier)",
+  "originCountry": {
+    "name": "Canada",
+    "code": "ca"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Regional Turboprop Airliner",
+  "tagline": "The De Havilland Canada Dash 8 is a twin-engine, high-wing turboprop airliner that first flew on 20th June 1983. It has been built in four lengths, the largest being the Q400 with up to 90 seats, and 1,258 had been delivered by March 2019.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "The Q in Q400 stands for quiet, after the system fitted to later aircraft to cancel out noise and vibration in the cabin.",
+    "SAS stopped flying the Q400 for good in October 2007 after three landing gear failures in seven weeks.",
+    "The Q400 cruises at up to 360 knots (414 mph), which is fast for a turboprop airliner.",
+    "The crash of a Colgan Air Q400 near Buffalo in 2009 led the US to require airline first officers to have far more flying experience, in most cases 1,500 hours.",
+    "The US Air Force flies a version called the E-9A Widget from Florida to watch over its missile test ranges.",
+    "Production has been paused since 2021, and the plan is to restart it at a new site in Alberta by 2033."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Q400 (Dash 8-400). Maximum speed is the top of the published cruise range of 300 to 360 knots. Engine power is given as 5,071 hp and as 4,850 shp in different places. Number built is deliveries to 31st March 2019, the last total found, so the final figure is slightly higher. The unit cost is the $32.2M list price from 2017, adjusted with US CPI-U (2017 annual average 245.120 to October 2026, 337.511).",
+    "maxSpeed": {
+      "mph": 414,
+      "text": "360 kn (414 mph / 667 km/h)"
+    },
+    "cruiseSpeed": "345-414 mph (556-667 km/h)",
+    "range": {
+      "miles": 1266,
+      "text": "1,266 mi (2,037 km, 1,100 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 27000,
+      "text": "27,000 ft (8,230 m)"
+    },
+    "wingspan": {
+      "ft": 93.25,
+      "text": "93 ft 3 in (28.4 m)"
+    },
+    "length": {
+      "ft": 107.75,
+      "text": "107 ft 9 in (32.8 m)"
+    },
+    "height": {
+      "ft": 27.42,
+      "text": "27 ft 5 in (8.4 m)"
+    },
+    "weight": "empty: 39,284 lb (17,819 kg); MTOW: 67,200 lb (30,481 kg)",
+    "engines": "2 x Pratt & Whitney Canada PW150A turboprops, 5,071 hp each",
+    "crew": "2 pilots",
+    "capacity": "82 passengers typical, 90 maximum",
+    "firstFlight": {
+      "date": "1983-06-20",
+      "year": 1983
+    },
+    "serviceEntryDate": "1984",
+    "retiredDate": null,
+    "numberBuilt": 1258,
+    "unitCost": {
+      "usd": 44300000,
+      "text": "$44.3M in 2026 dollars (CPI-adjusted, 2017 Q400 list price)",
+      "inflationText": "Listed at $32.2M (2017)"
+    }
+  },
+  "variants": [
+    {
+      "code": "Series 100 (Q100)",
+      "desc": "The original model, first flown on 20th June 1983 and put into service in 1984 by the Canadian regional airline NorOntair. It normally seats 37 to 39 passengers and has two Pratt & Whitney Canada PW120-series engines. Production ended in 2005. In July 2018 there were 143 still flying with 35 operators, and Norway's Widerøe relies on them for its shortest runways."
+    },
+    {
+      "code": "Series 200 (Q200)",
+      "desc": "The same airframe as the Series 100 with more powerful engines, which gave it a higher cruising speed. It is the rarest of the four series today. Production ended in 2009 along with the Series 300. In July 2018 there were 42 in service with 16 operators. A new one cost about $12 million in 2000."
+    },
+    {
+      "code": "Series 300 (Q300)",
+      "desc": "A stretched version of the Series 100, normally fitted with 50 seats. Production ended in 2009, and 151 were in service with 32 operators in July 2018. The Series 300 is also a popular choice for maritime patrol. The Japan Coast Guard flies the DHC-8-315 on patrol and relief work, and the UK Home Office has used the type for patrols too."
+    },
+    {
+      "code": "Series 400 (Q400)",
+      "desc": "The largest and fastest Dash 8, in service since 2000, with a longer fuselage, PW150A engines of about 5,000 hp and 82 seats in a typical layout. It cruises at 300 to 360 knots. It was the only model built after 2009, and 508 were in service in July 2018. Production was paused in February 2021, and the company left its Toronto factory the following year."
+    },
+    {
+      "code": "Military and patrol versions",
+      "desc": "The Canadian Forces bought the CC-142 transport and the CT-142 navigation trainer, and the US Air Force flies the E-9A Widget from Tyndall Air Force Base in Florida to keep its test ranges clear. Maritime patrol versions include the DHC-8M-100 used by Transport Canada to watch the country's coasts, the DHC-8-300 MSA and the DHC-8 MPA-D8, a conversion fitted out for searching over the sea."
+    },
+    {
+      "code": "Q400 firefighting, combi and freighter",
+      "desc": "Conversions and special versions of the Series 400. The Q400-MR and Q400AT air tankers fight forest fires with Conair in Canada and the Sécurité Civile in France. The Q400CC carries a mixed load of passengers and cargo, and Japan's Ryukyu Air Commuter took the first in 2015. The 402PF is a freighter with the cabin given over to parcels."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Widerøe",
+      "role": "Largest Dash 8 Operator (All Series)",
+      "status": "In Service",
+      "fleetSize": "48 (July 2026)",
+      "homeBase": "Bodø, Norway"
+    },
+    {
+      "name": "WestJet Encore",
+      "role": "Q400 Operator",
+      "status": "In Service",
+      "fleetSize": "47 Q400 (November 2024)",
+      "homeBase": "Calgary, Canada"
+    },
+    {
+      "name": "QantasLink",
+      "role": "Q400 Operator",
+      "status": "In Service",
+      "fleetSize": "43 Q400 (October 2026)",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "Porter Airlines",
+      "role": "Q400 Operator",
+      "status": "In Service",
+      "fleetSize": "29 Q400 (November 2024)",
+      "homeBase": "Toronto, Canada"
+    },
+    {
+      "name": "Jazz Aviation (Air Canada Express)",
+      "role": "Q400 Operator",
+      "status": "In Service",
+      "fleetSize": "Flies the Q400 only, having retired its smaller Dash 8s",
+      "homeBase": "Halifax, Canada"
+    },
+    {
+      "name": "Ethiopian Airlines, ANA Wings, Luxair, Croatia Airlines and others",
+      "role": "Q400 Operators",
+      "status": "In Service",
+      "fleetSize": "508 Q400s in service with all operators in July 2018"
+    },
+    {
+      "name": "Voyageur Airways",
+      "role": "Charter Operator",
+      "status": "In Service",
+      "fleetSize": "One of the main users of the smaller series",
+      "homeBase": "North Bay, Canada"
+    },
+    {
+      "name": "Japan Coast Guard",
+      "role": "Maritime Patrol (DHC-8-315)",
+      "status": "In Service",
+      "fleetSize": "Lost one aircraft in the Haneda collision of January 2024"
+    },
+    {
+      "name": "United States Air Force",
+      "role": "Range Control (E-9A Widget)",
+      "status": "In Service",
+      "fleetSize": "Small fleet at Tyndall Air Force Base",
+      "homeBase": "Tyndall Air Force Base, Florida"
+    },
+    {
+      "name": "Royal Canadian Air Force",
+      "role": "Navigation Trainer (CT-142)",
+      "status": "In Service",
+      "fleetSize": "Also flew the CC-142 transport version"
+    },
+    {
+      "name": "Horizon Air",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "56 Q400, 28 Series 200 and 24 Series 100 over its history",
+      "homeBase": "Seattle, Washington"
+    },
+    {
+      "name": "Scandinavian Airlines (SAS)",
+      "role": "Former Q400 Operator",
+      "status": "Retired",
+      "fleetSize": "Withdrew its whole Q400 fleet on 28th October 2007"
+    },
+    {
+      "name": "NorOntair",
+      "role": "Launch Operator",
+      "status": "Retired",
+      "since": "1984",
+      "fleetSize": "First airline to fly the Dash 8",
+      "homeBase": "Ontario, Canada"
+    },
+    {
+      "name": "Piedmont Airlines",
+      "role": "First US Operator",
+      "status": "Retired",
+      "since": "1984",
+      "fleetSize": "First US customer to fly the type"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "DH8A (Series 100); DH8B (Series 200); DH8C (Series 300); DH8D (Series 400)",
+    "howToFind": "Filter by DH8D for the Q400, which is easy to find in western Canada with WestJet Encore and in Australia with QantasLink. For the smaller ones, filter by DH8A and look along the coast of northern Norway, where Widerøe flies short hops all day."
+  },
+  "lastUpdated": "2026-12-30",
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "change": "Added the Dash 8 in all four sizes, with the SAS landing gear saga, the crash that led to the 1,500-hour rule, the Haneda collision and where production stands now.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Dash 8",
+    "DHC-8",
+    "Q400",
+    "Q100",
+    "Q200",
+    "Q300",
+    "Dash 8-400",
+    "DH8D",
+    "E-9A Widget",
+    "Bombardier"
+  ],
+  "article": {
+    "overview": [
+      "The De Havilland Canada Dash 8, or DHC-8, is a Canadian twin-engine turboprop airliner with a high wing and a T-tail. It first flew on 20th June 1983 and entered service in 1984 with the Ontario airline NorOntair. It has been built in four series, from the 37-seat Series 100 to the Q400, which can carry up to 90. {{ref:wiki-dash8}}",
+      "A total of 1,258 had been delivered by 31st March 2019. The programme has belonged to four different owners, and production has been paused since 2021. Several hundred are still flying, on scheduled services and also as fire bombers and patrol aircraft. {{ref:wiki-dash8}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & Changing Owners",
+        "paragraphs": [
+          "De Havilland Canada built the Dash 8 to follow the Dash 7, a four-engine aircraft designed for very short runways. Few airlines needed that ability enough to pay for four engines, so in 1980 the company relaxed the short-field requirement and drew up an aircraft with two more powerful Pratt & Whitney Canada turboprops. The first one rolled out on 19th April 1983 and flew two months later. NorOntair and Piedmont Airlines, the first US customer, both began flying it in 1984. {{ref:wiki-dash8}}",
+          "Boeing bought De Havilland Canada in 1986 and sold it to Bombardier in 1992. Bombardier added the Q400 and delivered the 1,000th Dash 8 in November 2010. It then sold the programme to Longview Aviation Capital, the parent of Viking Air, which completed the purchase on 3rd June 2019 and brought back the De Havilland Canada name. {{ref:wiki-dash8}}"
+        ]
+      },
+      {
+        "heading": "Design & the Quiet Cabin",
+        "paragraphs": [
+          "The wing is long and narrow and sits on top of the fuselage, which keeps the propellers well clear of the ground. The main landing gear folds backwards into the engine nacelles, so its legs are unusually long. {{ref:wiki-dash8}}",
+          "Turboprop cabins are noisy because the propeller blades send pulses of pressure into the fuselage. From 1996 new Dash 8s were fitted with a noise and vibration suppression system that produces an opposing vibration to cancel it. Bombardier renamed the range the Q Series, for quiet, and the Series 400 became the Q400. {{ref:wiki-dash8}}"
+        ]
+      },
+      {
+        "heading": "The SAS Landing Gear Failures",
+        "paragraphs": [
+          "On 9th September 2007 the right main landing gear of an SAS Q400 collapsed as it landed at Aalborg in Denmark, and an engine caught fire. Three days later another SAS Q400 had the same kind of failure at Vilnius in Lithuania. On 27th October a third landed at Copenhagen with its gear only partly down. SAS announced the next day that it would never fly the type again. {{ref:wiki-dash8}}",
+          "Eight Q400s had landing gear failures during 2007. Other operators kept flying the Q400, and 508 were in service by July 2018. {{ref:wiki-dash8}}"
+        ]
+      },
+      {
+        "heading": "Colgan Air 3407 & the 1,500-Hour Rule",
+        "paragraphs": [
+          "On the night of 12th February 2009 a Colgan Air Q400 on a Continental Connection flight from Newark was approaching Buffalo, New York. The crew let the speed fall from 145 to 131 knots as they lowered the flaps, and the stick shaker warned them that the aircraft was close to stalling. Captain Marvin Renslow pulled the nose up when he should have pushed it down, and first officer Rebecca Shaw raised the flaps. The aircraft stalled and fell onto a house in Clarence Center, killing all 49 people aboard and one man in the house. {{ref:wiki-colgan}}",
+          "The NTSB blamed the captain's response to the warning, and found that the crew had not been watching their speed. Both pilots were tired, though the board members could not agree on how much that mattered. The first officer had travelled overnight from Seattle to get to work. {{ref:wiki-colgan}}",
+          "The victims' families campaigned in Washington for changes to regional flying, and Congress passed the Airline Safety and FAA Extension Act in 2010. US first officers now need an Airline Transport Pilot certificate, which in most cases means 1,500 flying hours. The previous minimum was 250. The FAA also issued new rules on fatigue, and in May 2021 opened a national database of pilot records. {{ref:wiki-colgan}}"
+        ]
+      },
+      {
+        "heading": "Haneda, 2nd January 2024",
+        "paragraphs": [
+          "The day after the Noto earthquake, a Japan Coast Guard Dash 8 was waiting at Tokyo Haneda to carry relief supplies to Niigata. Its captain, Genki Miyamoto, took the controller's message that he was 'number one' for departure as permission to use the runway. The aircraft had been standing on runway 34R for about 40 seconds when Japan Airlines Flight 516, an Airbus A350, hit it while landing at about 17:47. {{ref:wiki-haneda}}",
+          "Five of the six Coast Guard crew were killed, and Miyamoto was seriously injured. Everyone aboard the A350 escaped before it burned out. Japan's investigators said in December 2024 that three things had combined to cause the collision: the captain's misunderstanding, the controller not noticing the aircraft on the runway, and the A350 crew not seeing it. Japanese controllers stopped using the phrase 'number one' and a new post was created to watch the runways. The Dash 8 had already survived one disaster, having been damaged by the 2011 tsunami and repaired. {{ref:wiki-haneda}}"
+        ]
+      },
+      {
+        "heading": "Production Pause & Current Status",
+        "paragraphs": [
+          "Production was paused in February 2021 and the company left its Downsview factory in Toronto in August 2022. A new site is planned in Wheatland County, Alberta, with production due to restart there by 2033. Seven orders for the Series 400 were announced at Farnborough in July 2024. {{ref:wiki-dash8}}",
+          "Airlines are relying on second-hand aircraft in the meantime. QantasLink received the last of 12 used Q400s in October 2026, which took its fleet to 43 and replaced its Series 200s and 300s. Widerøe had 48 Dash 8s of all sizes in July 2026, more than any other airline, and is working with De Havilland Canada to extend the life of its Series 100s because nothing on sale can replace them on its shortest routes. {{ref:qantaslink-q400}} {{ref:wideroe-dash8}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-dash8",
+      "name": "De Havilland Canada Dash 8",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "id": "wiki-colgan",
+      "name": "Colgan Air Flight 3407",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colgan_Air_Flight_3407"
+    },
+    {
+      "id": "wiki-haneda",
+      "name": "2024 Haneda Airport runway collision",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Haneda_Airport_runway_collision"
+    },
+    {
+      "id": "qantaslink-q400",
+      "name": "QantasLink Dash 8-400 Fleet Renewal Complete",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/afterburner/qantaslink-dash-8-400-fleet-renewal-complete-rockhampton-2026/"
+    },
+    {
+      "id": "wideroe-dash8",
+      "name": "Dash 8-100, the irreplaceable veteran",
+      "publisher": "Insight, Substack",
+      "url": "https://domsipinski.substack.com/p/dash-8-100-the-irreplaceable-veteran"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "De Havilland Canada Dash 8 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "name": "Colgan Air Flight 3407 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colgan_Air_Flight_3407"
+    },
+    {
+      "name": "2024 Haneda Airport runway collision - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/2024_Haneda_Airport_runway_collision"
+    },
+    {
+      "name": "QantasLink Dash 8-400 Fleet Renewal Complete - MiGFlug",
+      "url": "https://migflug.com/afterburner/qantaslink-dash-8-400-fleet-renewal-complete-rockhampton-2026/"
+    },
+    {
+      "name": "Dash 8-100, the irreplaceable veteran - Insight, Substack",
+      "url": "https://domsipinski.substack.com/p/dash-8-100-the-irreplaceable-veteran"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1990-11-21",
+      "title": "Bangkok Airways Flight 125, Koh Samui",
+      "tag": "Crash on approach",
+      "summary": "The Series 100 crashed while trying to land in heavy rain and strong winds at Koh Samui, Thailand. All 38 people aboard died.",
+      "fatalities": 38,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "1993-01-06",
+      "title": "Lufthansa CityLine Flight 5634, Paris",
+      "tag": "Crash on approach",
+      "summary": "The Series 300 came down short of the runway at Paris Charles de Gaulle. Four of the 23 people aboard died.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "1995-06-09",
+      "title": "Ansett New Zealand Flight 703, Palmerston North",
+      "tag": "Controlled flight into terrain",
+      "summary": "The Series 100 hit a hillside near Palmerston North while the crew were dealing with a landing gear problem. Four of the 21 people aboard died.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "2007-09-09",
+      "title": "SAS Flight 1209, Aalborg",
+      "tag": "Landing gear failure",
+      "summary": "The right main landing gear of the Q400 collapsed on landing and an engine caught fire. Two more SAS aircraft had gear failures within seven weeks, and the airline withdrew the type.",
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "2009-02-12",
+      "title": "Colgan Air Flight 3407, New York State",
+      "tag": "Stall",
+      "summary": "The Q400 stalled on approach to Buffalo and hit a house in Clarence Center. All 49 people aboard and one on the ground were killed.",
+      "fatalities": 50,
+      "source": "https://en.wikipedia.org/wiki/Colgan_Air_Flight_3407"
+    },
+    {
+      "date": "2011-10-13",
+      "title": "Airlines PNG Flight 1600, Madang",
+      "tag": "Propeller overspeed",
+      "summary": "The power levers of the Series 100 were moved into the ground range by mistake during the descent, which made both propellers overspeed and cost the crew all engine power. It crashed near Madang, Papua New Guinea, and 28 of the 32 people aboard died.",
+      "fatalities": 28,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "2013-10-05",
+      "title": "US counter-narcotics patrol, Colombia",
+      "tag": "Military patrol",
+      "summary": "A Series 200 on a counter-drugs patrol for the US military crashed near Acandí, Colombia. Four of the six people aboard died.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "2018-03-12",
+      "title": "US-Bangla Airlines Flight 211, Kathmandu",
+      "tag": "Crash on landing",
+      "summary": "The Q400 crashed while landing at Kathmandu, Nepal, and was blamed on pilot error. Of the 71 people aboard, 51 died.",
+      "fatalities": 51,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    },
+    {
+      "date": "2018-08-10",
+      "title": "Horizon Air Q400 taken from Seattle-Tacoma",
+      "tag": "Unauthorised flight",
+      "summary": "A Horizon Air ground worker who was not a pilot took an empty Q400 and flew it for just over an hour, followed by two F-15s. It crashed on Ketron Island, Washington, and he was killed. Nobody on the ground was hurt.",
+      "fatalities": 1,
+      "source": "https://en.wikipedia.org/wiki/2018_Horizon_Air_Q400_incident"
+    },
+    {
+      "date": "2024-01-02",
+      "title": "Japan Coast Guard and Japan Airlines Flight 516, Tokyo Haneda",
+      "tag": "Runway collision",
+      "summary": "A Coast Guard DHC-8-315 carrying earthquake relief supplies was struck on the runway by a landing Airbus A350. Five of its six crew died, and everyone aboard the A350 escaped.",
+      "fatalities": 5,
+      "source": "https://en.wikipedia.org/wiki/2024_Haneda_Airport_runway_collision"
+    },
+    {
+      "date": "2024-03-05",
+      "title": "Safarilink Flight 053, Nairobi",
+      "tag": "Mid-air collision",
+      "summary": "The Series 300 collided with a Cessna 172 over Nairobi National Park, Kenya. Both people in the Cessna died, and the Dash 8 landed safely with all 44 aboard unhurt.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Canada_Dash_8"
+    }
+  ]
+}

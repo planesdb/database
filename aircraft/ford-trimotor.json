@@ -1,0 +1,495 @@
+{
+  "name": "Ford Trimotor",
+  "fullName": "Ford Trimotor 'Tin Goose'",
+  "manufacturer": "Ford Motor Company (Stout Metal Airplane Division)",
+  "originCountry": {
+    "name": "United States",
+    "code": "us"
+  },
+  "category": "civilian",
+  "categories": [
+    "cargo"
+  ],
+  "role": "Three-Engine Airliner",
+  "tagline": "The Ford Trimotor is an American three-engine, all-metal airliner built by the Ford Motor Company between 1926 and 1933 and nicknamed the 'Tin Goose'. Ford built 199, and one of them carried the first people to fly over the South Pole.",
+  "status": "Retired",
+  "condition": "Airworthy - Airshow Displays",
+  "inProduction": false,
+  "quickFacts": [
+    "On 28th and 29th November 1929 a Trimotor named Floyd Bennett carried Richard Byrd and three others on the first flight over the South Pole.",
+    "The crew threw emergency food overboard to climb over the mountains on the way, and cleared the pass by about 500 ft.",
+    "The skin is corrugated aluminium, which gave it the nickname 'Tin Goose'.",
+    "The engine gauges were mounted outside on the engines, so the pilots had to read them through the windows.",
+    "Junkers sued Ford in Europe over the metal construction, and won.",
+    "Eighteen survived in 2025, and eight of them had current FAA airworthiness certificates."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the 5-AT, mostly from the Smithsonian's aircraft. The first flight is dated 11th June 1926 in most accounts, though the Smithsonian gives 2nd August. Airlines had mostly replaced the Trimotor by the end of the 1930s, and the retirement decade is that one, but small operators used it for many years after. The unit cost is the $55,475 cash price of 5-AT-B NC9683 on 12th April 1929, adjusted with US CPI-U (1929 annual average 17.1 to October 2026, 337.511). The EAA gives $42,000 for the smaller 4-AT.",
+    "maxSpeed": {
+      "mph": 135,
+      "text": "117 kn (135 mph / 217 km/h)"
+    },
+    "cruiseSpeed": "122 mph (196 km/h)",
+    "range": {
+      "miles": 550,
+      "text": "550 mi (885 km, 478 nmi)"
+    },
+    "serviceCeiling": {
+      "ft": 18500,
+      "text": "18,500 ft (5,640 m)"
+    },
+    "wingspan": {
+      "ft": 77.83,
+      "text": "77 ft 10 in (23.7 m)"
+    },
+    "length": {
+      "ft": 49.83,
+      "text": "49 ft 10 in (15.2 m)"
+    },
+    "height": {
+      "ft": 13.67,
+      "text": "13 ft 8 in (4.2 m)"
+    },
+    "weight": "empty: 7,650 lb (3,470 kg); gross: 12,650 lb (5,738 kg)",
+    "engines": "3 x Pratt & Whitney Wasp radial engines, 420 hp each",
+    "crew": "2 pilots and a flight attendant",
+    "capacity": "13-17 passengers",
+    "firstFlight": {
+      "date": "1926-06-11",
+      "year": 1926
+    },
+    "serviceEntryDate": "1927",
+    "retiredDate": "1930s",
+    "numberBuilt": 199,
+    "unitCost": {
+      "usd": 1100000,
+      "text": "$1.1M in 2026 dollars (CPI-adjusted, 1929 sale price)",
+      "inflationText": "Originally $55,475 (1929, 5-AT-B)"
+    }
+  },
+  "variants": [
+    {
+      "code": "4-AT",
+      "desc": "The first production series, first flown on 11th June 1926, with three Wright radial engines and a wingspan of 74 ft. Ford built 79 in several versions. The 4-AT-B was the most common, with 39 made, followed by 24 of the 4-AT-E with 300 hp Wright J-6 engines. It carried up to 11 or 12 passengers, and the EAA's NC8407 is one."
+    },
+    {
+      "code": "5-AT",
+      "desc": "A larger and more powerful version from the summer of 1928, with three 420 hp Pratt & Whitney Wasps and a wingspan of 77 ft 10 in. Ford built 117. The 5-AT-B had 15 seats and the 5-AT-C, the best seller with 51 made, had 17. The final 5-AT-D had its wing raised 8 inches to give passengers more headroom."
+    },
+    {
+      "code": "Military C-3, C-4, C-9 and RR",
+      "desc": "The US Army Air Corps bought about 13 Trimotors as transports, calling them the C-3, C-4 and C-9 depending on the engines. The Navy and Marine Corps flew others as the JR and later the RR. Ford also turned one into a bomber, the XB-906, in 1931, but the Army did not order it."
+    },
+    {
+      "code": "Experimental models",
+      "desc": "Ford tried many one-off versions. The 6-AT was a 5-AT with smaller engines, and one flew on floats with the Royal Canadian Air Force. Others had a single large engine or a more powerful engine in the nose, like Byrd's polar aircraft. A much bigger airliner, the 14-AT, was built with seats for more than 30 passengers but never flew."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Transcontinental Air Transport",
+      "role": "Coast-to-Coast Airline",
+      "status": "Retired",
+      "since": "1929",
+      "fleetSize": "Flew Trimotors on the air and rail route from 1929",
+      "homeBase": "United States"
+    },
+    {
+      "name": "American Airways (later American Airlines)",
+      "role": "Airline Operator",
+      "status": "Retired",
+      "fleetSize": "One of its aircraft, NC9683, is at the Smithsonian",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Pan American Airways",
+      "role": "Caribbean Routes",
+      "status": "Retired",
+      "since": "1927",
+      "fleetSize": "Began flying from Key West to Havana in 1927",
+      "homeBase": "Florida, United States"
+    },
+    {
+      "name": "Maddux Air Lines",
+      "role": "California Airline",
+      "status": "Retired",
+      "fleetSize": "Merged with Transcontinental Air Transport",
+      "homeBase": "Los Angeles, California"
+    },
+    {
+      "name": "Eastern, Northwest, United and TWA",
+      "role": "Early US Airlines",
+      "status": "Retired",
+      "fleetSize": "Used into the 1930s, until the Boeing 247 and Douglas airliners arrived"
+    },
+    {
+      "name": "US Army Air Corps",
+      "role": "Transport (C-3, C-4, C-9)",
+      "status": "Retired",
+      "fleetSize": "About 13",
+      "homeBase": "United States"
+    },
+    {
+      "name": "US Navy and Marine Corps",
+      "role": "Transport (JR and RR)",
+      "status": "Retired",
+      "fleetSize": "Small number, including one XJR-1, two JR-2 and three JR-3",
+      "homeBase": "United States"
+    },
+    {
+      "name": "Cubana",
+      "role": "First Operator in Latin America",
+      "status": "Retired",
+      "since": "1930",
+      "fleetSize": "Flew it from 1930",
+      "homeBase": "Havana, Cuba"
+    },
+    {
+      "name": "SACO and SCADTA",
+      "role": "Colombian Airlines",
+      "status": "Retired",
+      "fleetSize": "Two collided at Medellín in June 1935",
+      "homeBase": "Colombia"
+    },
+    {
+      "name": "Royal Canadian Air Force and Royal Air Force",
+      "role": "Military Operators",
+      "status": "Retired",
+      "fleetSize": "1 each",
+      "homeBase": "Canada and United Kingdom"
+    },
+    {
+      "name": "Island Airlines",
+      "role": "Lake Erie Island Services",
+      "status": "Retired",
+      "fleetSize": "Flew between Port Clinton and the Bass Islands for decades",
+      "homeBase": "Port Clinton, Ohio"
+    },
+    {
+      "name": "Johnson Flying Service and US Forest Service",
+      "role": "Smokejumping",
+      "status": "Retired",
+      "fleetSize": "Dropped firefighters by parachute in the northern Rockies in the 1950s",
+      "homeBase": "Missoula, Montana"
+    },
+    {
+      "name": "Experimental Aircraft Association",
+      "role": "Heritage Passenger Flights",
+      "status": "Airworthy",
+      "fleetSize": "1 (NC8407), which tours US airshows",
+      "homeBase": "Oshkosh, Wisconsin"
+    }
+  ],
+  "survivors": {
+    "intro": "Eighteen Trimotors were known to survive in 2025, and eight of them had current airworthiness certificates.",
+    "airframes": [
+      {
+        "serial": "NX4542",
+        "name": "Floyd Bennett",
+        "location": "The Henry Ford Museum",
+        "place": "Dearborn, Michigan, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "The aircraft that carried Richard Byrd's crew over the South Pole in November 1929.",
+        "featured": true,
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC8407",
+        "location": "Experimental Aircraft Association",
+        "place": "Oshkosh, Wisconsin, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "An airworthy 4-AT that carries passengers at airshows across the United States.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC1077",
+        "name": "Niagara",
+        "location": "Golden Wings Flying Museum",
+        "place": "Minnesota, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "The oldest flying Trimotor, owned by Greg Herrick.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC9683",
+        "location": "National Air and Space Museum",
+        "place": "Washington, D.C., United States",
+        "url": "https://www.si.edu/object/nasm_A19740489000",
+        "note": "A 5-AT-B donated by American Airlines. It was first sold to Southwest Air Fast Express in April 1929.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC9645",
+        "name": "City of Wichita",
+        "location": "Liberty Aviation Museum",
+        "place": "Port Clinton, Ohio, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "Based at the home of the old Lake Erie island services.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "N9651",
+        "location": "Fantasy of Flight",
+        "place": "Polk City, Florida, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "Owned by Kermit Weeks.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "N414H",
+        "location": "Western Antique Aeroplane & Automobile Museum",
+        "place": "Hood River, Oregon, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "Flew sightseeing trips over the Grand Canyon for 65 years.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC8419",
+        "location": "Air Zoo",
+        "place": "Kalamazoo, Michigan, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "5-AT-C.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC9637",
+        "location": "San Diego Air & Space Museum",
+        "place": "San Diego, California, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "5-AT-B.",
+        "countryCode": "us",
+        "country": "United States"
+      },
+      {
+        "serial": "NC7861",
+        "location": "National Naval Aviation Museum",
+        "place": "Pensacola, Florida, United States",
+        "url": "https://en.wikipedia.org/wiki/Ford_Trimotor",
+        "note": "Shown as a Navy transport.",
+        "countryCode": "us",
+        "country": "United States"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "TRIM",
+    "howToFind": "Search for N8407 in the summer, when the EAA takes its Trimotor on tour and offers passenger flights. Older aircraft do not always broadcast their position, so the EAA's tour calendar is a better guide."
+  },
+  "lastUpdated": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "change": "Added the Ford Trimotor - Byrd's South Pole flight, the coast-to-coast service, Bataan, the smokejumpers and ten of the survivors.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Ford Trimotor",
+    "Tri-Motor",
+    "Tin Goose",
+    "4-AT",
+    "5-AT",
+    "Floyd Bennett",
+    "Richard Byrd",
+    "Stout",
+    "Henry Ford",
+    "C-4"
+  ],
+  "article": {
+    "overview": [
+      "The Ford Trimotor is an American three-engine airliner with a high wing and an all-metal body covered in corrugated aluminium. It first flew on 11th June 1926, and the Ford Motor Company built 199 before closing the production line on 7th June 1933. {{ref:wiki-trimotor}}",
+      "It was known as the 'Tin Goose', and more than 100 airlines around the world flew it. Airlines replaced it in the 1930s, but small operators kept it for freight, firefighting and sightseeing for decades afterwards. Eight of the 18 survivors were certified to fly in 2025. {{ref:wiki-trimotor}} {{ref:navy-trimotor}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins: Stout, Ford & Junkers",
+        "paragraphs": [
+          "William Stout, an engineer who believed in all-metal aircraft, raised money for his company in the early 1920s by writing to businessmen and asking for investment. Henry Ford was one of 20 who paid in. Ford bought the whole company and its designs in 1925, and the three-engine airliner followed a year later. {{ref:wiki-trimotor}}",
+          "The corrugated skin followed ideas that Hugo Junkers had already used in Germany. Junkers sued when Ford tried to sell the Trimotor in Europe and won. Ford countersued in Prague in 1930 and lost again. Stout left Ford the same year. {{ref:wiki-trimotor}}"
+        ]
+      },
+      {
+        "heading": "Design: the Tin Goose",
+        "paragraphs": [
+          "The fuselage, wing and tail were covered in corrugated aluminium alloy, including the control surfaces, which most aircraft of the time covered with fabric. The corrugations made the thin metal stiff but added drag. {{ref:wiki-trimotor}}",
+          "The cables that moved the rudder and elevator ran along the outside of the fuselage, and the gauges for the outer engines were fixed to the engines themselves. With three engines the aircraft could keep flying if one stopped, which helped to win over nervous passengers. The larger 5-AT of 1928 had 420 hp Pratt & Whitney Wasps and up to 17 seats. Charles Lindbergh is said to have encouraged Ford to use them. {{ref:wiki-trimotor}} {{ref:aopa-trimotor}}"
+        ]
+      },
+      {
+        "heading": "First over the South Pole",
+        "paragraphs": [
+          "Richard Byrd took a Trimotor to Antarctica in 1928 and named it Floyd Bennett, after the pilot who had flown with him in the Arctic and had since died. It had a more powerful engine in the nose than the standard aircraft. On 28th November 1929 it took off from the base at Little America with Bernt Balchen as pilot, Harold June as co-pilot and radio operator, Ashley McKinley taking photographs and Byrd navigating. {{ref:airforcemag-byrd}} {{ref:osu-byrd}}",
+          "The way to the pole was blocked by mountains, and Byrd chose to climb up the Liv Glacier. The Trimotor was too heavy to get over the top, so the crew threw out emergency food through a trap door until it began to climb. It cleared the pass by about 500 ft. {{ref:airforce-pole}}",
+          "They circled the pole on 29th November, and Byrd dropped a US flag weighted with a stone from Floyd Bennett's grave. They landed to refuel on the way back, and returned after 18 hours and 41 minutes. The aircraft was left in Antarctica until Byrd's next expedition brought it home, and it is now in the Henry Ford Museum. {{ref:osu-byrd}} {{ref:history-byrd}} {{ref:wiki-trimotor}}"
+        ]
+      },
+      {
+        "heading": "Coast to Coast by Air & Rail",
+        "paragraphs": [
+          "Transcontinental Air Transport began a service between New York and Los Angeles in 1929. Passengers flew in Trimotors by day and slept on trains at night. It lasted for about a year before the company merged with another airline. {{ref:wiki-trimotor}}",
+          "Flying was still dangerous. On 3rd September 1929 one of the company's Trimotors flew into Mount Taylor in New Mexico during a thunderstorm, killing all eight people aboard. On 19th January 1930 a Maddux Air Lines aircraft crashed near Oceanside, California, and 16 died. In June 1935 two Trimotors collided at Medellín in Colombia, and the tango singer Carlos Gardel was among the dead. {{ref:wiki-trimotor}}"
+        ]
+      },
+      {
+        "heading": "Bataan & the Smokejumpers",
+        "paragraphs": [
+          "One Trimotor was used to get people out of the Bataan peninsula in the Philippines in 1942. It carried 24 people at a time on trips of almost 500 miles, twice a day, until Japanese fighters destroyed it on the ground. {{ref:wiki-trimotor}}",
+          "In the United States the Trimotor's ability to fly slowly from short strips kept it useful after the war. One rebuilt from parts of several aircraft dropped smokejumpers, the firefighters who parachute into forest fires, from 1951 until it crashed in Idaho in August 1959 with the loss of two of them. In Ohio, Island Airlines used Trimotors to carry people, post and groceries to the islands in Lake Erie. {{ref:wiki-trimotor}}"
+        ]
+      },
+      {
+        "heading": "End of Production & Survivors",
+        "paragraphs": [
+          "Sales fell sharply in the Depression, and faster all-metal airliners were on the way. Ford stopped production in June 1933 and closed its aircraft division. {{ref:wiki-trimotor}} {{ref:aopa-trimotor}}",
+          "The Experimental Aircraft Association's NC8407 tours the United States carrying paying passengers. The oldest one flying is NC1077, 'Niagara', which belongs to Greg Herrick in Minnesota. Another, N414H, flew tourists over the Grand Canyon for 65 years and is now at a museum in Hood River, Oregon. {{ref:wiki-trimotor}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-trimotor",
+      "name": "Ford Trimotor",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "id": "navy-trimotor",
+      "name": "RR-5 Tri-Motor",
+      "publisher": "National Naval Aviation Museum",
+      "url": "https://history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/r/rr-5-tri-motor.html"
+    },
+    {
+      "id": "aopa-trimotor",
+      "name": "Ford Tri-Motor 5-AT",
+      "publisher": "AOPA",
+      "url": "https://www.aopa.org/news-and-media/all-news/2002/april/pilot/ford-tri-motor-5-at"
+    },
+    {
+      "id": "airforcemag-byrd",
+      "name": "Poles Apart",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/1104pole/"
+    },
+    {
+      "id": "osu-byrd",
+      "name": "Conquering the Ice: Byrd's Flight to the South Pole",
+      "publisher": "Ohio State University Libraries",
+      "url": "https://library.osu.edu/site/conqueringice/flight/nggallery/image/1-3/"
+    },
+    {
+      "id": "airforce-pole",
+      "name": "Air Guard retraces first flight to South Pole",
+      "publisher": "US Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/135489/air-guard-retraces-first-flight-to-south-pole"
+    },
+    {
+      "id": "history-byrd",
+      "name": "Byrd flies over South Pole",
+      "publisher": "History.com",
+      "url": "https://www.history.com/this-day-in-history/November-29/byrd-flies-over-south-pole"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Ford Trimotor - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "name": "RR-5 Tri-Motor - National Naval Aviation Museum",
+      "url": "https://history.navy.mil/content/history/museums/nnam/explore/collections/aircraft/r/rr-5-tri-motor.html"
+    },
+    {
+      "name": "Ford Tri-Motor 5-AT - AOPA",
+      "url": "https://www.aopa.org/news-and-media/all-news/2002/april/pilot/ford-tri-motor-5-at"
+    },
+    {
+      "name": "Poles Apart - Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/1104pole/"
+    },
+    {
+      "name": "Conquering the Ice: Byrd's Flight to the South Pole - Ohio State University Libraries",
+      "url": "https://library.osu.edu/site/conqueringice/flight/nggallery/image/1-3/"
+    },
+    {
+      "name": "Air Guard retraces first flight to South Pole - US Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/135489/air-guard-retraces-first-flight-to-south-pole"
+    },
+    {
+      "name": "Byrd flies over South Pole - History.com",
+      "url": "https://www.history.com/this-day-in-history/November-29/byrd-flies-over-south-pole"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1929-03-17",
+      "title": "Colonial Western Airways, Newark",
+      "tag": "Crash after take-off",
+      "summary": "The 4-AT-B crashed just after taking off from Newark, New Jersey. Of the 15 people aboard, 14 died.",
+      "fatalities": 14,
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "date": "1929-04-21",
+      "title": "Maddux Air Lines mid-air collision, San Diego",
+      "tag": "Mid-air collision",
+      "summary": "The Trimotor collided with an Army Boeing PW-9 fighter over San Diego. All six people on the two aircraft died.",
+      "fatalities": 6,
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "date": "1929-09-03",
+      "title": "Transcontinental Air Transport, Mount Taylor",
+      "tag": "Controlled flight into terrain",
+      "summary": "The 5-AT flew into Mount Taylor, New Mexico, during a thunderstorm. All eight people aboard died.",
+      "fatalities": 8,
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "date": "1929-11-29",
+      "title": "First flight over the South Pole",
+      "tag": "First",
+      "summary": "Richard Byrd, Bernt Balchen, Harold June and Ashley McKinley flew from Little America to the pole and back in 18 hours 41 minutes.",
+      "source": "https://www.history.com/this-day-in-history/November-29/byrd-flies-over-south-pole"
+    },
+    {
+      "date": "1930-01-19",
+      "title": "Maddux Air Lines, Oceanside, California",
+      "tag": "Crash",
+      "summary": "The Trimotor crashed near Oceanside, killing all 16 people aboard.",
+      "fatalities": 16,
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "date": "1930-08-12",
+      "title": "ČSA OK-FOR, Jihlava",
+      "tag": "Crash",
+      "summary": "The Trimotor crashed near Jihlava, Czechoslovakia. Of the 13 people aboard, 12 died.",
+      "fatalities": 12,
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "date": "1935-06-24",
+      "title": "Collision at Medellín, Colombia",
+      "tag": "Ground collision",
+      "summary": "A SACO Trimotor hit a SCADTA Trimotor while taking off at Medellín. The singer Carlos Gardel was among those killed.",
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    },
+    {
+      "date": "1959-08-04",
+      "title": "US Forest Service, Nez Perce National Forest, Idaho",
+      "tag": "Crash on landing",
+      "summary": "The Trimotor crashed while landing in the forest, and two smokejumpers died.",
+      "fatalities": 2,
+      "source": "https://en.wikipedia.org/wiki/Ford_Trimotor"
+    }
+  ]
+}

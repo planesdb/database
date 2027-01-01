@@ -1,0 +1,425 @@
+{
+  "name": "BAe 146",
+  "fullName": "British Aerospace 146 / Avro RJ",
+  "manufacturer": "British Aerospace (later Avro International and BAE Systems)",
+  "originCountry": {
+    "name": "United Kingdom",
+    "code": "gb"
+  },
+  "category": "civilian",
+  "categories": [
+    "cargo"
+  ],
+  "role": "Four-Engine Regional Jet Airliner",
+  "tagline": "The British Aerospace 146 is a four-engine, high-wing regional airliner built in the UK and later updated as the Avro RJ. It first flew on 3rd September 1981, was quiet enough to open London City Airport to jets, and outsold every other British jet airliner.",
+  "status": "In Service",
+  "condition": "Operational - Commercial",
+  "inProduction": false,
+  "quickFacts": [
+    "A Loganair BAe 146 became the first jet to land at London City Airport on 18th March 1988.",
+    "It has no reverse thrust, and instead slows down with a large airbrake that opens like a clamshell at the end of the tail.",
+    "It was sold under the name 'Whisperjet' because its geared engines were so quiet.",
+    "The Royal Air Force flew the Queen and other members of the Royal Family in BAe 146s from 1986 to 2022.",
+    "It was the second aircraft after Concorde to have carbon brakes.",
+    "The ALF 502 engines had a weak point, as icing could make them lose thrust and overheating electronics could shut them down in flight."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the BAe 146-200 and the similar Avro RJ85. The maximum speed is published only as Mach 0.739, and the knots and mph figures assume a standard atmosphere at 35,000 ft, so they are approximate. Number built is 221 BAe 146s, 170 Avro RJs and 3 RJX aircraft, though a total of 387 is also quoted. The unit cost is based on the £11M given for a 146-200 at about the time of the first flight in 1981. That was converted at roughly $2.03 to the pound and adjusted with US CPI-U (1981 annual average 90.9 to October 2026, 337.511). The source does not state the exact year, so treat the figure as a guide.",
+    "maxSpeed": {
+      "mph": 490,
+      "text": "~426 kn (~490 mph / 789 km/h)"
+    },
+    "cruiseSpeed": "464 mph (747 km/h), Mach 0.70",
+    "range": {
+      "miles": 2268,
+      "text": "2,268 mi (3,650 km, 1,970 nmi) with 100 passengers"
+    },
+    "serviceCeiling": {
+      "ft": 35000,
+      "text": "35,000 ft (10,700 m)"
+    },
+    "wingspan": {
+      "ft": 86.42,
+      "text": "86 ft 5 in (26.34 m)"
+    },
+    "length": {
+      "ft": 93.67,
+      "text": "93 ft 8 in (28.55 m)"
+    },
+    "height": {
+      "ft": 28.25,
+      "text": "28 ft 3 in (8.61 m)"
+    },
+    "weight": "empty: 54,234 lb (24,600 kg); MTOW: 93,000 lb (42,184 kg)",
+    "engines": "4 x Lycoming ALF 502R-5 geared turbofans (Honeywell LF 507 on the Avro RJ), 6,990 lbf each",
+    "crew": "2 pilots",
+    "capacity": "85-100 passengers, up to 112 in the RJ85",
+    "firstFlight": {
+      "date": "1981-09-03",
+      "year": 1981
+    },
+    "serviceEntryDate": "1983",
+    "retiredDate": null,
+    "numberBuilt": 394,
+    "unitCost": {
+      "usd": 83000000,
+      "text": "Reported: ~$83M in 2026 dollars (unconfirmed)",
+      "inflationText": "Reported as £11M for a 146-200 (about 1981)"
+    }
+  },
+  "variants": [
+    {
+      "code": "BAe 146-100",
+      "desc": "The original short-fuselage model, first flown from Hatfield on 3rd September 1981 and awarded its Certificate of Airworthiness on 8th February 1983. Dan-Air flew the first services that May, starting with Gatwick to Bern. The Royal Air Force chose the -100 for the Queen's Flight, and three entered service from 1986 as the BAe 146 CC2 with room for 19 passengers."
+    },
+    {
+      "code": "BAe 146-200",
+      "desc": "A longer version of the -100 with 85 to 100 seats and a maximum take-off weight of 93,000 lb. Pacific Southwest Airlines in California ordered 20 and took its first on 1st July 1984. Second-hand -200s have since become fire bombers in North America, where Neptune Aviation had seven in April 2017, and two were converted into RAF transports in 2013."
+    },
+    {
+      "code": "BAe 146-300 and QT freighters",
+      "desc": "The longest model, with a further fuselage stretch over the -200. The prototype was rebuilt as the 146-301 research aircraft that the UK's FAAM Airborne Laboratory still flies. The QT, for Quiet Trader, is a freighter version of the -200 and -300 that suited night parcel flights. TNT Airways was the main user, and Qantas Freight has had them flown from Sydney."
+    },
+    {
+      "code": "Avro RJ70 / RJ85 / RJ100",
+      "desc": "An updated family based on the three BAe 146 sizes, with Honeywell LF 507 engines and a modern digital cockpit, assembled at Woodford near Manchester. Crossair received the first RJ85 on 23rd April 1993. A total of 170 were built, with the last deliveries in late 2003. Conair in Canada has turned RJ85s into fire bombers and had seven in April 2017."
+    },
+    {
+      "code": "Avro RJX",
+      "desc": "A planned replacement for the RJ, announced in 1997, with new engines in place of the LF 507s. Three were built and flown. BAE Systems ended the programme in November 2001, and on 27th November announced that it was closing its regional airliner business altogether. It was the last development of a design that dated back to 1973. An RJX-100 is displayed at Manchester Airport's Runway Visitor Park."
+    },
+    {
+      "code": "BAe 146 CC2 / C3",
+      "desc": "The Royal Air Force versions, flown by No. 32 (The Royal) Squadron from RAF Northolt. The CC2 is the VIP transport, based on the -100 and seating 19 passengers with six crew. The C3 is a converted -200 freighter that can carry 10.6 tonnes, and two entered service in 2013 for work in Afghanistan. The RAF retired the type in 2022."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Mahan Air",
+      "role": "Passenger Operator",
+      "status": "In Service",
+      "fleetSize": "One of the main remaining airline users",
+      "homeBase": "Tehran, Iran"
+    },
+    {
+      "name": "National Jet Express",
+      "role": "Freighter Operator",
+      "status": "In Service",
+      "fleetSize": "33 flown over 32 years of passenger service to June 2022; still flies 146-300QT freighters for Qantas Freight",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "Pionair Australia",
+      "role": "Passenger and Freight Operator",
+      "status": "In Service",
+      "fleetSize": "Flies the 146-200 and 146-300",
+      "homeBase": "Australia"
+    },
+    {
+      "name": "Neptune Aviation Services",
+      "role": "Fire Bomber Operator",
+      "status": "In Service",
+      "fleetSize": "7 BAe 146-200 (April 2017)",
+      "homeBase": "Missoula, Montana"
+    },
+    {
+      "name": "Conair",
+      "role": "Fire Bomber Operator",
+      "status": "In Service",
+      "fleetSize": "7 RJ85 (April 2017)",
+      "homeBase": "Abbotsford, Canada"
+    },
+    {
+      "name": "Air Spray",
+      "role": "Fire Bomber Operator",
+      "status": "In Service",
+      "fleetSize": "First bought in October 2012, followed by five 146-200s",
+      "homeBase": "Alberta, Canada"
+    },
+    {
+      "name": "FAAM Airborne Laboratory",
+      "role": "Atmospheric Research (146-301)",
+      "status": "In Service",
+      "fleetSize": "1",
+      "homeBase": "Cranfield, UK"
+    },
+    {
+      "name": "Royal Air Force",
+      "role": "VIP and Freight Transport (CC2 and C3)",
+      "status": "Retired",
+      "since": "1986",
+      "fleetSize": "3 CC2 and 2 C3; retired in 2022",
+      "homeBase": "RAF Northolt"
+    },
+    {
+      "name": "Dan-Air",
+      "role": "Launch Operator",
+      "status": "Retired",
+      "since": "1983",
+      "fleetSize": "First services in May 1983",
+      "homeBase": "London Gatwick"
+    },
+    {
+      "name": "Pacific Southwest Airlines",
+      "role": "First Major US Customer",
+      "status": "Retired",
+      "since": "1984",
+      "fleetSize": "20 ordered; first delivered on 1st July 1984",
+      "homeBase": "San Diego, California"
+    },
+    {
+      "name": "Ansett Australia",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "18 in 1999",
+      "homeBase": "Melbourne, Australia"
+    },
+    {
+      "name": "Crossair",
+      "role": "Launch Customer for the RJ85",
+      "status": "Retired",
+      "since": "1993",
+      "fleetSize": "First RJ85 delivered on 23rd April 1993",
+      "homeBase": "Basel, Switzerland"
+    },
+    {
+      "name": "TNT Airways",
+      "role": "Former Freighter Operator",
+      "status": "Retired",
+      "fleetSize": "The most numerous freighter in its fleet in 2012",
+      "homeBase": "Liège, Belgium"
+    },
+    {
+      "name": "Air Wisconsin",
+      "role": "Former US Operator",
+      "status": "Retired",
+      "fleetSize": "Replaced its Fokker F27 turboprops with the BAe 146",
+      "homeBase": "Appleton, Wisconsin"
+    },
+    {
+      "name": "East-West Airlines and QantasLink",
+      "role": "Former Australian Operators",
+      "status": "Retired",
+      "fleetSize": "East-West had 8 from 1990; QantasLink flew the type until 2005"
+    }
+  ],
+  "flightradar24": {
+    "icaoTypeCode": "B461 (146-100); B462 (146-200); B463 (146-300); RJ70; RJ85; RJ1H (RJ100)",
+    "howToFind": "Filter by B462 or RJ85 in the North American summer to find fire bombers working on wildfires in the western US and Canada. B463 finds the freighters flying at night in Australia, and the UK's FAAM research aircraft, which flies from Cranfield."
+  },
+  "lastUpdated": "2026-12-30",
+  "changelog": [
+    {
+      "date": "2026-12-30",
+      "change": "New page for the BAe 146 and Avro RJ, including the first jet into London City, the royal aircraft, the Chapecoense crash and its second career as a fire bomber.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "BAe 146",
+    "BAe146",
+    "HS 146",
+    "Avro RJ",
+    "RJ70",
+    "RJ85",
+    "RJ100",
+    "Whisperjet",
+    "Jumbolino",
+    "Quiet Trader"
+  ],
+  "article": {
+    "overview": [
+      "The British Aerospace 146 is a British regional airliner with four small jet engines hung under a high wing. It first flew on 3rd September 1981 and entered service with Dan-Air in May 1983. An updated version, the Avro RJ, was built from the early 1990s until 2003. {{ref:wiki-146}}",
+      "Production came to 221 BAe 146s, 170 Avro RJs and three RJX development aircraft, more than any other British jet airliner. Its low noise and short-runway performance took jets to airports that had not been able to have them before. Most passenger airlines have now retired it, and many of the survivors carry freight or fight forest fires. {{ref:wiki-146}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins, a Shelving & a Revival",
+        "paragraphs": [
+          "Hawker Siddeley launched the 70-seat HS.146 in August 1973, just before the oil crisis. The downturn that followed made airlines cautious, and work stopped in October 1974. In 1978 the newly formed British Aerospace put it back into development. The programme cost about £350 million. {{ref:wiki-146}}",
+          "The first order came in June 1981 from the Argentine airline Líneas Aéreas Privadas Argentinas. Test pilot Mike Goodfellow made the first flight from Hatfield on 3rd September 1981. The aircraft received its Certificate of Airworthiness on 8th February 1983, and Dan-Air's first route in May was from Gatwick to Bern, in Switzerland. {{ref:wiki-146}} {{ref:migflug-146}}"
+        ]
+      },
+      {
+        "heading": "Design: Four Engines & No Reverse Thrust",
+        "paragraphs": [
+          "British Aerospace chose four engines so that losing one on take-off would matter less, which helped at short, hot or mountain airports. The Lycoming ALF 502 has a gearbox that lets the fan turn more slowly than the turbine driving it, and that makes it quiet. The price was reliability. The engine could lose thrust in certain icing conditions, and an electronics fault caused by overheating could shut it down. {{ref:wiki-146}}",
+          "The engines have no thrust reversers. The aircraft stops with spoilers along the full width of the wing, carbon brakes and an airbrake made of two panels that open out at the tip of the tail. The airbrake can also be used in flight, so the 146 can fly down a steep approach without picking up speed. {{ref:wiki-146}}"
+        ]
+      },
+      {
+        "heading": "London City & the Royal Flight",
+        "paragraphs": [
+          "London City Airport opened in 1987 in the Docklands, with a short runway and a steep approach that kept jets out. On 18th March 1988 a Loganair BAe 146-200 became the first jet to land there. More demonstration flights followed on 24th July, under a planning permission that allowed three days of them, and the MP Tony Banks asked in Parliament for a public inquiry before any regular jet service. For several years afterwards the BAe 146 was the only conventional jet able to use the airport. {{ref:rafmuseum-1988}} {{ref:hansard-1988}} {{ref:wiki-146}}",
+          "The Queen's Flight received three 146-100s from 1986, each with room for 19 passengers and six crew. On 29th June 1994 one of them, ZE700, ran off the end of the runway at Islay in the Hebrides with Prince Charles at the controls. He was flying as an invited passenger and was not blamed, but he gave up piloting royal flights afterwards. The RAF retired the type in 2022. ZE700 is now at the South Wales Aviation Museum at St Athan, and its sister ZE701 is at the Imperial War Museum at Duxford. {{ref:wiki-146}}"
+        ]
+      },
+      {
+        "heading": "PSA Flight 1771",
+        "paragraphs": [
+          "On 7th December 1987 a Pacific Southwest Airlines 146-200 was brought down over California by David Burke, who had been sacked by the airline's owner, USAir, for theft. He had kept his staff identification and used it to carry a revolver past security at Los Angeles. He shot his former manager, a flight attendant and the two pilots, and the aircraft dived into a hillside near Cayucos. All 43 people aboard died. {{ref:wiki-psa1771}}",
+          "The case changed how airports handle their own staff. US law began to require airline and airport workers to hand in their credentials as soon as they left a job, and crews had to go through the same security checks as passengers. The president of Chevron USA and three of the company's public affairs executives were among the dead, and many large companies stopped letting several senior staff travel on one flight. {{ref:wiki-psa1771}}"
+        ]
+      },
+      {
+        "heading": "LaMia 2933 & Chapecoense",
+        "paragraphs": [
+          "On 28th November 2016 an Avro RJ85 of the Bolivian charter company LaMia was taking the Brazilian football club Chapecoense to Medellín, Colombia, for the first leg of the Copa Sudamericana final. The direct route from Santa Cruz was about 1,598 nmi. A fuel stop at Cobija had been planned, but the flight left too late to reach the airport before it closed. It carried about 20,000 lb (9,073 kg) of fuel when international rules called for around 26,600 lb (12,052 kg), more than its tanks could hold. {{ref:wiki-lamia2933}}",
+          "A low-fuel warning came on about 40 minutes before the end, but the crew did not divert or tell controllers. They declared a fuel emergency at 21:52, and within three minutes all four engines had stopped. The aircraft hit a ridge about 18 km from the runway, killing 71 of the 77 people aboard. Three players were among the six survivors. The other finalists, Atlético Nacional, asked for the trophy to go to Chapecoense, and the South American confederation declared the club champions on 5th December. {{ref:wiki-lamia2933}}"
+        ]
+      },
+      {
+        "heading": "Avro RJ, the RJX & Life After the Airlines",
+        "paragraphs": [
+          "The Avro RJ replaced the BAe 146 in production, with improved engines and a new cockpit, and Crossair received the first RJ85 on 23rd April 1993. A further update, the RJX, had reached the flight test stage with three aircraft when BAE Systems cancelled it in November 2001 and closed its regional aircraft business. The last RJs were delivered in late 2003. {{ref:wiki-146}}",
+          "In July 2020 there were 54 in airline or firefighting use. The fire bombers fly in North America with Neptune, Conair and Air Spray. The UK's FAAM research aircraft passed 10,000 flying hours in 2025 and is meant to keep going until 2040. Airbus, Rolls-Royce and Siemens also chose an RJ100 for the E-Fan X, with one engine replaced by a 2 MW electric motor, but cancelled the project in April 2020 before it flew. {{ref:wiki-146}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-146",
+      "name": "British Aerospace 146",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "id": "migflug-146",
+      "name": "BAe 146",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/aircraft/bae-146/"
+    },
+    {
+      "id": "rafmuseum-1988",
+      "name": "British Civil Aviation in 1988",
+      "publisher": "RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/research-enquiries/history-of-aviation-timeline/british-civil-aviation/1988-2/"
+    },
+    {
+      "id": "hansard-1988",
+      "name": "London City Airport, written answers, 29th July 1988",
+      "publisher": "Hansard, UK Parliament",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1988/jul/29/london-city-airport-1"
+    },
+    {
+      "id": "wiki-psa1771",
+      "name": "Pacific Southwest Airlines Flight 1771",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Southwest_Airlines_Flight_1771"
+    },
+    {
+      "id": "wiki-lamia2933",
+      "name": "LaMia Flight 2933",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LaMia_Flight_2933"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "British Aerospace 146 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "name": "BAe 146 - MiGFlug",
+      "url": "https://migflug.com/aircraft/bae-146/"
+    },
+    {
+      "name": "British Civil Aviation in 1988 - RAF Museum",
+      "url": "https://www.rafmuseum.org.uk/research/research-enquiries/history-of-aviation-timeline/british-civil-aviation/1988-2/"
+    },
+    {
+      "name": "London City Airport, written answers, 29th July 1988 - Hansard, UK Parliament",
+      "url": "https://api.parliament.uk/historic-hansard/written-answers/1988/jul/29/london-city-airport-1"
+    },
+    {
+      "name": "Pacific Southwest Airlines Flight 1771 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pacific_Southwest_Airlines_Flight_1771"
+    },
+    {
+      "name": "LaMia Flight 2933 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/LaMia_Flight_2933"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1987-12-07",
+      "title": "Pacific Southwest Airlines Flight 1771, California",
+      "tag": "Criminal act",
+      "summary": "A dismissed airline employee shot the pilots of the 146-200 and it crashed near Cayucos, killing all 43 people aboard.",
+      "fatalities": 43,
+      "source": "https://en.wikipedia.org/wiki/Pacific_Southwest_Airlines_Flight_1771"
+    },
+    {
+      "date": "1991-02-20",
+      "title": "LAN Chile Flight 1069, Puerto Williams",
+      "tag": "Runway overrun",
+      "summary": "The 146-200 ran off the end of the runway while landing at Puerto Williams in the far south of Chile. Of the 73 people aboard, 20 died.",
+      "fatalities": 20,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "1993-07-23",
+      "title": "China Northwest Airlines Flight 2119, Yinchuan",
+      "tag": "Crash on take-off",
+      "summary": "The 146-300 crashed while taking off from Yinchuan, China, killing 55 of the 113 people aboard.",
+      "fatalities": 55,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "1994-06-29",
+      "title": "Queen's Flight ZE700, Islay",
+      "tag": "Runway overrun",
+      "summary": "The RAF 146 CC2 overran the runway at Islay with Prince Charles at the controls as an invited passenger. He was not blamed.",
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "1998-09-25",
+      "title": "PauknAir Flight 4101, Melilla",
+      "tag": "Crash on approach",
+      "summary": "The 146-100 crashed on approach to Melilla, the Spanish city on the coast of North Africa. All 38 people aboard died.",
+      "fatalities": 38,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "2001-11-24",
+      "title": "Crossair Flight 3597, Zurich",
+      "tag": "Crash on approach",
+      "summary": "The Avro RJ100 crashed on approach to Zurich, killing 24 of the 33 people aboard.",
+      "fatalities": 24,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "2003-01-08",
+      "title": "Turkish Airlines Flight 634, Diyarbakır",
+      "tag": "Crash on approach",
+      "summary": "The Avro RJ100 crashed on approach to Diyarbakır, Turkey, killing 75 of the 80 people aboard.",
+      "fatalities": 75,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "2006-10-10",
+      "title": "Atlantic Airways Flight 670, Stord",
+      "tag": "Runway overrun",
+      "summary": "The spoilers of the 146-200 did not deploy on landing at Stord, Norway, and it slid off the end of the runway. Four of the 16 people aboard died.",
+      "fatalities": 4,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "2009-04-09",
+      "title": "Aviastar Mandiri, Wamena",
+      "tag": "Controlled flight into terrain",
+      "summary": "The 146-300 hit a mountain near Wamena, Indonesia, after abandoning its landing. All six crew died.",
+      "fatalities": 6,
+      "source": "https://en.wikipedia.org/wiki/British_Aerospace_146"
+    },
+    {
+      "date": "2016-11-28",
+      "title": "LaMia Flight 2933, near Medellín",
+      "tag": "Fuel exhaustion",
+      "summary": "The Avro RJ85 ran out of fuel while carrying the Chapecoense football team and crashed into a ridge near Medellín, Colombia. Of the 77 people aboard, 71 died.",
+      "fatalities": 71,
+      "source": "https://en.wikipedia.org/wiki/LaMia_Flight_2933"
+    }
+  ]
+}

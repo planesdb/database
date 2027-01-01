@@ -1,0 +1,418 @@
+{
+  "name": "Tu-154",
+  "fullName": "Tupolev Tu-154",
+  "manufacturer": "Tupolev",
+  "originCountry": {
+    "name": "Russia",
+    "code": "ru"
+  },
+  "category": "civilian",
+  "categories": [],
+  "role": "Three-Engine Medium-Range Airliner",
+  "tagline": "The Tupolev Tu-154 is a Soviet three-engine airliner that carried half of all Aeroflot passengers in 1990. It first flew on 4th October 1968, 1,026 were built, and a small number still fly with governments, air forces and North Korea's Air Koryo.",
+  "status": "In Service",
+  "condition": "Operational - Military / Government",
+  "inProduction": false,
+  "quickFacts": [
+    "In 1990 the Tu-154 carried 137.5 million passengers, half of everyone who flew with Aeroflot that year.",
+    "In September 2010 a Tu-154 that had lost all its electrical power landed on a closed airstrip in the Russian forest, and all 81 people aboard walked away.",
+    "The superintendent of that airstrip, Sergey Sotnikov, had kept it clear for years after it closed to aeroplanes.",
+    "Each main landing gear leg has six wheels so that it can use gravel and unpaved runways.",
+    "NATO's reporting name for it is Careless.",
+    "Poland's president Lech Kaczyński and 95 other people died when a Polish Air Force Tu-154M crashed at Smolensk in April 2010."
+  ],
+  "specifications": {
+    "specificationsNote": "Figures are for the Tu-154M. Number built is given as 1,026 or 1,025. Aeroflot's first passenger flight is dated 7th or 9th February 1972. No official price was found. The $45M comes from a single enthusiast site (airplanes24.net) with no year attached, so it has not been adjusted for inflation.",
+    "maxSpeed": {
+      "mph": 567,
+      "text": "493 kn (567 mph / 913 km/h)"
+    },
+    "cruiseSpeed": "528 mph (850 km/h)",
+    "range": {
+      "miles": 2423,
+      "text": "2,423 mi (3,900 km, 2,106 nmi) fully loaded; 4,100 mi (6,600 km) with maximum fuel"
+    },
+    "serviceCeiling": {
+      "ft": 39700,
+      "text": "39,700 ft (12,100 m)"
+    },
+    "wingspan": {
+      "ft": 123.17,
+      "text": "123 ft 2 in (37.55 m)"
+    },
+    "length": {
+      "ft": 157.5,
+      "text": "157 ft 6 in (48.0 m)"
+    },
+    "height": {
+      "ft": 37.42,
+      "text": "37 ft 5 in (11.4 m)"
+    },
+    "weight": "empty: 121,900 lb (55,300 kg); MTOW: 229,300 lb (104,000 kg)",
+    "engines": "3 x Soloviev D-30KU-154 turbofans, 23,000 lbf each",
+    "crew": "3, often with a navigator as well",
+    "capacity": "128 passengers in two classes, 164 in one class, 180 maximum",
+    "firstFlight": {
+      "date": "1968-10-04",
+      "year": 1968
+    },
+    "serviceEntryDate": "1972-02-09",
+    "retiredDate": null,
+    "numberBuilt": 1026,
+    "unitCost": {
+      "usd": 45000000,
+      "text": "Reported: ~$45M (unconfirmed)",
+      "inflationText": "Undated figure, not adjusted for inflation"
+    }
+  },
+  "variants": [
+    {
+      "code": "Tu-154",
+      "desc": "The original version, first flown on 4th October 1968, with three Kuznetsov NK-8-2 engines. Deliveries to Aeroflot began in 1970. It carried mail from May 1971 and passengers from February 1972. About 42 were built before the improved Tu-154A took over on the production line in the mid-1970s with more powerful engines and extra fuel."
+    },
+    {
+      "code": "Tu-154B / B-1",
+      "desc": "A development of the early aircraft with a strengthened wing, which had suffered from cracking, and a higher take-off weight. Tupolev built 111 Tu-154Bs and 64 of the B-1, which had changes to its fuel system and cabin for Aeroflot's domestic routes. Many of the older aircraft were rebuilt to the same standard."
+    },
+    {
+      "code": "Tu-154B-2",
+      "desc": "The main version of the late 1970s and early 1980s, with about 311 built. It had up to 180 seats and a modernised automatic landing system based on a French design. Aeroflot used it all over the Soviet Union, and the airlines of Hungary, Romania, Bulgaria and North Korea bought it too. Air Koryo's remaining Tu-154 is a B-series aircraft."
+    },
+    {
+      "code": "Tu-154M",
+      "desc": "The last main version, with three Soloviev D-30KU-154 engines of 23,000 lbf that burned much less fuel than the originals. About 320 were built, and they sold well abroad as well as to Aeroflot. The Aviakor factory in Samara carried on finishing small numbers for years, and delivered the last one to the Russian Defence Ministry on 19th February 2013."
+    },
+    {
+      "code": "Tu-155 / Tu-156",
+      "desc": "The Tu-155 was a Tu-154 rebuilt to test alternative fuels, with a large insulated tank in the rear of the cabin and one modified engine. It first flew in 1988 and was put into storage after the Soviet Union broke up. The Tu-156 was a planned follow-on that would have run on liquefied natural gas, but it was never completed."
+    }
+  ],
+  "operators": [
+    {
+      "name": "Aeroflot",
+      "role": "Primary Operator",
+      "status": "Retired",
+      "since": "1972",
+      "fleetSize": "Carried 137.5 million passengers on the type in 1990; last flight on 31st December 2009",
+      "homeBase": "Moscow"
+    },
+    {
+      "name": "Russian Government and Armed Forces",
+      "role": "Transport and VIP Flights",
+      "status": "In Service",
+      "fleetSize": "16 air force, 2 navy, 4 interior ministry and 2 FSB (June 2015)",
+      "homeBase": "Russia"
+    },
+    {
+      "name": "People's Liberation Army Air Force",
+      "role": "Transport and Electronic Surveillance",
+      "status": "In Service",
+      "fleetSize": "12 (June 2015)",
+      "homeBase": "Beijing, China"
+    },
+    {
+      "name": "Air Koryo",
+      "role": "Last Airline Operator",
+      "status": "In Service",
+      "fleetSize": "1 (June 2015); 2 according to other reports",
+      "homeBase": "Pyongyang, North Korea"
+    },
+    {
+      "name": "Alrosa",
+      "role": "Last Russian Airline Operator",
+      "status": "Retired",
+      "fleetSize": "Last flight in October 2020",
+      "homeBase": "Mirny, Russia"
+    },
+    {
+      "name": "Uzbekistan Airways",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "Retired in December 2010",
+      "homeBase": "Tashkent, Uzbekistan"
+    },
+    {
+      "name": "Belavia",
+      "role": "Former Operator",
+      "status": "Retired",
+      "fleetSize": "Among the last in Europe to fly it on scheduled services",
+      "homeBase": "Minsk, Belarus"
+    },
+    {
+      "name": "Malév Hungarian Airlines",
+      "role": "Export Customer",
+      "status": "Retired",
+      "fleetSize": "Flew the Tu-154B-2; HA-LCG is preserved in Budapest",
+      "homeBase": "Budapest, Hungary"
+    },
+    {
+      "name": "Iranian airlines",
+      "role": "Former Operators",
+      "status": "Retired",
+      "fleetSize": "All grounded in February 2011 after a series of accidents",
+      "homeBase": "Iran"
+    },
+    {
+      "name": "Polish Air Force",
+      "role": "Government Transport",
+      "status": "Retired",
+      "fleetSize": "2 Tu-154M; withdrawn after the Smolensk crash",
+      "homeBase": "Warsaw, Poland"
+    },
+    {
+      "name": "About 15 other foreign airlines",
+      "role": "Export Customers",
+      "status": "Retired",
+      "fleetSize": "The Tu-154 was exported to 17 airlines outside Russia"
+    }
+  ],
+  "survivors": {
+    "intro": "Dozens of Tu-154s are on display in Russia and the other countries that flew them. These are some of the best known.",
+    "airframes": [
+      {
+        "serial": "RA-85684",
+        "name": "Izhma",
+        "location": "Novosibirsk Tolmachevo Airport museum",
+        "place": "Novosibirsk, Russia",
+        "url": "https://en.wikipedia.org/wiki/Alrosa_Flight_514",
+        "note": "The Alrosa aircraft that landed at Izhma in 2010. It was repaired, flew for seven more years and was delivered to the museum on 29th September 2018.",
+        "featured": true,
+        "countryCode": "ru",
+        "country": "Russia"
+      },
+      {
+        "serial": "HA-LCG",
+        "location": "Aeropark",
+        "place": "Budapest, Hungary",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "note": "A Tu-154B-2 flown by Malév.",
+        "countryCode": "hu",
+        "country": "Hungary"
+      },
+      {
+        "serial": "CCCP-85581",
+        "location": "Minsk National Airport",
+        "place": "Minsk, Belarus",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "note": "A Tu-154B-2 on display by the airport entrance.",
+        "countryCode": "by",
+        "country": "Belarus"
+      },
+      {
+        "serial": "OK-BYZ",
+        "location": "Kunovice Aviation Museum",
+        "place": "Kunovice, Czech Republic",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "note": "A former government Tu-154M.",
+        "countryCode": "cz",
+        "country": "Czech Republic"
+      },
+      {
+        "serial": "B-2622",
+        "location": "China Science and Technology Museum",
+        "place": "Beijing, China",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "note": "Tu-154M.",
+        "countryCode": "cn",
+        "country": "China"
+      },
+      {
+        "serial": "EP-MCT",
+        "location": "Kish Island",
+        "place": "Kish, Iran",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "note": "A former Iran Airtour Tu-154M, now a beach attraction.",
+        "countryCode": "ir",
+        "country": "Iran"
+      },
+      {
+        "serial": "RA-85193",
+        "location": "Chita Zoo",
+        "place": "Chita, Russia",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154",
+        "note": "A Tu-154B kept at the city's zoo.",
+        "countryCode": "ru",
+        "country": "Russia"
+      }
+    ]
+  },
+  "flightradar24": {
+    "icaoTypeCode": "T154",
+    "howToFind": "Filter by T154. Sightings are rare now and are nearly always Russian government or military flights in and out of Moscow's Chkalovsky air base."
+  },
+  "lastUpdated": "2027-01-01",
+  "changelog": [
+    {
+      "date": "2027-01-01",
+      "change": "New entry for the Tu-154 - its years with Aeroflot, the Omsk and Smolensk crashes, the landing at Izhma and the few that are still flying.",
+      "author": "planesdb"
+    }
+  ],
+  "tags": [
+    "Tu-154",
+    "Tu154",
+    "Tu-154M",
+    "Tu-154B",
+    "Careless",
+    "Aeroflot",
+    "trijet",
+    "Tu-155",
+    "Izhma",
+    "Smolensk"
+  ],
+  "article": {
+    "overview": [
+      "The Tupolev Tu-154 is a Soviet medium-range airliner with three engines at the rear and a T-tail. It first flew on 4th October 1968, and Aeroflot began passenger services with it in February 1972. Production came to 1,026. {{ref:wiki-tu154}}",
+      "In 1990 it carried half of all Aeroflot's passengers. Russian airlines had stopped using it by October 2020. About 25 were still flying for governments and air forces in August 2025. {{ref:wiki-tu154}}"
+    ],
+    "sections": [
+      {
+        "heading": "Origins & Design",
+        "paragraphs": [
+          "Aeroflot wanted one aircraft to replace the jet Tu-104 and the turboprop An-10 and Il-18. It had to carry 16 to 18 tonnes for up to 4,000 km at 900 km/h, or a lighter load for up to 7,000 km. Sergey Yeger led the first design work at Tupolev, Dmitry Markov took over in 1964, and Aleksandr Shengardt ran the programme from 1975. {{ref:wiki-tu154}}",
+          "Many Soviet airports had short, rough or gravel runways. The Tu-154 has six wheels on each main leg to spread its weight, and plenty of power for its size. The middle engine takes its air through a curved duct at the base of the fin. It was planned for a crew of three, but most aircraft flew with a navigator as well. {{ref:wiki-tu154}}"
+        ]
+      },
+      {
+        "heading": "Aeroflot's Main Airliner",
+        "paragraphs": [
+          "The first aircraft carried mail from May 1971, and passenger flights started in February 1972. By 1990 Aeroflot and its regional divisions carried 137.5 million people a year on the Tu-154. It was also exported to 17 airlines outside Russia, and several governments used it to carry heads of state. {{ref:wiki-tu154}}",
+          "By December 2016 there had been 110 serious incidents and 73 aircraft had been destroyed, with 2,911 deaths. Five of the fatal losses were caused by terrorism or military action. {{ref:wiki-tu154}}"
+        ]
+      },
+      {
+        "heading": "Omsk, 11th October 1984",
+        "paragraphs": [
+          "Early on 11th October 1984 a runway maintenance team at Omsk in Siberia asked to dry the wet runway. The ground controller, 23-year-old Andrey Borodaenko, agreed and then fell asleep without switching on the sign that showed the runway was occupied. The team drove three vehicles loaded with fuel and heating equipment onto it. {{ref:wiki-aeroflot3352}}",
+          "Aeroflot Flight 3352 landed at 05:38 and hit the trucks at about 240 km/h. The fuel caught fire, and 174 of the 179 people aboard were killed along with four of the maintenance workers. All four of the cockpit crew survived. Four airport staff were sentenced to between 12 and 15 years in prison, and inspections found that other Soviet airports had been breaking the same rules. The Soviet press did not report the crash, and journalists kept quiet about it for about 20 years. {{ref:wiki-aeroflot3352}}"
+        ]
+      },
+      {
+        "heading": "Smolensk, 10th April 2010",
+        "paragraphs": [
+          "On 10th April 2010 a Polish Air Force Tu-154M was taking President Lech Kaczyński and a large group of officials to Russia to mark 70 years since the Katyn massacre. Smolensk North airport was covered in fog, with visibility down to about 400 m, and had no modern instrument landing system. The crew went below the safe height during a trial approach and did not climb away in time. The left wing hit a birch tree, the Tu-154 rolled upside down and all 96 people aboard were killed. {{ref:wiki-smolensk}}",
+          "Russia's investigators blamed the crew. The Polish report of July 2011 also put pilot error first, but criticised the Russian controllers, the airport's lighting and the training given by the air force unit. That unit, the 36th Special Aviation Regiment, was disbanded. {{ref:wiki-smolensk}}",
+          "The crash is still argued over in Poland. A commission set up by the Law and Justice party blamed a Russian plot in 2022, and a new government withdrew its report in December 2023. International experts have since found that the evidence fits an accident, with no sign of an explosion on board. {{ref:wiki-smolensk}}"
+        ]
+      },
+      {
+        "heading": "The Izhma Landing",
+        "paragraphs": [
+          "On 7th September 2010 an Alrosa Tu-154M with 72 passengers and nine crew was flying from Udachny to Moscow when its batteries overheated and the whole electrical system failed at 10,600 m. The crew lost their radios, their navigation equipment and the pumps that moved fuel from the wings, and had about 30 minutes of fuel they could use. {{ref:wiki-izhma}}",
+          "Captain Yevgeny Novoselov and first officer Andrei Lamanov found a runway at Izhma, in the northern forest. It had been closed to aeroplanes since 2003 and was no longer on their charts. It was about 1,325 m long, far shorter than a Tu-154 needs, and without power the flaps would not work. They landed on the third attempt at 350 to 380 km/h and ran 160 m off the end. Nobody was hurt. {{ref:wiki-izhma}}",
+          "Sergey Sotnikov, who looked after the site for helicopters, had kept the old runway clear of trees and bushes for years after it closed. He was given a state decoration, and both pilots were made Heroes of the Russian Federation. Engineers changed two engines, and on 24th March 2011 the aircraft took off from Izhma using about 800 m of runway. It went back to work for Alrosa under the name 'Izhma' and was flown to a museum in Novosibirsk in September 2018, with Lamanov in command. {{ref:wiki-izhma}}"
+        ]
+      },
+      {
+        "heading": "Retirement & Current Status",
+        "paragraphs": [
+          "The Tu-154 was noisy and used a lot of fuel, and noise rules kept it out of Western Europe and other regions in its later years. Aeroflot flew its last service on 31st December 2009. Iran grounded all of its Tu-154s in February 2011. Alrosa flew the last one in Russian airline service in October 2020. {{ref:wiki-tu154}} {{ref:airdatanews-tu154}}",
+          "On 25th December 2016 a Russian Defence Ministry Tu-154 crashed into the Black Sea after leaving Sochi, and all 92 people aboard died, including 64 members of the Alexandrov Ensemble, the army choir. The military fleet was grounded for a time. About 25 were still in government and military use in August 2025, and North Korea's Air Koryo was the only airline known to have any. {{ref:wiki-tu154}} {{ref:airdatanews-tu154}}"
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "id": "wiki-tu154",
+      "name": "Tupolev Tu-154",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154"
+    },
+    {
+      "id": "wiki-aeroflot3352",
+      "name": "Aeroflot Flight 3352",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_3352"
+    },
+    {
+      "id": "wiki-smolensk",
+      "name": "Smolensk air disaster",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Smolensk_air_disaster"
+    },
+    {
+      "id": "wiki-izhma",
+      "name": "Alrosa Flight 514",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alrosa_Flight_514"
+    },
+    {
+      "id": "airdatanews-tu154",
+      "name": "'Soviet 727', Tu-154 aircraft is retired in Russia",
+      "publisher": "Air Data News",
+      "url": "https://www.airdatanews.com/soviet-727-tu-154-aircraft-is-retired-in-russia/"
+    }
+  ],
+  "furtherReading": [
+    {
+      "name": "Tupolev Tu-154 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-154"
+    },
+    {
+      "name": "Aeroflot Flight 3352 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aeroflot_Flight_3352"
+    },
+    {
+      "name": "Smolensk air disaster - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Smolensk_air_disaster"
+    },
+    {
+      "name": "Alrosa Flight 514 - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alrosa_Flight_514"
+    },
+    {
+      "name": "'Soviet 727', Tu-154 aircraft is retired in Russia - Air Data News",
+      "url": "https://www.airdatanews.com/soviet-727-tu-154-aircraft-is-retired-in-russia/"
+    }
+  ],
+  "accidentsAndIncidents": [
+    {
+      "date": "1984-10-11",
+      "title": "Aeroflot Flight 3352, Omsk",
+      "tag": "Runway collision",
+      "summary": "The Tu-154 hit maintenance trucks on the runway after the ground controller had fallen asleep. 174 people aboard and four on the ground died.",
+      "fatalities": 178,
+      "source": "https://en.wikipedia.org/wiki/Aeroflot_Flight_3352"
+    },
+    {
+      "date": "2002-07-01",
+      "title": "Bashkirian Airlines Flight 2937, Überlingen",
+      "tag": "Mid-air collision",
+      "summary": "The Tu-154M collided with a DHL Boeing 757 over southern Germany. All 69 people on the Tu-154 and both 757 pilots died.",
+      "fatalities": 71,
+      "source": "https://en.wikipedia.org/wiki/Boeing_757"
+    },
+    {
+      "date": "2010-04-10",
+      "title": "Polish Air Force Tu-154M, Smolensk",
+      "tag": "Controlled flight into terrain",
+      "summary": "The aircraft hit trees and crashed in fog while approaching Smolensk North. All 96 people aboard died, including President Lech Kaczyński.",
+      "fatalities": 96,
+      "source": "https://en.wikipedia.org/wiki/Smolensk_air_disaster"
+    },
+    {
+      "date": "2010-09-07",
+      "title": "Alrosa Flight 514, Izhma",
+      "tag": "Electrical failure",
+      "summary": "After a total electrical failure the crew landed on a disused airstrip at Izhma. All 81 people aboard were unhurt, and the aircraft was repaired.",
+      "fatalities": 0,
+      "source": "https://en.wikipedia.org/wiki/Alrosa_Flight_514"
+    },
+    {
+      "date": "2011-01-01",
+      "title": "Kolavia Flight 348, Surgut",
+      "tag": "Fire on the ground",
+      "summary": "The Tu-154B-2 caught fire while taxiing for take-off at Surgut, Russia. People were killed in the evacuation, and the Russian authorities grounded part of the fleet.",
+      "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-154"
+    },
+    {
+      "date": "2016-12-25",
+      "title": "Russian Defence Ministry Tu-154, Sochi",
+      "tag": "Crash after take-off",
+      "summary": "The Tu-154B-2 crashed into the Black Sea shortly after leaving Sochi. All 92 people aboard died, including 64 members of the Alexandrov Ensemble.",
+      "fatalities": 92,
+      "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-154"
+    }
+  ]
+}
